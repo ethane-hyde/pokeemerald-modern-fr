@@ -430,7 +430,7 @@ SlateportCity_OceanicMuseum_2F_Text_SSTidalReplica:
 	.string "DE Poupe.$"
 
 SlateportCity_OceanicMuseum_2F_Text_SubmarineReplica:
-	.string "Sous-Marin D'Exploration 1\p"
+	.string "Sous-Marin d'Exploration 1\p"
 	.string "Réplique du performant sous-marin\n"
 	.string "d'exploration des fonds marins.$"
 

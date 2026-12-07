@@ -1041,7 +1041,7 @@ RustboroCity_Text_HaveYouChallengedGym:
 
 RustboroCity_Text_HeyThatsRustborosGymBadge:
 	.string "Hé, c'est le Badge de Mérouville!\p"
-	.string "De tous les Badges D'Arènes, c'est celui\n"
+	.string "De tous les Badges d'Arènes, c'est celui\n"
 	.string "de Mérouville que je préfère!$"
 
 RustboroCity_Text_YoureNewAroundHere:

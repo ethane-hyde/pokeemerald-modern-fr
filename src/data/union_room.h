@@ -431,9 +431,9 @@ static const u8 *const sTradeReactionTexts[GENDER_COUNT][4] = {
     }
 };
 
-ALIGNED(4) static const u8 sText_XCheckedTradingBoard[] = _("{STR_VAR_1} vérifie le\nPanneau D'Échange.\p");
-ALIGNED(4) static const u8 sText_RegisterMonAtTradingBoard[] = _("Bienvenue au Panneau D'Échange.\pVous pouvez enregistrer vos\nPokémon pour un échange.\pVoulez-vous enregistrer un de vos\nPokémon?");
-ALIGNED(4) static const u8 sText_TradingBoardInfo[] = _("Ce Panneau D'Échange sert aux\néchanges de Pokémon.\pTout ce que vous devez faire c'est\nenregistrer un Pokémon avant.\pUn autre Dresseur peut offrir un\nPokémon de son équipe en retour.\pNous espérons que vous échangerez\nvos Pokémon avec le plus de \lDresseurs possible.\pVoulez-vous enregistrer un de vos\nPokémon?");
+ALIGNED(4) static const u8 sText_XCheckedTradingBoard[] = _("{STR_VAR_1} vérifie le\nPanneau d'Échange.\p");
+ALIGNED(4) static const u8 sText_RegisterMonAtTradingBoard[] = _("Bienvenue au Panneau d'Échange.\pVous pouvez enregistrer vos\nPokémon pour un échange.\pVoulez-vous enregistrer un de vos\nPokémon?");
+ALIGNED(4) static const u8 sText_TradingBoardInfo[] = _("Ce Panneau d'Échange sert aux\néchanges de Pokémon.\pTout ce que vous devez faire c'est\nenregistrer un Pokémon avant.\pUn autre Dresseur peut offrir un\nPokémon de son équipe en retour.\pNous espérons que vous échangerez\nvos Pokémon avec le plus de \lDresseurs possible.\pVoulez-vous enregistrer un de vos\nPokémon?");
 ALIGNED(4) static const u8 sText_ThankYouForRegistering[] = _("Votre Pokémon a été inscrit au\nTableau des Échanges.\pMerci d'avoir utilisé ce service!\p"); // unused
 ALIGNED(4) static const u8 sText_NobodyHasRegistered[] = _("Personne n'a inscrit de Pokémon\nau Tableau des Échanges.\p\n"); // unused
 ALIGNED(4) static const u8 sText_ChooseRequestedMonType[] = _("Choisissez le type de Pokémon\nque vous voulez pour l'échange.\n");
@@ -478,7 +478,7 @@ ALIGNED(4) static const u8 sText_ChooseLeaderRecordCorner[] = _("Centre de Donn�
 ALIGNED(4) static const u8 sText_ChooseLeaderCoolContest[] = _("Concours de Sang-Froid!\nChoisissez le Meneur.");
 ALIGNED(4) static const u8 sText_ChooseLeaderBeautyContest[] = _("Concours de Beauté!\nChoisissez le Meneur.");
 ALIGNED(4) static const u8 sText_ChooseLeaderCuteContest[] = _("Concours de Grâce!\nChoisissez le Meneur.");
-ALIGNED(4) static const u8 sText_ChooseLeaderSmartContest[] = _("Concours D'Intelligence!\nChoisissez le Meneur.");
+ALIGNED(4) static const u8 sText_ChooseLeaderSmartContest[] = _("Concours d'Intelligence!\nChoisissez le Meneur.");
 ALIGNED(4) static const u8 sText_ChooseLeaderToughContest[] = _("Concours de Robustesse!\nChoisissez le Meneur.");
 ALIGNED(4) static const u8 sText_ChooseLeaderBattleTowerLv50[] = _("Tour de Combat, niveau Normal!\nChoisissez le Meneur.");
 ALIGNED(4) static const u8 sText_ChooseLeaderBattleTowerOpenLv[] = _("Tour de Combat, niveau Difficile!\nChoisissez le Meneur.");

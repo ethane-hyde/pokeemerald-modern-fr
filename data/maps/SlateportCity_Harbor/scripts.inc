@@ -467,7 +467,7 @@ SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
 SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:
 	.string "Capt. Poupe: Pourquoi…\p"
 	.string "Pourquoi la Team Aqua voudrait-elle\n"
-	.string "voler mon Sous-Marin D'Exploration 1?\p"
+	.string "voler mon Sous-Marin d'Exploration 1?\p"
 	.string "Ils ne peuvent pas s'intéresser au\n"
 	.string "Pokémon qui sommeille au fond\l"
 	.string "de l'océan…\p"

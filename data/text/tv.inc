@@ -437,7 +437,7 @@ gTVFanClubText00::
 	.string "C'est Nous, Le Fan Club Pokémon!\p"
 	.string "Et nous sommes en direct!\p"
 	.string "Aujourd'hui, nous allons commencer par\n"
-	.string "le Quart D'Heure des Sondages.\p"
+	.string "le Quart d'Heure des Sondages.\p"
 	.string "Parmi les histoires de Pokémon et de\n"
 	.string "Dresseurs, quel récit va attirer\l"
 	.string "notre attention aujourd'hui?\p"
@@ -895,7 +895,7 @@ gTVPokemonAnglerText01::
 
 gTVPokemonTodayFailedText00::
 	.string "Bonjour!\p"
-	.string "C'est l'heure de Pokémon D'un Jour!\p"
+	.string "C'est l'heure de Pokémon d'un Jour!\p"
 	.string "Frangine: Salut à tous! Est-ce que\n"
 	.string "tout le monde a la pêche aujourd'hui?\p"
 	.string "Dans cette émission, nous allons voir\n"
@@ -967,7 +967,7 @@ gTVPokemonTodayFailedText06::
 
 gTVPokemonTodaySuccessfulText00::
 	.string "Bonjour!\p"
-	.string "C'est l'heure de Pokémon D'un Jour!\p"
+	.string "C'est l'heure de Pokémon d'un Jour!\p"
 	.string "Frangine: Salut à tous! Est-ce que\n"
 	.string "tout le monde a la pêche aujourd'hui?\p"
 	.string "Dans cette émission, nous allons voir\n"
@@ -1840,7 +1840,7 @@ TVSpotTheCuties_Text_RibbonSmart::
 	.string "Le Ruban Intelligence est\n"
 	.string "particulièrement seyant.\p"
 	.string "{STR_VAR_2} l'a obtenu en remportant\n"
-	.string "un Concours D'Intelligence.\p"
+	.string "un Concours d'Intelligence.\p"
 	.string "Il témoigne de l'intelligence\n"
 	.string "de {STR_VAR_2}.\p"
 	.string "{STR_VAR_2} avec le Ruban Intelli-\n"

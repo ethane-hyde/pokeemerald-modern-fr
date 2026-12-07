@@ -404,7 +404,7 @@ BattleFrontier_ReceptionGate_Text_RankingHallInfo:
 	.string "dans la Zone de Combat.$"
 
 BattleFrontier_ReceptionGate_Text_ExchangeCornerInfo:
-	.string "Le Service D'Échange se trouve près\n"
+	.string "Le Service d'Échange se trouve près\n"
 	.string "de la Tour de Combat.\p"
 	.string "Vous pouvez y échanger les Points de\n"
 	.string "Combat obtenus dans la Zone de\l"
@@ -497,5 +497,5 @@ BattleFrontier_ReceptionGate_Text_BattlePointsInfo:
 	.string "combats dans la Zone de Combat.\p"
 	.string "Vous pouvez échanger vos Points de\n"
 	.string "Combat contre des prix au Service\l"
-	.string "D'Échange.$"
+	.string "d'Échange.$"
 

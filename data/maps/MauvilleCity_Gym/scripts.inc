@@ -328,7 +328,7 @@ MauvilleCity_Gym_Text_AngeloDefeat:
 	.string "Mes yeux sont trop fatigués…$"
 
 MauvilleCity_Gym_Text_AngeloPostBattle:
-	.string "Le Champion D'Arène de Lavandia,\n"
+	.string "Le Champion d'Arène de Lavandia,\n"
 	.string "Voltère, est encore là pour longtemps.\l"
 	.string "Ça me rend heureux!$"
 
@@ -342,7 +342,7 @@ MauvilleCity_Gym_Text_WattsonIntro:
 	.string "passer toutes les portes piégées?\p"
 	.string "Wahahahah!\n"
 	.string "Ça, c'est surprenant!\p"
-	.string "Alors moi, Voltère, le Champion D'Arène\n"
+	.string "Alors moi, Voltère, le Champion d'Arène\n"
 	.string "de Lavandia, je vais t'électriser!$"
 
 MauvilleCity_Gym_Text_WattsonDefeat:
@@ -371,7 +371,7 @@ MauvilleCity_Gym_Text_ExplainShockWave:
 
 MauvilleCity_Gym_Text_RegisteredWattson:
 	.string "Vous avez enregistré le Champion\n"
-	.string "D'Arène Voltère dans le PokéNav.$"
+	.string "d'Arène Voltère dans le PokéNav.$"
 
 MauvilleCity_Gym_Text_WattsonPostBattle:
 	.string "Ça me rend optimiste de voir un jeune\n"

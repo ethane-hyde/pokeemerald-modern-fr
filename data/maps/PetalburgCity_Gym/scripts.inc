@@ -1331,7 +1331,7 @@ PetalburgCity_Gym_Text_DadGoCollectBadges:
 	.string "Va à Mérouville, c'est la ville\n"
 	.string "qui se trouve un peu plus loin.\p"
 	.string "Là, il te faudra battre le Champion\n"
-	.string "D'Arène, Roxanne.\p"
+	.string "d'Arène, Roxanne.\p"
 	.string "Ensuite, rends-toi dans les autres\n"
 	.string "Arènes et bats les Champions.\p"
 	.string "Tu dois obtenir leurs Badges,\n"
@@ -1377,7 +1377,7 @@ PetalburgCity_Gym_Text_NormanIntro:
 	.string "affronter mon propre enfant.\p"
 	.string "Mais un combat reste un combat!\p"
 	.string "Je ferai tout ce qui est en mon pouvoir\n"
-	.string "de Champion D'Arène pour gagner.\p"
+	.string "de Champion d'Arène pour gagner.\p"
 	.string "{PLAYER}, il va aussi falloir donner\n"
 	.string "le meilleur de toi-même!$"
 
@@ -1484,7 +1484,7 @@ PetalburgCity_Gym_Text_RandallPostBadge:
 	.string "qui tu perds, tu ne dois jamais négliger\l"
 	.string "l'entraînement ni tes Pokémon.\p"
 	.string "D'après moi, c'est avant tout\n"
-	.string "le devoir d'un Champion D'Arène.$"
+	.string "le devoir d'un Champion d'Arène.$"
 
 PetalburgCity_Gym_Text_ParkerIntro:
 	.string "C'est la Salle Confusion.\p"
@@ -1665,7 +1665,7 @@ PetalburgCity_Gym_Text_EnterOHKORoom:
 	.string "Voulez-vous entrer?$"
 
 PetalburgCity_Gym_Text_EnterGymLeadersRoom:
-	.string "Salle du Champion D'Arène\p"
+	.string "Salle du Champion d'Arène\p"
 	.string "“Va voir quels Pokémon t'attendent!”\n"
 	.string "est inscrit sur cette porte.\p"
 	.string "Voulez-vous entrer?$"

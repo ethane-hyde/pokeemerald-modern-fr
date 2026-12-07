@@ -502,7 +502,7 @@ BattleFrontier_OutsideWest_Text_DomeAceIsMine:
 	.string "Oh, chut!\n"
 	.string "Mettez-la un peu en sourdine!\p"
 	.string "Vous, les fans, vous devriez vous\n"
-	.string "contenter des Champion D'Arène!\p"
+	.string "contenter des Champion d'Arène!\p"
 	.string "La Star du Dôme est à moi!\n"
 	.string "C'est mon idole!$"
 

@@ -65,7 +65,7 @@ CaveOfOrigin_B1F_Text_WallaceStory:
 	.string "Ah, tu dois être {PLAYER}{KUN}.\n"
 	.string "J'ai entendu parler de tes exploits.\p"
 	.string "Je m'appelle Marc.\p"
-	.string "J'étais autrefois le Champion D'Arène\n"
+	.string "J'étais autrefois le Champion d'Arène\n"
 	.string "d'Atalanopolis.\p"
 	.string "Mais j'ai dû confier la garde de l'Arène\n"
 	.string "à Juan, mon mentor.\p"

@@ -137,7 +137,7 @@ FortreeCity_Gym_EventScript_GymStatue::
 FortreeCity_Gym_Text_GymGuideAdvice:
 	.string "Yo, ça baigne pour toi, futur\n"
 	.string "Maître {PLAYER}?\p"
-	.string "Alizée, Champion D'Arène de\n"
+	.string "Alizée, Champion d'Arène de\n"
 	.string "Cimetronelle est une spécialiste\l"
 	.string "des Pokémon du type Vol.\p"
 	.string "Elle attend au fond de cette Arène,\n"
@@ -237,7 +237,7 @@ FortreeCity_Gym_Text_DariusPostBattle:
 
 FortreeCity_Gym_Text_WinonaIntro:
 	.string "Je suis Alizée, Champion\n"
-	.string "D'Arène de Cimetronelle.\p"
+	.string "d'Arène de Cimetronelle.\p"
 	.string "Je me suis unie avec les Pokémon\n"
 	.string "Oiseau et envolée dans les airs…\p"
 	.string "Même si le combat a été exténuant,\n"
@@ -276,7 +276,7 @@ FortreeCity_Gym_Text_ExplainAerialAce:
 
 FortreeCity_Gym_Text_RegisteredWinona:
 	.string "Vous avez enregistré le Champion\n"
-	.string "D'Arène Alizée dans le PokéNav.$"
+	.string "d'Arène Alizée dans le PokéNav.$"
 
 FortreeCity_Gym_Text_WinonaPostBattle:
 	.string "Même après ma défaite, je reste dévouée\n"

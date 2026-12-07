@@ -339,7 +339,7 @@ LilycoveCity_ContestHall_Text_TodayWonSmartnessContest:
 	.string "Ce Pokémon a déjà gagné le Concours\n"
 	.string "De Beauté ici.\p"
 	.string "Et tu sais quoi? Je lui ai fait gagner le\n"
-	.string "Concours D'Intelligence, aujourd'hui!\p"
+	.string "Concours d'Intelligence, aujourd'hui!\p"
 	.string "Je m'effraie moi-même…$"
 
 LilycoveCity_ContestHall_Text_EnteredBunchOfContests:
@@ -376,7 +376,7 @@ LilycoveCity_ContestHall_Text_EnteredWrongContest:
 	.string "Aïe, aïe, aïe…\n"
 	.string "Je me suis trompé de Concours.\p"
 	.string "J'ai inscrit ce Pokémon Robuste à un\n"
-	.string "Concours D'Intelligence…\p"
+	.string "Concours d'Intelligence…\p"
 	.string "Allez, montre-leur ton Éclaté-Roc.$"
 
 LilycoveCity_ContestHall_Text_RaisedMonToBeSmart:
@@ -414,7 +414,7 @@ LilycoveCity_ContestHall_Text_PokemonSmarterThanTrainers:
 
 LilycoveCity_ContestHall_Text_StillLoveSmartnessContests:
 	.string "Par-dessus tout, j'adore les\n"
-	.string "Concours D'Intelligence.\p"
+	.string "Concours d'Intelligence.\p"
 	.string "Cette couleur verte si intellectuelle…\n"
 	.string "C'est… super cool.$"
 
@@ -524,13 +524,13 @@ LilycoveCity_ContestHall_Text_WantCuteMonOfMyOwn:
 
 LilycoveCity_ContestHall_Text_BeautyContestStage:
 	.string "Épreuve de Beauté\n"
-	.string "Pokémon D'UNE Beauté Epoustouflante!$"
+	.string "Pokémon d'une beauté époustouflante!$"
 
 LilycoveCity_ContestHall_Text_CuteContestStage:
 	.string "Épreuve de Grâce\n"
-	.string "Pokémon D'UNE Grâce Extreme!$"
+	.string "Pokémon d'une grâce extrême!$"
 
 LilycoveCity_ContestHall_Text_SmartContestStage:
-	.string "Épreuve D'Intelligence\n"
-	.string "Pokémon D'UNE Intelligence Inouie!$"
+	.string "Épreuve d'Intelligence\n"
+	.string "Pokémon d'une intelligence inouïe!$"
 

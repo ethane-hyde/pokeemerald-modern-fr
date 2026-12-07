@@ -42,7 +42,7 @@ Underwater_SeafloorCavern_EventScript_CheckStolenSub::
 
 Underwater_SeafloorCavern_Text_SubExplorer1:
 	.string "Il est inscrit sur la coque:\n"
-	.string "“Sous-Marin D'Exploration 1”.\p"
+	.string "“Sous-Marin d'Exploration 1”.\p"
 	.string "C'est le sous-marin que la Team Aqua\n"
 	.string "a volé à Poivressel!\p"
 	.string "La Team Aqua a dû venir\n"

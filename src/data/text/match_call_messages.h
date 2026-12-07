@@ -325,7 +325,7 @@ const u8 gText_MatchCallPkmnTrainer_Wally_Intro2[] = _("moi sommes plus forts.")
 
 const u8 gText_MatchCallRockinWhiz_Roxanne_Strategy[] = _("Les coups du type Roche.");
 const u8 gText_MatchCallRockinWhiz_Roxanne_Pokemon[] = _("Je les aime du type Roche!");
-const u8 gText_MatchCallRockinWhiz_Roxanne_Intro1[] = _("Un Champion D'Arène a");
+const u8 gText_MatchCallRockinWhiz_Roxanne_Intro1[] = _("Un Champion d'Arène a");
 const u8 gText_MatchCallRockinWhiz_Roxanne_Intro2[] = _("de lourdes responsabilités.");
 
 const u8 gText_MatchCallTheBigHit_Brawly_Strategy[] = _("L'action physique directe!");

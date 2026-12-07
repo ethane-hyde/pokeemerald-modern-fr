@@ -1307,7 +1307,7 @@ MatchCall_PersonalizedText59::
 	.string "C'est {STR_VAR_1}!\p"
 	.string "Je suis retourné à l'Arène de\n"
 	.string "Myokara pour m'entraîner.\p"
-	.string "Bastien, le Champion D'Arène,\n"
+	.string "Bastien, le Champion d'Arène,\n"
 	.string "est devenu bien meilleur.\p"
 	.string "Il a parlé des vagues sauvages…\n"
 	.string "Ou un truc dans le genre.\p"
@@ -2388,7 +2388,7 @@ MatchCall_Text_May2::
 	.string "Poivressel.\p"
 	.string "Le jour où ils en construiront une,\n"
 	.string "je postulerai pour le poste de\l"
-	.string "Champion D'Arène.$"
+	.string "Champion d'Arène.$"
 
 MatchCall_Text_May3::
 	.string "{RIVAL}: Bonjour, {PLAYER}{KUN}!\p"
@@ -2488,7 +2488,7 @@ MatchCall_Text_May13::
 MatchCall_Text_May14::
 	.string "{RIVAL}: {PLAYER}{KUN}!\n"
 	.string "Les gens parlent de toi!\p"
-	.string "Tu as battu le Champion D'Arène\n"
+	.string "Tu as battu le Champion d'Arène\n"
 	.string "d'Atalanopolis, c'est super!\p"
 	.string "Il ne te reste plus beaucoup de\n"
 	.string "chemin à parcourir.$"
@@ -2613,7 +2613,7 @@ MatchCall_Text_Brendan13::
 MatchCall_Text_Brendan14::
 	.string "{RIVAL}: {PLAYER}!\n"
 	.string "Hé, je suis au courant!\p"
-	.string "Tu as battu le Champion D'Arène\n"
+	.string "Tu as battu le Champion d'Arène\n"
 	.string "d'Atalanopolis! Trop cool!\p"
 	.string "Tu es près du but!$"
 
@@ -2729,7 +2729,7 @@ MatchCall_Text_Scott5::
 MatchCall_Text_Scott6::
 	.string "Scott: Bonjour, bonjour, {PLAYER}{KUN}!\p"
 	.string "Tu sais que si tu as tous les\n"
-	.string "Badges D'Arènes, tu as le droit\l"
+	.string "Badges d'Arènes, tu as le droit\l"
 	.string "de défier la Ligue Pokémon?\p"
 	.string "Avec ton talent, tu as toutes les\n"
 	.string "chances de devenir Maître.\p"

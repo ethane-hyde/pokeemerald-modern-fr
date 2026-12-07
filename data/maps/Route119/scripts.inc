@@ -625,7 +625,7 @@ Route119_Text_ScottYouWonAtFortreeGym:
 	.string "… … … … … Bip!\p"
 	.string "Scott: Hé, {PLAYER}{KUN}, c'est moi!\p"
 	.string "Comme je l'imaginais, tu as battu\n"
-	.string "le Champion D'Arène de\l"
+	.string "le Champion d'Arène de\l"
 	.string "Cimetronelle.\p"
 	.string "Cette force…\n"
 	.string "Peut-être que tu es le Dresseur\l"

@@ -285,7 +285,7 @@ DewfordTown_Gym_EventScript_GymStatue::
 DewfordTown_Gym_Text_GymGuideAdvice:
 	.string "Hé, comment ça va, futur Maître\n"
 	.string "{PLAYER}?\p"
-	.string "Bastien, le Champion D'Arène\n"
+	.string "Bastien, le Champion d'Arène\n"
 	.string "de Myokara a des Pokémon de\l"
 	.string "type Combat.\p"
 	.string "Si tu comptes te battre contre lui avec\n"
@@ -327,7 +327,7 @@ DewfordTown_Gym_Text_JocelynPostBattle:
 	.string "Je ne vais pas rester sur une défaite.\n"
 	.string "Je vais me motiver pour l'entraînement!\p"
 	.string "Un jour, je deviendrai Champion\n"
-	.string "D'Arène…\p"
+	.string "d'Arène…\p"
 	.string "Non, je deviendrai Maître de la\n"
 	.string "Ligue Pokémon!$"
 
@@ -367,7 +367,7 @@ DewfordTown_Gym_Text_BrendenDefeat:
 
 DewfordTown_Gym_Text_BrendenPostBattle:
 	.string "Je crois que tu as bien mérité de\n"
-	.string "voir notre Champion D'Arène.$"
+	.string "voir notre Champion d'Arène.$"
 
 DewfordTown_Gym_Text_CristianIntro:
 	.string "Si tu veux aller plus loin, tu devras\n"
@@ -383,7 +383,7 @@ DewfordTown_Gym_Text_CristianPostBattle:
 
 DewfordTown_Gym_Text_BrawlyIntro:
 	.string "Je suis Bastien!\n"
-	.string "Le Champion D'Arène de Myokara!\p"
+	.string "Le Champion d'Arène de Myokara!\p"
 	.string "J'ai résisté aux vagues déchaînées\n"
 	.string "de la région et je me suis endurci dans\l"
 	.string "les cavernes obscures!\p"
@@ -418,7 +418,7 @@ DewfordTown_Gym_Text_ExplainBulkUp:
 
 DewfordTown_Gym_Text_RegisteredBrawly:
 	.string "Vous avez enregistré le Champion\n"
-	.string "D'Arène Bastien dans le PokéNav.$"
+	.string "d'Arène Bastien dans le PokéNav.$"
 
 DewfordTown_Gym_Text_BrawlyPostBattle:
 	.string "Je vois que tes talents ont causé un\n"

@@ -158,7 +158,7 @@ Ce glossaire fige les choix terminologiques récurrents du projet afin d'assurer
 | Healing Heart | Cœur Soin | Objet clé |
 | Infinite Repel | Repousse Inf. | Objet clé |
 | Rarecandy Box | Boîte Bonbons | Objet clé |
-| Mint (Nature Mint) | Aromate | Ex. `Aromate Rigide`, abrégé `Arom.` si > 14 car. |
+| Mint (Nature Mint) | Aromate | Ex. `Aromate Rigide`, abrégé `Arom.` si > 13 car. |
 | Outfit / Outfit Box | Tenue / Boîte Tenues | |
 | Sound Check | Test sonore | `src/sound_check_menu.c` |
 
@@ -179,7 +179,8 @@ Ne pas modifier les constantes de taille dans `include/constants/global.h`. Les 
 | Capacité (`12`) | Fureur Ardente | `Fur. Ardente` |
 | Talent (`12`) | Dent de Dragon | `Dent Dragon` |
 | Talent (`12`) | Peau Féérique | `Peau Féériq.` |
-| Objet (`14`) | Aromate Prudent / Modeste / Mauvais / Discret / Malpoli / Sérieux | `Arom. Prudent`, `Arom. Modeste`, `Arom. Mauvais`, `Arom. Discret`, `Arom. Malpoli`, `Arom. Sérieux` |
+| Objet (`13` + terminateur) | Aromate Prudent / Modeste / Mauvais / Discret / Malpoli / Sérieux / Rigide / Assuré / Gentil / Pressé / Jovial / Foufou / Timide | `Arom. Prudent`, `Arom. Modeste`, `Arom. Mauvais`, `Arom. Discret`, `Arom. Malpoli`, `Arom. Sérieux`, `Arom. Rigide`, `Arom. Assuré`, `Arom. Gentil`, `Arom. Pressé`, `Arom. Jovial`, `Arom. Foufou`, `Arom. Timide` |
+| Objet (`13` + terminateur) | Super Repousse / Bracelet Macho / Graine Miracle / Ceinture Noire / Vélo de Course / Passe Concours / Lunettes Sable / Fossile Racine / Fossile Griffe | `Superepousse`, `Brac. Macho`, `Grain Miracle`, `Ceint. Noire`, `Vélo Course`, `Pass Concours`, `Lunet. Sable`, `Foss. Racine`, `Foss. Griffe` |
 | Type (`6`) | Insecte / Spectre / Électrik / Ténèbres | `Insect`, `Spectr`, `Électr`, `Ténèbr` |
 
 ---

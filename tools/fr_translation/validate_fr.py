@@ -9,7 +9,10 @@ Checks:
   4. Optional GBA proportional font pixel-width audit (--max-px) using src/fonts.c.
   5. Optional untranslated English detection (--audit-en) comparing against git `master`
      plus English stopword heuristics (excludes intentionally ignored Debug/OT files).
-  6. Optional 3G ALL-CAPS casing inconsistency audit (--check-caps).
+  6. Optional 3G ALL-CAPS casing inconsistency audit (--check-caps), including function words
+     left in capitals inside mixed-case text ("Sauvegarde EN Cours") and missing É ("Eteignez").
+  7. Strict: item names <= 13 bytes (ITEM_NAME_LENGTH = 14 includes the terminator) and no
+     mid-sentence "D'" ("le Champion D'Arène" -> "d'Arène").
 """
 
 import argparse
@@ -449,6 +452,15 @@ def check_3g_caps_file(filepath: Path):
         if "POKé" in plain:
             findings.append((line_no, "POKé*", plain.strip()[:60]))
             return
+        if re.search(r'[a-zà-öø-ÿ]', plain):
+            fw = FUNCTION_WORDS_CAPS_RE.search(plain)
+            if fw:
+                findings.append((line_no, "mot-outil " + fw.group(1), plain.strip()[:60]))
+                return
+            me = MISSING_E_ACUTE_RE.search(plain)
+            if me:
+                findings.append((line_no, "É manquant", plain.strip()[:60]))
+                return
         for m in re.finditer(r'(?<![A-Za-zÀ-ÖØ-öø-ÿ])([A-ZÀ-ÖØ-Þ]{4,})(?![A-Za-zÀ-ÖØ-öø-ÿ])', plain):
             w = m.group(1)
             if w in ALLOWED_CAPS or re.search(r'(.)\1\1', w) or re.match(r'^(CT|CS)\d+', w):
@@ -465,6 +477,30 @@ def check_3g_caps_file(filepath: Path):
     return findings
 
 
+# « le Champion D'Arène » : D' majuscule après un mot ou une virgule (y compris après \n / \l).
+# Les mots isolés du Easy Chat (« D'Accord ») ne sont pas des phrases et sont exclus.
+MID_SENTENCE_D_RE = re.compile(r"(?:(?<=[A-Za-zÀ-ÖØ-öø-ÿ,] )|(?<=[A-Za-zÀ-ÖØ-öø-ÿ,]\\[nl])|(?<=[A-Za-zÀ-ÖØ-öø-ÿ,] \\[nl]))D'(?=[A-Za-zÀ-ÖØ-öø-ÿ])")
+MID_SENTENCE_D_SKIP_PREFIXES = ("src/data/easy_chat/",)
+
+# Mots-outils restés en majuscules au milieu d'une phrase en casse mixte (« Sauvegarde EN Cours »,
+# « N'Eteignez PAS LA Console ») : résidus de la décapitalisation 3G que --check-caps (4+ lettres) ne voit pas.
+FUNCTION_WORDS_CAPS = {
+    "EN", "PAS", "LA", "LE", "LES", "NE", "DE", "DES", "DU", "UN", "UNE", "ET", "OU", "AU", "AUX",
+    "EST", "SUR", "DANS", "POUR", "PAR", "NOS", "VOS", "SON", "SA", "SES", "CE", "CET", "CETTE",
+}
+FUNCTION_WORDS_CAPS_RE = re.compile(
+    r"(?<![A-Za-zÀ-ÖØ-öø-ÿ'])(" + "|".join(sorted(FUNCTION_WORDS_CAPS, key=len, reverse=True)) + r")(?![A-Za-zÀ-ÖØ-öø-ÿ'.])"
+)
+# Majuscule initiale sans accent sur des mots courants (« Eteignez », « Ecran ») : É attendu.
+MISSING_E_ACUTE_RE = re.compile(r"(?<![A-Za-zÀ-ÖØ-öø-ÿ])E(?=teign|cran|tat|quipe|change|volu|lectri|nergi|toile|crit)")
+
+
+def find_mid_sentence_d(rel: str, body: str):
+    if rel.startswith(MID_SENTENCE_D_SKIP_PREFIXES) or rel in IGNORED_ENGLISH_FILES:
+        return []
+    return [m.start() for m in MID_SENTENCE_D_RE.finditer(body)]
+
+
 def validate_file(filepath: Path, char_to_bytes, valid_macros, valid_escapes, font_widths=None, max_px=None):
     errors = []
     warnings = []
@@ -479,6 +515,8 @@ def validate_file(filepath: Path, char_to_bytes, valid_macros, valid_escapes, fo
             _, line_px, widest, errs = measure_gba_string(body, char_to_bytes, valid_macros, valid_escapes, font_widths)
             for err in errs:
                 errors.append(f"{rel}:{line_no}: {err} | {body[:60]!r}")
+            for pos in find_mid_sentence_d(rel, body):
+                errors.append(f"{rel}:{line_no}: D' majuscule en milieu de phrase (d') | {body[max(0, pos - 25):pos + 20]!r}")
             if max_px and line_px > max_px:
                 warnings.append(f"{rel}:{line_no}: {line_px}px > {max_px}px | {widest[:60]!r}")
     elif filepath.suffix in (".inc", ".s"):
@@ -486,6 +524,8 @@ def validate_file(filepath: Path, char_to_bytes, valid_macros, valid_escapes, fo
             _, line_px, widest, errs = measure_gba_string(body, char_to_bytes, valid_macros, valid_escapes, font_widths)
             for err in errs:
                 errors.append(f"{rel}:{start_line}: {err} | {body[:60]!r}")
+            for pos in find_mid_sentence_d(rel, body):
+                errors.append(f"{rel}:{start_line}: D' majuscule en milieu de phrase (d') | {body[max(0, pos - 25):pos + 20]!r}")
             if max_px and line_px > max_px:
                 warnings.append(f"{rel}:{start_line}: {line_px}px > {max_px}px | {widest[:60]!r}")
 
@@ -523,10 +563,11 @@ def validate_fixed_buffers(char_to_bytes, valid_macros, valid_escapes):
         for m in re.finditer(r'\.name\s*=\s*_\("((?:[^"\\]|\\.)*)"\)', text):
             body = m.group(1)
             byte_len, _, _, _ = measure_gba_string(body, char_to_bytes, valid_macros, valid_escapes)
-            if byte_len > 14:
+            # u8 name[ITEM_NAME_LENGTH] (14) sans +1 : le terminateur $ prend le 14e octet.
+            if byte_len > 13:
                 line_no = text.count("\n", 0, m.start()) + 1
                 errors.append(
-                    f"src/data/items.h:{line_no}: BUFFER OVERFLOW item name {body!r} ({byte_len} > 14)"
+                    f"src/data/items.h:{line_no}: BUFFER OVERFLOW item name {body!r} ({byte_len} > 13, + terminateur)"
                 )
 
     dex_path = REPO_ROOT / "src/data/pokemon/pokedex_entries.h"

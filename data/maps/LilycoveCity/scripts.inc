@@ -644,7 +644,7 @@ LilycoveCity_Text_MissingPokemonCameBack:
 	.string "Il est revenu sans que j'm'en aperçoive!$"
 
 LilycoveCity_Text_ImArtDealer:
-	.string "Je suis Marchand D'ART.\p"
+	.string "Je suis Marchand d'art.\p"
 	.string "J'achète et je vends des œuvres d'art,\n"
 	.string "essentiellement des tableaux.\p"
 	.string "J'ai entendu dire que le Musée, ici,\n"

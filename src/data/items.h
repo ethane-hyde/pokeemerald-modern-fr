@@ -1074,7 +1074,7 @@ const struct Item gItems[] =
 
     [ITEM_SUPER_REPEL] =
     {
-        .name = _("Super Repousse"),
+        .name = _("Superepousse"),
         .itemId = ITEM_SUPER_REPEL,
         .price = 500,
         .holdEffectParam = 200,
@@ -2254,7 +2254,7 @@ const struct Item gItems[] =
 
     [ITEM_MACHO_BRACE] =
     {
-        .name = _("Bracelet Macho"),
+        .name = _("Brac. Macho"),
         .itemId = ITEM_MACHO_BRACE,
         .price = 3000,
         .holdEffect = HOLD_EFFECT_MACHO_BRACE,
@@ -2554,7 +2554,7 @@ const struct Item gItems[] =
 
     [ITEM_MIRACLE_SEED] =
     {
-        .name = _("Graine Miracle"),
+        .name = _("Grain Miracle"),
         .itemId = ITEM_MIRACLE_SEED,
         .price = 100,
         .holdEffect = HOLD_EFFECT_GRASS_POWER,
@@ -2580,7 +2580,7 @@ const struct Item gItems[] =
 
     [ITEM_BLACK_BELT] =
     {
-        .name = _("Ceinture Noire"),
+        .name = _("Ceint. Noire"),
         .itemId = ITEM_BLACK_BELT,
         .price = 100,
         .holdEffect = HOLD_EFFECT_FIGHTING_POWER,
@@ -3178,7 +3178,7 @@ const struct Item gItems[] =
 
     [ITEM_MACH_BIKE] =
     {
-        .name = _("Vélo de Course"),
+        .name = _("Vélo Course"),
         .itemId = ITEM_MACH_BIKE,
         .price = 0,
         .description = sMachBikeDesc,
@@ -3271,7 +3271,7 @@ const struct Item gItems[] =
 
     [ITEM_CONTEST_PASS] =
     {
-        .name = _("Passe Concours"),
+        .name = _("Pass Concours"),
         .itemId = ITEM_CONTEST_PASS,
         .price = 0,
         .description = sContestPassDesc,
@@ -3430,7 +3430,7 @@ const struct Item gItems[] =
 
     [ITEM_GO_GOGGLES] =
     {
-        .name = _("Lunettes Sable"),
+        .name = _("Lunet. Sable"),
         .itemId = ITEM_GO_GOGGLES,
         .price = 0,
         .description = sGoGogglesDesc,
@@ -3514,7 +3514,7 @@ const struct Item gItems[] =
 
     [ITEM_ROOT_FOSSIL] =
     {
-        .name = _("Fossile Racine"),
+        .name = _("Foss. Racine"),
         .itemId = ITEM_ROOT_FOSSIL,
         .price = 0,
         .description = sRootFossilDesc,
@@ -3526,7 +3526,7 @@ const struct Item gItems[] =
 
     [ITEM_CLAW_FOSSIL] =
     {
-        .name = _("Fossile Griffe"),
+        .name = _("Foss. Griffe"),
         .itemId = ITEM_CLAW_FOSSIL,
         .price = 0,
         .description = sClawFossilDesc,
@@ -4627,7 +4627,7 @@ const struct Item gItems[] =
     //mints
     [ITEM_ADAMANT_MINT] =
     {
-        .name = _("Aromate Rigide"),
+        .name = _("Arom. Rigide"),
         .itemId = ITEM_ADAMANT_MINT,
         .price = 20000,
         .description = sAdamantMintDesc,
@@ -4638,7 +4638,7 @@ const struct Item gItems[] =
     },
     [ITEM_BOLD_MINT] =
     {
-        .name = _("Aromate Assuré"),
+        .name = _("Arom. Assuré"),
         .itemId = ITEM_BOLD_MINT,
         .price = 20000,
         .description = sBoldMintDesc,
@@ -4682,7 +4682,7 @@ const struct Item gItems[] =
     },
     [ITEM_GENTLE_MINT] =
     {
-        .name = _("Aromate Gentil"),
+        .name = _("Arom. Gentil"),
         .itemId = ITEM_GENTLE_MINT,
         .price = 20000,
         .description = sGentleMintDesc,
@@ -4693,7 +4693,7 @@ const struct Item gItems[] =
     },
     [ITEM_HASTY_MINT] =
     {
-        .name = _("Aromate Pressé"),
+        .name = _("Arom. Pressé"),
         .itemId = ITEM_HASTY_MINT,
         .price = 20000,
         .description = sHastyMintDesc,
@@ -4715,7 +4715,7 @@ const struct Item gItems[] =
     },
     [ITEM_JOLLY_MINT] =
     {
-        .name = _("Aromate Jovial"),
+        .name = _("Arom. Jovial"),
         .itemId = ITEM_JOLLY_MINT,
         .price = 20000,
         .description = sJollyMintDesc,
@@ -4803,7 +4803,7 @@ const struct Item gItems[] =
     },
     [ITEM_RASH_MINT] =
     {
-        .name = _("Aromate Foufou"),
+        .name = _("Arom. Foufou"),
         .itemId = ITEM_RASH_MINT,
         .price = 20000,
         .description = sRashMintDesc,
@@ -4847,7 +4847,7 @@ const struct Item gItems[] =
     },
     [ITEM_TIMID_MINT] =
     {
-        .name = _("Aromate Timide"),
+        .name = _("Arom. Timide"),
         .itemId = ITEM_TIMID_MINT,
         .price = 20000,
         .description = sTimidMintDesc,
@@ -5934,7 +5934,7 @@ const struct Item gItems2[] =
 
     [ITEM_SUPER_REPEL] =
     {
-        .name = _("Super Repousse"),
+        .name = _("Superepousse"),
         .itemId = ITEM_SUPER_REPEL,
         .price = 500,
         .holdEffectParam = 200,
@@ -7113,7 +7113,7 @@ const struct Item gItems2[] =
 
     [ITEM_MACHO_BRACE] =
     {
-        .name = _("Bracelet Macho"),
+        .name = _("Brac. Macho"),
         .itemId = ITEM_MACHO_BRACE,
         .price = 3000,
         .holdEffect = HOLD_EFFECT_MACHO_BRACE,
@@ -7413,7 +7413,7 @@ const struct Item gItems2[] =
 
     [ITEM_MIRACLE_SEED] =
     {
-        .name = _("Graine Miracle"),
+        .name = _("Grain Miracle"),
         .itemId = ITEM_MIRACLE_SEED,
         .price = 100,
         .holdEffect = HOLD_EFFECT_GRASS_POWER,
@@ -7439,7 +7439,7 @@ const struct Item gItems2[] =
 
     [ITEM_BLACK_BELT] =
     {
-        .name = _("Ceinture Noire"),
+        .name = _("Ceint. Noire"),
         .itemId = ITEM_BLACK_BELT,
         .price = 100,
         .holdEffect = HOLD_EFFECT_FIGHTING_POWER,
@@ -8037,7 +8037,7 @@ const struct Item gItems2[] =
 
     [ITEM_MACH_BIKE] =
     {
-        .name = _("Vélo de Course"),
+        .name = _("Vélo Course"),
         .itemId = ITEM_MACH_BIKE,
         .price = 0,
         .description = sMachBikeDesc,
@@ -8130,7 +8130,7 @@ const struct Item gItems2[] =
 
     [ITEM_CONTEST_PASS] =
     {
-        .name = _("Passe Concours"),
+        .name = _("Pass Concours"),
         .itemId = ITEM_CONTEST_PASS,
         .price = 0,
         .description = sContestPassDesc,
@@ -8289,7 +8289,7 @@ const struct Item gItems2[] =
 
     [ITEM_GO_GOGGLES] =
     {
-        .name = _("Lunettes Sable"),
+        .name = _("Lunet. Sable"),
         .itemId = ITEM_GO_GOGGLES,
         .price = 0,
         .description = sGoGogglesDesc,
@@ -8373,7 +8373,7 @@ const struct Item gItems2[] =
 
     [ITEM_ROOT_FOSSIL] =
     {
-        .name = _("Fossile Racine"),
+        .name = _("Foss. Racine"),
         .itemId = ITEM_ROOT_FOSSIL,
         .price = 0,
         .description = sRootFossilDesc,
@@ -8385,7 +8385,7 @@ const struct Item gItems2[] =
 
     [ITEM_CLAW_FOSSIL] =
     {
-        .name = _("Fossile Griffe"),
+        .name = _("Foss. Griffe"),
         .itemId = ITEM_CLAW_FOSSIL,
         .price = 0,
         .description = sClawFossilDesc,
@@ -9436,7 +9436,7 @@ const struct Item gItems2[] =
     //mints
     [ITEM_ADAMANT_MINT] =
     {
-        .name = _("Aromate Rigide"),
+        .name = _("Arom. Rigide"),
         .itemId = ITEM_ADAMANT_MINT,
         .price = 20000,
         .description = sAdamantMintDesc,
@@ -9447,7 +9447,7 @@ const struct Item gItems2[] =
     },
     [ITEM_BOLD_MINT] =
     {
-        .name = _("Aromate Assuré"),
+        .name = _("Arom. Assuré"),
         .itemId = ITEM_BOLD_MINT,
         .price = 20000,
         .description = sBoldMintDesc,
@@ -9491,7 +9491,7 @@ const struct Item gItems2[] =
     },
     [ITEM_GENTLE_MINT] =
     {
-        .name = _("Aromate Gentil"),
+        .name = _("Arom. Gentil"),
         .itemId = ITEM_GENTLE_MINT,
         .price = 20000,
         .description = sGentleMintDesc,
@@ -9502,7 +9502,7 @@ const struct Item gItems2[] =
     },
     [ITEM_HASTY_MINT] =
     {
-        .name = _("Aromate Pressé"),
+        .name = _("Arom. Pressé"),
         .itemId = ITEM_HASTY_MINT,
         .price = 20000,
         .description = sHastyMintDesc,
@@ -9524,7 +9524,7 @@ const struct Item gItems2[] =
     },
     [ITEM_JOLLY_MINT] =
     {
-        .name = _("Aromate Jovial"),
+        .name = _("Arom. Jovial"),
         .itemId = ITEM_JOLLY_MINT,
         .price = 20000,
         .description = sJollyMintDesc,
@@ -9612,7 +9612,7 @@ const struct Item gItems2[] =
     },
     [ITEM_RASH_MINT] =
     {
-        .name = _("Aromate Foufou"),
+        .name = _("Arom. Foufou"),
         .itemId = ITEM_RASH_MINT,
         .price = 20000,
         .description = sRashMintDesc,
@@ -9656,7 +9656,7 @@ const struct Item gItems2[] =
     },
     [ITEM_TIMID_MINT] =
     {
-        .name = _("Aromate Timide"),
+        .name = _("Arom. Timide"),
         .itemId = ITEM_TIMID_MINT,
         .price = 20000,
         .description = sTimidMintDesc,

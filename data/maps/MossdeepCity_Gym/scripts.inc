@@ -372,7 +372,7 @@ MossdeepCity_Gym_EventScript_RedFloorSwitch::
 MossdeepCity_Gym_Text_GymGuideAdvice:
 	.string "Yo, ça baigne pour toi, futur\n"
 	.string "Maître {PLAYER}?\p"
-	.string "Les Champions D'Arène de cette ville\n"
+	.string "Les Champions d'Arène de cette ville\n"
 	.string "utilisent des Pokémon du type Psy.\p"
 	.string "Si tu te bats contre eux avec des\n"
 	.string "Pokémon du type Combat ou Poison,\l"
@@ -590,7 +590,7 @@ MossdeepCity_Gym_Text_ExplainCalmMind:
 	.string "… … … … … …$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:
-	.string "Champions D'Arène Lévy & Tatia\n"
+	.string "Champions d'Arène Lévy & Tatia\n"
 	.string "enregistrés dans le PokéNav.$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostBattle:

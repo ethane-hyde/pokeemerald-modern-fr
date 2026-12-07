@@ -1726,7 +1726,7 @@ SootopolisCity_Text_ExplainWaterfallGoToGym:
 	.string "Et où trouve-t-on le Badge Pluie?\n"
 	.string "Tu le sais, n'est-ce pas?\p"
 	.string "C'est bien ça! Tu dois battre le\n"
-	.string "Champion D'Arène d'Atalanopolis.\p"
+	.string "Champion d'Arène d'Atalanopolis.\p"
 	.string "Tu n'as plus qu'à franchir la porte\n"
 	.string "se trouvant derrière moi pour cela.$"
 

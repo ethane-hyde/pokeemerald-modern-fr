@@ -200,5 +200,5 @@ Route114_Text_FossilManiacsHouseSign:
 	.string "“Les fossiles sont les bienvenus!”$"
 
 Route114_Text_LanettesHouse:
-	.string "Maison D'Annette$"
+	.string "Maison d'Annette$"
 

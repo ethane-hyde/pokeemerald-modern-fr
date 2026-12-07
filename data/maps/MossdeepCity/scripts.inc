@@ -554,14 +554,14 @@ MossdeepCity_Text_CitySign:
 	.string "“Notre slogan: chérir les Pokémon!”$"
 
 MossdeepCity_Text_SpaceCenterSign:
-	.string "Centre Spatial D'Algatia\n"
+	.string "Centre Spatial d'Algatia\n"
 	.string "“L'endroit le plus proche de l'espace.”$"
 
 MossdeepCity_Text_ScottSomethingWrongWithTown:
 	.string "Scott: Comment ça va, {PLAYER}{KUN}?\n"
 	.string "Pour moi ça roule en tout cas!\p"
 	.string "J'ai entendu dire que le Champion\n"
-	.string "D'Arène d'Algatia est assez fort, alors\l"
+	.string "d'Arène d'Algatia est assez fort, alors\l"
 	.string "je viens voir ça de mes propres yeux.\p"
 	.string "Mais il y a quelque chose d'étrange\n"
 	.string "qui se passe ici.\p"

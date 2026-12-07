@@ -461,7 +461,7 @@ static const struct WindowTemplate sNewGameBirchSpeechTextWindows[] =
         .bg = 0,
         .tilemapLeft = 3,
         .tilemapTop = 5,
-        .width = 6,
+        .width = 7, // FR: 6 -> 7 so "Difficile" fits
         .height = 6,
         .paletteNum = 15,
         .baseBlock = 0x6D
@@ -542,17 +542,17 @@ static const struct MenuAction sMenuActions_Difficulty[] = {
 // Version Updater Data
 // ============================================================
 
-static const u8 sText_VersionUpdater_Intro[] = _("A save from an older version was\ndetected. An update is needed.\p{COLOR RED}Choose from which version are you\nupdating from.{COLOR DARK_GRAY}");
-static const u8 sText_VersionUpdater_V24[] = _("v2.4 or older");
+static const u8 sText_VersionUpdater_Intro[] = _("Une sauvegarde d'une ancienne\nversion a été détectée.\pUne mise à jour est nécessaire.\p{COLOR RED}De quelle version venez-vous?{COLOR DARK_GRAY}");
+static const u8 sText_VersionUpdater_V24[] = _("v2.4 ou -");
 static const u8 sText_VersionUpdater_V30[] = _("v3.0/3.1/3.2");
 static const u8 sText_VersionUpdater_V35[] = _("v3.3/3.4/3.5");
 
-static const u8 sText_VersionUpdater_WonderTrade[] = _("{COLOR RED}Before proceeding, please save your\ngame in an exterior map.{COLOR DARK_GRAY}\pIf this is not the version you're\nupdating from, reset and start again.\pWould you like to enable\nWonderTrade?\pSelecting {COLOR RED}No{COLOR DARK_GRAY} will disable it until you\nbecome Champion.");
-static const u8 sText_VersionUpdater_UnlimitedWT[] = _("WonderTrades are limited to 3\ntimes a day.\pHowever, a new option can make\nWonderTrades unlimited.\pThis option doesn't matter if\nWonderTrade has been disabled.\pEnable unlimited WonderTrades?");
-static const u8 sText_VersionUpdater_FrontierBans[] = _("Enable Battle Frontier Bans?\pAccording to your current difficulty,\nenabling it will ban legendaries from\pparticipating in the Battle Frontier.\nDisabling it will let lengendaries in,\pno matter your chosen difficulty.\pWould you like to enable the bans?\n{COLOR RED}Yes{COLOR DARK_GRAY} has been always the default option.");
-static const u8 sText_VersionUpdater_ShinyColors[] = _("Some {PKMN} species have custom, new\nshiny forms.\pPreviously, this option was always {COLOR RED}On{COLOR DARK_GRAY},\nnow it's optional.\pCheck online docs for more info and\nimages on new shiny forms.\pEnable alternate Shiny colors?");
-static const u8 sText_VersionUpdater_TypeChart[] = _("Which Type Chart will you use?\pGen VI+ Type Chart nerfs Steel not\nresisting Ghost and Dark.\pModern Type Chart buffs bad types into\nnot so bad, like Bug.\pCheck online docs for more info on this\nnew option.\pWould you like to use Gen VI\nType Chart?\pSelecting {COLOR RED}Yes{COLOR DARK_GRAY} will enable Gen VI Chart.\n{COLOR RED}No{COLOR DARK_GRAY} will set it to Modern Type Chart.");
-static const u8 sText_VersionUpdater_Complete[] = _("Update complete!\nSave your game to keep changes.");
+static const u8 sText_VersionUpdater_WonderTrade[] = _("{COLOR RED}Avant de continuer, sauvegardez\nvotre partie en extérieur.{COLOR DARK_GRAY}\pSi ce n'est pas votre version,\nredémarrez et recommencez.\pVoulez-vous activer\nl'Échange Miracle?\pChoisir {COLOR RED}Non{COLOR DARK_GRAY} le désactive jusqu'à\nce que vous deveniez Maître.");
+static const u8 sText_VersionUpdater_UnlimitedWT[] = _("Les Échanges Miracle sont limités\nà 3 par jour.\pUne nouvelle option permet de\nles rendre illimités.\pElle n'a aucun effet si l'Échange\nMiracle est désactivé.\pÉchanges Miracle illimités?");
+static const u8 sText_VersionUpdater_FrontierBans[] = _("Activer les interdits de la Zone\nde Combat?\pSelon votre difficulté, ils\nempêchent les légendaires de\pparticiper à la Zone de Combat.\nSans eux, les légendaires sont\padmis, quelle que soit\nla difficulté choisie.\pActiver les interdits?\n{COLOR RED}Oui{COLOR DARK_GRAY} a toujours été le défaut.");
+static const u8 sText_VersionUpdater_ShinyColors[] = _("Certains {PKMN} ont de nouvelles\nformes chromatiques inédites.\pAvant, cette option était toujours\nsur {COLOR RED}Oui{COLOR DARK_GRAY}, elle est désormais au choix.\pVoir la doc en ligne pour plus\nd'infos et d'images.\pActiver les couleurs Chromatiques\nalternatives?");
+static const u8 sText_VersionUpdater_TypeChart[] = _("Quelle table des types utiliser?\pLa table Gen VI+ affaiblit l'Acier:\nil ne résiste plus à Spectre/Ténèbres.\pLa table Améliorée renforce les\ntypes faibles, comme Insecte.\pVoir la doc en ligne pour plus\nd'infos sur cette option.\pUtiliser la table des types\nde la Gen VI?\p{COLOR RED}Oui{COLOR DARK_GRAY}: table Gen VI.\n{COLOR RED}Non{COLOR DARK_GRAY}: table Améliorée.");
+static const u8 sText_VersionUpdater_Complete[] = _("Mise à jour terminée! Sauvegardez\npour garder les changements.");
 
 static const struct MenuAction sMenuActions_VersionSelect[] = {
     {sText_VersionUpdater_V24, NULL},

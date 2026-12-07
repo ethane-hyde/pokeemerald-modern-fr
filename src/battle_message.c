@@ -54,7 +54,7 @@ EWRAM_DATA struct BattleMsgData *gBattleMsgDataPtr = NULL;
 
 static const u8 sText_Trainer1LoseText[] = _("{B_TRAINER1_LOSE_TEXT}");
 static const u8 sText_PkmnGainedEXP[] = _("{B_BUFF1} a gagné{B_BUFF2}\n{B_BUFF3} points Exp.!\p");
-static const u8 sText_PkmnGainedEXPAll[] = _("The rest of your team gained Exp.\nPoints thanks to the Exp. Share.\p");
+static const u8 sText_PkmnGainedEXPAll[] = _("Le reste de l'équipe gagne des\npoints Exp. grâce au Multi Exp.\p");
 static const u8 sText_EmptyString4[] = _("");
 static const u8 sText_ABoosted[] = _(" un bonus de");
 static const u8 sText_PkmnGrewToLv[] = _("{B_BUFF1} monte au\nN. {B_BUFF2}!{WAIT_SE}\p");
@@ -75,11 +75,11 @@ static const u8 sText_ItDoesntAffect[] = _("Ça n'affecte pas\n{B_DEF_NAME_WITH_
 static const u8 sText_AttackerFainted[] = _("{B_ATK_NAME_WITH_PREFIX}\nest K.O.!\p");
 static const u8 sText_TargetFainted[] = _("{B_DEF_NAME_WITH_PREFIX}\nest K.O.!\p");
 static const u8 sText_PlayerGotMoney[] = _("{B_PLAYER_NAME} remporte {B_BUFF1}¥!\p");
-static const u8 sText_PlayerLostAgainstEnemyTrainer[] = _("{B_PLAYER_NAME} is out of\nusable Pokémon!\pPlayer lost against\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME}!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_PlayerPaidPrizeMoney[] = _("{B_PLAYER_NAME} paid ¥{B_BUFF1} as the prize\nmoney…\p… … … …\p{B_PLAYER_NAME} whited out!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PlayerLostAgainstEnemyTrainer[] = _("{B_PLAYER_NAME} n'a plus de\nPokémon en forme!\p{B_PLAYER_NAME} a perdu contre\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME}!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PlayerPaidPrizeMoney[] = _("{B_PLAYER_NAME} donne {B_BUFF1}¥\nau vainqueur…\p… … … …\p{B_PLAYER_NAME} est hors-jeu!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_PlayerWhiteout[] = _("{B_PLAYER_NAME} n'a plus de\nPokémon en forme!\p");
-static const u8 sText_PlayerWhiteout2[] = _("{B_PLAYER_NAME} panicked and lost ¥{B_BUFF1}…\p… … … …\p{B_PLAYER_NAME} whited out!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_PlayerWhiteoutNoMoney[] = _("… … … …\p{B_PLAYER_NAME} whited out!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PlayerWhiteout2[] = _("{B_PLAYER_NAME} panique et perd\n{B_BUFF1}¥…\p… … … …\p{B_PLAYER_NAME} est hors-jeu!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PlayerWhiteoutNoMoney[] = _("… … … …\p{B_PLAYER_NAME} est hors-jeu!{PAUSE_UNTIL_PRESS}");
 static const u8 sText_PreventsEscape[] = _("{B_SCR_ACTIVE_NAME_WITH_PREFIX} empêche la\nfuite avec {B_SCR_ACTIVE_ABILITY}!\p");
 static const u8 sText_CantEscape2[] = _("Fuite impossible!\p");
 static const u8 sText_AttackerCantEscape[] = _("{B_ATK_NAME_WITH_PREFIX} ne peut\npas fuir!");
@@ -127,8 +127,8 @@ static const u8 sText_PkmnChangedType[] = _("{B_ATK_NAME_WITH_PREFIX} prend le\n
 static const u8 sText_PkmnFlinched[] = _("{B_ATK_NAME_WITH_PREFIX} a la trouille!");
 static const u8 sText_PkmnRegainedHealth[] = _("{B_DEF_NAME_WITH_PREFIX} récupère\nson énergie!");
 static const u8 sText_PkmnHPFull[] = _("Les PV du {B_DEF_NAME_WITH_PREFIX} sont\nau maximum!");
-static const u8 sText_PkmnRaisedSpDef[] = _("{B_CURRENT_MOVE} du Pokémon {B_ATK_PREFIX2} \naugmente sa DEF. SPE.!");
-static const u8 sText_PkmnRaisedSpDefALittle[] = _("{B_CURRENT_MOVE} du Pokémon {B_ATK_PREFIX2} \naugmente un peu sa DEF. SPE.!");
+static const u8 sText_PkmnRaisedSpDef[] = _("{B_CURRENT_MOVE} du Pokémon {B_ATK_PREFIX2}\naugmente sa Déf. Spé.!");
+static const u8 sText_PkmnRaisedSpDefALittle[] = _("{B_CURRENT_MOVE} du Pokémon {B_ATK_PREFIX2}\naugmente un peu sa Déf. Spé.!");
 static const u8 sText_PkmnRaisedDef[] = _("{B_CURRENT_MOVE} du Pokémon {B_ATK_PREFIX2}\naugmente sa Défense!");
 static const u8 sText_PkmnRaisedDefALittle[] = _("{B_CURRENT_MOVE} du Pokémon {B_ATK_PREFIX2}\naugmente un peu sa Défense!");
 static const u8 sText_PkmnCoveredByVeil[] = _("L'équipe du Pokémon {B_ATK_PREFIX2} est\nrecouverte par un voile!");
@@ -253,7 +253,7 @@ static const u8 sText_FireWeakened[] = _("La puissance du feu\nest affaiblie!");
 static const u8 sText_XFoundOneY[] = _("{B_ATK_NAME_WITH_PREFIX} trouve\n{B_LAST_ITEM}!");
 static const u8 sText_SoothingAroma[] = _("Une odeur apaisante\nflotte dans les airs!");
 static const u8 sText_ItemsCantBeUsedNow[] = _("Objets inutilisables\nici.{PAUSE 64}");
-static const u8 sText_FourItemsUsed[] = _("Four items have already been used\nin battle!{PAUSE 64}");
+static const u8 sText_FourItemsUsed[] = _("Quatre objets ont déjà été\nutilisés pendant ce combat!{PAUSE 64}");
 static const u8 sText_ForXCommaYZ[] = _("Pour {B_SCR_ACTIVE_NAME_WITH_PREFIX},\n{B_LAST_ITEM} {B_BUFF1}");
 static const u8 sText_PkmnUsedXToGetPumped[] = _("{B_SCR_ACTIVE_NAME_WITH_PREFIX} est plein\nd'énergie grâce à {B_LAST_ITEM}!");
 static const u8 sText_PkmnLostFocus[] = _("{B_ATK_NAME_WITH_PREFIX} est déconcentré\net ne peut pas attaquer!");
@@ -382,11 +382,11 @@ static const u8 sText_PkmnEnthralledByX[] = _("{B_OPPONENT_MON1_NAME} est captiv
 static const u8 sText_PkmnIgnoredX[] = _("{B_OPPONENT_MON1_NAME} ignore complètement\n{B_BUFF1}!");
 static const u8 sText_ThrewPokeblockAtPkmn[] = _("{B_PLAYER_NAME} lance un {POKEBLOCK}\nà {B_OPPONENT_MON1_NAME}!");
 static const u8 sText_OutOfSafariBalls[] = _("{PLAY_SE SE_DING_DONG}Annonceur: Vous n'avez plus de\nSafari Balls! Perdu!\p");
-static const u8 sText_OpponentMon1Appeared[] = _("{B_OPPONENT_MON1_NAME} appeared!\p");
-static const u8 sText_WildPkmnAppeared[] = _("Wild {B_OPPONENT_MON1_NAME} appeared!\nRun? {L_BUTTON}+{R_BUTTON}+{A_BUTTON}\p");
-static const u8 sText_WildPkmnAppeared_B[] = _("Wild {B_OPPONENT_MON1_NAME} appeared!\nRun? Hold {B_BUTTON}.\p");
-static const u8 sText_WildPkmnAppearedOld[] = _("Wild {B_OPPONENT_MON1_NAME} appeared!\p");
-static const u8 sText_LegendaryPkmnAppeared[] = _("A legendary {B_OPPONENT_MON1_NAME} appeared!\p");
+static const u8 sText_OpponentMon1Appeared[] = _("{B_OPPONENT_MON1_NAME} apparaît!\p");
+static const u8 sText_WildPkmnAppeared[] = _("Un {B_OPPONENT_MON1_NAME} sauvage apparaît!\nFuir? {L_BUTTON}+{R_BUTTON}+{A_BUTTON}\p");
+static const u8 sText_WildPkmnAppeared_B[] = _("Un {B_OPPONENT_MON1_NAME} sauvage apparaît!\nFuir? Maintenez {B_BUTTON}.\p");
+static const u8 sText_WildPkmnAppearedOld[] = _("Un {B_OPPONENT_MON1_NAME} sauvage apparaît!\p");
+static const u8 sText_LegendaryPkmnAppeared[] = _("Un {B_OPPONENT_MON1_NAME} légendaire\napparaît!\p");
 static const u8 sText_WildPkmnAppearedPause[] = _("Un {B_OPPONENT_MON1_NAME} sauvage apparaît!{PAUSE 127}");
 static const u8 sText_TwoWildPkmnAppeared[] = _("Un {B_OPPONENT_MON2_NAME} et un {B_OPPONENT_MON1_NAME}\nsauvages apparaissent!\p");
 static const u8 sText_Trainer1WantsToBattle[] = _("Un combat est lancé\npar {B_TRAINER1_CLASS} {B_TRAINER1_NAME}!\p");
@@ -431,7 +431,7 @@ static const u8 sText_ExclamationMark4[] = _("!");
 static const u8 sText_ExclamationMark5[] = _("!");
 static const u8 sText_HP2[] = _("PV");
 static const u8 sText_Attack2[] = _("Attaque");
-static const u8 sText_Defense2[] = _("Defense");
+static const u8 sText_Defense2[] = _("Défense");
 static const u8 sText_Speed[] = _("Vitesse");
 static const u8 sText_SpAtk2[] = _("Atq SP");
 static const u8 sText_SpDef2[] = _("Déf SP");
@@ -476,8 +476,8 @@ static const u8 sText_PkmnBrokeFree[] = _("Oh, non!\nLe Pokémon s'est libéré!
 static const u8 sText_ItAppearedCaught[] = _("Raaah!\nÇa y était presque!");
 static const u8 sText_AarghAlmostHadIt[] = _("Aaaaaah!\nPresque!");
 static const u8 sText_ShootSoClose[] = _("Mince!\nÇa y était presque!");
-static const u8 sText_GotchaPkmnCaughtPlayer[] = _("Gotcha!\n{B_OPPONENT_MON1_NAME} was caught!{WAIT_SE}\p");
-static const u8 sText_GotchaPkmnCaughtWally[] = _("Gotcha!\n{B_OPPONENT_MON1_NAME} was caught!{WAIT_SE}{PAUSE 127}");
+static const u8 sText_GotchaPkmnCaughtPlayer[] = _("Et hop!\n{B_OPPONENT_MON1_NAME} est attrapé!{WAIT_SE}\p");
+static const u8 sText_GotchaPkmnCaughtWally[] = _("Et hop!\n{B_OPPONENT_MON1_NAME} est attrapé!{WAIT_SE}{PAUSE 127}");
 static const u8 sText_GiveNicknameCaptured[] = _("Donner un surnom au\n{B_OPPONENT_MON1_NAME} capturé?");
 static const u8 sText_PkmnSentToPC[] = _("{B_OPPONENT_MON1_NAME} est envoyé au\nPC {B_PC_CREATOR_NAME}.");
 static const u8 sText_Someones[] = _("de quelqu'un");
@@ -504,8 +504,8 @@ static const u8 sText_ItemAllowsOnlyYMove[] = _("Avec {B_LAST_ITEM}, seule la ca
 static const u8 sText_PkmnHungOnWithX[] = _("{B_DEF_NAME_WITH_PREFIX} tient bon grâce\nà {B_LAST_ITEM}!");
 const u8 gText_EmptyString3[] = _("");
 static const u8 sText_YouThrowABallNowRight[] = _("Il faut lancer une Ball, non?\nJe… je ferai de mon mieux!");
-static const u8 sText_PkmnDroppedItem[] = _("{B_OPPONENT_MON1_NAME} dropped\nits {B_LAST_ITEM}!{WAIT_SE}\p");
-static const u8 sText_BagIsFull[] = _("{B_OPPONENT_MON1_NAME} dropped\n{B_LAST_ITEM}!{WAIT_SE}\pBut your bag is full!\p");
+static const u8 sText_PkmnDroppedItem[] = _("{B_OPPONENT_MON1_NAME} a lâché\nun objet: {B_LAST_ITEM}!{WAIT_SE}\p");
+static const u8 sText_BagIsFull[] = _("{B_OPPONENT_MON1_NAME} a lâché\nun objet: {B_LAST_ITEM}!{WAIT_SE}\pMais votre Sac est plein!\p");
 
 // early declaration of strings
 static const u8 sText_PkmnIncapableOfPower[];
@@ -1327,7 +1327,7 @@ static const u8 * const sStatNamesTable2[] =
     sText_SpDef, sText_Defense, sText_Speed
 };
 
-const u8 gText_SafariBalls[] = _("{HIGHLIGHT DARK_GRAY}Safai Balls");
+const u8 gText_SafariBalls[] = _("{HIGHLIGHT DARK_GRAY}Safari Balls");
 const u8 gText_SafariBallLeft[] = _("{HIGHLIGHT DARK_GRAY}Nb: $" "{HIGHLIGHT DARK_GRAY}");
 const u8 gText_Sleep[] = _("sommeil");
 const u8 gText_Poison[] = _("poison");
@@ -1355,24 +1355,25 @@ static const u8 sText_ApostropheS[] = _("de ");
 // This is large enough that the text for TYPE_ELECTRIC will exceed TEXT_BUFF_ARRAY_COUNT.
 static const u8 sATypeMove_Table[NUMBER_OF_MON_TYPES][17] =
 {
-    [TYPE_NORMAL]   = _("a Normal move"),
-    [TYPE_FIGHTING] = _("a Fighting move"),
-    [TYPE_FLYING]   = _("a Flying move"),
-    [TYPE_POISON]   = _("a Poison move"),
-    [TYPE_GROUND]   = _("a Ground move"),
-    [TYPE_ROCK]     = _("a Rock move"),
-    [TYPE_BUG]      = _("a Bug move"),
-    [TYPE_GHOST]    = _("a Ghost move"),
-    [TYPE_STEEL]    = _("a Steel move"),
-    [TYPE_MYSTERY]  = _("a ??? move"),
-    [TYPE_FIRE]     = _("a Fire move"),
-    [TYPE_WATER]    = _("a Water move"),
-    [TYPE_GRASS]    = _("a Grass move"),
-    [TYPE_ELECTRIC] = _("an Electric move"),
-    [TYPE_PSYCHIC]  = _("a Psychic move"),
-    [TYPE_ICE]      = _("an Ice move"),
-    [TYPE_DRAGON]   = _("a Dragon move"),
-    [TYPE_DARK]     = _("a Dark move")
+    [TYPE_NORMAL]   = _("une cap. Normal"),
+    [TYPE_FIGHTING] = _("une cap. Combat"),
+    [TYPE_FLYING]   = _("une cap. Vol"),
+    [TYPE_POISON]   = _("une cap. Poison"),
+    [TYPE_GROUND]   = _("une cap. Sol"),
+    [TYPE_ROCK]     = _("une cap. Roche"),
+    [TYPE_BUG]      = _("une cap. Insecte"),
+    [TYPE_GHOST]    = _("une cap. Spectre"),
+    [TYPE_STEEL]    = _("une cap. Acier"),
+    [TYPE_MYSTERY]  = _("une cap. ???"),
+    [TYPE_FIRE]     = _("une cap. Feu"),
+    [TYPE_WATER]    = _("une cap. Eau"),
+    [TYPE_GRASS]    = _("une cap. Plante"),
+    [TYPE_ELECTRIC] = _("une cap. Électr."),
+    [TYPE_PSYCHIC]  = _("une cap. Psy"),
+    [TYPE_ICE]      = _("une cap. Glace"),
+    [TYPE_DRAGON]   = _("une cap. Dragon"),
+    [TYPE_DARK]     = _("une cap. Ténèbr."),
+    [TYPE_FAIRY]    = _("une cap. Fée")
 };
 
 const u8 gText_BattleTourney[] = _("Tournoi de Combat");
@@ -1389,11 +1390,11 @@ const u8 *const gRoundsStringTable[DOME_ROUNDS_COUNT] =
     [DOME_FINAL]     = sText_Final
 };
 
-const u8 gText_TheGreatNewHope[] = _("The great new hope!\p");
-const u8 gText_WillChampionshipDreamComeTrue[] = _("Will the championship dream come true?!\p");
-const u8 gText_AFormerChampion[] = _("A former Champion!\p");
-const u8 gText_ThePreviousChampion[] = _("The previous Champion!\p");
-const u8 gText_TheUnbeatenChampion[] = _("The unbeaten Champion!\p");
+const u8 gText_TheGreatNewHope[] = _("Le nouvel espoir!\p");
+const u8 gText_WillChampionshipDreamComeTrue[] = _("Le rêve du titre va-t-il enfin\nse réaliser?!\p");
+const u8 gText_AFormerChampion[] = _("Un ancien champion!\p");
+const u8 gText_ThePreviousChampion[] = _("Le précédent champion!\p");
+const u8 gText_TheUnbeatenChampion[] = _("Le champion invaincu!\p");
 const u8 gText_PlayerMon1Name[] = _("{B_PLAYER_MON1_NAME}");
 const u8 gText_Vs[] = _("Vs");
 const u8 gText_OpponentMon1Name[] = _("{B_OPPONENT_MON1_NAME}");
@@ -2993,26 +2994,22 @@ static const u8 *TryGetStatusString(u8 *src)
     return NULL;
 }
 
+// FR: "sauvage" / "ennemi" are suffixes ("Zigzaton sauvage"), not prefixes.
 #define HANDLE_NICKNAME_STRING_CASE(battlerId, monIndex)                \
     if (GetBattlerSide(battlerId) != B_SIDE_PLAYER)                     \
     {                                                                   \
-        if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)                     \
-            toCpy = sText_FoePkmnPrefix;                                \
-        else                                                            \
-            toCpy = sText_WildPkmnPrefix;                               \
-        while (*toCpy != EOS)                                           \
-        {                                                               \
-            dst[dstID] = *toCpy;                                        \
-            dstID++;                                                    \
-            toCpy++;                                                    \
-        }                                                               \
         GetMonData(&gEnemyParty[monIndex], MON_DATA_NICKNAME, text);    \
+        StringGet_Nickname(text);                                       \
+        if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)                     \
+            StringAppend(text, sText_FoePkmnPrefix);                    \
+        else                                                            \
+            StringAppend(text, sText_WildPkmnPrefix);                   \
     }                                                                   \
     else                                                                \
     {                                                                   \
         GetMonData(&gPlayerParty[monIndex], MON_DATA_NICKNAME, text);   \
+        StringGet_Nickname(text);                                       \
     }                                                                   \
-    StringGet_Nickname(text);                                           \
     toCpy = text;
 
 // Ensure the defined length for an item name can contain the full defined length of a berry name.
@@ -3518,15 +3515,18 @@ static void ExpandBattleTextBuffPlaceholders(const u8 *src, u8 *dst)
             }
             else
             {
-                if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
-                    StringAppend(dst, sText_FoePkmnPrefix);
-                else
-                    StringAppend(dst, sText_WildPkmnPrefix);
-
                 GetMonData(&gEnemyParty[src[srcID + 2]], MON_DATA_NICKNAME, nickname);
             }
             StringGet_Nickname(nickname);
             StringAppend(dst, nickname);
+            // FR: suffix after the name ("Zigzaton sauvage")
+            if (GetBattlerSide(src[srcID + 1]) != B_SIDE_PLAYER)
+            {
+                if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+                    StringAppend(dst, sText_FoePkmnPrefix);
+                else
+                    StringAppend(dst, sText_WildPkmnPrefix);
+            }
             srcID += 3;
             break;
         case B_BUFF_STAT: // stats

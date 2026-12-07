@@ -23,7 +23,7 @@ jobs:
         run: |
           python3 tools/fr_translation/validate_fr.py --strict
           # Fails if untranslated English grows. Lower the ceiling after each lot.
-          python3 tools/fr_translation/validate_fr.py --audit-en --max-en 747
+          python3 tools/fr_translation/validate_fr.py --audit-en --max-en 156
       - name: Build ROM
         run: |
           make modern -j$(nproc)

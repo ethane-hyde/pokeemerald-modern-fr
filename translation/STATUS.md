@@ -20,7 +20,7 @@
 | **Phase 2 — Socle technique FR** | `GAME_LANGUAGE (LANGUAGE_FRENCH)`, fix `region_map_sections.json.txt`, `charmap.txt`, `validate_fr.py` (charmap + buffers + largeurs px + `--audit-en` + `--check-caps`), `decapitalize_fr.py`, dossier `translation/` | `terminé` |
 | **Phase 3 — Import vanille FR (casse mixte)** | Import complet depuis `kleeenexfeu/pokeemerald-french` (rejet de tout texte EN + normalisation casse mixte) : **7 679** dialogues `data/` (361 fichiers) + **4 059** chaînes `src/` (53 fichiers) + **1 485** noms (Dresseurs, Zone de Combat, Tente, Concours, Baies, Décorations) | `traduit, à valider en jeu` |
 | **Phase 4 — Données Pokémon FR** | Espèces (462), capacités (375 + desc.), talents (81 + desc.), natures (25), types (19), classes Dresseurs (Meneurs de Zone vérifiés VF), objets + desc., Pokédex (435), carte Hoenn + 4 lieux ME | `traduit, à valider en jeu` |
-| **Phase 5 — Delta inédit Modern Emerald** | Chaînes inédites/modifiées `src/` (Lots 1 à 3) + **591** labels restants `data/` (Lot 4, mesurés par `--audit-en`) | `à traduire` (Lot 2 traduit, à valider en jeu) |
+| **Phase 5 — Delta inédit Modern Emerald** | Chaînes inédites/modifiées `src/` (Lots 1 à 3) + **591** labels `data/` (Lot 4, mesurés par `--audit-en`) | `à traduire` (Lots 2 et 4 traduits, à valider en jeu) |
 | **Phase 6 — Graphismes & Playtest** | 23 badges types/concours FR + badge `FÉE`, écran titre, compilation finale, playtest mGBA & patch `.bps` (Lot 5) | `à traduire` |
 
 ---
@@ -28,8 +28,8 @@
 ## Contrôle qualité automatique actuel (`validate_fr.py`)
 
 - **Charmap, macros & buffers C (`--strict`)** : **0 erreur**
-- **Incohérences MAJUSCULES 3G (`--check-caps`)** : **19 occurrences** restantes, toutes dans des fichiers du Lot 1 (`pokemon.c`, `strings.c`, `wonder_trade.c`, `dodrio_berry_picking.c`) et du Lot 4 (`follower.inc`) ; **0** dans les menus du Lot 2
-- **Chaînes anglaises restantes détectées (`--audit-en`)** : **747** multi-mots (`156` dans `src/`, `591` dans `data/`, hors fichiers ignorés) — plafond CI abaissé à `--max-en 747` après le Lot 2
+- **Incohérences MAJUSCULES 3G (`--check-caps`)** : **18 occurrences** restantes, toutes dans des fichiers du Lot 1 (`pokemon.c`, `strings.c`, `wonder_trade.c`, `dodrio_berry_picking.c`) ; **0** dans les menus du Lot 2 et les dialogues `data/` du Lot 4
+- **Chaînes anglaises restantes détectées (`--audit-en`)** : **156** multi-mots (`156` dans `src/`, `0` dans `data/`, hors fichiers ignorés) — plafond CI abaissé à `--max-en 156` après le Lot 4
 
 ---
 
@@ -107,29 +107,20 @@ Points à vérifier en priorité sur mGBA (colonnes de choix les plus serrées) 
 
 ### Lot 4 — Dialogues et scripts restants (`data/`, 591 labels mesurés par `--audit-en`)
 
-Principaux fichiers concernés :
+Les 591 labels ont été traduits (0 restant dans `data/` selon `--audit-en`). Les dialogues vanilles encore en anglais (Match Call des Champions d'Arène, notes d'Annette, etc.) reprennent le texte officiel d'*Émeraude FR* (`kleeenexfeu/pokeemerald-french`) ; les textes propres à *Modern Emerald* sont traduits à la main.
 
-| Fichier | Labels EN restants (`--audit-en`) | Statut |
+| Fichier / ensemble | Labels traduits | Statut |
 |---|---:|---|
-| `data/maps/BattleFrontier_Lounge9/scripts.inc` | 68 | `à traduire` |
-| `data/text/match_call.inc` | 33 | `à traduire` |
-| `data/maps/BattleFrontier_PokemonCenter_1F/scripts.inc` | 18 | `à traduire` |
-| `data/text/battle_tent.inc` | 16 | `à traduire` |
-| `data/maps/SlateportCity_BattleTentCorridor/scripts.inc` | 15 | `à traduire` |
-| `data/maps/BattleFrontier_BattleTowerLobby/scripts.inc` | 15 | `à traduire` |
-| `data/text/apprentice.inc` | 14 | `à traduire` |
-| `data/maps/BattleFrontier_ExchangeServiceCorner/scripts.inc` | 14 | `à traduire` |
-| `data/maps/PetalburgWoods/scripts.inc` | 12 | `à traduire` |
-| `data/text/cable_club.inc` | 10 | `à traduire` |
-| `data/maps/BattleFrontier_BattleTowerMultiPartnerRoom/scripts.inc` | 10 | `à traduire` |
-| `data/scripts/change_deoxys_form.inc` | 9 | `à traduire` |
-| `data/maps/BattleFrontier_BattleFactoryLobby/scripts.inc` | 9 | `à traduire` |
-| `data/maps/OldaleTown_PokemonCenter_3F/scripts.inc` | 9 | `à traduire` |
-| `data/maps/MossdeepCity_GameCorner_1F/scripts.inc` | 9 | `à traduire` |
-| `data/text/birch_speech.inc` | 8 | `à traduire` |
-| `data/scripts/contest_hall.inc` | 8 | `à traduire` |
-| `data/maps/MauvilleCity_GameCorner/scripts.inc` | 8 | `à traduire` |
-| Autres cartes & scripts `data/` (1–7 labels chacun) | 317 | `à traduire` |
+| `data/text/birch_speech.inc` (difficulté, défis, présentation) | 8 | `traduit, à valider en jeu` |
+| `data/maps/LittlerootTown*` (rencontre du rival, Boîte Tenues, Labo) | 19 | `traduit, à valider en jeu` |
+| `data/maps/BattleFrontier_Lounge9/scripts.inc` (Arène d'Hyper Training) | 68 | `traduit, à valider en jeu` |
+| `data/text/match_call.inc` | 33 | `traduit, à valider en jeu` |
+| Zone de Combat (halls, Tour, Usine, Dôme, Palace, Dojo, Reptile, Pyramide, comptoir d'échange, désactivation des défis) | ~150 | `traduit, à valider en jeu` |
+| Autres cartes & scripts `data/` (Échange Miracle, Auto-Échange, évènements légendaires, indices d'évolution, revanches du Conseil 4, Concours…) | ~310 | `traduit, à valider en jeu` |
+
+Choix à signaler :
+- Les niveaux de la Zone de Combat (`Level 50` / `Open Level`, renommés `Normal` / `Hard` par *Modern Emerald*) deviennent **Normal / Difficile** dans les dialogues, comme `Difficile` dans les menus du Lot 2. Les Tentes de Combat gardent `niveau 50 / niveau libre` comme dans *Émeraude FR*.
+- Les panneaux de route (`Route 110 ← Route 103`) sont identiques en français : `validate_fr.py --audit-en` ne les compte plus.
 
 ### Lot 5 (Phase 6) — Graphismes FR, compilation finale & playtest mGBA
 

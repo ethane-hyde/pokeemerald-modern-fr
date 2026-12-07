@@ -330,6 +330,9 @@ def clean_plain_text(body: str) -> str:
     return re.sub(r'\s+', ' ', s).strip()
 
 
+ROUTE_SIGN_RE = re.compile(r'(?:Route \d+\s*)+')
+
+
 def looks_english(body: str) -> bool:
     """Heuristic: returns True if string has clear English markers and no French accents."""
     plain = clean_plain_text(body)
@@ -382,6 +385,9 @@ def audit_english_file(filepath: Path):
             pl = plain.lower()
             words = re.findall(r'[a-zA-Z]+', plain)
             if len(words) <= 1 and len(plain) <= 10:
+                continue
+            # Route signs ("Route 110 <- Route 103") are identical in French.
+            if ROUTE_SIGN_RE.fullmatch(plain):
                 continue
             same_as_master = bool(lbl and lbl in master_by_label and master_by_label[lbl] == pl and len(words) >= 2)
             en_heur = looks_english(body)

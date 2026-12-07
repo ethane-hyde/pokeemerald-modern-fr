@@ -8,11 +8,12 @@ MtPyre_1F_DusknoirMisdreavusEvo::
 	end
 
 MtPyre_1F_DusknoirMisdreavusEvo_Text:
-	.string "Wild Duskull sometimes hold a Spell Tag.\n"
-	.string "I wonder why? What do they do with it?\l"
-	.string "Maybe they use it to evolve?\p"
-	.string "What I do know is that Misdreavus\n"
-	.string "evolves if it holds it during the night.$"
+	.string "Les Skelénox sauvages tiennent\n"
+	.string "parfois une Rune Sort. Pourquoi?\l"
+	.string "Qu'en font-ils? Ils s'en servent\l"
+	.string "peut-être pour évoluer?\p"
+	.string "Ce que je sais, c'est que Feuforêve\n"
+	.string "évolue s'il la tient la nuit.$"
 
 MtPyre_1F_EventScript_CleanseTagWoman::
 	lock

@@ -656,16 +656,17 @@ RustboroCity_DevonCorp_2F_Text_OhIsThatSo:
 	.string "Devon est remarquable, je t'assure.$"
 
 RustboroCity_DevonCorp_2F_Text_OhIsThatSo2:
-	.string "Oh, you don't have this fossil.\n"
-	.string "Come back if you manage to find it.$"
+	.string "Oh, tu n'as pas ce fossile.\n"
+	.string "Reviens si tu le trouves.$"
 
 RustboroCity_DevonCorp_2F_Text_TwoFossilsPickOne:
-	.string "Oh, now that's a surprise!\n"
-	.string "You have more than one fossil?\p"
-	.string "Unfortunately, my machine can only\n"
-	.string "regenerate one Pokémon at a time.\p"
-	.string "Would you like to pick one of your\n"
-	.string "fossils for regeneration?$"
+	.string "Oh, quelle surprise!\n"
+	.string "Tu as plus d'un fossile?\p"
+	.string "Malheureusement, ma machine ne\n"
+	.string "peut régénérer qu'un Pokémon\l"
+	.string "à la fois.\p"
+	.string "Veux-tu choisir un de tes fossiles\n"
+	.string "à régénérer?$"
 
 RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher:
 	.string "Parfait!\n"
@@ -693,8 +694,8 @@ RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher:
 
 @ Unused
 RustboroCity_DevonCorp_2F_Text_TooManyPokemon:
-	.string "Uh-oh, you've got too many Pokémon.\n"
-	.string "You have no room for this one.$"
+	.string "Oh oh, tu as trop de Pokémon.\n"
+	.string "Tu n'as plus de place pour celui-ci.$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopNewPokenavFeature:
 	.string "J'essaie de développer une nouvelle\n"

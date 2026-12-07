@@ -61,12 +61,13 @@ Route114_LanettesHouse_Text_OrganizeYourBoxes:
 	.string "savoir quels Pokémon elles contiennent.$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage1:
-	.string "It's Lanette's research notes.\n"
-	.string "There's information about Boxes.\p"
-	.string "Design Boxes to hold 30 Pokémon each.\p"
-	.string "Each Trainer should be able to store\n"
-	.string "450 Pokémon on the PC system.\p"
-	.string "Keep reading?$"
+	.string "Ce sont les notes d'Annette.\n"
+	.string "Il y a des informations sur les Boîtes.\p"
+	.string "Concevoir des Boîtes pouvant\n"
+	.string "contenir 30 Pokémon chacune.\p"
+	.string "Chaque Dresseur doit pouvoir stocker\n"
+	.string "450 Pokémon sur son PC.\p"
+	.string "Continuer à lire?$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage2:
 	.string "Ajouter un système de marquage pour\n"

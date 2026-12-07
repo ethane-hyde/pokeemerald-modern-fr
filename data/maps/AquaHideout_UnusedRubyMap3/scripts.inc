@@ -8,11 +8,11 @@ AquaHideout_UnusedRubyMap3_BonslyMunchEvo::
 	end
 
 AquaHideout_UnusedRubyMap3_BonslyMunchEvo_Text:
-	.string "Did you know that Sudowoodo disguise\n"
-	.string "themselves as a small tree?\p"
-	.string "Speaking of which, I've seen Bonsly\n"
-	.string "and Mime Jr. evolve while they were\l"
-	.string "mimicking other Pokémon!\p"
-	.string "Is that how they evolve?\p"
-	.string "Very different from my Munchlax, who\n"
-	.string "evolved by Friendship, don't you think?$"
+	.string "Tu savais que Simularbre se déguise\n"
+	.string "en petit arbre?\p"
+	.string "D'ailleurs, j'ai vu Manzaï et\n"
+	.string "Mime Jr. évoluer pendant qu'ils\l"
+	.string "imitaient d'autres Pokémon!\p"
+	.string "C'est comme ça qu'ils évoluent?\p"
+	.string "Rien à voir avec mon Goinfrex, qui\n"
+	.string "a évolué grâce à l'amitié, non?$"

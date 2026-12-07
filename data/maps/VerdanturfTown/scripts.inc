@@ -14,8 +14,8 @@ VerdanturfTown_LickyEvo::
 	end
 
 VerdanturfTown_LickyEvo_Text:
-	.string "Lickitung evolves by rolling around.\n"
-	.string "Try doing that!$"
+	.string "Excelangue évolue en se roulant\n"
+	.string "par terre. Essaie, tu verras!$"
 
 VerdanturfTown_EventScript_Twin::
 	lock

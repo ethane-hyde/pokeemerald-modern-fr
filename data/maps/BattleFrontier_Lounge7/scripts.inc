@@ -547,26 +547,26 @@ BattleFrontier_Lounge7_Text_FirePunchDesc::
 
 BattleFrontier_Lounge7_Text_ElementalTutorIntro::
 	.string "Zzzzzz…\p"
-	.string "What, how, what?\p"
-	.string "Oh, sorry, I was snoozing a bit.\p"
-	.string "I'm the Elemental Tutor.\p"
-	.string "I have the power to teach the most\n"
-	.string "powerful moves to Grass, Fire and\l"
-	.string "Water Type Pokémon.\p"
-	.string "Did you come to learn such a strong\n"
-	.string "power?$"
+	.string "Quoi, comment, quoi?\p"
+	.string "Oh, pardon, je piquais un somme.\p"
+	.string "Je suis le Maître Élémentaire.\p"
+	.string "Je peux enseigner les capacités les\n"
+	.string "plus puissantes aux Pokémon de type\l"
+	.string "Plante, Feu et Eau.\p"
+	.string "Es-tu venu apprendre un tel\n"
+	.string "pouvoir?$"
 
 BattleFrontier_Lounge7_Text_ElementalTutorWelcomeBack:
 	.string "Zzzzzz…\p"
-	.string "What, how, what, who?\p"
-	.string "Oh, did you come to learn the\n"
-	.string "power of my strongest moves?$"
+	.string "Quoi, comment, quoi, qui?\p"
+	.string "Oh, tu es venu apprendre le pouvoir\n"
+	.string "de mes capacités ultimes?$"
 
 BattleFrontier_Lounge7_Text_TeachWhichMoveElemental::
-	.string "Which move do you think is suitable\n"
-	.string "for your Pokémon?$"
+	.string "Quelle capacité convient le mieux\n"
+	.string "à ton Pokémon, d'après toi?$"
 
 BattleFrontier_Lounge7_Text_StrongElementalMoveDesc::
-	.string "Powerful, but\n"
-	.string "leaves the user\n"
-	.string "immobile one turn.$"
+	.string "Puissante, mais\n"
+	.string "immobilise le\n"
+	.string "lanceur un tour.$"

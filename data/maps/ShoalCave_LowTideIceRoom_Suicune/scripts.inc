@@ -27,8 +27,8 @@ ShoalCave_LowTideIceRoom_Suicune_EntranceTrigger::
 	end
 
 ShoalCave_LowTideIceRoom_Suicune_EntranceTrigger_Text:
-	.string "A chilling roar reverberates\n"
-	.string "through Shoal Cave’s depths.$"
+	.string "Un rugissement glaçant résonne dans\n"
+	.string "les profondeurs de la Grotte Tréfonds.$"
 
 ShoalCave_LowTideIceRoom_Suicune_EntranceTriggerMovement:
 	face_right
@@ -94,12 +94,12 @@ ShoalCave_LowTideIceRoom_Suicune_SuicuneBattle1_Movement:
 	step_end
 
 ShoalCave_LowTideIceRoom_Suicune_SuicuneBattle_CantCatch_Text:
-	.string "Suicune radiates an overwhelming aura!\p"
-	.string "Its power prevents the use of\n"
-	.string "Pokéballs.$"
+	.string "Suicune dégage une aura écrasante!\p"
+	.string "Sa puissance empêche l'utilisation\n"
+	.string "des Poké Balls.$"
 
 ShoalCave_LowTideIceRoom_Suicune_SuicuneBattle1_Text:
-	.string "Suicune swiftly ran away!$"
+	.string "Suicune s'est enfui à toute allure!$"
 
 @@Second encounter with Suicune. Level 80. High defenses
 
@@ -158,7 +158,8 @@ ShoalCave_LowTideIceRoom_Suicune_SuicuneBattle2_Movement:
 	step_end
 
 ShoalCave_LowTideIceRoom_Suicune_SuicuneBattle2_Text:
-	.string "Suicune swiftly ran away again!$"
+	.string "Suicune s'est encore enfui en\n"
+	.string "un éclair!$"
 
 @@Final battle with Suicune, now you can catch it. Level 70, holds Mystic water, and has high defenses
 
@@ -194,8 +195,9 @@ ShoalCave_LowTideIceRoom_Suicune_SuicuneBattle3_Stats::
 	return
 
 ShoalCave_LowTideIceRoom_Suicune_SuicuneFinalBattle_Text:
-	.string "Suicune has nowhere left to run.\p"
-	.string "Pokéballs seem to work again.$"
+	.string "Suicune n'a plus nulle part où fuir.\p"
+	.string "Les Poké Balls semblent de nouveau\n"
+	.string "fonctionner.$"
 
 ShoalCave_LowTideIceRoom_Suicune_SuicuneFinalBattle_Won::
 	setflag FLAG_DEFEATED_SUICUNE

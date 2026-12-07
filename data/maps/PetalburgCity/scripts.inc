@@ -37,26 +37,27 @@ PetalburgCity_GalladeEvo3:
 	end
 
 PetalburgCity_GalladeEvo_Text:
-	.string "Prof. Birch is the most famous\n"
-	.string "Hoenn Professor, but I am also\l"
-	.string "a reliable biologist.\p"
-	.string "I can give you info he might\n"
-	.string "not know.\p"
-	.string "Do you want to hear it?$"
+	.string "Le Prof. Seko est le plus célèbre\n"
+	.string "des professeurs de Hoenn, mais je\l"
+	.string "suis aussi une biologiste fiable.\p"
+	.string "Je peux te donner des infos qu'il\n"
+	.string "ne connaît peut-être pas.\p"
+	.string "Tu veux les entendre?$"
 
 PetalburgCity_GalladeEvo_Text2:
-	.string "Choosing Male or Female Ralts is\n"
-	.string "important, as the last evolution\l"
-	.string "changes based on gender and time.\p"
-	.string "Male Ralts evolves into Gallade\n"
-	.string "if it evolves in the morning, from\l"
-	.string "6AM to 9AM.\p"
-	.string "Otherwise, or if Ralts is Female,\n"
-	.string "it evolves into Gardevoir.\p"
-	.string "This info is useful for new trainers.$"
+	.string "Choisir un Tarsal mâle ou femelle\n"
+	.string "est important, car sa dernière\l"
+	.string "évolution dépend du sexe et de\l"
+	.string "l'heure.\p"
+	.string "Un Tarsal mâle évolue en Gallame\n"
+	.string "s'il évolue le matin, de 6 h à 9 h.\p"
+	.string "Sinon, ou si Tarsal est femelle,\n"
+	.string "il évolue en Gardevoir.\p"
+	.string "C'est utile pour les nouveaux\n"
+	.string "Dresseurs.$"
 
 PetalburgCity_GalladeEvo_Text3:
-	.string "Oh… Okay…$"
+	.string "Oh… D'accord…$"
 
 PetalburgCity_EventScript_MoveGymBoyToWestEntrance::
 	setobjectxyperm LOCALID_GYM_BOY, 5, 11

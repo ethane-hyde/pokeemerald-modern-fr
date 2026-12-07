@@ -14,13 +14,13 @@ FortreeCity_PokemonCenter_1F_RhyperiorEvo::
 	end
 
 FortreeCity_PokemonCenter_1F_RhyperiorEvo_Text:
-	.string "Rhydon evolves when traded, but\n"
-	.string "only if it holds a special item.\p"
-	.string "Which one, you ask?\p"
-	.string "Hmm… My memory isn’t what it\n"
-	.string "used to be… It was a Hard…\l"
-	.string "Hard… Oh dear.\p"
-	.string "I just can’t recall. Sorry.$"
+	.string "Rhinoféros évolue par échange, mais\n"
+	.string "seulement s'il tient un objet spécial.\p"
+	.string "Lequel, tu demandes?\p"
+	.string "Hum… Ma mémoire n'est plus ce\n"
+	.string "qu'elle était… C'était un Pro…\l"
+	.string "Protec… Oh, là, là.\p"
+	.string "Je ne m'en souviens plus. Désolé.$"
 
 FortreeCity_PokemonCenter_1F_EventScript_Nurse::
 	setvar VAR_0x800B, LOCALID_NURSE

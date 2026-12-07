@@ -1259,9 +1259,9 @@ PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon:
 	.string "J'attendais ça avec impatience!$"
 
 PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon2:
-	.string "With that being said, did Prof. Birch\n"
-	.string "let you know about the basics\l"
-	.string "of catching Pokémon in the wild?$"
+	.string "Cela dit, le Prof. Seko t'a-t-il\n"
+	.string "expliqué les bases de la capture\l"
+	.string "des Pokémon sauvages?$"
 
 PetalburgCity_Gym_Text_WallyIdLikeAPokemon:
 	.string "Oh… Je… j'aimerais avoir\n"
@@ -1307,8 +1307,9 @@ PetalburgCity_Gym_Text_WouldYouReallyComeWithMe:
 	.string "avec moi? Vraiment?$"
 
 PetalburgCity_Gym_Text_WallyGoodbye:
-	.string "{PLAYER}… I hope next time we can\n"
-	.string "properly meet!$"
+	.string "{PLAYER}… J'espère qu'on pourra\n"
+	.string "mieux faire connaissance la\l"
+	.string "prochaine fois!$"
 
 PetalburgCity_Gym_Text_DadSoDidItWorkOut:
 	.string "Papa: Alors, ça a marché?$"
@@ -1630,8 +1631,8 @@ PetalburgCity_Gym_Text_EnterSpeedRoom:
 
 @ Unused
 PetalburgCity_Gym_Text_DoorAppearsLocked2:
-	.string "This door appears to be locked\n"
-	.string "right now…$"
+	.string "Cette porte semble verrouillée\n"
+	.string "pour le moment…$"
 
 PetalburgCity_Gym_Text_EnterAccuracyRoom:
 	.string "“Salle Précision”\n"

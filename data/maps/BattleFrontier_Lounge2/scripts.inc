@@ -128,9 +128,9 @@ BattleFrontier_Lounge2_Text_SwingByForTheLatestWord::
 
 @ Unused
 BattleFrontier_Lounge2_Text_MyInformationsBeenUsefulRight::
-	.string "Well? Well? Well?\p"
-	.string "I'm sure my information's been\n"
-	.string "seriously useful to you, right?$"
+	.string "Alors? Alors? Alors?\p"
+	.string "Mes infos t'ont été super\n"
+	.string "utiles, pas vrai?$"
 
 BattleFrontier_Lounge2_Text_FacilityIsHottest::
 	.string "Voyons voir…\p"

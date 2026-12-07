@@ -416,21 +416,21 @@ BattleFrontier_BattlePalaceLobby_Text_ReturnWhenFortified:
 	.string "votre esprit et vos Pokémon.$"
 
 BattleFrontier_BattlePalaceLobby_Text_WhichChallenge:
-	.string "There are two Battle Halls,\n"
-	.string "the Normal and Hard ones.\l"
-	.string "Which is your choice of a challenge?$"
+	.string "Il y a deux Salles de Combat:\n"
+	.string "Normal et Difficile.\l"
+	.string "Laquelle choisissez-vous?$"
 
 BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLv50:
-	.string "Sigh…\p"
-	.string "You do not have the three Pokémon\n"
-	.string "required for the challenge.\p"
-	.string "To enter, you must provide three\n"
-	.string "different kinds of Pokémon.\p"
-	.string "They also must not be holding\n"
-	.string "the same kinds of items.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "Come back when you have made\n"
-	.string "your preparations.$"
+	.string "Soupir…\p"
+	.string "Vous n'avez pas les trois Pokémon\n"
+	.string "nécessaires pour le défi.\p"
+	.string "Il vous faut trois Pokémon\n"
+	.string "différents pour participer.\p"
+	.string "Ils ne doivent pas non plus tenir\n"
+	.string "les mêmes objets.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "Revenez quand vous aurez fini\n"
+	.string "vos préparatifs.$"
 
 BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Je regrette…\p"
@@ -473,8 +473,8 @@ BattleFrontier_BattlePalaceLobby_Text_FeatWillBeRecorded:
 
 @ Unused
 BattleFrontier_BattlePalaceLobby_Text_BattlePointsFor7WinStreak:
-	.string "For the feat of your 7-win streak,\n"
-	.string "we present you with Battle Point(s).$"
+	.string "Pour vos 7 victoires d'affilée,\n"
+	.string "voici des Points de Combat.$"
 
 BattleFrontier_BattlePalaceLobby_Text_NoSpaceForPrize:
 	.string "Malheureusement, vous ne pouvez\n"
@@ -498,7 +498,7 @@ BattleFrontier_BattlePalaceLobby_Text_FailedToSaveBeforeEndingChallenge:
 
 @ Unused
 BattleFrontier_BattlePalaceLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} reçoit le prix:\n"
 	.string "{STR_VAR_1}.$"
 
 BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink:

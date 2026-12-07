@@ -36,8 +36,8 @@ Route111_OldLadysRestStop_EventScript_DeclineRest::
 	end
 
 Route111_OldLadysRestStop_Text_PokecenterChallenge:
-	.string "Sorry, you are playing\n"
-	.string "with the Pokécenter challenge!$"
+	.string "Désolée, tu joues avec\n"
+	.string "le défi Centres Pokémon!$"
 
 Route111_OldLadysRestStop_Text_RestUpHere:
 	.string "Oh, mon Dieu!\n"

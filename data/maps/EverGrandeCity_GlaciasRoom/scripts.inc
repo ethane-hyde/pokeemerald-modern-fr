@@ -95,20 +95,20 @@ EverGrandeCity_GlaciasRoom_Text_IntroSpeech:
 	.string "me donner à fond contre toi!$"
 
 EverGrandeCity_GlaciasRoom_Text_DoublesOrSingles:
-	.string "Welcome again, I'm Glacia. I won't\n"
-	.string "introduce myself again, you know me.\p"
-	.string "I haven't had any challenge since I\n"
-	.string "last battled you and your Pokémon.\p"
-	.string "What about you?\n"
-	.string "Have your skills honed?\p"
-	.string "Before we start, I'll give you the\n"
-	.string "chance to decide whether to fight me\l"
-	.string "in a Double or a Single Battle.$"
+	.string "Rebonjour, je suis Glacia. Inutile\n"
+	.string "de me présenter, tu me connais.\p"
+	.string "Je n'ai pas eu de vrai défi depuis\n"
+	.string "notre dernier combat.\p"
+	.string "Et toi? As-tu affûté\n"
+	.string "tes talents?\p"
+	.string "Avant de commencer, je te laisse\n"
+	.string "choisir: m'affronteras-tu en\l"
+	.string "Combat Duo ou en Combat Solo?$"
 
 EverGrandeCity_GlaciasRoom_Text_IntroSpeech2:
-	.string "It would please me to no end if I could\n"
-	.string "go all out against you!\p"
-	.string "This time… I will win!$"
+	.string "Rien ne me ferait plus plaisir que\n"
+	.string "de tout donner contre toi!\p"
+	.string "Cette fois… je vais gagner!$"
 
 EverGrandeCity_GlaciasRoom_Text_Defeat:
 	.string "Tes Pokémon et toi… Une telle chaleur\n"
@@ -119,8 +119,8 @@ EverGrandeCity_GlaciasRoom_Text_Defeat:
 	.string "réussi à vous affecter avec la glace.$"
 
 EverGrandeCity_GlaciasRoom_Text_Defeat2:
-	.string "Your spirit is still burning! But\p"
-	.string "I got left in the cold again…$"
+	.string "Ta flamme brûle toujours! Et moi,\p"
+	.string "me voilà encore laissée de glace…$"
 
 EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
 	.string "Avance jusqu'à la prochaine pièce.\p"

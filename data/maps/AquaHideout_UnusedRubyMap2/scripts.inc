@@ -86,17 +86,17 @@ AquaHideout_UnusedRubyMap2_EventScript_CloseBrailleMsg::
 	end
 
 AquaHideout_UnusedRubyMap2_EventScript_CloseBrailleMsgText::
-	.string "There's a hole.\p"
-	.string "Maybe I can put something\n"
-	.string "inside it.$"
+	.string "Il y a un trou.\p"
+	.string "Je pourrais peut-être mettre\n"
+	.string "quelque chose dedans.$"
 
 AquaHideout_UnusedRubyMap2_EventScript_CloseBrailleMsgText2::
-	.string "The Sapphire fits perfectly\n"
-	.string "into the hole!$"
+	.string "Le Saphir s'insère parfaitement\n"
+	.string "dans le trou!$"
 
 AquaHideout_UnusedRubyMap2_EventScript_CloseBrailleMsgText3::
-	.string "Hmmm…\p"
-	.string "Nope, that's not it.$"
+	.string "Hum…\p"
+	.string "Non, ce n'est pas ça.$"
 
 AquaHideout_UnusedRubyMap2_EventScript_Regieleki::
 	lock

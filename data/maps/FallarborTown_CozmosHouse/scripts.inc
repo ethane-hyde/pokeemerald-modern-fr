@@ -93,19 +93,21 @@ FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow:
 
 FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt:
 	.string "Oh!\n"
-	.string "Hah?\p"
-	.string "That item…\p"
-	.string "Could it be?\p"
-	.string "Is it the Meteorite that Team Magma\n"
-	.string "took from Meteor Falls?\p"
-	.string "Please, may I have it?\p"
-	.string "I'm not asking for it for free.\n"
-	.string "How about in exchange for this Nugget?$"
+	.string "Hein?\p"
+	.string "Cet objet…\p"
+	.string "Serait-ce…\p"
+	.string "La Météorite que la Team Magma a\n"
+	.string "prise au Site Météore?\p"
+	.string "S'il te plaît, tu veux bien\n"
+	.string "me la donner?\p"
+	.string "Je ne te la demande pas pour rien.\n"
+	.string "Que dirais-tu de cette Pépite\l"
+	.string "en échange?$"
 
 FallarborTown_CozmosHouse_Text_PleaseUseThisTM:
-	.string "Prof. Cozmo: This item, it represents\n"
-	.string "my feeling of gratitude.\l"
-	.string "Please use it!$"
+	.string "Prof. Cozmo: Cet objet représente\n"
+	.string "toute ma gratitude.\l"
+	.string "Utilise-le, je t'en prie!$"
 
 FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch:
 	.string "Prof. Kosmo: Oh, je n'arrive pas à\n"

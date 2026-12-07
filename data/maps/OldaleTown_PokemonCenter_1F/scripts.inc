@@ -77,6 +77,6 @@ OldaleTown_PokemonCenter_1F_Text_TradedInWirelessClub:
 	.string "Pokémon.$"
 
 OldaleTown_PokemonCenter_1F_Text_Teala:
-	.string "I'm sorry, but we're currently renovating\n"
-	.string "both the upper and lower floors.\p"
-	.string "Please come back later!$"
+	.string "Désolée, mais nous rénovons\n"
+	.string "actuellement l'étage et le sous-sol.\p"
+	.string "Revenez plus tard!$"

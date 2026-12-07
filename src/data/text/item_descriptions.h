@@ -270,11 +270,11 @@ static const u8 sFluffyTailDesc[] = _("Pour s'enfuir d'un\n"
 
 // Field items
 static const u8 sSuperRepelDesc[] = _("Repousse les {PKMN}\n"
-    "sauvages faibles \n"
+    "sauvages faibles\n"
     "durant 200 pas.");
 
 static const u8 sMaxRepelDesc[] = _("Repousse les {PKMN}\n"
-    "sauvages faibles \n"
+    "sauvages faibles\n"
     "durant 250 pas.");
 
 static const u8 sEscapeRopeDesc[] = _("Pour sortir rapide-\n"
@@ -282,7 +282,7 @@ static const u8 sEscapeRopeDesc[] = _("Pour sortir rapide-\n"
     "ou d'un souterrain.");
 
 static const u8 sRepelDesc[] = _("Repousse les {PKMN}\n"
-    "sauvages faibles \n"
+    "sauvages faibles\n"
     "durant 100 pas.");
 
 // Evolution stones
@@ -621,7 +621,7 @@ static const u8 sCleanseTagDesc[] = _("Objet tenu pour\n"
     "Pokémon sauvages.");
 
 static const u8 sSoulDewDesc[] = _("Objet tenu montant\n"
-    "ATQ SP et DEF SP de\n"
+    "Atq Sp et Déf Sp de\n"
     "Latios & Latias.");
 
 static const u8 sDeepSeaToothDesc[] = _("Objet tenu montant\n"

@@ -2303,7 +2303,7 @@ Route116_Text_JerryRegister2:
 
 Route116_Text_JerryRematchIntro:
 	.string "J'ai étudié sérieusement à l'École\n"
-	.string "De Dresseurs.\p"
+	.string "de Dresseurs.\p"
 	.string "Cette fois, je ne vais pas perdre.$"
 
 Route116_Text_JerryRematchDefeat:

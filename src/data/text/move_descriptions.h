@@ -66,7 +66,7 @@ static const u8 sHornDrillDescription[] = _("Empale l'ennemi d'un coup de\ncorne
 
 static const u8 sTackleDescription[] = _("Charge l'ennemi avec un\nviolent plaquage.");
 
-static const u8 sBodySlamDescription[] = _("Charge l'ennemi et peut\nLe paralyser.");
+static const u8 sBodySlamDescription[] = _("Charge l'ennemi et peut\nle paralyser.");
 
 static const u8 sWrapDescription[] = _("Ligote l'ennemi et l'étouffe\n2 à 5 fois avec des lianes.");
 

@@ -2290,7 +2290,7 @@ TVSecretBaseSecrets_Text_BattledDraw::
 	.string "avec {STR_VAR_1}!\p"
 	.string "On dirait qu'un combat se prépare!\p"
 	.string "Et…\p"
-	.string "Egalité!\n"
+	.string "Égalité!\n"
 	.string "Un combat pour rien.\p"
 	.string "On peut lire la déception sur le visage\n"
 	.string "des deux Dresseurs!$"
@@ -3044,7 +3044,7 @@ ContestLadyShow_Text_Lost::
 	.string "Merci de nous avoir suivis!$"
 
 ContestLadyShow_Text_LostBadly::
-	.string "Anmatrice: Excusez-moi!\n"
+	.string "Animatrice: Excusez-moi!\n"
 	.string "Merci de répondre à nos questions\l"
 	.string "en direct!\p"
 	.string "Comment s'est passé ce Concours\n"

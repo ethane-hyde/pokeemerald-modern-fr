@@ -32,7 +32,7 @@ Route114_FossilManiacsHouse_EventScript_Bookshelf::
 
 Route114_FossilManiacsHouse_Text_HaveThisToDigLikeMyBrother:
 	.string "Mon grand frère est le Maniaque\n"
-	.string "Des Fossiles… C'est un gentil\l"
+	.string "des Fossiles… C'est un gentil\l"
 	.string "garçon passionné de Fossiles…\p"
 	.string "Il adore creuser des trous, aussi…\n"
 	.string "Il a creusé ce trou tout seul…\p"

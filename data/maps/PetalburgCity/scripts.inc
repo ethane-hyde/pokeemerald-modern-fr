@@ -778,7 +778,7 @@ PetalburgCity_Text_FullPartyExplanation:
 	.string "Disons que tu as six Pokémon.\n"
 	.string "Si tu en attrapes un autre…\p"
 	.string "Il est aussitôt envoyé dans une Boîte\n"
-	.string "De Stockage par une connexion au PC.$"
+	.string "de Stockage par une connexion au PC.$"
 
 PetalburgCity_Text_GymSign:
 	.string "Arène Pokémon de Clémenti-Ville\n"

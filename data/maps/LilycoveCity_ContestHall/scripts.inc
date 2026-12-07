@@ -337,7 +337,7 @@ LilycoveCity_ContestHall_EventScript_SmartStageSign::
 
 LilycoveCity_ContestHall_Text_TodayWonSmartnessContest:
 	.string "Ce Pokémon a déjà gagné le Concours\n"
-	.string "De Beauté ici.\p"
+	.string "de Beauté ici.\p"
 	.string "Et tu sais quoi? Je lui ai fait gagner le\n"
 	.string "Concours d'Intelligence, aujourd'hui!\p"
 	.string "Je m'effraie moi-même…$"
@@ -457,7 +457,7 @@ LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe:
 LilycoveCity_ContestHall_Text_WinBeautyContestMakesMeHappy:
 	.string "Tu sais, en tant que femme, je serais\n"
 	.string "plus qu'heureuse de gagner un Concours\l"
-	.string "De Beauté.$"
+	.string "de Beauté.$"
 
 LilycoveCity_ContestHall_Text_GanderAtAllThosePrettyPokemon:
 	.string "Waouhhhh!\p"

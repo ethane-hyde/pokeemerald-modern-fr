@@ -355,7 +355,7 @@ BattleFrontier_ReceptionGate_Text_BattleTowerInfo:
 	.string "C'est la tour gigantesque considérée\n"
 	.string "comme le symbole de la Zone de Combat.\p"
 	.string "Il y a quatre types de Salles de\n"
-	.string "Combat, pour les Combats Solo, DUO,\l"
+	.string "Combat, pour les Combats Solo, Duo,\l"
 	.string "Multi et Multi LINK.$"
 
 BattleFrontier_ReceptionGate_Text_BattleDomeInfo:
@@ -363,7 +363,7 @@ BattleFrontier_ReceptionGate_Text_BattleDomeInfo:
 	.string "bâtiment en forme d'œuf.\p"
 	.string "Des Tournois de Combat y ont lieu.\p"
 	.string "Les Tournois de Combat se jouent en\n"
-	.string "Combats Solo ou DUO.$"
+	.string "Combats Solo ou Duo.$"
 
 BattleFrontier_ReceptionGate_Text_BattlePalaceInfo:
 	.string "Le Palace de Combat est le bâtiment\n"
@@ -381,7 +381,7 @@ BattleFrontier_ReceptionGate_Text_BattleFactoryInfo:
 	.string "tout près d'ici.\p"
 	.string "On y propose le Combat Échange.\p"
 	.string "Ce défi peut prendre la forme de\n"
-	.string "Combats Solo ou de Combats DUO.$"
+	.string "Combats Solo ou de Combats Duo.$"
 
 BattleFrontier_ReceptionGate_Text_BattlePikeInfo:
 	.string "Le Reptile de Combat est le bâtiment\n"

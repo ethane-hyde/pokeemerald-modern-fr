@@ -824,4 +824,4 @@ Route110_TrickHouseEntrance_Text_DoorLockedWriteSecretCodeHere:
 	.string "La porte est fermée.\p"
 	.string "… En regardant de plus près, on\n"
 	.string "peut lire:\l"
-	.string "“Ecrire le code secret ici.”$"
+	.string "“Écrire le code secret ici.”$"

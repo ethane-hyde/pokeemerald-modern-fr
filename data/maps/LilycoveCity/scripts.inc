@@ -696,12 +696,12 @@ LilycoveCity_Text_MotelSign:
 	.string "cracks de la crique.”$"
 
 LilycoveCity_Text_MuseumSign:
-	.string "Musee Nénucrique\p"
+	.string "Musée Nénucrique\p"
 	.string "“Exposition de la collection de\n"
 	.string "chefs-d'œuvre Pokémon.”$"
 
 LilycoveCity_Text_MuseumSignPlayersExhibit:
-	.string "Musee Nénucrique\p"
+	.string "Musée Nénucrique\p"
 	.string "“Exposition de la collection\n"
 	.string "Pokémon de {PLAYER}.”$"
 

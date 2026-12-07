@@ -428,7 +428,7 @@ DewfordTown_Hall_Text_IfWeTeamUpWellBeInvincible:
 
 DewfordTown_Hall_Text_WellBeTrendDuo:
 	.string "Bien vu, camarade!\p"
-	.string "Nous serons le DUO \n"
+	.string "Nous serons le Duo \n"
 	.string "“{STR_VAR_1}”!\p"
 	.string "Quelle image respectable, n'est-ce pas?\n"
 	.string "Hahahah!$"

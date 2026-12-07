@@ -970,7 +970,7 @@ LittlerootTown_Text_WearTheseRunningShoes:
 	.string "être en accord avec les Pokémon!\p"
 	.string "Tiens, chouchou! Si tu pars à\n"
 	.string "l'aventure, mets ces Chaussures\l"
-	.string "De Sport.\p"
+	.string "de Sport.\p"
 	.string "Elles vont te faire aller plus vite!$"
 
 LittlerootTown_Text_SwitchShoesWithRunningShoes:

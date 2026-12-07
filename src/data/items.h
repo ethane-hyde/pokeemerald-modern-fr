@@ -638,7 +638,7 @@ const struct Item gItems[] =
 
     [ITEM_SHOAL_SHELL] =
     {
-        .name = _("Co. Trefonds"),
+        .name = _("Co. Tréfonds"),
         .itemId = ITEM_SHOAL_SHELL,
         .price = 20,
         .description = sShoalShellDesc,
@@ -970,7 +970,7 @@ const struct Item gItems[] =
 
     [ITEM_X_DEFEND] =
     {
-        .name = _("Defense +"),
+        .name = _("Défense +"),
         .itemId = ITEM_X_DEFEND,
         .price = 550,
         .description = sXDefendDesc,
@@ -5498,7 +5498,7 @@ const struct Item gItems2[] =
 
     [ITEM_SHOAL_SHELL] =
     {
-        .name = _("Co. Trefonds"),
+        .name = _("Co. Tréfonds"),
         .itemId = ITEM_SHOAL_SHELL,
         .price = 20,
         .description = sShoalShellDesc,
@@ -5830,7 +5830,7 @@ const struct Item gItems2[] =
 
     [ITEM_X_DEFEND] =
     {
-        .name = _("Defense +"),
+        .name = _("Défense +"),
         .itemId = ITEM_X_DEFEND,
         .price = 550,
         .description = sXDefendDesc,

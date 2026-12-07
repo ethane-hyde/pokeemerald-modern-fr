@@ -451,7 +451,7 @@ SlateportCity_Harbor_Text_SubTooSmallForMe:
 SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum:
 	.string "Capt. Poupe: Ces brutes…\p"
 	.string "Ce sont eux qui ont tenté de voler\n"
-	.string "le Pack Devon au Musee.$"
+	.string "le Pack Devon au Musée.$"
 
 SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
 	.string "Arthur: Oh?\n"

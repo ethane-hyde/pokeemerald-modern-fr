@@ -1387,7 +1387,7 @@ BattleFrontier_BattleTowerLobby_Text_ReadWhichHeading:
 BattleFrontier_BattleTowerLobby_Text_ExplainTowerRules:
 	.string "La Tour de Combat accueille quatre\n"
 	.string "types de combats: Combat Solo, Combat\l"
-	.string "DUO, Combat Multi et Combat Multi\l"
+	.string "Duo, Combat Multi et Combat Multi\l"
 	.string "Link.\p"
 	.string "Il y a des Salles de Combat différentes\n"
 	.string "pour chaque type de combat.\p"

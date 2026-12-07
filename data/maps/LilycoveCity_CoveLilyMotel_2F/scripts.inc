@@ -114,7 +114,7 @@ LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy:
 	.string "Tu ne peux pas savoir où et quand on\n"
 	.string "va te défier.\p"
 	.string "C'est pour cela que je ne sors jamais\n"
-	.string "sans ma Game BOY Advance.$"
+	.string "sans ma Game Boy Advance.$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_SnoozingPreferBattles:
 	.string "Scott: … … … … …\n"

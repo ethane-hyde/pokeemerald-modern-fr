@@ -289,14 +289,14 @@ static const struct ListMenuTemplate sItemListMenu =
     .cursorKind = CURSOR_BLACK_ARROW
 };
 
-static const u8 sMenuText_ByName[] = _("Name");
+static const u8 sMenuText_ByName[] = _("Nom");
 static const u8 sMenuText_ByType[] = _("Type");
-static const u8 sMenuText_ByAmount[] = _("Amount");
-static const u8 sMenuText_ByNumber[] = _("Number");
-static const u8 sText_NothingToSort[] = _("There's nothing to sort!");
-static const u8 sMenuText_Tap[] = _("Tap");
-static const u8 sMenuText_Hold[] = _("Hold");
-static const u8 sText_RegisterHow[] = _("Register this\nitem by tapping or\nholding Select?");
+static const u8 sMenuText_ByAmount[] = _("Quantité");
+static const u8 sMenuText_ByNumber[] = _("Numéro");
+static const u8 sText_NothingToSort[] = _("Rien à trier!");
+static const u8 sMenuText_Tap[] = _("Bref");
+static const u8 sMenuText_Hold[] = _("Long");
+static const u8 sText_RegisterHow[] = _("Enregistrer avec\nun appui bref ou\nlong sur Select?");
 static const struct MenuAction sItemMenuActions[] = {
     [ACTION_USE]               = {gMenuText_Use,      {ItemMenu_UseOutOfBattle}},
     [ACTION_TOSS]              = {gMenuText_Toss,     {ItemMenu_Toss}},
@@ -1303,21 +1303,21 @@ static void Task_BagMenu_HandleInput(u8 taskId)
             {
                 if ((gBagPosition.pocket) == TMHM_POCKET) //can't sort with 0 or 1 item in bag
                 {
-                    //static const u8 sText_NothingToSort2[] = _("Already sorted");
+                    //static const u8 sText_NothingToSort2[] = _("Déjà trié");
                     PlaySE(SE_FAILURE);
                     //DisplayItemMessage(taskId, 1, sText_NothingToSort2, HandleErrorMessage);
                     break;
                 }
                 if ((gBagPosition.pocket) == BERRIES_POCKET) //can't sort with 0 or 1 item in bag
                 {
-                    //static const u8 sText_NothingToSort2[] = _("Already sorted");
+                    //static const u8 sText_NothingToSort2[] = _("Déjà trié");
                     PlaySE(SE_FAILURE);
                     //DisplayItemMessage(taskId, 1, sText_NothingToSort2, HandleErrorMessage);
                     break;
                 }
                 if ((gBagMenu->numItemStacks[gBagPosition.pocket] - 1) <= 1)
                 {
-                    static const u8 sText_NothingToSort[] = _("There's nothing to sort!");
+                    static const u8 sText_NothingToSort[] = _("Rien à trier!");
                     PlaySE(SE_FAILURE);
                     DisplayItemMessage(taskId, 1, sText_NothingToSort, HandleErrorMessage);
                     break;
@@ -2798,11 +2798,11 @@ enum ItemSortType
 	ITEM_TYPE_FOSSIL,
 	ITEM_TYPE_MAIL,
 };
-static const u8 sText_SortItemsHow[] = _("Sort items how?");
-static const u8 sText_Name[] = _("name");
+static const u8 sText_SortItemsHow[] = _("Trier comment?");
+static const u8 sText_Name[] = _("nom");
 static const u8 sText_Type[] = _("type");
-static const u8 sText_Amount[] = _("amount");
-static const u8 sText_ItemsSorted[] = _("Items sorted by {STR_VAR_1}!");
+static const u8 sText_Amount[] = _("quantité");
+static const u8 sText_ItemsSorted[] = _("Objets triés par {STR_VAR_1}!");
 static const u8 *const sSortTypeStrings[] =
 {
     [SORT_ALPHABETICALLY] = sText_Name,

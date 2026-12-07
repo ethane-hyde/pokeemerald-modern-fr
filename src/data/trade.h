@@ -49,7 +49,7 @@ static const u8 sText_CancelTrade[] = _("Annuler échange?");
 static const u8 sJPText_PressBButtonToQuit[] = _("Bボタン　で　もどります");
 static const u8 sText_Summary2[] = _("Résume");
 static const u8 sText_Trade2[] = _("Échange");
-static const u8 sText_CommunicationStandby[] = _("{COLOR DARK_GRAY}{HIGHLIGHT WHITE}{SHADOW LIGHT_GRAY}Communication standby…\nPlease wait.");
+static const u8 sText_CommunicationStandby[] = _("{COLOR 2}{HIGHLIGHT 1}{SHADOW 3}Connexion…\nVeuillez patienter.");
 static const u8 sText_TheTradeHasBeenCanceled[] = _("{COLOR 2}{HIGHLIGHT 1}{SHADOW 3}L'échange a été\nannulé.");
 static const u8 sText_OnlyPkmnForBattle[] = _("{COLOR 2}{HIGHLIGHT 1}{SHADOW 3}C'est votre seul\nPokémon pour combattre.");
 static const u8 sText_WaitingForYourFriend[] = _("{COLOR 2}{HIGHLIGHT 1}{SHADOW 3}Votre ami(e) n'a pas\nencore fini…");
@@ -1041,7 +1041,7 @@ static const struct InGameTrade sIngameTrades[] =
 {
     [INGAME_TRADE_SEEDOT] =
     {
-        .nickname = _("Dots"),
+        .nickname = _("Pipio"),
         .species = SPECIES_SEEDOT,
         .ivs31 = {31, 31, 31, 31, 31, 31},
         .ivs = {5, 4, 5, 4, 4, 4},
@@ -1058,7 +1058,7 @@ static const struct InGameTrade sIngameTrades[] =
     },
     [INGAME_TRADE_PLUSLE] =
     {
-        .nickname = _("Pluses"),
+        .nickname = _("Sipo"),
         .species = SPECIES_PLUSLE,
         .ivs31 = {31, 31, 31, 31, 31, 31},
         .ivs = {4, 4, 4, 5, 5, 4},
@@ -1068,14 +1068,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x6F,
         .heldItem = ITEM_WOOD_MAIL,
         .mailNum = 0,
-        .otName = _("Roman"),
+        .otName = _("Alban"),
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_VOLBEAT
     },
     [INGAME_TRADE_HORSEA] =
     {
-        .nickname = _("Seasor"),
+        .nickname = _("Hypy"),
         .species = SPECIES_HORSEA,
         .ivs31 = {31, 31, 31, 31, 31, 31},
         .ivs = {5, 4, 4, 4, 5, 4},
@@ -1085,14 +1085,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x7F,
         .heldItem = ITEM_WAVE_MAIL,
         .mailNum = 1,
-        .otName = _("Skylar"),
+        .otName = _("Ludovic"),
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_BAGON
     },
     [INGAME_TRADE_MEOWTH] =
     {
-        .nickname = _("Meowow"),
+        .nickname = _("Gnagnaa"),
         .species = SPECIES_MEOWTH,
         .ivs31 = {31, 31, 31, 31, 31, 31},
         .ivs = {4, 5, 4, 5, 4, 4},

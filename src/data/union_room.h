@@ -160,11 +160,11 @@ static const u8 *const sDoYouWantModeTexts[] = {
 
 ALIGNED(4) static const u8 sText_CommunicatingPleaseWait[] = _("Communicating…\nPlease wait."); // Unused
 ALIGNED(4) static const u8 sText_AwaitingPlayersResponseAboutTrade[] = _("Attente d'une réponse de {STR_VAR_1}\npour l'échange…");
-ALIGNED(4) static const u8 sText_Communicating[] = _("Communicating{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\n"
+ALIGNED(4) static const u8 sText_Communicating[] = _("Communication en cours{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\n"
                                                      "{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.");
-ALIGNED(4) static const u8 sText_CommunicatingWithPlayer[] = _("Communicating with {STR_VAR_1}{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\n"
+ALIGNED(4) static const u8 sText_CommunicatingWithPlayer[] = _("Communication avec {STR_VAR_1}{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\n"
                                                                "{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.");
-ALIGNED(4) static const u8 sText_PleaseWaitAWhile[] = _("Please wait a while{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\n"
+ALIGNED(4) static const u8 sText_PleaseWaitAWhile[] = _("Patienter un instant{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\n"
                                                         "{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.");
 
 static const u8 *const sCommunicatingWaitTexts[] = {
@@ -436,22 +436,23 @@ static const u8 *const sTradeReactionTexts[GENDER_COUNT][4] = {
 
 ALIGNED(4) static const u8 sText_XCheckedTradingBoard[] = _("{STR_VAR_1} vérifie le\nPanneau D'Échange.\p");
 ALIGNED(4) static const u8 sText_RegisterMonAtTradingBoard[] = _("Bienvenue au Panneau D'Échange.\pVous pouvez enregistrer vos\nPokémon pour un échange.\pVoulez-vous enregistrer un de vos\nPokémon?");
-ALIGNED(4) static const u8 sText_TradingBoardInfo[] = _("This Trading Board is used for\n"
-                                                        "offering a Pokémon for a trade.\p"
-                                                        "All you need to do is register a\n"
-                                                        "Pokémon for a trade.\p"
-                                                        "Another Trainer may offer a party\n"
-                                                        "Pokémon in return for the trade.\p"
-                                                        "We hope you will register Pokémon\n"
-                                                        "and trade them with many, many\l"
-                                                        "other Trainers.\p"
-                                                        "Would you like to register one of\nyour Pokémon?");
+ALIGNED(4) static const u8 sText_TradingBoardInfo[] = _("Ce Panneau D'Échange sert aux\n"
+                                                        "échanges de Pokémon.\p"
+                                                        "Tout ce que vous devez faire c'est\n"
+                                                        "enregistrer un Pokémon avant.\p"
+                                                        "Un autre Dresseur peut offrir un\n"
+                                                        "Pokémon de son équipe en retour.\p"
+                                                        "Nous espérons que vous échangerez\n"
+                                                        "vos Pokémon avec le plus de \l"
+                                                        "Dresseurs possible.\p"
+                                                        "Voulez-vous enregistrer un de vos\n"
+                                                        "Pokémon?");
 ALIGNED(4) static const u8 sText_ThankYouForRegistering[] = _("We have registered your Pokémon for\ntrade on the Trading Board.\pThank you for using this service!\p"); // unused
 ALIGNED(4) static const u8 sText_NobodyHasRegistered[] = _("Nobody has registered any Pokémon\nfor trade on the Trading Board.\p\n"); // unused
 ALIGNED(4) static const u8 sText_ChooseRequestedMonType[] = _("Choisissez le type de Pokémon\nque vous voulez pour l'échange.\n");
 ALIGNED(4) static const u8 sText_WhichMonWillYouOffer[] = _("Quel Pokémon de votre équipe\nvoulez-vous échanger?\p");
 ALIGNED(4) static const u8 sText_RegistrationCanceled[] = _("L'enregistrement a été annulé.\p");
-ALIGNED(4) static const u8 sText_RegistraionCompleted[] = _("Registration has been completed.\p");
+ALIGNED(4) static const u8 sText_RegistraionCompleted[] = _("L'enregistrement est terminé.\p");
 ALIGNED(4) static const u8 sText_TradeCanceled[] = _("L'échange a été annulé.\p");
 ALIGNED(4) static const u8 sText_CancelRegistrationOfMon[] = _("Annuler l'enregistrement de votre\n{STR_VAR_1} de N. {STR_VAR_2}?");
 ALIGNED(4) static const u8 sText_CancelRegistrationOfEgg[] = _("Annuler l'enregistrement de votre\nŒuf?");

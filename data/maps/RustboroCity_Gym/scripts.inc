@@ -218,14 +218,13 @@ RustboroCity_Gym_Text_StoneBadgeInfoTakeThis:
 	.string "Accepte également ça!$"
 
 RustboroCity_Gym_Text_ExplainRockTomb:
-	.string "That Technical Machine, TM39,\n"
-	.string "contains Rock Tomb.\p"
-	.string "It not only inflicts damage by dropping\n"
-	.string "rocks, it also lowers Speed.\p"
-	.string "If you use a TM, it instantly teaches\n"
-	.string "the move to a Pokémon.$"
-	.string "Remember, a TM can be used only once,\n"
-	.string "so think before you use it.$"
+	.string "Cette CT39 contient Tomberoche.\p"
+	.string "La chute de pierres inflige des\n"
+	.string "dommages et la Vitesse diminue.\p"
+	.string "Si tu utilises une CT, l'attaque est\n"
+	.string "immédiatement enseignée à un Pokémon.\p"
+	.string "Sache qu'une CT ne s'utilise qu'une fois.\n"
+	.string "Réfléchis bien avant de t'en servir!$"
 
 RustboroCity_Gym_Text_ExplainRockTombInfinite:
 	.string "That Technical Machine, TM39,\n"

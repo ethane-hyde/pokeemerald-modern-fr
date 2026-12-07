@@ -17,11 +17,11 @@ BattleFrontier_Lounge9_Heal::
 	end
 
 BattleFrontier_Lounge9_Heal_TEXT:
-	.string "Hi! Welcome to the Hyper Training Gym!\n"
-	.string "I will heal your Pokémon.$"
+	.string "Bienvenue à l'Arène d'Hyper Training!\n"
+	.string "Je vais soigner vos Pokémon.$"
 
 BattleFrontier_Lounge9_Heal_TEXT2:
-	.string "We hope to see you again!$"
+	.string "À bientôt!$"
 
 BattleFrontier_Lounge9_EV_No:
 	msgbox BattleFrontier_Lounge9_EV_No_TEXT, MSGBOX_DEFAULT
@@ -65,7 +65,7 @@ BattleFrontier_Lounge9_EventScript_Wailord::
 	end
 
 BattleFrontier_Lounge9_EventScript_Wailord_Text:
-	.string "Wailord: Woooooh!$"
+	.string "Wailord: Wouuuuuh!$"
 
 BattleFrontier_Lounge9_EV_ATK::
 	lock
@@ -101,7 +101,7 @@ BattleFrontier_Lounge9_EventScript_Gallade::
 	end
 
 BattleFrontier_Lounge9_EventScript_Gallade_Text:
-	.string "Gallade: Gall!$"
+	.string "Gallame: Gallaaa!$"
 
 BattleFrontier_Lounge9_EV_SATK::
 	lock
@@ -137,7 +137,7 @@ BattleFrontier_Lounge9_EventScript_Gardevoir::
 	end
 
 BattleFrontier_Lounge9_EventScript_Gardevoir_Text:
-	.string "Gardevoir: Gar, gar!$"
+	.string "Gardevoir: Gaaar, voir!$"
 
 BattleFrontier_Lounge9_EV_DEF::
 	lock
@@ -173,7 +173,7 @@ BattleFrontier_Lounge9_EventScript_Aggron::
 	end
 
 BattleFrontier_Lounge9_EventScript_Aggron_Text:
-	.string "Aggron: Raah!$"
+	.string "Galeking: Raah!$"
 
 BattleFrontier_Lounge9_EV_SDEF::
 	lock
@@ -209,7 +209,7 @@ BattleFrontier_Lounge9_EventScript_Ludicolo::
 	end
 
 BattleFrontier_Lounge9_EventScript_Ludicolo_Text:
-	.string "Ludicolo: Cha, cha!$"
+	.string "Ludicolo: Colo, colo!$"
 
 BattleFrontier_Lounge9_EV_SPD::
 	lock
@@ -245,58 +245,59 @@ BattleFrontier_Lounge9_EventScript_Sceptile::
 	end
 
 BattleFrontier_Lounge9_EventScript_Sceptile_Text:
-	.string "Sceptile: Scep... tile!$"
+	.string "Jungko: Jung… ko!$"
 
 BattleFrontier_Lounge9_EV_HP_TEXT:
-	.string "Hi ya buddy! I can train your\n"
-	.string "Pokémon in Health Points.\p"
-	.string "Are you ready?$"
+	.string "Salut, mon pote! Je peux entraîner\n"
+	.string "tes Pokémon en PV.\p"
+	.string "Tu es prêt?$"
 
 BattleFrontier_Lounge9_EV_HP_TEXT2:
-	.string "Go Wailord!$"
+	.string "Vas-y, Wailord!$"
 
 BattleFrontier_Lounge9_EV_ATK_TEXT:
-	.string "Osha! I can train your Pokémon\n"
-	.string "in Attack.\p"
-	.string "Are you ready?$"
+	.string "Osu! Je peux entraîner tes Pokémon\n"
+	.string "en Attaque.\p"
+	.string "Tu es prêt?$"
 
 BattleFrontier_Lounge9_EV_ATK_TEXT2:
-	.string "Go Gallade!$"
+	.string "Vas-y, Gallame!$"
 
 BattleFrontier_Lounge9_EV_SATK_TEXT:
-	.string "Bonjour! I can train your Pokémon\n"
-	.string "in Special Attack.\p"
-	.string "Are you ready?$"
+	.string "Bien le bonjour! Je peux entraîner\n"
+	.string "tes Pokémon en Attaque Spéciale.\p"
+	.string "Tu es prêt?$"
 
 BattleFrontier_Lounge9_EV_SATK_TEXT2:
-	.string "Go Gardevoir!$"
+	.string "Vas-y, Gardevoir!$"
 
 BattleFrontier_Lounge9_EV_DEF_TEXT:
-	.string "Sup' kid! I can train your\n"
-	.string "Pokémon in Defense.\p"
-	.string "Are you ready?$"
+	.string "Yo, gamin! Je peux entraîner\n"
+	.string "tes Pokémon en Défense.\p"
+	.string "Tu es prêt?$"
 
 BattleFrontier_Lounge9_EV_DEF_TEXT2:
-	.string "Go Aggron!$"
+	.string "Vas-y, Galeking!$"
 
 BattleFrontier_Lounge9_EV_SDEF_TEXT:
-	.string "Bonjour mon trainer! I can train your\n"
-	.string "Pokémon in Special Defense.\p"
-	.string "Are you ready?$"
+	.string "Bonjour, mon cher Dresseur! Je peux\n"
+	.string "entraîner tes Pokémon en Défense\l"
+	.string "Spéciale.\p"
+	.string "Tu es prêt?$"
 
 BattleFrontier_Lounge9_EV_SDEF_TEXT2:
-	.string "Go Ludicolo!$"
+	.string "Vas-y, Ludicolo!$"
 
 BattleFrontier_Lounge9_EV_SPD_TEXT:
-	.string "Hmph… I can train your\n"
-	.string "Pokémon in Speed.\p"
-	.string "Are you ready?$"
+	.string "Hmph… Je peux entraîner\n"
+	.string "tes Pokémon en Vitesse.\p"
+	.string "Tu es prêt?$"
 
 BattleFrontier_Lounge9_EV_SPD_TEXT2:
-	.string "Go Sceptile!$"
+	.string "Vas-y, Jungko!$"
 
 BattleFrontier_Lounge9_EV_No_TEXT:
-	.string "No? Okay.$"
+	.string "Non? D'accord.$"
 
 @Columns text
 
@@ -305,31 +306,33 @@ BattleFrontier_Lounge9_EV_Column::
 	end
 
 BattleFrontier_Lounge9_EV_Column_Text:
-    .string "Welcome to the Hyper Training Gym!\p"
-    .string "Here, you will find various types of\n"
-    .string "EV Reset:\n"
-    .string "EV-Man can reset a Pokémon's EVs to\l"
-    .string "training to improve Pokémon Stats.\p"
-    .string "zero. He is on the right column.\p"
-    .string "EV Training:\n"
-    .string "Six trainers focus on each Stat, from\l"
-    .string "left to right: Def - Atk - HP - Spd -\l"
-    .string "Sp.Atk - Sp.Def.\p"
-    .string "Tip: A Macho Brace multiplies EVs\n"
-    .string "earned by 5!\p"
-    .string "After becoming the Hoenn Champion,\n"
-    .string "you unlock the following options:\p"
-    .string "IV Training & Hidden Power:\n"
-    .string "IV-Man trains Pokémon to maximize IVs.\l"
-    .string "He can also adjust IVs to change the\l"
-    .string "type of Hidden Power.\p"
-    .string "Experience Training:\n"
-    .string "The Experience Nurse on the bottom\l"
-    .string "left offers training for your team.\p"
-    .string "Ability Swapper:\n"
-    .string "The Ability Expert on the top left can\l"
-    .string "swap between the abilities a Pokémon\l"
-    .string "can naturally have.$"
+	.string "Bienvenue à l'Arène d'Hyper Training!\p"
+	.string "Vous trouverez ici divers types\n"
+	.string "d'entraînement pour améliorer\l"
+	.string "les stats de vos Pokémon.\p"
+	.string "Remise à zéro des EV:\n"
+	.string "EV-Man peut remettre à zéro les EV\l"
+	.string "d'un Pokémon. Il est à droite.\p"
+	.string "Entraînement EV:\n"
+	.string "Six Dresseurs, un par stat, de\l"
+	.string "gauche à droite: Déf - Atq - PV -\l"
+	.string "Vit - Atq.S - Déf.S.\p"
+	.string "Astuce: le Bracelet Macho multiplie\n"
+	.string "par 5 les EV obtenus!\p"
+	.string "Une fois Maître de Hoenn, vous\n"
+	.string "débloquerez les options suivantes:\p"
+	.string "Entraînement IV et Puissance Cachée:\n"
+	.string "IV-Man entraîne les Pokémon pour\l"
+	.string "maximiser leurs IV. Il peut aussi\l"
+	.string "les ajuster pour changer le type\l"
+	.string "de Puissance Cachée.\p"
+	.string "Entraînement Exp.:\n"
+	.string "L'Infirmière Exp. en bas à gauche\l"
+	.string "propose d'entraîner votre équipe.\p"
+	.string "Échange de talent:\n"
+	.string "L'Expert Talents en haut à gauche\l"
+	.string "peut échanger les talents naturels\l"
+	.string "d'un Pokémon.$"
 
 @EV RESET
 
@@ -434,47 +437,48 @@ BattleFrontier_Lounge9_EV_SetZeroProceed::
 	end
 
 BattleFrontier_Lounge9_EV_SetZeroText:
-    .string "Greetings, Trainer. My name is Evan,\n"
-    .string "though I am commonly referred to as\l"
-    .string "EV-Man.\p"
-    .string "I am the owner of this facility,\n"
-    .string "where I conduct training alongside my\l"
-    .string "brother, Ivan.\p"
-    .string "Should you wish to reset a Pokémon's\n"
-    .string "EVs entirely, please speak to me.$"
+	.string "Bienvenue, Dresseur. Je m'appelle\n"
+	.string "Evan, mais on me surnomme souvent\l"
+	.string "EV-Man.\p"
+	.string "Je suis le propriétaire de ce lieu,\n"
+	.string "où j'entraîne les Pokémon avec mon\l"
+	.string "frère, Ivan.\p"
+	.string "Si vous souhaitez remettre à zéro\n"
+	.string "les EV d'un Pokémon, adressez-vous\l"
+	.string "à moi.$"
 
 BattleFrontier_Lounge9_EV_SetZeroTextNoIntro:
-    .string "EV-Man: Welcome back.\n"
-    .string "Would you like me to reset all your\l"
-    .string "Pokémon's Effort Values?$"
+	.string "EV-Man: Rebonjour.\n"
+	.string "Souhaitez-vous remettre à zéro\l"
+	.string "les EV d'un de vos Pokémon?$"
 
 BattleFrontier_Lounge9_EV_SetZeroText2:
-	.string "Which Pokémon EVs should I reset\n"
-	.string "to zero?$"
+	.string "De quel Pokémon dois-je remettre\n"
+	.string "les EV à zéro?$"
 
 BattleFrontier_Lounge9_EV_SetZeroText3:
-    .string "Phew! That was tough, but I made it!\n"
-    .string "All of its EVs have been reset to zero!$"
+	.string "Ouf! C'était dur, mais j'ai réussi!\n"
+	.string "Tous ses EV sont revenus à zéro!$"
 
 BattleFrontier_Lounge9_EV_SetZeroTextEgg:
-	.string "Sorry, that will not work.$"
+	.string "Désolé, ça ne marchera pas.$"
 
 BattleFrontier_Lounge9_EV_SetZeroTextNo:
-	.string "Come back if you need to!$"
+	.string "Revenez quand vous voulez!$"
 
 BattleFrontier_Lounge9_EV_SetZeroMoneyText:
-    .string "This process is rather difficult.\n"
-    .string "It will cost 20,000¥.\l"
-    .string "Would you like to proceed?$"
+	.string "C'est une opération délicate.\n"
+	.string "Elle coûte 20.000¥.\l"
+	.string "Voulez-vous continuer?$"
 
 BattleFrontier_Lounge9_EV_SetZeroTextNoMoney:
-    .string "You don't have enough money.\p"
-    .string "Come back when you do.$"
+	.string "Vous n'avez pas assez d'argent.\p"
+	.string "Revenez quand vous l'aurez.$"
 
 BattleFrontier_Lounge9_EV_SetZeroTextSure:
-    .string "Are you sure you want to reset this\n"
-    .string "Pokémon's EVs?\p"
-    .string "This process cannot be undone.$"
+	.string "Voulez-vous vraiment remettre à\n"
+	.string "zéro les EV de ce Pokémon?\p"
+	.string "C'est irréversible.$"
 
 @IV setter to 31 (all of them) &&&& HIDDEN POWER Type selector
 
@@ -564,7 +568,7 @@ EventScript_IVSetter_Text_CustomizeIVs:
 	.string "Customize$"
 
 EventScript_IVSetter_Text_SetMax:
-	.string "Set to Max$"
+	.string "Au maximum$"
 
 BattleFrontier_Lounge9_IV_SetMax::
 	faceplayer
@@ -1024,130 +1028,135 @@ BattleFrontier_Lounge9_MultichoiceIVs_SetType_Dark::
 	end
 
 BattleFrontier_Lounge9_IV_TextNoChampion:
-	.string "Hmm? What?\p"
-	.string "Oh, you're a Trainer. But not one I\n"
-	.string "would call strong…\p"
-	.string "Try beating the Pokémon League and\n"
-	.string "come back again.\p"
-	.string "I will show you the strongest\n"
-	.string "training routine of the region!$"
+	.string "Hmm? Quoi?\p"
+	.string "Oh, tu es Dresseur. Mais pas ce que\n"
+	.string "j'appellerais un Dresseur fort…\p"
+	.string "Bats la Ligue Pokémon et\n"
+	.string "reviens me voir.\p"
+	.string "Je te montrerai l'entraînement\n"
+	.string "le plus intense de la région!$"
 
 BattleFrontier_Lounge9_IV_Text_CustomizeIVs:
-	.string "Would you like to set the IVs to\n"
-	.string "a certain value to allow different\l"
-	.string "Hidden Power types?\p"
-	.string "Or should I set all IVs to 31?$"
+	.string "Veux-tu régler les IV sur une\n"
+	.string "valeur précise pour obtenir un autre\l"
+	.string "type de Puissance Cachée?\p"
+	.string "Ou dois-je mettre tous les IV à 31?$"
 
 BattleFrontier_Lounge9_IV_Text_CustomizeIVs_SetType:
-	.string "Which type of Hidden Power are you\n"
-	.string "looking for?$"
+	.string "Quel type de Puissance Cachée\n"
+	.string "recherches-tu?$"
 
 EventScript_IVSetter_Type_Fighting:
-	.string "Fighting Type$"
+	.string "Type Combat$"
 
 EventScript_IVSetter_Type_Flying:
-	.string "Flying Type$"
+	.string "Type Vol$"
 
 EventScript_IVSetter_Type_Poison:
-	.string "Poison Type$"
+	.string "Type Poison$"
 
 EventScript_IVSetter_Type_Ground:
-	.string "Ground Type$"
+	.string "Type Sol$"
 
 EventScript_IVSetter_Type_Rock:
-	.string "Rock Type$"
+	.string "Type Roche$"
 
 EventScript_IVSetter_Type_Bug:
-	.string "Bug Type$"
+	.string "Type Insecte$"
 
 EventScript_IVSetter_Type_Ghost:
-	.string "Ghost Type$"
+	.string "Type Spectre$"
 
 EventScript_IVSetter_Type_Steel:
-	.string "Steel Type$"
+	.string "Type Acier$"
 
 EventScript_IVSetter_Type_Fairy:
-	.string "Fairy Type$"
+	.string "Type Fée$"
 
 EventScript_IVSetter_Type_Fire:
-	.string "Fire Type$"
+	.string "Type Feu$"
 
 EventScript_IVSetter_Type_Water:
-	.string "Water Type$"
+	.string "Type Eau$"
 
 EventScript_IVSetter_Type_Grass:
-	.string "Grass Type$"
+	.string "Type Plante$"
 
 EventScript_IVSetter_Type_Electric:
-	.string "Electric Type$"
+	.string "Type Électrik$"
 
 EventScript_IVSetter_Type_Psychic:
-	.string "Psychic Type$"
+	.string "Type Psy$"
 
 EventScript_IVSetter_Type_Ice:
-	.string "Ice Type$"
+	.string "Type Glace$"
 
 EventScript_IVSetter_Type_Dragon:
-	.string "Dragon Type$"
+	.string "Type Dragon$"
 
 EventScript_IVSetter_Type_Dark:
-	.string "Dark Type$"
+	.string "Type Ténèbres$"
 
 BattleFrontier_Lounge9_IV_Text_SetMaxQuestion:
-	.string "Then, I will set all IVs to the maximum\n"
-	.string "value, which is 31. Should I continue?$"
+	.string "Alors je vais mettre tous les IV à\n"
+	.string "leur valeur maximale, 31. On y va?$"
 
 BattleFrontier_Lounge9_IV_TextFirstTime:
-    .string "Hey! It's you! Great to\n"
-    .string "see you around here!\p"
-    .string "Wait… You don't know me?\p"
-    .string ". . .\p"
-    .string ". . .\p"
-    .string "Oh, right! I saw you on TV not\n"
-    .string "long ago!\p"
-    .string "I'm Ivan, but you can call me\n"
-    .string "IV-Man!\p"
-    .string "Yes, I'm the brother of EV-Man.\n"
-    .string "no surprise there.\p"
-    .string "And you…\p"
-    .string "You're {PLAYER}, the one who\n"
-    .string "recently won the Pokémon League!\p"
-    .string "Your last battle was amazing.\n"
-    .string "I learned so much from watching you\n"
-    .string "that I joined your Fan Club!\p"
-    .string "After that, I decided to get\n"
-    .string "stronger myself, so I created the\n"
-    .string "ultimate training routine.\p"
-    .string "For Pokémon, of course!\n"
-    .string "If you want, we can train together to\n"
-    .string "maximize your Pokémon's potential.\p"
-    .string "But… to endure this training, a\n"
-    .string "Pokémon must be fully prepared.\p"
-    .string "Only those who have reached the\n"
-    .string "Maximum Level can withstand it.\p"
-    .string "Do you want to try it?\p"
-    .string "It's a tough and lengthy process,\n"
-    .string "so I need 100,000¥ to set it up.\p"
-    .string "Just tell me when you're ready!$"
+	.string "Hé! C'est toi! Ça fait plaisir\n"
+	.string "de te voir par ici!\p"
+	.string "Attends… Tu ne me connais pas?\p"
+	.string "…\p"
+	.string "…\p"
+	.string "Ah oui, c'est vrai! Je t'ai vu à la\n"
+	.string "télé il n'y a pas longtemps!\p"
+	.string "Je suis Ivan, mais tu peux\n"
+	.string "m'appeler IV-Man!\p"
+	.string "Oui, je suis le frère d'EV-Man.\n"
+	.string "Pas de surprise de ce côté-là.\p"
+	.string "Et toi…\p"
+	.string "Tu es {PLAYER}, qui vient de\n"
+	.string "remporter la Ligue Pokémon!\p"
+	.string "Ton dernier combat était génial.\n"
+	.string "J'ai tellement appris en te\l"
+	.string "regardant que j'ai rejoint ton\l"
+	.string "Fan Club!\p"
+	.string "Ensuite, j'ai voulu devenir plus\n"
+	.string "fort moi aussi, alors j'ai créé\l"
+	.string "l'entraînement ultime.\p"
+	.string "Pour les Pokémon, bien sûr!\n"
+	.string "Si tu veux, on peut s'entraîner\l"
+	.string "ensemble pour maximiser le\l"
+	.string "potentiel de tes Pokémon.\p"
+	.string "Mais… pour supporter cet\n"
+	.string "entraînement, un Pokémon doit\l"
+	.string "être parfaitement préparé.\p"
+	.string "Seuls ceux qui ont atteint le\n"
+	.string "niveau maximum peuvent tenir.\p"
+	.string "Tu veux essayer?\p"
+	.string "C'est long et éprouvant, alors\n"
+	.string "il me faut 100.000¥ pour le mettre\l"
+	.string "en place.\p"
+	.string "Dis-moi quand tu seras prêt!$"
 
 BattleFrontier_Lounge9_IV_Text1:
-	.string "IV-Man: Hi! Are you here for the ultimate\n"
-	.string "training routine in all of Hoenn?\p"
-	.string "It costs 100.000¥, but it's worth it!\n"
-	.string "Shall we begin?$"
+	.string "IV-Man: Salut! Tu viens pour\n"
+	.string "l'entraînement ultime de Hoenn?\p"
+	.string "Ça coûte 100.000¥, mais ça vaut\n"
+	.string "le coup! On commence?$"
 
 BattleFrontier_Lounge9_IV_Text_No:
-	.string "Oh… Well, see you another time.$"
+	.string "Oh… Bon, à une prochaine fois.$"
 
 BattleFrontier_Lounge9_IV_Text_NoLevel:
-	.string "I don't think your Pokémon has reached\n"
-	.string "its maximum Level…$"
+	.string "Je ne crois pas que ton Pokémon ait\n"
+	.string "atteint son niveau maximum…$"
 
 BattleFrontier_Lounge9_IV_Finish:
-	.string "Phew… I'm exhausted…\n"
-	.string "What about your Pokémon?\p"
-	.string "You should rest a bit before going.\p"
-	.string "Well, see you soon!$"
+	.string "Pfiou… Je suis épuisé…\n"
+	.string "Et ton Pokémon, ça va?\p"
+	.string "Tu devrais te reposer un peu\n"
+	.string "avant de repartir.\p"
+	.string "Allez, à bientôt!$"
 
 @Blissey training
 
@@ -1188,24 +1197,24 @@ BattleFrontier_Lounge9_NurseChampion:
 	end
 
 BattleFrontier_Lounge9_NurseChampionText:
-	.string "I'm the Experience Nurse!\n"
-	.string "Unfortunately, I can't battle you\l"
-	.string "unless you become the Champion.$"
+	.string "Je suis l'Infirmière Exp.!\n"
+	.string "Hélas, je ne peux pas t'affronter\l"
+	.string "avant que tu deviennes Maître.$"
 
 BattleFrontier_Lounge9_NurseIntro:
-	.string "Let's go, Blissey!$"
+	.string "En avant, Leuphorie!$"
 
 BattleFrontier_Lounge9_NurseDefeat:
-	.string "Oh no…\n"
-	.string "Blissey, use Soft-Boiled!$"
+	.string "Oh non…\n"
+	.string "Leuphorie, utilise E-Coque!$"
 
 BattleFrontier_Lounge9_NurseRepeat:
-	.string "I'm going to heal up your party.\n"
-	.string "If you need to, we can battle again!$"
+	.string "Je vais soigner ton équipe.\n"
+	.string "Si tu veux, on peut recommencer!$"
 
 BattleFrontier_Lounge9_NurseRepeat2:
-	.string "I'm the Experience Nurse!\n"
-	.string "Should we battle?$"
+	.string "Je suis l'Infirmière Exp.!\n"
+	.string "On fait un combat?$"
 
 @Ability swapper
 
@@ -1272,26 +1281,26 @@ BattleFrontier_Lounge9_Ability_Finish:
 	end
 
 BattleFrontier_Lounge9_Ability_Finish_Text:
-	.string "That's it! You're welcome!$"
+	.string "Et voilà! Avec plaisir!$"
 
 BattleFrontier_Lounge9_Ability_Text1:
-	.string "Welcome! I'm the Ability Expert!\p"
-	.string "I can swap Pokémon's abilities in\n"
-	.string "a heartbeat, only for 25.000¥!\p"
-	.string "Would you like me to swap any\n"
-	.string "Pokémon's ability?$"
+	.string "Bienvenue! Je suis l'Expert Talents!\p"
+	.string "Je change le talent d'un Pokémon\n"
+	.string "en un clin d'œil, pour 25.000¥!\p"
+	.string "Voulez-vous que je change le talent\n"
+	.string "d'un Pokémon?$"
 
 BattleFrontier_Lounge9_Ability_Text_No:
-	.string "Sure. I'll be here if you need me.$"
+	.string "Bien sûr. Je suis là si besoin.$"
 
 BattleFrontier_Lounge9_Ability_Text_Cant:
-	.string "I cannot do that. This Pokémon\n"
-	.string "does not have a second Ability!$"
+	.string "Impossible. Ce Pokémon n'a pas\n"
+	.string "de second talent!$"
 
 BattleFrontier_Lounge9_Ability_Text_NoChampion:
-	.string "Welcome! I'm the Ability Expert!\p"
-	.string "I can swap Pokémon's abilities\n"
-	.string "in a heartbeat.\p"
-	.string "Unfortunately, my back hurts and\n"
-	.string "I can't work today.\p"
-	.string "Come again later!$"
+	.string "Bienvenue! Je suis l'Expert Talents!\p"
+	.string "Je change le talent d'un Pokémon\n"
+	.string "en un clin d'œil.\p"
+	.string "Malheureusement, j'ai mal au dos\n"
+	.string "et je ne peux pas travailler.\p"
+	.string "Revenez plus tard!$"

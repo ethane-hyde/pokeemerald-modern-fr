@@ -1,4 +1,4 @@
-# Test des passages critiques — rapport PARTIEL (7 décembre 2026)
+# Test des passages critiques — rapport (7 décembre 2026)
 
 ROM de test : `origin/fr` @ `d1198c91` + harnais local `outils/harnais-rom.patch` (non poussé dans `fr`), `make modern`.
 mGBA 0.10.3 (libmgba + bindings Python, patch `outils/mgba-0.10.3.patch` pour éviter un crash à la sauvegarde en jeu).
@@ -13,9 +13,9 @@ Captures : `captures/` (planches de captures). Les défauts déjà listés dans 
 | 2. Ligue | ✓ Conseil 4 (Damien relu en détail, Spectra/Glacia/Aragon joués), Maître Marc, Panthéon, générique |
 | 3. Zone de Combat | ✓ accueil et règles des 7 bâtiments, combats Tour/Palace/Dojo, carte adversaire du Dôme, écran de location de l'Usine. Non atteints : arbre du Dôme, suite de l'Usine, Pyramide (sac), As de la Zone |
 | 4. Concours | ✓ concours complet (rang Normal) ; Mixeur (écran de jeu) |
-| 5. Menus | en cours : PokéNav fait ; restent Match Call, Carte de Dresseur, recherche Pokédex, PC, Pension/Œuf, évolution, Safari, Base Secrète |
-| 6. Fonctions Modern Emerald | à faire |
-| 7. Cas limites | à faire (nom à 7 caractères déjà vu partout : OK) |
+| 5. Menus | ✓ PokéNav, Match Call, Rubans, Passe Frontière / Carte de Dresseur, menu et recherche du Pokédex, PC (boîtes), Sac, Super Bonbon → évolution → oubli d'attaque. Non faits : Pension/Œuf, Safari, Base Secrète |
+| 6. Fonctions Modern Emerald | ✓ menu des Défis en cours de partie, Nuzlocke (capture, surnom obligatoire, 2e capture bloquée sur la route), suiveur visible. Non vérifiés : message de Pokémon mort, Randomizer en jeu (aucune rencontre sauvage dans les herbes avec mon équipe), plafond de niveau |
+| 7. Cas limites | ✓ nom de 7 caractères et surnom de 10 caractères partout, argent 999 999 ₽ (Carte). Non fait : combat double |
 
 ## A. Bogues visibles partout
 
@@ -39,11 +39,16 @@ Captures : `captures/` (planches de captures). Les défauts déjà listés dans 
 | CB7 | Mixeur : adversaire nommé « type » en minuscule (`src/berry_blender.c` l.272) | 31 |
 | CB8 | PokéNav : « De L'équipe » (L majuscule) | 40 |
 | CB9 | Classe « Leader Aqua Arthur » : à comparer avec la VF officielle | 05 |
+| CB11 | Match Call : « Prof. ᴾᴷᴹᴺ », « Ami des ᴾᴷᴹᴺ » (glyphe PKMN) au lieu de « Prof. Pokémon », « Ami des Pokémon » | 41 |
+| CB12 | « Donner un surnom au Zigzaton capturé? » (article devant le nom, comme CB1) ; message Nuzlocke au vouvoiement « Vous avez déjà fait votre rencontre dans cette zone! » (cf. B8) | 51, 52 |
 | CB10 | Discours Easy Chat des Dresseurs de la Zone : mots capitalisés (« Je Suis Soucieux Déçu Avec Mon Pok… ») | — |
 
 ## C. Graphismes en anglais (nouveaux)
 
 PokéNav entier : POKéMON NAVIGATOR, MAIN MENU, HOENN MAP, CONDITION, SWITCH OFF, PARTY PKMN, SEARCH, CANCEL, HOENN MAP FULL VIEW, COOL/BEAUTY/CUTE/SMART/TOUGH, « /Lv100 » (40).
+Passe Frontière : FRONTIER PASS, CANCEL, mini-carte TRAINER CARD/NAME/MONEY/POKéDEX/TIME (42). Match Call : MATCH CALL, RIBBONS (41).
+Pokédex : menu START « BACK TO LIST / LIST TOP / LIST BOTTOM / CLOSE POKéDEX », SEEN/OWN/HOENN/NATIONAL, START MENU / SELECT SEARCH ;
+recherche : SEARCH/SHIFT/CANCEL/NAME/COLOR/TYPE/ORDER/MODE/OK (43, 44). PC : PKMN DATA, PARTY POKéMON, CLOSE BOX (45).
 Concours : NORMAL RANK / COOL CONTEST, APPLAUSE (30). Usine : onglets INFO/AREA/… et AREA UNKNOWN dans le résumé de location (déjà connu côté Pokédex).
 Générique : titres en anglais (comme la VF d'origine, a priori normal).
 
@@ -53,7 +58,9 @@ Dialogues de Papa/Timmy, Norman (remise du Badge Balancier, CT42 Façade), Max a
 Arthur aux Abysses, Conseil 4 et Marc (« Tu as combattu de façon exaspérante, mais cependant glorieuse et élégante! »), scène de
 Prof. Seko après la Ligue, Panthéon (« Bienvenue au Panthéon! », fiches N°/N./N°ID), « Sauvegarde en cours… Ne pas éteindre. »,
 accueil et règles des 7 bâtiments de la Zone, carte de l'adversaire du Dôme, menus Adversaire/Tableau/Combattre/Repos/Partir,
-concours complet (annonces, jury, appels, résultats), sac de Baies du Mixeur.
+concours complet (annonces, jury, appels, résultats), sac de Baies du Mixeur, appel de M. Rochard au Match Call,
+textes du PC et des boîtes, Sac (poches, descriptions), « 1, 2, et… … Tadaa! », « Quoi? Arcko évolue! », montée de niveau et
+remplacement d'attaque, écran de surnom (A2 corrigé : « Surnom de Zigzaton? »), transfert au PC, menu des Défis en cours de partie.
 
 ## Artefact de test (pas un bogue a priori)
 

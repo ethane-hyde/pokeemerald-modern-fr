@@ -36,13 +36,23 @@ MysticTicket_Obtained:
 	end
 
 sText_MysticTicketForYou:
-	.string "Merci d'utiliser le système\nCADEAU MYST.\pVous devez être {PLAYER}.\nIl y a un ticket pour vous.$"
+	.string "Thank you for using the Mystery\n"
+	.string "Gift System.\p"
+	.string "You must be {PLAYER}.\n"
+	.string "There is a ticket here for you.$"
 
 sText_MysticTicketUseAtPort:
-	.string "Il peut être utilisé au port de\nNENUCRIQUE.\pEssayez-le pour voir de quoi \nil s'agit.$"
+	.string "It appears to be for use at the\n"
+	.string "Lilycove City port.\p"
+	.string "Why not give it a try and see what\n"
+	.string "it is about?$"
 
 sText_MysticTicketThankYou:
-	.string "Merci d'utiliser le système\nCADEAU MYST.$"
+	.string "Thank you for using the Mystery\n"
+	.string "Gift System.$"
 
 sText_MysticTicketBagFull:
-	.string "Oh, je regrette, {PLAYER}. La POCHE\nOBJ. RARES du SAC est pleine.\pFaites de la place dans votre SAC\net revenez me voir.$"
+	.string "Oh, I'm sorry, {PLAYER}.\n"
+	.string "Your Bag's Key Items Pocket is full.\p"
+	.string "Please store something on your PC,\n"
+	.string "then come back for this.$"

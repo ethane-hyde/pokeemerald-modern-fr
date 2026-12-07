@@ -175,7 +175,7 @@ BerryTree_EventScript_PlantBerry::
 	return
 
 BerryTree_Text_ItsSoftLoamySoil:
-	.string "C'est un sol meuble et fertile.$"
+	.string "It's soft, loamy soil.$"
 
 BerryTree_Text_BerryGrowthStage_NoWailmerPail:
 	.string "One {STR_VAR_1} was planted here.$"
@@ -197,19 +197,20 @@ BerryTree_Text_BerryGrowthStage4:
 	.string "blooming {STR_VAR_2}. Want to water them?$"
 
 BerryTree_Text_CareAdverbGreat:
-	.string "d'une beauté incomparable$"
+	.string "very beautifully$"
 
 BerryTree_Text_CareAdverbPoor:
-	.string "ravissantes$"
+	.string "cutely$"
 
 BerryTree_Text_CareAdverbGood:
-	.string "jolies$"
+	.string "prettily$"
 
 BerryTree_Text_PickedTheBerry:
-	.string "{PLAYER} a cueilli {STR_VAR_2} {STR_VAR_1}.$"
+	.string "{PLAYER} picked the {STR_VAR_2} {STR_VAR_1}.$"
 
 BerryTree_Text_BerryPocketFull:
-	.string "La POCHE BAIES du SAC est pleine.\pImpossible de cueillir {STR_VAR_1}.$"
+	.string "The Bag's Berries Pocket is full.\p"
+	.string "The {STR_VAR_1} couldn't be taken.$"
 
 BerryTree_Text_ExclamationPoint:
 	.string "!$"

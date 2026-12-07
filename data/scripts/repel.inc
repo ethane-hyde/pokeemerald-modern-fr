@@ -24,7 +24,7 @@ EventScript_RepelWoreOff_End:
 	end
 
 Text_RepelWoreOff:
-	.string "L'effet de REPOUSSE se dissipe…$"
+	.string "Repel's effect wore off…$"
 
 Text_RepelWoreOff_UseAnother:
 	.string "Repel's effect wore off…\n"

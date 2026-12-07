@@ -24,7 +24,22 @@ MysteryGiftScript_BattleCardInfo:
 	end
 
 sText_MysteryGiftBattleCountCard:
-	.string "Merci d'utiliser le système\nCADEAU MYST.\pLa CARTE COMBAT garde la trace\nde vos combats contre les\pDRESSEURS ayant la même\nCARTE.\pRecherchez les DRESSEURS ayant\nla même carte que vous.\pVous pouvez voir le classement\ngénéral en lisant les JOURNAUX.\pVous devriez essayer!$"
+	.string "Thank you for using the Mystery\n"
+	.string "Gift System.\p"
+	.string "Your Battle Count Card keeps\n"
+	.string "track of your battle record against\l"
+	.string "Trainers with the same Card.\p"
+	.string "Look for and battle Trainers who\n"
+	.string "have the same Card as you.\p"
+	.string "You may check the overall rankings\n"
+	.string "by reading the News.\p"
+	.string "Please do give it a try!$"
 
 sText_MysteryGiftBattleCountCard_WonPrize:
-	.string "Merci d'utiliser le système\nCADEAU MYST.\pFélicitations!\pVous recevez un prix pour avoir\ngagné trois combats!\pOn espère que ça vous donnera\nencore plus envie de combattre.$"
+	.string "Thank you for using the Mystery\n"
+	.string "Gift System.\p"
+	.string "Congratulations!\p"
+	.string "You have won a prize for winning\n"
+	.string "three battles!\p"
+	.string "We hope you will be inspired to\n"
+	.string "battle some more.$"

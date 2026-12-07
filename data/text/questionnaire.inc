@@ -1,23 +1,43 @@
 Questionnaire_Text_FillOut::
-	.string "Il y a un questionnaire…\nVoulez-vous y répondre?$"
+	.string "There is a questionnaire.\n"
+	.string "Would you like to fill it out?$"
 
 Questionnaire_Text_ThankYou::
-	.string "Merci d'avoir pris le temps de\nrépondre à notre questionnaire.\pVos réponses nous permettront\nde mieux vous servir.$"
+	.string "Thank you for taking the time to\n"
+	.string "fill out our questionnaire.\p"
+	.string "Your feedback will be used for\n"
+	.string "future reference.$"
 
 Questionnaire_Text_YouKnowThoseWordsGift::
-	.string "Oh, bonjour!\nVous connaissez ces mots?\pDonc vous devez aussi\nconnaître le CADEAU MYST.\pA partir de maintenant, vous allez\nrecevoir des CADEAUX MYST.!$"
+	.string "Oh, hello!\n"
+	.string "You know those words?\p"
+	.string "That means you must know about\n"
+	.string "the Mystery Gift.\p"
+	.string "From now on, you should be\n"
+	.string "receiving Mystery Gifts!$"
 
 Questionnaire_Text_YouCanAccessMysteryGift::
-	.string "Après avoir sauvegardé, vous\naurez accès aux CADEAUX MYST.!$"
+	.string "Once you save your game, you can\n"
+	.string "access the Mystery Gift.$"
 
 Questionnaire_Text_YouKnowThoseWordsEvent::
-	.string "Oh, bonjour!\nVous connaissez ces mots?\pDonc vous devez aussi\nconnaître les EVENEMENTS MYSTERE.$"
+	.string "Oh, hello!\n"
+	.string "You know those words?\p"
+	.string "That means you must know about\n"
+	.string "the Mystery Event.$"
 
 Questionnaire_Text_YouCanAccessMysteryEvent::
-	.string "Après avoir sauvegardé, vous\naurez accès aux EVENEMENTS MYSTERE.$"
+	.string "Once you save your game, you can\n"
+	.string "access the Mystery Event.$"
 
 MysteryGift_Text_TheresATicketForYou::
-	.string "Merci d'utiliser le système\nEVENEMENTS MYSTERE.\pVous devez être {PLAYER}.\nIl y a un ticket pour vous.$"
+	.string "Thank you for using the Mystery\n"
+	.string "Event System.\p"
+	.string "You must be {PLAYER}.\n"
+	.string "There is a ticket here for you.$"
 
 MysteryGift_Text_TryUsingItAtLilycovePort::
-	.string "Il peut être utilisé au port de\nNENUCRIQUE.\pEssayez-le pour voir de quoi \nil s'agit.$"
+	.string "It appears to be for use at\n"
+	.string "the Lilycove City port.\p"
+	.string "Why not give it a try and see what\n"
+	.string "it is about?$"

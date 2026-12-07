@@ -1,5 +1,7 @@
 gText_AbnormalWeatherEnded_Rain::
-	.string "La pluie torrentielle s'est arrêtée…$"
+	.string "The massive downpour appears to\n"
+	.string "have stopped…$"
 
 gText_AbnormalWeatherEnded_Sun::
-	.string "Le soleil brille moins fort…$"
+	.string "The intense sunshine appears to\n"
+	.string "have subsided…$"

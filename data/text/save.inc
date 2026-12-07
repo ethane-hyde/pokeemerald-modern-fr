@@ -1,21 +1,33 @@
 	.align 2
 gText_ConfirmSave::
-	.string "Voulez-vous sauvegarder la partie?$"
+	.string "Would you like to save the game?$"
 
 gText_AlreadySavedFile::
-	.string "Il y a déjà une partie sauvegardée.\nVoulez-vous la remplacer?$"
+	.string "There is already a saved file.\n"
+	.string "Is it okay to overwrite it?$"
 
 gText_SavingDontTurnOff::
-	.string "SAUVEGARDE EN COURS…\nN'ETEIGNEZ PAS LA CONSOLE.$"
+	.string "Saving…\n"
+	.string "Don't turn off the Power.$"
 
 gText_PlayerSavedGame::
-	.string "{PLAYER} a sauvegardé la partie.$"
+	.string "{PLAYER} saved the game.$"
 
 gText_DifferentSaveFile::
-	.string "Une partie différente est déjà\nsauvegardée.\pVoulez-vous la remplacer?$"
+	.string "WARNING!\p"
+	.string "There is a different game file that\n"
+	.string "is already saved.\p"
+	.string "If you save now, the other file's\n"
+	.string "adventure, including items and\l"
+	.string "Pokémon, will be entirely lost.\p"
+	.string "Are you sure you want to save now\n"
+	.string "and overwrite the other save file?$"
 
 gText_SaveError::
-	.string "Erreur de sauvegarde.\pChanger la mémoire de sauvegarde.$"
+	.string "Save error.\p"
+	.string "Please exchange the\n"
+	.string "backup memory.$"
 
 gText_SavingDontTurnOffPower::
-	.string "SAUVEGARDE EN COURS…\nNE PAS ETEINDRE.$"
+	.string "Saving…\n"
+	.string "Don't turn off the Power.$"

@@ -1,29 +1,34 @@
 gText_ObtainedTheItem::
-	.string "Obtenu: {STR_VAR_2}!$"
+	.string "Obtained the {STR_VAR_2}!$"
 
 gText_TheBagIsFull::
-	.string "Le SAC est plein…$"
+	.string "The Bag is full…$"
 
 gText_PutItemInPocket::
-	.string "{PLAYER} met {STR_VAR_2} dans\nPOCHE {STR_VAR_3}.$"
+	.string "{PLAYER} put away the {STR_VAR_2}\n"
+	.string "in the {STR_VAR_3} Pocket.$"
 
 gText_PlayerFoundOneItem::
-	.string "{PLAYER} trouve {STR_VAR_2}!$"
+	.string "{PLAYER} found one {STR_VAR_2}!$"
 
 gText_TooBadBagIsFull::
-	.string "Dommage!\nLe SAC est plein.$"
+	.string "Too bad!\n"
+	.string "The Bag is full…$"
 
 gText_PlayerPutItemInBag::
-	.string "{PLAYER} met {STR_VAR_2} dans\nle SAC.$"
+	.string "{PLAYER} put away the {STR_VAR_2}\n"
+	.string "in the Bag.$"
 
 gText_ObtainedTheDecor::
-	.string "Obtenu: {STR_VAR_2}!$"
+	.string "Obtained the {STR_VAR_2}!$"
 
 gText_NoRoomLeftForAnother::
-	.string "Dommage! Il n'y a plus assez de place\npour {STR_VAR_2}…$"
+	.string "Too bad! There's no room left for\n"
+	.string "another {STR_VAR_2}…$"
 
 gText_TheDecorWasTransferredToThePC::
-	.string "Transfert de {STR_VAR_2} sur le PC.$"
+	.string "The {STR_VAR_2} was transferred\n"
+	.string "to the PC.$"
 
 gText_PutItemInPC::
 	.string "{PLAYER} put away the {STR_VAR_2}\n"

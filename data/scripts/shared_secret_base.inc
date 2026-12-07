@@ -202,13 +202,14 @@ SecretBase_EventScript_SkittyTV::
 	end
 
 SecretBase_Text_SmallIndentInWall::
-	.string "Il y a une petite fissure dans le mur.$"
+	.string "There's a small indent in the wall.$"
 
 SecretBase_Text_IndentUseSecretPower::
-	.string "Il y a une petite fissure dans le mur.\pVoulez-vous utiliser FORCE CACHEE?$"
+	.string "There's a small indent in the wall.\p"
+	.string "Use the Secret Power?$"
 
 SecretBase_Text_DiscoveredSmallCavern::
-	.string "Une petite caverne a été découverte!$"
+	.string "Discovered a small cavern!$"
 
 SecretBase_Text_WantToMakeYourSecretBaseHere:
-	.string "Créer une BASE SECRETE ici?$"
+	.string "Want to make your Secret Base here?$"

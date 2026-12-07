@@ -1,19 +1,24 @@
 #!/usr/bin/env python3
 """
-Validation script for Pokémon Modern Emerald French translation.
+Validation and audit script for Pokémon Modern Emerald French translation.
 
 Checks:
   1. Charmap compliance for all _("...") strings in src/ and .string "..." in data/.
   2. Strict C buffer length limits (species, moves, abilities, items, trainer classes, dex categories).
   3. Region map JSON charmap compliance.
-  4. Optional GBA proportional font pixel-width audit using gFontNormalLatinGlyphWidths from src/fonts.c.
+  4. Optional GBA proportional font pixel-width audit (--max-px) using src/fonts.c.
+  5. Optional untranslated English detection (--audit-en) comparing against git `master`
+     plus English stopword heuristics (excludes intentionally ignored Debug/OT files).
+  6. Optional 3G ALL-CAPS casing inconsistency audit (--check-caps).
 """
 
 import argparse
 import json
 import os
 import re
+import subprocess
 import sys
+from collections import Counter
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -25,7 +30,16 @@ BUFFER_LIMITS = {
     "src/data/text/trainer_class_names.h": ("gTrainerClassNames", 12),
 }
 
-# Constants that expand to N bytes in pokeemerald charmap
+# Files intentionally left in English per project policy
+IGNORED_ENGLISH_FILES = {
+    "src/debug.c",
+    "src/debug_pokemon_creator.c",
+    "src/data/text/wonder_trade_OT_names.h",
+    "data/scripts/test.inc",
+    "data/scripts/debug.inc",
+    "src/data/credits.h",  # Credit roles / Japanese dev names
+}
+
 MULTI_BYTE_MACROS = {
     "PKMN": 2,
     "POKEBLOCK": 5,
@@ -43,10 +57,9 @@ MULTI_BYTE_MACROS = {
     "EMOJI_TILDE": 1,
 }
 
-# Estimated pixel widths for dynamic placeholder macros (worst-case / typical GBA width)
 MACRO_PIXEL_ESTIMATES = {
-    "PLAYER": 42,       # up to 7 chars (~6px avg)
-    "RIVAL": 36,        # Flora / Brice
+    "PLAYER": 42,
+    "RIVAL": 36,
     "STR_VAR_1": 48,
     "STR_VAR_2": 48,
     "STR_VAR_3": 48,
@@ -62,7 +75,6 @@ MACRO_PIXEL_ESTIMATES = {
     "CHAN": 0,
 }
 
-# Zero-width control / formatting macros
 ZERO_WIDTH_MACROS = {
     "COLOR", "HIGHLIGHT", "SHADOW", "COLOR_HIGHLIGHT_SHADOW", "PALETTE",
     "FONT", "RESET_FONT", "PAUSE", "PAUSE_UNTIL_PRESS", "WAIT_SE",
@@ -74,9 +86,40 @@ ZERO_WIDTH_MACROS = {
     "SHADOW_COLOR", "TEXT_SPEED",
 }
 
+# Unmistakably English function words / contractions (not French words)
+ENGLISH_MARKERS = {
+    "the", "this", "that", "these", "those", "with", "from", "your", "you",
+    "they", "their", "them", "have", "has", "had", "will", "would", "could",
+    "should", "can't", "don't", "doesn't", "didn't", "won't", "isn't", "aren't",
+    "you're", "i'm", "we're", "it's", "that's", "what's", "there's", "let's",
+    "here", "there", "where", "when", "what", "which", "who", "how", "why",
+    "because", "about", "after", "before", "between", "through", "during",
+    "without", "again", "always", "never", "really", "very", "just", "only",
+    "also", "into", "over", "under", "some", "many", "much", "more", "most",
+    "other", "another", "every", "each", "both", "few", "own", "same", "such",
+    "than", "then", "now", "well", "back", "even", "still", "way", "take",
+    "make", "like", "know", "think", "come", "want", "look", "give", "find",
+    "tell", "please", "thank", "thanks", "sorry", "hello", "welcome", "battle",
+    "trainer", "wild", "caught", "fainted", "cannot", "enabled", "disabled",
+    "settings", "randomizer", "press", "button", "choose", "select", "cancel",
+}
+
+# Acronyms allowed to remain ALL-CAPS in mixed-case FR text
+ALLOWED_CAPS = {
+    "PC", "PV", "PP", "CT", "CS", "KO", "TV", "OK", "ADN", "EV", "IV", "VS",
+    "ID", "XP", "NO", "GBA", "AGB", "PNJ", "PKMN", "LV", "HP", "BP", "PCO",
+    "LINK", "GTS", "EX", "SELECT", "START", "II", "III", "VI", "VII", "VIII",
+    "IX", "XI", "XII", "HM", "TM", "PS", "RN", "MT", "MME", "MLLE", "UNUSED",
+    "BWAHAHA", "MOUAHAHA", "HAHA", "HAHAHA", "HIHI", "HOHO", "STOP", "WHOA",
+    "WOAH", "WAOUH", "OUAIS", "GRRR", "ROAR", "BOOM", "BOUM", "CRAC", "CLIC",
+    "DING", "DONG", "GLOUPS", "MIAM", "BZZZ", "ZZZZ", "AAAAH", "AAAH", "OHHH",
+    "AHHH", "EHHH", "HHHH", "MMMM", "NON", "OUI", "HEY", "YES", "YAY",
+    "TEST", "DEBUG", "INFO", "AUTO", "FAST", "SLOW", "HARD", "EASY", "OFF",
+    "GAME", "FREAK", "NINTENDO", "CREATURES", "SARL",
+}
+
 
 def load_charmap(charmap_path: Path):
-    """Parse charmap.txt and return (char_to_bytes, valid_macros, valid_escapes)."""
     char_to_bytes = {}
     valid_macros = set()
     valid_escapes = {"n", "l", "p", '"', "\\", "$"}
@@ -108,7 +151,6 @@ def load_charmap(charmap_path: Path):
 
 
 def load_font_widths(fonts_path: Path):
-    """Parse gFontNormalLatinGlyphWidths from src/fonts.c."""
     if not fonts_path.exists():
         return []
     txt = fonts_path.read_text(encoding="utf-8", errors="ignore")
@@ -119,10 +161,6 @@ def load_font_widths(fonts_path: Path):
 
 
 def measure_gba_string(text: str, char_to_bytes: dict, valid_macros: set, valid_escapes: set, font_widths=None):
-    """
-    Validate a pokeemerald string body (inside quotes) and return:
-      (byte_len, max_line_px, widest_segment, errors)
-    """
     errors = []
     byte_len = 0
     cur_px = 0
@@ -207,10 +245,10 @@ def measure_gba_string(text: str, char_to_bytes: dict, valid_macros: set, valid_
 
 
 ASM_STRING_RE = re.compile(r'^\s*\.string\s+"((?:[^"\\]|\\.)*)"')
+LABEL_RE = re.compile(r'^([A-Za-z0-9_]+)::?')
 
 
 def extract_c_strings(content: str):
-    """Yield (line_no, string_body) for all _(...) strings, handling multi-line concatenation."""
     idx = 0
     n = len(content)
     while True:
@@ -254,8 +292,151 @@ def extract_c_strings(content: str):
         idx = max(j, pos + 2)
 
 
+def extract_asm_blocks(content: str):
+    """Yield (start_line, label_or_none, joined_body) for contiguous .string blocks."""
+    lines = content.splitlines()
+    cur_label = None
+    i = 0
+    while i < len(lines):
+        ml = LABEL_RE.match(lines[i])
+        if ml:
+            cur_label = ml.group(1)
+            i += 1
+            continue
+        m = ASM_STRING_RE.match(lines[i])
+        if not m:
+            if lines[i].strip() and not lines[i].strip().startswith(("@", "//")):
+                cur_label = None
+            i += 1
+            continue
+        start_line = i + 1
+        parts = []
+        while i < len(lines):
+            ms = ASM_STRING_RE.match(lines[i])
+            if ms:
+                parts.append(ms.group(1))
+                i += 1
+            else:
+                break
+        yield start_line, cur_label, "".join(parts)
+
+
+def clean_plain_text(body: str) -> str:
+    s = re.sub(r'\{[^{}]*\}', ' ', body)
+    s = re.sub(r'\\x[0-9A-Fa-f]{2}|\\[nlp"\\$]', ' ', s)
+    s = s.replace("$", " ")
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def looks_english(body: str) -> bool:
+    """Heuristic: returns True if string has clear English markers and no French accents."""
+    plain = clean_plain_text(body)
+    if len(plain) < 6:
+        return False
+    # French accents are strong evidence of French (except POKéMON / Café)
+    plain_no_poke = re.sub(r'pok[ée](?:mon|dex|nav|ball|bloc)?', '', plain, flags=re.I)
+    if re.search(r'[àâçèéêëîïôœùûÀÂÇÈÉÊËÎÏÔŒÙÛ]', plain_no_poke):
+        return False
+    words = re.findall(r"[a-z]+(?:'[a-z]+)?", plain.lower())
+    if not words:
+        return False
+    hits = [w for w in words if w in ENGLISH_MARKERS]
+    if len(hits) >= 2:
+        return True
+    if len(hits) == 1 and len(words) <= 4:
+        return True
+    return False
+
+
+def get_master_content(rel: str) -> str:
+    try:
+        return subprocess.check_output(
+            ["git", "show", f"master:{rel}"],
+            cwd=REPO_ROOT,
+            stderr=subprocess.DEVNULL,
+            text=True,
+        )
+    except subprocess.CalledProcessError:
+        return ""
+
+
+def audit_english_file(filepath: Path):
+    """Return list of (line_no, reason, preview) for strings likely still in English."""
+    rel = filepath.relative_to(REPO_ROOT).as_posix()
+    if rel in IGNORED_ENGLISH_FILES:
+        return []
+    text = filepath.read_text(encoding="utf-8", errors="ignore")
+    master_text = get_master_content(rel)
+    findings = []
+
+    if filepath.suffix in (".inc", ".s"):
+        master_by_label = {}
+        if master_text:
+            for _, lbl, body in extract_asm_blocks(master_text):
+                if lbl:
+                    master_by_label[lbl] = clean_plain_text(body).lower()
+        for line_no, lbl, body in extract_asm_blocks(text):
+            plain = clean_plain_text(body)
+            pl = plain.lower()
+            words = re.findall(r'[a-zA-Z]+', plain)
+            if len(words) <= 1 and len(plain) <= 10:
+                continue
+            same_as_master = bool(lbl and lbl in master_by_label and master_by_label[lbl] == pl and len(words) >= 2)
+            en_heur = looks_english(body)
+            if same_as_master or en_heur:
+                reason = "same-as-master" if same_as_master else "english-heuristic"
+                findings.append((line_no, reason, plain[:65]))
+    elif filepath.suffix in (".c", ".h"):
+        master_set = set()
+        if master_text:
+            for _, body in extract_c_strings(master_text):
+                pl = clean_plain_text(body).lower()
+                if len(re.findall(r'[a-z]+', pl)) >= 2:
+                    master_set.add(pl)
+        for line_no, body in extract_c_strings(text):
+            plain = clean_plain_text(body)
+            pl = plain.lower()
+            words = re.findall(r'[a-zA-Z]+', plain)
+            if len(words) <= 1 and len(plain) <= 10:
+                continue
+            same_as_master = (pl in master_set and looks_english(body))
+            en_heur = looks_english(body)
+            if same_as_master or en_heur:
+                reason = "same-as-master" if same_as_master else "english-heuristic"
+                findings.append((line_no, reason, plain[:65]))
+    return findings
+
+
+def check_3g_caps_file(filepath: Path):
+    """Detect lingering 3G ALL-CAPS terms (POKéMON or 4+ letter ALL-CAPS words not in whitelist)."""
+    rel = filepath.relative_to(REPO_ROOT).as_posix()
+    if rel in IGNORED_ENGLISH_FILES:
+        return []
+    text = filepath.read_text(encoding="utf-8", errors="ignore")
+    findings = []
+
+    def scan_body(line_no, body):
+        plain = re.sub(r'\{[^{}]*\}|\\x[0-9A-Fa-f]{2}|\\[nlp"\\$]', ' ', body)
+        if "POKé" in plain:
+            findings.append((line_no, "POKé*", plain.strip()[:60]))
+            return
+        for m in re.finditer(r'(?<![A-Za-zÀ-ÖØ-öø-ÿ])([A-ZÀ-ÖØ-Þ]{4,})(?![A-Za-zÀ-ÖØ-öø-ÿ])', plain):
+            w = m.group(1)
+            if w in ALLOWED_CAPS or re.search(r'(.)\1\1', w) or re.match(r'^(CT|CS)\d+', w):
+                continue
+            findings.append((line_no, w, plain.strip()[:60]))
+            break
+
+    if filepath.suffix in (".inc", ".s"):
+        for line_no, _, body in extract_asm_blocks(text):
+            scan_body(line_no, body)
+    elif filepath.suffix in (".c", ".h"):
+        for line_no, body in extract_c_strings(text):
+            scan_body(line_no, body)
+    return findings
+
+
 def validate_file(filepath: Path, char_to_bytes, valid_macros, valid_escapes, font_widths=None, max_px=None):
-    """Return (errors, width_warnings) for a single file."""
     errors = []
     warnings = []
     rel = filepath.relative_to(REPO_ROOT).as_posix()
@@ -272,23 +453,7 @@ def validate_file(filepath: Path, char_to_bytes, valid_macros, valid_escapes, fo
             if max_px and line_px > max_px:
                 warnings.append(f"{rel}:{line_no}: {line_px}px > {max_px}px | {widest[:60]!r}")
     elif filepath.suffix in (".inc", ".s"):
-        lines = text.splitlines()
-        i = 0
-        while i < len(lines):
-            m = ASM_STRING_RE.match(lines[i])
-            if not m:
-                i += 1
-                continue
-            start_line = i + 1
-            parts = []
-            while i < len(lines):
-                ms = ASM_STRING_RE.match(lines[i])
-                if ms:
-                    parts.append(ms.group(1))
-                    i += 1
-                else:
-                    break
-            body = "".join(parts)
+        for start_line, _, body in extract_asm_blocks(text):
             _, line_px, widest, errs = measure_gba_string(body, char_to_bytes, valid_macros, valid_escapes, font_widths)
             for err in errs:
                 errors.append(f"{rel}:{start_line}: {err} | {body[:60]!r}")
@@ -299,7 +464,6 @@ def validate_file(filepath: Path, char_to_bytes, valid_macros, valid_escapes, fo
 
 
 def validate_fixed_buffers(char_to_bytes, valid_macros, valid_escapes):
-    """Validate strict C array buffer sizes."""
     errors = []
     entry_re = re.compile(r'\[\s*([A-Z0-9_]+)\s*\]\s*=\s*_\("((?:[^"\\]|\\.)*)"\)')
     for rel, (table_name, max_len) in BUFFER_LIMITS.items():
@@ -367,42 +531,61 @@ def validate_region_map_json(char_to_bytes, valid_macros, valid_escapes):
     return errors
 
 
+def iter_target_files(single_file=None):
+    if single_file:
+        yield REPO_ROOT / single_file
+        return
+    for root_dir in ("src", "data"):
+        base = REPO_ROOT / root_dir
+        for dirpath, _, filenames in os.walk(base):
+            for fname in sorted(filenames):
+                if fname.endswith((".c", ".h", ".inc", ".s")):
+                    yield Path(dirpath) / fname
+
+
 def main():
-    parser = argparse.ArgumentParser(description="Validate Modern Emerald FR translation.")
-    parser.add_argument("--strict", action="store_true", help="Exit 1 if any error is found.")
-    parser.add_argument("--file", type=str, help="Validate a single file relative to repo root.")
-    parser.add_argument(
-        "--max-px",
-        type=int,
-        default=0,
-        help="Warn on lines wider than N pixels using gFontNormalLatinGlyphWidths (e.g. 208 for dialogue boxes).",
-    )
+    parser = argparse.ArgumentParser(description="Validate and audit Modern Emerald FR translation.")
+    parser.add_argument("--strict", action="store_true", help="Exit 1 if any charmap/macro/buffer error is found.")
+    parser.add_argument("--file", type=str, help="Validate/audit a single file relative to repo root.")
+    parser.add_argument("--max-px", type=int, default=0, help="Warn on lines wider than N pixels (e.g. 208).")
+    parser.add_argument("--audit-en", action="store_true", help="Report remaining untranslated English strings per file.")
+    parser.add_argument("--check-caps", action="store_true", help="Report lingering 3G ALL-CAPS terms.")
+    parser.add_argument("--fail-on-en", action="store_true", help="Exit 1 if any untranslated English is detected (use with --audit-en).")
     args = parser.parse_args()
 
     char_to_bytes, valid_macros, valid_escapes = load_charmap(REPO_ROOT / "charmap.txt")
     font_widths = load_font_widths(REPO_ROOT / "src/fonts.c") if args.max_px else None
     all_errors = []
     all_warnings = []
+    en_by_file = Counter()
+    en_samples = []
+    caps_by_file = Counter()
+    caps_samples = []
 
-    if args.file:
-        target = REPO_ROOT / args.file
+    for fpath in iter_target_files(args.file):
         errs, warns = validate_file(
-            target, char_to_bytes, valid_macros, valid_escapes, font_widths, args.max_px or None
+            fpath, char_to_bytes, valid_macros, valid_escapes, font_widths, args.max_px or None
         )
         all_errors.extend(errs)
         all_warnings.extend(warns)
-    else:
-        for root_dir in ("src", "data"):
-            base = REPO_ROOT / root_dir
-            for dirpath, _, filenames in os.walk(base):
-                for fname in filenames:
-                    if fname.endswith((".c", ".h", ".inc", ".s")):
-                        fpath = Path(dirpath) / fname
-                        errs, warns = validate_file(
-                            fpath, char_to_bytes, valid_macros, valid_escapes, font_widths, args.max_px or None
-                        )
-                        all_errors.extend(errs)
-                        all_warnings.extend(warns)
+
+        rel = fpath.relative_to(REPO_ROOT).as_posix()
+        if args.audit_en:
+            en_f = audit_english_file(fpath)
+            if en_f:
+                en_by_file[rel] = len(en_f)
+                for ln, reason, prev in en_f[:3]:
+                    if len(en_samples) < 30:
+                        en_samples.append(f"{rel}:{ln} [{reason}] {prev!r}")
+        if args.check_caps:
+            c_f = check_3g_caps_file(fpath)
+            if c_f:
+                caps_by_file[rel] = len(c_f)
+                for ln, tok, prev in c_f[:2]:
+                    if len(caps_samples) < 30:
+                        caps_samples.append(f"{rel}:{ln} [{tok}] {prev!r}")
+
+    if not args.file:
         all_errors.extend(validate_fixed_buffers(char_to_bytes, valid_macros, valid_escapes))
         all_errors.extend(validate_region_map_json(char_to_bytes, valid_macros, valid_escapes))
 
@@ -410,8 +593,26 @@ def main():
         print(f"Found {len(all_warnings)} pixel-width warning(s) (> {args.max_px}px):")
         for w in all_warnings[:50]:
             print(f"  [WARN]  {w}")
-        if len(all_warnings) > 50:
-            print(f"  ... and {len(all_warnings) - 50} more.")
+
+    if args.audit_en:
+        total_en = sum(en_by_file.values())
+        src_en = sum(v for k, v in en_by_file.items() if k.startswith("src/"))
+        data_en = sum(v for k, v in en_by_file.items() if k.startswith("data/"))
+        print(f"English audit: {total_en} string(s) across {len(en_by_file)} file(s) (src/: {src_en}, data/: {data_en})")
+        for rel, cnt in en_by_file.most_common(25):
+            print(f"  {cnt:4d}  {rel}")
+        if args.file and en_samples:
+            print("Samples:")
+            for s in en_samples:
+                print(f"  [EN]    {s}")
+
+    if args.check_caps:
+        total_caps = sum(caps_by_file.values())
+        print(f"3G ALL-CAPS audit: {total_caps} occurrence(s) across {len(caps_by_file)} file(s)")
+        for rel, cnt in caps_by_file.most_common(15):
+            print(f"  {cnt:4d}  {rel}")
+        for s in caps_samples[:15]:
+            print(f"  [CAPS]  {s}")
 
     if all_errors:
         print(f"Found {len(all_errors)} validation error(s):")
@@ -423,6 +624,9 @@ def main():
             sys.exit(1)
     else:
         print("OK: All charmap, macro, and buffer length checks passed!")
+
+    if args.audit_en and args.fail_on_en and sum(en_by_file.values()) > 0:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

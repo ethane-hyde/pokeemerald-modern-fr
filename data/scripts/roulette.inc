@@ -24,41 +24,44 @@ Roulette_EventScript_Play::
 	end
 
 Roulette_Text_PlayMinimumWagerIsX::
-	.string "A cette table, la mise minimum est\nde {STR_VAR_1}. Voulez-vous jouer?$"
+	.string "The minimum wager at this table\n"
+	.string "is {STR_VAR_1}. Do you want to play?$"
 
 Roulette_Text_NotEnoughCoins::
-	.string "Vous n'avez pas assez de JETONS.$"
+	.string "You don't have enough Coins.$"
 
 Roulette_Text_SpecialRateTable::
-	.string "En ce moment, table à tarif spécial!$"
+	.string "Special rate table right now!$"
 
 Roulette_Text_ControlsInstruction::
-	.string "Placez votre mise avec la manette +\net appuyez sur le bouton A.$"
+	.string "Place your wager with the + Control\n"
+	.string "Pad, then press the A Button.$"
 
 Roulette_Text_ItsAHit::
-	.string "Vous avez gagné!$"
+	.string "It's a hit!$"
 
 Roulette_Text_Jackpot::
 	.string "Jackpot!$"
 
 Roulette_Text_NothingDoing::
-	.string "Vous avez perdu!$"
+	.string "Nothing doing!$"
 
 Roulette_Text_YouveWonXCoins::
-	.string "Vous avez gagné {STR_VAR_1} JETONS!$"
+	.string "You've won {STR_VAR_1} Coins!$"
 
 Roulette_Text_NoCoinsLeft::
-	.string "Plus assez de JETONS…$"
+	.string "No Coins left…$"
 
 Roulette_Text_KeepPlaying::
-	.string "Continuer à jouer?$"
+	.string "Keep playing?$"
 
 Roulette_Text_BoardWillBeCleared::
-	.string "La ROULETTE va être relancée.$"
+	.string "The Roulette board will be cleared.$"
 
 @ Unused
 Roulette_Text_YouDontHaveACoinCase::
-	.string "You don't have a COIN CASE.$"
+	.string "You don't have a Coin Case.$"
 
 Roulette_Text_CoinCaseIsFull::
-	.string "Votre BOITE JETONS est pleine! On peut\néchanger vos JETONS contre des lots.$"
+	.string "Your Coin Case is full!\n"
+	.string "Coins can be exchanged for prizes.$"

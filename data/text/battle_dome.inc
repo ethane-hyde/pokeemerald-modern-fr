@@ -1,341 +1,341 @@
 BattleDome_Text_Potential1::
-	.string "Meilleur candidat au titre!$"
+	.string "The best candidate to be a champ!$"
 
 BattleDome_Text_Potential2::
-	.string "Ira au moins jusqu'en demi-finale.$"
+	.string "A sure-finalist team.$"
 
 BattleDome_Text_Potential3::
-	.string "Finira sûrement dans le trio gagnant.$"
+	.string "A likely top-three finisher.$"
 
 BattleDome_Text_Potential4::
-	.string "Candidat potentiel à la première place.$"
+	.string "A candidate to finish first.$"
 
 BattleDome_Text_Potential5::
-	.string "Equipe à très fort potentiel.$"
+	.string "A team with top-class potential.$"
 
 BattleDome_Text_Potential6::
-	.string "Equipe dont on ne sait rien.$"
+	.string "The dark horse team this tournament.$"
 
 BattleDome_Text_Potential7::
-	.string "Equipe au-dessus de la moyenne.$"
+	.string "A better-than-average team.$"
 
 BattleDome_Text_Potential8::
-	.string "Equipe dans la moyenne.$"
+	.string "This tournament's average team.$"
 
 BattleDome_Text_Potential9::
-	.string "Equipe à potentiel moyen.$"
+	.string "A team with average potential.$"
 
 BattleDome_Text_Potential10::
-	.string "Equipe en dessous de la moyenne.$"
+	.string "A weaker-than-average team.$"
 
 BattleDome_Text_Potential11::
-	.string "Equipe n'ayant encore jamais gagné.$"
+	.string "A team looking for its first win.$"
 
 BattleDome_Text_Potential12::
-	.string "Une victoire les rendrait très fiers.$"
+	.string "One win will make this team proud.$"
 
 BattleDome_Text_Potential13::
-	.string "Equipe assez faible dans l'ensemble.$"
+	.string "Overall, a weak team.$"
 
 BattleDome_Text_Potential14::
-	.string "Equipe à potentiel très faible.$"
+	.string "A team with very low potential.$"
 
 BattleDome_Text_Potential15::
-	.string "Equipe qui n'ira sûrement pas en finale.$"
+	.string "A team unlikely to win the tournament.$"
 
 BattleDome_Text_Potential16::
-	.string "Equipe au potentiel le plus faible.$"
+	.string "The team most unlikely to win.$"
 
 BattleDome_Text_PotentialDomeAceTucker::
-	.string "Superstar incontestée et invincible!$"
+	.string "The perfect, invincible superstar!$"
 
 BattleDome_Text_StyleRiskDisaster::
-	.string "N'hésite pas à prendre des risques.$"
+	.string "Willing to risk total disaster at times.$"
 
 BattleDome_Text_StyleEndureLongBattles::
-	.string "Fait preuve d'endurance au combat.$"
+	.string "Skilled at enduring long battles.$"
 
 BattleDome_Text_StyleVariesTactics::
-	.string "Change de tactique selon l'adversaire.$"
+	.string "Varies tactics to suit the opponent.$"
 
 BattleDome_Text_StyleToughWinningPattern::
-	.string "Profil de gagnant très prononcé.$"
+	.string "Has a tough winning pattern.$"
 
 BattleDome_Text_StyleUsesVeryRareMove::
-	.string "Utilise parfois de très rares attaques.$"
+	.string "Occasionally uses a very rare move.$"
 
 BattleDome_Text_StyleUsesStartlingMoves::
-	.string "Aime faire sursauter et déranger.$"
+	.string "Uses startling and disruptive moves.$"
 
 BattleDome_Text_StyleConstantlyWatchesHP::
-	.string "Observe tout le temps les PV au combat.$"
+	.string "Constantly watches HP in battle.$"
 
 BattleDome_Text_StyleStoresAndLoosesPower::
-	.string "Stocke puis relâche de la puissance.$"
+	.string "Good at storing then loosing power.$"
 
 BattleDome_Text_StyleEnfeeblesFoes::
-	.string "Sait bien affaiblir l'adversaire.$"
+	.string "Skilled at enfeebling foes.$"
 
 BattleDome_Text_StylePrefersLuckTactics::
-	.string "S'en remet souvent à la chance.$"
+	.string "Prefers tactics that rely on luck.$"
 
 BattleDome_Text_StyleRegalAtmosphere::
-	.string "Attaque de façon majestueuse.$"
+	.string "Attacks with a regal atmosphere.$"
 
 BattleDome_Text_StylePowerfulLowPPMoves::
-	.string "Capacités puissantes à faibles PP.$"
+	.string "Attacks with powerful, low-PP moves.$"
 
 BattleDome_Text_StyleEnfeebleThenAttack::
-	.string "Affaiblit d'abord, attaque ensuite.$"
+	.string "Skilled at enfeebling, then attacking.$"
 
 BattleDome_Text_StyleBattlesWhileEnduring::
-	.string "Grande résistance aux attaques.$"
+	.string "Battles while enduring all attacks.$"
 
 BattleDome_Text_StyleUpsetsFoesEmotionally::
-	.string "Aime énerver les ennemis.$"
+	.string "Skilled at upsetting foes emotionally.$"
 
 BattleDome_Text_StyleStrongAndStraightforward::
-	.string "Capacités puissantes et directes.$"
+	.string "Uses strong and straightforward moves.$"
 
 BattleDome_Text_StyleAggressivelyStrongMoves::
-	.string "Agressif, capacités puissantes.$"
+	.string "Aggressively uses strong moves.$"
 
 BattleDome_Text_StyleCleverlyDodgesAttacks::
-	.string "Se bat en esquivant les attaques.$"
+	.string "Battles while cleverly dodging attacks.$"
 
 BattleDome_Text_StyleUsesUpsettingMoves::
-	.string "Aime contrarier l'adversaire.$"
+	.string "Skilled at using upsetting attacks.$"
 
 BattleDome_Text_StyleUsesPopularMoves::
-	.string "Aime les capacités connues.$"
+	.string "Uses many popular moves.$"
 
 BattleDome_Text_StyleHasPowerfulComboMoves::
-	.string "Capacités aux combinaisons puissantes.$"
+	.string "Has moves for powerful combinations.$"
 
 BattleDome_Text_StyleUsesHighProbabilityMoves::
-	.string "Attaques à fort taux de réussite.$"
+	.string "Uses high-probability attacks.$"
 
 BattleDome_Text_StyleAggressivelySpectacularMoves::
-	.string "Capacités spectaculaires, agressif.$"
+	.string "Aggressively uses spectacular moves.$"
 
 BattleDome_Text_StyleEmphasizesOffenseOverDefense::
-	.string "Préfère l'attaque à la défense.$"
+	.string "Emphasizes offense over defense.$"
 
 BattleDome_Text_StyleEmphasizesDefenseOverOffense::
-	.string "Préfère la défense à l'attaque.$"
+	.string "Emphasizes defense over offense.$"
 
 BattleDome_Text_StyleAttacksQuicklyStrongMoves::
-	.string "Rapide, capacités puissantes.$"
+	.string "Attacks quickly with strong moves.$"
 
 BattleDome_Text_StyleUsesAddedEffectMoves::
-	.string "Aime les capacités à effets ajoutés.$"
+	.string "Often uses moves with added effects.$"
 
 BattleDome_Text_StyleUsesBalancedMixOfMoves::
-	.string "Eventail de capacités bien équilibré.$"
+	.string "Uses a well-balanced mix of moves.$"
 
 BattleDome_Text_StyleSampleMessage1::
-	.string "C'est le message d'essai 1.$"
+	.string "This is sample message 1.$"
 
 BattleDome_Text_StyleSampleMessage2::
-	.string "C'est le message d'essai 2.$"
+	.string "This is sample message 2.$"
 
 BattleDome_Text_StyleSampleMessage3::
-	.string "C'est le message d'essai 3.$"
+	.string "This is sample message 3.$"
 
 BattleDome_Text_StyleSampleMessage4::
-	.string "C'est le message d'essai 4.$"
+	.string "This is sample message 4.$"
 
 BattleDome_Text_EmphasizesHPAndAtk::
-	.string "Favorise les PV et l'ATTAQUE.$"
+	.string "Emphasizes HP and Attack.$"
 
 BattleDome_Text_EmphasizesHPAndDef::
-	.string "Favorise les PV et la DEFENSE.$"
+	.string "Emphasizes HP and Defense.$"
 
 BattleDome_Text_EmphasizesHPAndSpeed::
-	.string "Favorise les PV et la VITESSE.$"
+	.string "Emphasizes HP and Speed.$"
 
 BattleDome_Text_EmphasizesHPAndSpAtk::
-	.string "Favorise les PV et l'ATQ. SPE.$"
+	.string "Emphasizes HP and Sp. Attack.$"
 
 BattleDome_Text_EmphasizesHPAndSpDef::
-	.string "Favorise les PV et la DEF. SPE.$"
+	.string "Emphasizes HP and Sp. Defense.$"
 
 BattleDome_Text_EmphasizesAtkAndDef::
-	.string "Favorise l'ATTAQUE et la DEFENSE.$"
+	.string "Emphasizes Attack and Defense.$"
 
 BattleDome_Text_EmphasizesAtkAndSpeed::
-	.string "Favorise l'ATTAQUE et la VITESSE.$"
+	.string "Emphasizes Attack and Speed.$"
 
 BattleDome_Text_EmphasizesAtkAndSpAtk::
-	.string "Favorise l'ATTAQUE et l'ATQ. SPE.$"
+	.string "Emphasizes Attack and Sp. Attack.$"
 
 BattleDome_Text_EmphasizesAtkAndSpDef::
-	.string "Favorise l'ATTAQUE et la DEF. SPE.$"
+	.string "Emphasizes Attack and Sp. Defense.$"
 
 BattleDome_Text_EmphasizesDefAndSpeed::
-	.string "Favorise la DEFENSE et la VITESSE.$"
+	.string "Emphasizes Defense and Speed.$"
 
 BattleDome_Text_EmphasizesDefAndSpAtk::
-	.string "Favorise la DEFENSE et l'ATQ. SPE.$"
+	.string "Emphasizes Defense and Sp. Attack.$"
 
 BattleDome_Text_EmphasizesDefAndSpDef::
-	.string "Favorise la DEFENSE et la DEF. SPE.$"
+	.string "Emphasizes Defense and Sp. Defense.$"
 
 BattleDome_Text_EmphasizesSpeedAndSpAtk::
-	.string "Favorise la VITESSE et l'ATQ. SPE.$"
+	.string "Emphasizes Speed and Sp. Attack.$"
 
 BattleDome_Text_EmphasizesSpeedAndSpDef::
-	.string "Favorise la VITESSE et la DEF. SPE.$"
+	.string "Emphasizes Speed and Sp. Defense.$"
 
 BattleDome_Text_EmphasizesSpAtkAndSpDef::
-	.string "Favorise l'ATQ. SPE. et la DEF. SPE.$"
+	.string "Emphasizes Sp. Attack and Sp. Defense.$"
 
 BattleDome_Text_EmphasizesHP::
-	.string "Favorise les PV.$"
+	.string "Emphasizes HP.$"
 
 BattleDome_Text_EmphasizesAtk::
-	.string "Favorise l'ATTAQUE.$"
+	.string "Emphasizes Attack.$"
 
 BattleDome_Text_EmphasizesDef::
-	.string "Favorise la DEFENSE.$"
+	.string "Emphasizes Defense.$"
 
 BattleDome_Text_EmphasizesSpeed::
-	.string "Favorise la VITESSE.$"
+	.string "Emphasizes Speed.$"
 
 BattleDome_Text_EmphasizesSpAtk::
-	.string "Favorise l'ATQ. SPE.$"
+	.string "Emphasizes Sp. Attack.$"
 
 BattleDome_Text_EmphasizesSpDef::
-	.string "Favorise la DEF. SPE.$"
+	.string "Emphasizes Sp. Defense.$"
 
 BattleDome_Text_NeglectsHPAndAtk::
-	.string "Néglige les PV et l'ATTAQUE.$"
+	.string "Neglects HP and Attack.$"
 
 BattleDome_Text_NeglectsHPAndDef::
-	.string "Néglige les PV et la DEFENSE.$"
+	.string "Neglects HP and Defense.$"
 
 BattleDome_Text_NeglectsHPAndSpeed::
-	.string "Néglige les PV et la VITESSE.$"
+	.string "Neglects HP and Speed.$"
 
 BattleDome_Text_NeglectsHPAndSpAtk::
-	.string "Néglige les PV et l'ATQ. SPE.$"
+	.string "Neglects HP and Sp. Attack.$"
 
 BattleDome_Text_NeglectsHPAndSpDef::
-	.string "Néglige les PV et la DEF. SPE.$"
+	.string "Neglects HP and Sp. Defense.$"
 
 BattleDome_Text_NeglectsAtkAndDef::
-	.string "Néglige l'ATTAQUE et la DEFENSE.$"
+	.string "Neglects Attack and Defense.$"
 
 BattleDome_Text_NeglectsAtkAndSpeed::
-	.string "Néglige l'ATTAQUE et la VITESSE.$"
+	.string "Neglects Attack and Speed.$"
 
 BattleDome_Text_NeglectsAtkAndSpAtk::
-	.string "Néglige l'ATTAQUE et l'ATQ. SPE.$"
+	.string "Neglects Attack and Sp. Attack.$"
 
 BattleDome_Text_NeglectsAtkAndSpDef::
-	.string "Néglige l'ATTAQUE et la DEF. SPE.$"
+	.string "Neglects Attack and Sp. Defense.$"
 
 BattleDome_Text_NeglectsDefAndSpeed::
-	.string "Néglige la DEFENSE et la VITESSE.$"
+	.string "Neglects Defense and Speed.$"
 
 BattleDome_Text_NeglectsDefAndSpAtk::
-	.string "Néglige la DEFENSE et l'ATQ. SPE.$"
+	.string "Neglects Defense and Sp. Attack.$"
 
 BattleDome_Text_NeglectsDefAndSpDef::
-	.string "Néglige la DEFENSE et la DEF. SPE.$"
+	.string "Neglects Defense and Sp. Defense.$"
 
 BattleDome_Text_NeglectsSpeedAndSpAtk::
-	.string "Néglige la VITESSE et l'ATQ. SPE.$"
+	.string "Neglects Speed and Sp. Attack.$"
 
 BattleDome_Text_NeglectsSpeedAndSpDef::
-	.string "Néglige la VITESSE et la DEF. SPE.$"
+	.string "Neglects Speed and Sp. Defense.$"
 
 BattleDome_Text_NeglectsSpAtkAndSpDef::
-	.string "Néglige l'ATQ. SPE. et la DEF. SPE.$"
+	.string "Neglects Sp. Attack and Sp. Defense.$"
 
 BattleDome_Text_NeglectsHP::
-	.string "Néglige les PV.$"
+	.string "Neglects HP.$"
 
 BattleDome_Text_NeglectsAtk::
-	.string "Néglige l'ATTAQUE.$"
+	.string "Neglects Attack.$"
 
 BattleDome_Text_NeglectsDef::
-	.string "Néglige la DEFENSE.$"
+	.string "Neglects Defense.$"
 
 BattleDome_Text_NeglectsSpeed::
-	.string "Néglige la VITESSE.$"
+	.string "Neglects Speed.$"
 
 BattleDome_Text_NeglectsSpAtk::
-	.string "Néglige l'ATQ. SPE.$"
+	.string "Neglects Sp. Attack.$"
 
 BattleDome_Text_NeglectsSpDef::
-	.string "Néglige la DEF. SPE.$"
+	.string "Neglects Sp. Defense.$"
 
 BattleDome_Text_RaisesMonsWellBalanced::
-	.string "Elève ses POKéMON de façon équilibrée.$"
+	.string "Raises Pokémon in a well-balanced way.$"
 
 BattleDome_Text_LetTheBattleBegin::
-	.string "Que le combat commence!$"
+	.string "Let the battle begin!$"
 
 BattleDome_Text_TrainerWonUsingMove::
-	.string "{STR_VAR_1} a gagné avec {STR_VAR_2}!$"
+	.string "{STR_VAR_1} won using {STR_VAR_2}!$"
 
 BattleDome_Text_TrainerBecameChamp::
-	.string "{STR_VAR_1} a le titre de champion!$"
+	.string "{STR_VAR_1} became the champ!$"
 
 BattleDome_Text_TrainerWonByDefault::
-	.string "{STR_VAR_1} a gagné par forfait!$"
+	.string "{STR_VAR_1} won by default!$"
 
 BattleDome_Text_TrainerWonOutrightByDefault::
-	.string "{STR_VAR_1} a gagné par forfait!$"
+	.string "{STR_VAR_1} won outright by default!$"
 
 BattleDome_Text_TrainerWonNoMoves::
-	.string "{STR_VAR_1} a gagné sans rien faire!$"
+	.string "{STR_VAR_1} won without using a move!$"
 
 BattleDome_Text_TrainerWonOutrightNoMoves::
-	.string "{STR_VAR_1} a gagné sans rien faire!$"
+	.string "{STR_VAR_1} won outright with no moves!$"
 
 BattleDome_Text_Round1Match1::
-	.string "1{SUPER_ER} tour, combat nº 1$"
+	.string "Round 1, Match 1$"
 
 BattleDome_Text_Round1Match2::
-	.string "1{SUPER_ER} tour, combat nº 2$"
+	.string "Round 1, Match 2$"
 
 BattleDome_Text_Round1Match3::
-	.string "1{SUPER_ER} tour, combat nº 3$"
+	.string "Round 1, Match 3$"
 
 BattleDome_Text_Round1Match4::
-	.string "1{SUPER_ER} tour, combat nº 4$"
+	.string "Round 1, Match 4$"
 
 BattleDome_Text_Round1Match5::
-	.string "1{SUPER_ER} tour, combat nº 5$"
+	.string "Round 1, Match 5$"
 
 BattleDome_Text_Round1Match6::
-	.string "1{SUPER_ER} tour, combat nº 6$"
+	.string "Round 1, Match 6$"
 
 BattleDome_Text_Round1Match7::
-	.string "1{SUPER_ER} tour, combat nº 7$"
+	.string "Round 1, Match 7$"
 
 BattleDome_Text_Round1Match8::
-	.string "1{SUPER_ER} tour, combat nº 8$"
+	.string "Round 1, Match 8$"
 
 BattleDome_Text_Round2Match1::
-	.string "2{SUPER_E} tour, combat nº 1$"
+	.string "Round 2, Match 1$"
 
 BattleDome_Text_Round2Match2::
-	.string "2{SUPER_E} tour, combat nº 2$"
+	.string "Round 2, Match 2$"
 
 BattleDome_Text_Round2Match3::
-	.string "2{SUPER_E} tour, combat nº 3$"
+	.string "Round 2, Match 3$"
 
 BattleDome_Text_Round2Match4::
-	.string "2{SUPER_E} tour, combat nº 4$"
+	.string "Round 2, Match 4$"
 
 BattleDome_Text_SemifinalMatch1::
-	.string "Demi-finale, combat nº 1$"
+	.string "Semifinal Match 1$"
 
 BattleDome_Text_SemifinalMatch2::
-	.string "Demi-finale, combat nº 2$"
+	.string "Semifinal Match 2$"
 
 BattleDome_Text_FinalMatch::
-	.string "Finale$"
+	.string "Final Match$"

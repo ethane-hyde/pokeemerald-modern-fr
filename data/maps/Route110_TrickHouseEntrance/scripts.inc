@@ -697,77 +697,77 @@ Route110_TrickHouseEntrance_EventScript_DoHidingSpotSparkle::
 	return
 
 Route110_TrickHouseEntrance_Text_YoureBeingWatched:
-	.string "On te regarde…$"
+	.string "You're being watched…$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBeneathDesk:
-	.string "Hein? Grrr…\p"
-	.string "Comment as-tu su que je me cachais\n"
-	.string "derrière cette table? Tu as l'œil!$"
+	.string "Hah? Grrr…\p"
+	.string "How did you know I concealed myself\n"
+	.string "beneath this desk? You're sharp!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBehindTree:
-	.string "Hein? Grrr…\p"
-	.string "Comment as-tu su que je me cachais\n"
-	.string "derrière cet arbre? Tu as l'œil!$"
+	.string "Hah? Grrr…\p"
+	.string "How did you know I concealed myself\n"
+	.string "behind this tree? You're sharp!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInDresser:
-	.string "Hein? Grrr…\p"
-	.string "Comment as-tu su que je me cachais\n"
-	.string "derrière cette commode? Tu as l'œil!$"
+	.string "Hah? Grrr…\p"
+	.string "How did you know I concealed myself\n"
+	.string "in this dresser? You're sharp!$"
 
 Route110_TrickHouseEntrance_Text_ConealedBeyondWindow:
-	.string "Hein? Grrr…\p"
-	.string "Comment as-tu su que je me cachais\n"
-	.string "derrière cette fenêtre? Tu as l'œil!$"
+	.string "Hah? Grrr…\p"
+	.string "How did you know I concealed myself\n"
+	.string "beyond this window? You're sharp!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInPlanter:
-	.string "Hein? Grrr…\p"
-	.string "Comment as-tu su que je me cachais\n"
-	.string "derrière cette plante? Tu as l'œil!$"
+	.string "Hah? Grrr…\p"
+	.string "How did you know I concealed myself\n"
+	.string "in this planter? You're sharp!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInCupboard:
-	.string "Hein? Grrr…\p"
-	.string "Comment as-tu su que je me cachais\n"
-	.string "derrière cette armoire? Tu as l'œil!$"
+	.string "Hah? Grrr…\p"
+	.string "How did you know I concealed myself\n"
+	.string "in this cupboard? You're sharp!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBehindWindow:
-	.string "Hein? Grrr…\p"
-	.string "Comment as-tu su que je me cachais\n"
-	.string "derrière cette fenêtre? Tu as l'œil!$"
+	.string "Hah? Grrr…\p"
+	.string "How did you know I concealed myself\n"
+	.string "behind this window? You're sharp!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBeneathCushion:
-	.string "Hein? Grrr…\p"
-	.string "Comment as-tu su que je me cachais\n"
-	.string "sous ce coussin? Tu as l'œil!$"
+	.string "Hah? Grrr…\p"
+	.string "How did you know I concealed myself\n"
+	.string "beneath this cushion? You're sharp!$"
 
 Route110_TrickHouseEntrance_Text_TheyCallMeTrickMaster:
-	.string "Prends garde!\p"
-	.string "Car je suis l'homme le plus mystérieux\n"
-	.string "de toute la région de HOENN!\l"
-	.string "On m'appelle…\p"
-	.string "Le MAITRE DES PIEGES!\n"
-	.string "Ouahahaha! Enchanté de te rencontrer!$"
+	.string "Behold!\p"
+	.string "For I am the greatest living mystery\n"
+	.string "of a man in all of Hoenn!\l"
+	.string "They call me…\p"
+	.string "The Trick Master!\n"
+	.string "Wahahaha! Glad to meet you!$"
 
 Route110_TrickHouseEntrance_Text_ComeToChallengeTrickHouse:
-	.string "Toi, tu viens relever les défis de ma\n"
-	.string "MAISON DES PIEGES, n'est-ce pas?\p"
-	.string "C'est pour ça que tu es ici, hein?\n"
-	.string "J'en suis sûr!\p"
-	.string "Très bien! Tu peux participer!\p"
-	.string "Entre par le parchemin et prépare-toi\n"
-	.string "au plus grand des mystères!\p"
-	.string "Je t'attendrai derrière!$"
+	.string "You, you've come to challenge\n"
+	.string "my Trick House, haven't you?\p"
+	.string "That's why you're here, isn't it?\n"
+	.string "Yes, it is!\p"
+	.string "Consider your challenge accepted!\p"
+	.string "Enter through the scroll there,\n"
+	.string "and let your challenge commence!\p"
+	.string "I shall be waiting in the back!$"
 
 Route110_TrickHouseEntrance_Text_ItsAScroll:
-	.string "C'est un parchemin.$"
+	.string "It's a scroll.$"
 
 Route110_TrickHouseEntrance_Text_GoInHoleBehindScroll:
-	.string "Il y a un trou derrière le parchemin!\p"
-	.string "Voulez-vous entrer?$"
+	.string "There is a big hole behind the scroll!\p"
+	.string "Want to go in?$"
 
 Route110_TrickHouseEntrance_Text_LeavingOnJourneyNote:
-	.string "Un mot est accroché au parchemin…\p"
-	.string "«Je suis parti en voyage. Inutile de\n"
-	.string "me chercher. LE MAITRE DES PIEGES»$"
+	.string "There is a note affixed to the scroll…\p"
+	.string "“I am leaving on a journey.\n"
+	.string "Don't look for me. Trick Master”$"
 
 Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick:
 	.string "For the next time, I'll use this trick,\n"
@@ -793,8 +793,8 @@ Route110_TrickHouseEntrance_Text_YoureHereToAcceptReward:
 	.string "I'll give it to you now!$"
 
 Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward:
-	.string "Hein? Tu ne viens pas chercher\n"
-	.string "ta récompense?$"
+	.string "Hah?\n"
+	.string "Did you not come to claim your reward?$"
 
 Route110_TrickHouseEntrance_Text_MechadollWhichTent:
 	.string "MECHADOLL 5 I AM!\n"
@@ -804,7 +804,7 @@ Route110_TrickHouseEntrance_Text_MechadollWhichTent:
 	.string "WHICH DO YOU PREFER?$"
 
 Route110_TrickHouseEntrance_Text_ThenFarewell:
-	.string "AU REVOIR DONC.$"
+	.string "THEN FAREWELL.$"
 
 Route110_TrickHouseEntrance_Text_PCFullAgain:
 	.string "YOUR PC STATUS: FULL AGAIN.\n"
@@ -823,4 +823,4 @@ Route110_TrickHousePuzzle_Text_SecretCodeWrittenOnIt:
 Route110_TrickHouseEntrance_Text_DoorLockedWriteSecretCodeHere:
 	.string "The door is locked.\p"
 	.string "…On closer inspection, this is written\n"
-	.string "on it: «Write the secret code here.»$"
+	.string "on it: “Write the secret code here.”$"

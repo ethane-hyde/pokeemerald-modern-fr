@@ -325,44 +325,43 @@ LittlerootTown_MaysHouse_1F_Movement_MayGoUpstairs2:
 	step_end
 
 RivalsHouse_1F_Text_OhYoureTheNewNeighbor:
-	.string "Oh, bonjour. Qui es-tu?\p"
+	.string "Oh, hello. And you are?\p"
 	.string "… … … … … … … … …\n"
 	.string "… … … … … … … … …\p"
-	.string "Oh, tu es {PLAYER}{KUN}.\n"
-	.string "Nos maisons sont voisines.\p"
-	.string "Notre {STR_VAR_1} a le même âge\n"
-	.string "que toi.\p"
-	.string "Notre {STR_VAR_1} avait hâte de te\n"
-	.string "connaître.\p"
-	.string "Tu devrais aller voir à l'étage.$"
+	.string "Oh, you're {PLAYER}{KUN}, our new next-door\n"
+	.string "neighbor! Hi!\p"
+	.string "We have a {STR_VAR_1} about the same\n"
+	.string "age as you.\p"
+	.string "Our {STR_VAR_1} was excited about making\n"
+	.string "a new friend.\p"
+	.string "Our {STR_VAR_1} is upstairs, I think.$"
 
 RivalsHouse_1F_Text_LikeChildLikeFather:
-	.string "Les chiens ne font pas des chats.\p"
-	.string "Mon mari est aussi passionné de\n"
-	.string "POKéMON que l'est notre enfant.\p"
-	.string "S'il n'est pas dans son LABO, il est\n"
-	.string "quelque part dans l'herbe à fouiller.$"
+	.string "Like child, like father.\p"
+	.string "My husband is as wild about Pokémon\n"
+	.string "as our child.\p"
+	.string "If he's not at his Lab, he's likely\n"
+	.string "scrabbling about in grassy places.$"
 
 RivalsHouse_1F_Text_TooBusyToNoticeVisit:
-	.string "{RIVAL}!\p"
-	.string "Je suppose que notre enfant s'occupe\n"
-	.string "de ses POKéMON et n'a pas le temps\l"
-	.string "de discuter avec toi, {PLAYER}{KUN}.$"
+	.string "That {RIVAL}!\p"
+	.string "I guess our child is too busy with\n"
+	.string "Pokémon to notice that you came\l"
+	.string "to visit, {PLAYER}{KUN}.$"
 
 RivalsHouse_1F_Text_WentOutToRoute103:
-	.string "Oh, {RIVAL} doit être sur la ROUTE 103.\p"
-	.string "Ça doit venir de son père.\n"
-	.string "{RIVAL} ne tient pas en place non plus.$"
+	.string "Oh, {RIVAL} went out to Route 103\n"
+	.string "just a little while ago.\p"
+	.string "Like father, like child.\n"
+	.string "{RIVAL} can't stay quietly at home.$"
 
 RivalsHouse_1F_Text_ShouldGoHomeEverySoOften:
-	.string "Je trouve ça merveilleux de voyager\n"
-	.string "avec des POKéMON.\p"
-	.string "Mais tu devrais revenir à la maison de\n"
-	.string "temps en temps pour éviter que ta\l"
-	.string "maman ne s'inquiète.\p"
-	.string "Elle n'en parle peut-être pas, mais je\n"
-	.string "suis sûre qu'elle se fait du souci\l"
-	.string "pour toi, {PLAYER}{KUN}$"
+	.string "I think it's wonderful for people to\n"
+	.string "travel with Pokémon.\p"
+	.string "But you should go home every so often\n"
+	.string "to let your mother know you're okay.\p"
+	.string "She might not say it, but I'm sure she\n"
+	.string "worries about you, {PLAYER}{KUN}.$"
 
 RivalsHouse_1F_Text_MayWhoAreYou_Name_Rival:
 	.string "Huh?\n"
@@ -415,6 +414,6 @@ RivalsHouse_1F_Text_BrendanWhoAreYou:
 	.string "Some other time, okay?$"
 
 RivalsHouse_1F_Text_DoYouHavePokemon:
-	.string "Salut, toi!\p"
-	.string "Est-ce que tu as déjà des\n"
-	.string "POKéMON à toi?$"
+	.string "Hi, neighbor!\p"
+	.string "Do you already have your\n"
+	.string "own Pokémon?$"

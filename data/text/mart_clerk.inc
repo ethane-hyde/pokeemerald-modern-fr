@@ -1,8 +1,9 @@
 gText_HowMayIServeYou::
-	.string "Bienvenue!\pEn quoi puis-je vous aider?$"
+	.string "Welcome!\p"
+	.string "How may I serve you?$"
 
 gText_PleaseComeAgain::
-	.string "A la prochaine!$"
+	.string "Please come again!$"
 
 gText_PlayerWhatCanIDoForYou::
 	.string "{PLAYER}{STRING 5}, welcome!\p"

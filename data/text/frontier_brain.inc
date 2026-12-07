@@ -1,90 +1,108 @@
 @ Battle Tower
 gText_AnabelWonSilver::
-	.string "C'est très décevant…$"
+	.string "It's very disappointing…$"
 
 gText_AnabelDefeatSilver::
-	.string "D'accord, je vois…$"
+	.string "Okay, I understand…$"
 
 gText_AnabelWonGold::
-	.string "Je suis désolée…$"
+	.string "I'm terribly sorry…$"
 
 gText_AnabelDefeatGold::
-	.string "Merci…$"
+	.string "Thank you…$"
 
 @ Battle Dome
 gText_TuckerWonSilver::
-	.string "Tu n'as pas honte?\nTout le monde nous regarde!$"
+	.string "Ahahaha! Aren't you embarrassed?\n"
+	.string "Everyone's watching!$"
 
 gText_TuckerDefeatSilver::
-	.string "Grr…\nMais…$"
+	.string "Grr…\n"
+	.string "What the…$"
 
 gText_TuckerWonGold::
-	.string "Ce n'est pas pour rien qu'on m'appelle\nla STAR DU DOME!$"
+	.string "My Dome Ace title isn't just for show!$"
 
 gText_TuckerDefeatGold::
-	.string "Ha, ha, ha!\nTu m'amuses!$"
+	.string "Ahahaha!\n"
+	.string "You're inspiring!$"
 
 @ Battle Factory
 gText_NolandWonSilver::
-	.string "On t'a donné une bonne leçon, non?$"
+	.string "Way to work!\n"
+	.string "That was a good lesson, eh?$"
 
 gText_NolandDefeatSilver::
-	.string "Joli travail!\nTu te débrouilles plutôt bien!$"
+	.string "Good job!\n"
+	.string "You know what you're doing!$"
 
 gText_NolandWonGold::
-	.string "Hé, hé, hé!\nC'est déjà fini?$"
+	.string "Hey, hey, hey!\n"
+	.string "You're finished already?$"
 
 gText_NolandDefeatGold::
-	.string "Je n'y crois pas…$"
+	.string "What happened here?$"
 
 @ Battle Pike
 gText_LucyWonSilver::
-	.string "Oh, j'ai gagné…$"
+	.string "Humph…$"
 
 gText_LucyDefeatSilver::
-	.string "Oh, j'ai perdu…$"
+	.string "Urk…$"
 
 gText_LucyWonGold::
-	.string "Oui!$"
+	.string "Hah!$"
 
 gText_LucyDefeatGold::
-	.string "Grrr…$"
+	.string "Darn!$"
 
 @ Battle Arena
 gText_GretaWonSilver::
-	.string "Tu n'étais pas à fond!\nTu dois te surpasser!$"
+	.string "Oh, come on!\n"
+	.string "You have to try harder than that!$"
 
 gText_GretaDefeatSilver::
-	.string "Pas possible!\nChapeau!$"
+	.string "No way!\n"
+	.string "Good job!$"
 
 gText_GretaWonGold::
-	.string "Hé, hé!\nMais qu'est-ce que tu espérais?$"
+	.string "Heheh!\n"
+	.string "What did you expect?$"
 
 gText_GretaDefeatGold::
-	.string "Quoi?\nMais c'est impossible…$"
+	.string "Huh?\n"
+	.string "Are you serious?!$"
 
 @ Battle Palace
 gText_SpenserWonSilver::
-	.string "Tes POKéMON sont nuls!\nEt toi, tu es une mauviette!$"
+	.string "Your Pokémon are wimpy because\n"
+	.string "you're wimpy as a Trainer!$"
 
 gText_SpenserDefeatSilver::
-	.string "Ah…\nJe ne m'attendais pas à ça…$"
+	.string "Ah…\n"
+	.string "Now this is something else…$"
 
 gText_SpenserWonGold::
-	.string "Ha, ha, ha!\nNous ne craignons personne!$"
+	.string "Gwahahaha!\n"
+	.string "My brethren, we have nothing to fear!$"
 
 gText_SpenserDefeatGold::
-	.string "Non!\nAhhhh!!!$"
+	.string "Gwah!\n"
+	.string "Hahahaha!$"
 
 @ Battle Pyramid
 gText_BrandonWonSilver::
-	.string "Hé, quel est ton problème?\nUn peu de nerf!$"
+	.string "Hey! What's wrong with you!\n"
+	.string "Let's see some effort! Get up!$"
 
 gText_BrandonDefeatSilver::
-	.string "Bravo! Tu as été superbe!\nCette victoire, tu la mérites!$"
+	.string "That's it! You've done great!\n"
+	.string "You've worked hard for this!$"
 
 gText_BrandonWonGold::
-	.string "Ne baisse pas les bras!\nTu dois croire en toi!$"
+	.string "Hey! Don't you give up now!\n"
+	.string "Get up! Don't lose faith in yourself!$"
 
 gText_BrandonDefeatGold::
-	.string "Tu as réussi!\nTes efforts ont enfin payé!$"
+	.string "That's it! You've done it!\n"
+	.string "You kept working for this!$"

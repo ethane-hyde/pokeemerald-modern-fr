@@ -1,17 +1,32 @@
 gText_PkmnTransferredSomeonesPC::
-	.string "{STR_VAR_2} a été transféré sur le\nPC de ???.\pIl a été placé dans la BOITE\nappelée «{STR_VAR_1}»$"
+	.string "{STR_VAR_2} was transferred to\n"
+	.string "Someone's PC.\p"
+	.string "It was placed in \n"
+	.string "Box “{STR_VAR_1}.”$"
 
 gText_PkmnTransferredLanettesPC::
-	.string "{STR_VAR_2} a été transféré sur le\nPC d'ANNETTE.\pIl a été placé dans la BOITE\nappelée «{STR_VAR_1}»$"
+	.string "{STR_VAR_2} was transferred to\n"
+	.string "Lanette's PC.\p"
+	.string "It was placed in \n"
+	.string "Box “{STR_VAR_1}.”$"
 
 gText_PkmnTransferredSomeonesPCBoxFull::
-	.string "La BOITE {STR_VAR_3} sur le PC\nde ??? est pleine.\p{STR_VAR_2} a été placé dans la\nBOITE appelée «{STR_VAR_1}».$"
+	.string "Box “{STR_VAR_3}” on\n"
+	.string "Someone's PC was full.\p"
+	.string "{STR_VAR_2} was transferred to\n"
+	.string "Box “{STR_VAR_1}.”$"
 
 gText_PkmnTransferredLanettesPCBoxFull::
-	.string "La BOITE «{STR_VAR_3}» sur le PC\nd'ANNETTE est pleine.\p{STR_VAR_2} a été placé dans la\nBOITE appelée «{STR_VAR_1}».$"
+	.string "Box “{STR_VAR_3}” on\n"
+	.string "Lanette's PC was full.\p"
+	.string "{STR_VAR_2} was transferred to\n"
+	.string "Box “{STR_VAR_1}.”$"
 
 gText_NoMoreRoomForPokemon::
-	.string "Il n'y a plus de place pour\nles POKéMON.\pLes BOITES sont pleines et\nne peuvent plus rien recevoir.$"
+	.string "There's no more room for Pokémon!\p"
+	.string "The Pokémon Boxes are full and\n"
+	.string "can't accept any more!$"
 
 gText_NicknameThisPokemon::
-	.string "Voulez-vous donner un surnom\nà {STR_VAR_1}?$"
+	.string "Do you want to give a nickname to\n"
+	.string "this {STR_VAR_1}?$"

@@ -749,254 +749,251 @@ Route110_Movement_BirchExit4:
 	step_end
 
 Route110_Text_WeCantTalkAboutAquaActivities:
-	.string "Les activités de la TEAM AQUA doivent\n"
-	.string "rester secrètes pour le moment.$"
+	.string "Team Aqua's activities…\n"
+	.string "We can't talk about them yet.$"
 
 Route110_Text_KickUpARuckus:
-	.string "Je veux aller à POIVRESSEL et\n"
-	.string "provoquer une bagarre!$"
+	.string "I want to get going to Slateport and\n"
+	.string "kick up a ruckus!$"
 
 Route110_Text_MyFirstJobInAqua:
-	.string "C'est ma première mission en tant que\n"
-	.string "membre de la TEAM AQUA. J'ai les j'tons!$"
+	.string "This is my first job after joining\n"
+	.string "Team Aqua. It's a little scary.$"
 
 Route110_Text_AquaActionsBringSmiles:
-	.string "Les actions de la TEAM AQUA rendront\n"
-	.string "le sourire à tout le monde!$"
+	.string "Team Aqua's actions should bring\n"
+	.string "smiles to people's faces!$"
 
 Route110_Text_MayLetsBattle:
-	.string "{RIVAL}: Salut, {PLAYER}{KUN}, ça faisait\n"
-	.string "longtemps!\p"
-	.string "En cherchant d'autres POKéMON, j'ai\n"
-	.string "permis aux miens de devenir plus forts.\p"
-	.string "Alors…\n"
-	.string "Que dirais-tu d'un petit combat?$"
+	.string "{RIVAL}: Hi, {PLAYER}{KUN}, long time no see!\p"
+	.string "While I was searching for other\n"
+	.string "Pokémon, my Pokémon grew stronger.\p"
+	.string "So…\n"
+	.string "How about a little battle?$"
 
 Route110_Text_MayDefeated:
-	.string "Mince! Tu as un meilleur niveau que je\n"
-	.string "ne le pensais!$"
+	.string "Yikes!\n"
+	.string "You're better than I expected!$"
 
 Route110_Text_MayTakeThis:
-	.string "{RIVAL}: {PLAYER}{KUN}, toi aussi tu as passé\n"
-	.string "beaucoup de temps à l'entraînement?\p"
-	.string "Tu mérites une récompense!\n"
-	.string "Voilà pour toi!$"
+	.string "{RIVAL}: {PLAYER}{KUN}, you've been busy\n"
+	.string "training, too, haven't you?\p"
+	.string "I think you deserve a reward!\n"
+	.string "This is from me!$"
 
 Route110_Text_MayExplainItemfinder:
-	.string "{RIVAL}: C'est un CHERCH'OBJET.\p"
-	.string "Essaie-le. S'il y a un objet non visible,\n"
-	.string "il émet un son.\p"
-	.string "OK, {PLAYER}{KUN}, on se reverra!\p"
-	.string "Je sais que c'est un peu bête venant de\n"
-	.string "moi, mais tu devrais t'entraîner encore\l"
-	.string "plus pour la prochaine fois.$"
+	.string "{RIVAL}: That's an Itemfinder.\p"
+	.string "Try it out. If there is an item that's\n"
+	.string "not visible, it emits a sound.\p"
+	.string "Okay, {PLAYER}{KUN}, let's meet again!\p"
+	.string "I know it's a little silly coming from\n"
+	.string "me, but I think you should train a lot\l"
+	.string "harder for the next time.$"
 
 Route110_Text_BrendanLetsBattle:
-	.string "{RIVAL}: Hé, {PLAYER}.\n"
-	.string "C'est donc là que tu te cachais.\l"
-	.string "Comment ça va?\p"
-	.string "T'as dressé tes POKéMON?\n"
-	.string "Je vais vérifier.$"
+	.string "{RIVAL}: Hey, {PLAYER}.\n"
+	.string "So this is where you were.\l"
+	.string "How's it going?\p"
+	.string "Have you been raising your Pokémon?\n"
+	.string "I'll check for you.$"
 
 Route110_Text_BrendanDefeated:
-	.string "Humm…\n"
-	.string "Pas mal du tout.$"
+	.string "Hmm…\n"
+	.string "You're pretty good.$"
 
 Route110_Text_BrendanTakeThis:
-	.string "{RIVAL}: {PLAYER}, tu as continué\n"
-	.string "l'entraînement sans me prévenir…\p"
-	.string "C'est bien!\n"
-	.string "Allez, prends ça.$"
+	.string "{RIVAL}: {PLAYER}, you've trained\n"
+	.string "without me noticing…\p"
+	.string "Good enough!\n"
+	.string "Here, take this.$"
 
 Route110_Text_BrendanExplainItemfinder:
-	.string "{RIVAL}: C'est un CHERCH'OBJET.\p"
-	.string "Utilise-le pour chercher des objets qui\n"
-	.string "sont invisibles.\p"
-	.string "S'il détecte quelque chose, il émet\n"
-	.string "un son.\p"
-	.string "En tout cas, je pars à la recherche de\n"
-	.string "nouveaux POKéMON.$"
+	.string "{RIVAL}: That's an Itemfinder.\p"
+	.string "Use it to root around for items that\n"
+	.string "aren't visible.\p"
+	.string "If it senses something, it emits\n"
+	.string "a sound.\p"
+	.string "Anyway, I'm off to look for new\n"
+	.string "Pokémon.$"
 
 Route110_Text_RideBikeAtFullSpeed:
-	.string "Ce serait pas génial de rouler à fond\n"
-	.string "en VELO sur la PISTE CYCLABLE?$"
+	.string "Wouldn't it be great to ride a Bike\n"
+	.string "at full speed on Cycling Road?$"
 
 Route110_Text_HairStreamsBehindMe:
-	.string "Tu aimes mes cheveux noir corbeau qui\n"
-	.string "flottent dans mon dos?\p"
-	.string "Je les ai laissés pousser rien que\n"
-	.string "pour ça.$"
+	.string "How do you like the way my raven-\n"
+	.string "colored hair streams behind me?\p"
+	.string "I grew my hair out just for that.$"
 
 Route110_Text_YouGotBikeFromRydel:
-	.string "Oh, hé, tu as eu ce VELO chez RODOLPHE!\p"
-	.string "Oh, ça saute aux yeux!\n"
-	.string "C'est écrit dessus…\p"
-	.string "RODOLPHE, RODOLPHE, RODOLPHE,\n"
-	.string "RODOLPHE, RODOLPHE, RODOLPHE,\p"
-	.string "RODOLPHE, RODOLPHE, RODOLPHE,\n"
-	.string "RODOLPHE, RODOLPHE, RODOLPHE,\p"
-	.string "RODOLPHE, RODOLPHE, RODOLPHE,\n"
-	.string "RODOLPHE, RODOLPHE, RODOLPHE,\p"
-	.string "RODOLPHE, RODOLPHE, RODOLPHE,\n"
-	.string "RODOLPHE, RODOLPHE, RODOLPHE,\p"
-	.string "RODOLPHE, RODOLPHE, RODOLPHE…\n"
-	.string "Ce nom est partout.\p"
-	.string "Tu devrais rouler un peu partout dans\n"
-	.string "le coin. Ça fait une super pub!$"
+	.string "Oh, hey, you got that Bike from Rydel!\p"
+	.string "Oh, it's glaringly obvious.\n"
+	.string "It says right on your bike…\p"
+	.string "Rydel, Rydel, Rydel, Rydel, Rydel,\n"
+	.string "Rydel, Rydel, Rydel, Rydel, Rydel,\p"
+	.string "Rydel, Rydel, Rydel, Rydel, Rydel,\n"
+	.string "Rydel, Rydel, Rydel, Rydel, Rydel,\p"
+	.string "Rydel, Rydel, Rydel, Rydel, Rydel,\n"
+	.string "Rydel, Rydel, Rydel, Rydel, Rydel,\p"
+	.string "Rydel, Rydel, Rydel, Rydel, Rydel,\n"
+	.string "Rydel, Rydel, Rydel, Rydel, Rydel,\p"
+	.string "Rydel, Rydel, Rydel, Rydel, Rydel…\n"
+	.string "That name's everywhere.\p"
+	.string "You should ride it around all over\n"
+	.string "the place--it's good advertising!$"
 
 Route110_Text_TwoRoads:
-	.string "Les deux routes, l'une au-dessus et\n"
-	.string "l'autre en dessous…\p"
-	.string "Une pour les POKéMON et une pour les\n"
-	.string "humains. C'est peut-être juste.$"
+	.string "The two roads, one above, one below…\p"
+	.string "A road each for people and Pokémon.\n"
+	.string "Perhaps that is right and fair.$"
 
 Route110_Text_WalkOnTheLowRoad:
-	.string "Je n'ai pas de VELO, alors je me balade\n"
-	.string "sur la route du dessous.$"
+	.string "I don't have a Bike, so I'll take\n"
+	.string "a leisurely walk on the low road.$"
 
 Route110_Text_BikeTechniques:
-	.string "C'est plus sympa de faire du VELO\n"
-	.string "quand on connaît certaines techniques.\p"
-	.string "Certains endroits ne sont accessibles\n"
-	.string "qu'en utilisant une technique en vélo.$"
+	.string "Learning techniques will make Bike\n"
+	.string "riding even more fun.\p"
+	.string "There are some places that you can\n"
+	.string "reach only by using a Bike technique.$"
 
 Route110_Text_WhichShouldIChoose:
-	.string "Que dois-je faire?\p"
-	.string "Aller directement à LAVANDIA par\n"
-	.string "la PISTE CYCLABLE ou prendre la route\l"
-	.string "du bas et chercher des POKéMON?$"
+	.string "Which should I choose?\p"
+	.string "Make a beeline for Mauville on\n"
+	.string "Cycling Road, or take the low road\l"
+	.string "and look for Pokémon?$"
 
 Route110_Text_CyclingChallengeResultSummary:
-	.string "Nombre de collisions:\n"
-	.string "{STR_VAR_1}!\p"
-	.string "Temps total:\n"
-	.string "{STR_VAR_2}!$"
+	.string "Number of collisions:\n"
+	.string "… … {STR_VAR_1}!\p"
+	.string "Total time:\n"
+	.string "… … {STR_VAR_2}!$"
 
 Route110_Text_ChallengeReactionBest:
-	.string "Bravo! Superbe démonstration!\p"
-	.string "Ton amour pour le vélo vient du plus\n"
-	.string "profond de ton cœur.\l"
-	.string "Tu m'as profondément ému!$"
+	.string "Bravo! Splendid showing!\p"
+	.string "Your love of cycling comes from deep\n"
+	.string "within your heart.\l"
+	.string "You've shaken me to my very soul!$"
 
 Route110_Text_ChallengeReactionGood:
-	.string "Ta technique est remarquable.\p"
-	.string "Je te suggère juste de ralentir un peu\n"
-	.string "pour éviter les collisions.$"
+	.string "Your technique is remarkable.\p"
+	.string "I suggest you speed up a bit while\n"
+	.string "still avoiding collisions.$"
 
 Route110_Text_ChallengeReactionOk:
-	.string "Je dirais que tu es sur la bonne voie.\p"
-	.string "Cependant, j'espère que tu ne vas pas\n"
-	.string "oublier le véritable plaisir du vélo.$"
+	.string "I would consider you a work in\n"
+	.string "progress.\p"
+	.string "Still, I hope you don't forget the\n"
+	.string "sheer pleasure of cycling.$"
 
 Route110_Text_ChallengeReactionBad:
-	.string "Je dois dire… Tes compétences\n"
-	.string "cyclistes sont très limitées.\p"
-	.string "Tu aurais sûrement besoin d'un peu\n"
-	.string "plus de pratique.$"
+	.string "My word… Your cycling skills border\n"
+	.string "on terrifying.\p"
+	.string "Most certainly, you need much more\n"
+	.string "practice riding.$"
 
 Route110_Text_ChallengeReactionWorst:
-	.string "… Je suis horrifié…\p"
-	.string "C'est peut-être pas ton truc le VELO,\n"
-	.string "après tout.\p"
-	.string "Tu devrais sérieusement penser à \n"
-	.string "rapporter ce VELO chez RODOLPHE.$"
+	.string "…I am aghast…\p"
+	.string "You're perhaps not cut out for this\n"
+	.string "unfortunate cycling business.\p"
+	.string "You ought to give serious thought to\n"
+	.string "returning that Bike to Rydel.$"
 
 Route110_Text_RatedForNumberOfCollisions:
-	.string "C'est la PISTE CYCLABLE.\p"
-	.string "Si tu roules de LAVANDIA à\n"
-	.string "POIVRESSEL avec le VELO COURSE,\l"
-	.string "tu pourras connaître ton nombre\l"
-	.string "de collisions et ton temps total.$"
+	.string "This is Cycling Road.\p"
+	.string "If you were to ride from Mauville to\n"
+	.string "Slateport on a Mach Bike, you would\l"
+	.string "be rated for the number of collisions\l"
+	.string "and your total time.$"
 
 Route110_Text_AlwaysAimHigher:
-	.string "Peu importe les résultats, j'attends\n"
-	.string "plus de combativité de ta part.\p"
-	.string "Il faut toujours viser plus haut!$"
+	.string "Regardless of the results, I count on\n"
+	.string "seeing more challenges from you.\l"
+	.string "Always aim higher!$"
 
 Route110_Text_AcroBikesDoNotQualify:
-	.string "Sur la PISTE CYCLABLE, on enregistre\n"
-	.string "le nombre de collisions et le temps\l"
-	.string "total de chaque VELO COURSE.\p"
-	.string "Mais les VELOS CROSS ne peuvent pas\n"
-	.string "participer car ils tournent trop\l"
-	.string "facilement. C'est pas juste!$"
+	.string "On this Cycling Road, those riding\n"
+	.string "Mach Bikes are rated for their number\l"
+	.string "of collisions and their total times.\p"
+	.string "Acro Bikes do not qualify for rating.\n"
+	.string "They are easy to turn, so it's not fair.$"
 
 Route110_Text_SlateportCitySign:
-	.string "ROUTE 110\n"
-	.string "{DOWN_ARROW} POIVRESSEL$"
+	.string "Route 110\n"
+	.string "{DOWN_ARROW} Slateport City$"
 
 Route110_Text_CyclingRoadSign:
-	.string "PISTE CYCLABLE DU BORD DE MER$"
+	.string "Seaside Cycling Road$"
 
 Route110_Text_AquaWasHere:
-	.string "«VIVE LA TEAM AQUA!»\p"
-	.string "C'est ce qui était écrit sur le panneau,\n"
-	.string "mais quelqu'un a rajouté un nouveau\l"
-	.string "texte par dessus.\p"
-	.string "On peut y lire:\n"
-	.string "«LA TEAM MAGMA est la meilleure!»$"
+	.string "“Team Aqua was here!”\p"
+	.string "Someone painted that onto this sign,\n"
+	.string "but then someone else painted over it.\p"
+	.string "“Team Magma rules!” is what it\n"
+	.string "says now.$"
 
 Route110_Text_Route103Sign:
-	.string "ROUTE 110\n"
-	.string "{LEFT_ARROW} ROUTE 103$"
+	.string "Route 110\n"
+	.string "{LEFT_ARROW} Route 103$"
 
 Route110_Text_SeasideParkingSign:
-	.string "PARKING DU BORD DE MER$"
+	.string "Seaside Parking$"
 
 Route110_Text_MauvilleCitySign:
-	.string "ROUTE 110\n"
-	.string "{UP_ARROW} LAVANDIA$"
+	.string "Route 110\n"
+	.string "{UP_ARROW} Mauville City$"
 
 Route110_Text_TrainerTipsPrlzSleep:
-	.string "CONSEILS AUX DRESSEURS\p"
-	.string "Vous pouvez rendre l'ennemi impuissant\n"
-	.string "en le paralysant ou en l'endormant.\p"
-	.string "C'est une technique importante pour\n"
-	.string "les combats de POKéMON.$"
+	.string "Trainer Tips\p"
+	.string "The foe can be made helpless by\n"
+	.string "paralyzing it or causing it to sleep.\p"
+	.string "It is an important technique for\n"
+	.string "Pokémon battles.$"
 
 Route110_Text_TrainerTipsRegisterItems:
-	.string "CONSEILS AUX DRESSEURS\p"
-	.string "Vous pouvez réorganiser les objets\n"
-	.string "dans le SAC en appuyant sur SELECT.$"
+	.string "Trainer Tips\p"
+	.string "The items in the Bag can be reorganized\n"
+	.string "by pressing Select.$"
 
 Route110_Text_TrickHouseSign:
-	.string "«Trois pas {RIGHT_ARROW} et deux pas {UP_ARROW} pour\n"
-	.string "atteindre la MAISON DES PIEGES.»$"
+	.string "“Three steps {RIGHT_ARROW} and two steps {UP_ARROW}\n"
+	.string "to reach the wondrous Trick House.”$"
 
 Route110_Text_BestRecord:
-	.string "LE RECORD A RETENIR…\p"
-	.string "Nb de collisions: {STR_VAR_1}\p"
-	.string "Temps écoulé: {STR_VAR_2}$"
+	.string "THE BEST RECORD TO DATE…\p"
+	.string "No. of collisions: {STR_VAR_1}\p"
+	.string "Elapsed time: {STR_VAR_2}$"
 
 Route110_Text_ThereIsNoRecord:
-	.string "LE RECORD A RETENIR…\p"
-	.string "Personne ne semble avoir relevé le défi.\n"
-	.string "Aucun record n'a été établi…$"
+	.string "THE BEST RECORD TO DATE…\p"
+	.string "No one seems to have taken the\n"
+	.string "challenge. There is no record…$"
 
 Route110_Text_ImagineSeeingYouHere:
-	.string "PROF. SEKO: Oh, {PLAYER}{KUN}!\n"
-	.string "Content de te voir ici!\p"
-	.string "Mais où peut bien se trouver {RIVAL}?$"
+	.string "Prof. Birch: Oh, {PLAYER}{KUN}!\n"
+	.string "Imagine seeing you here!\p"
+	.string "And where might my {RIVAL} be?$"
 
 Route110_Text_HeardYouInstallMatchCall:
-	.string "PROF. SEKO: Oh, {PLAYER}{KUN}!\n"
-	.string "J'ai entendu parler de toi, tu sais!\p"
-	.string "On dirait que ton POKéNAV a été\n"
-	.string "équipé du MATCH PHONE.\p"
-	.string "Il faudrait que j'y sois enregistré!\p"
-	.string "Comme ça, je pourrai garder un œil\n"
-	.string "sur ton POKéDEX même quand tu\l"
-	.string "es en vadrouille.\p"
+	.string "Oh, I see!\n"
+	.string "You two are running separately.\l"
+	.string "Well, that's fine.\p"
+	.string "Oh, yes, I heard that your Pokénav\n"
+	.string "had the Match Call system installed.\p"
+	.string "Well, then, I should register you in\n"
+	.string "my Pokénav as well.\p"
+	.string "That way, even when we're apart,\n"
+	.string "I can rate your Pokédex anytime.\p"
 	.string "… … … … … …$"
 
 Route110_Text_RegisteredBirchInPokenav:
-	.string "Vous avez enregistré PROF. SEKO\n"
-	.string "dans le POKéNAV.$"
+	.string "Registered Prof. Birch\n"
+	.string "in the Pokénav.$"
 
 Route110_Text_KeepAnEyeOutForRival:
-	.string "PROF. SEKO: {PLAYER}{KUN}…\p"
-	.string "S'il te plaît, garde un œil sur {RIVAL}.\n"
+	.string "Prof. Birch: {PLAYER}{KUN}…\p"
+	.string "Please keep an eye out for my {RIVAL}.\n"
 	.string "… … … … … …\p"
-	.string "Bon, je ferais bien d'y aller.\n"
-	.string "A bientôt, {PLAYER}{KUN}!$"
+	.string "Well, I had better get going.\n"
+	.string "See you again, {PLAYER}{KUN}!$"
 

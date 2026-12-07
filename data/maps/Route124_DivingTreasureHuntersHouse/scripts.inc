@@ -11,10 +11,10 @@ Route124_DivingTreasureHuntersHouse_TogekissEvo::
 	end
 
 Route124_DivingTreasureHuntersHouse_TogekissEvo_Text:
-	.string "There's one Pokémon that evolves\n"
-	.string "Holding a Heart Scale during day.\p"
-	.string "That Pokémon is Togetic!\n"
-	.string "I wish I had one…$"
+	.string "Il y a un Pokémon qui évolue en\n"
+	.string "tenant une Écaille Cœur le jour.\p"
+	.string "Ce Pokémon, c'est Togetic!\n"
+	.string "J'aimerais tant en avoir un…$"
 
 Route124_DivingTreasureHuntersHouse_EventScript_TreasureHunter::
 	lock

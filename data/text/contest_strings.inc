@@ -345,8 +345,8 @@ gText_MonHasntMadeItsAppeal::
 
 @ Unused
 gText_AnticipationSwelledForMonsAppealNext2::
-	.string "Anticipation swelled for\n"
-	.string "{STR_VAR_1}'s appeal next.$"
+	.string "Le public attend avec impatience\n"
+	.string "la démonstration de {STR_VAR_1}.$"
 
 gText_EmptyContestString::
 	.string "$"

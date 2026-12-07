@@ -1,10 +1,10 @@
 MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnce:
-	.string "Are you ready to learn this move?\n"
-	.string "It will cost you 5.000¥.$"
+	.string "Prêt à apprendre cette capacité?\n"
+	.string "Ça te coûtera 5.000¥.$"
 
 MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnceFinite:
-	.string "This move can be learned only\n"
-	.string "once. Is that okay?$"
+	.string "Cette capacité ne peut être\n"
+	.string "apprise qu'une fois, OK?$"
 
 MoveTutor_Text_SwaggerTeach:
 	.string "Hé! Mon Pokémon, c'est de la balle!\n"

@@ -273,5 +273,5 @@ SlateportCity_ContestHall_Text_GetUrgeToMoveWithMon:
 @ Unused
 SlateportCity_ContestHall_Text_HyperRankStage:
 	.string "Concours Pokémon\n"
-	.string "Scène Rang Hyper!$"
+	.string "Catégorie Hyper!$"
 

@@ -47,6 +47,6 @@ gText_WeHopeToSeeYouAgain2::
 	.string "Encore merci et à bientôt!$"
 
 gText_PkmnCenterChallenge_NoVisitsLeft:: @ tx_difficulty_challenge
-    .string "Sorry, but you are playing with\n"
-    .string "the Pokécenter challenge!\p"
-    .string "Good luck!{PAUSE_UNTIL_PRESS}$"
+	.string "Désolée, mais vous jouez avec\n"
+	.string "le défi Centres Pokémon!\p"
+	.string "Bonne chance!{PAUSE_UNTIL_PRESS}$"

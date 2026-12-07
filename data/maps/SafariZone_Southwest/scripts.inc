@@ -16,8 +16,8 @@ SafariZone_Southwest_EventScript_Happiny::
 	end
 
 SafariZone_Southwest_EventScript_Happiny_Text:
-	.string "Chansey evolves by Friendship to\n"
-	.string "Blissey. What about Happinny?\l"
-	.string "How does it evolve?\p"
-	.string "Well, turns out that they have to hold\n"
-	.string "a Lucky Egg while leveling up!$"
+	.string "Leveinard évolue en Leuphorie\n"
+	.string "grâce à l'amitié. Et Ptiravi?\l"
+	.string "Comment évolue-t-il?\p"
+	.string "Eh bien, il doit tenir un Œuf\n"
+	.string "Chance en montant de niveau!$"

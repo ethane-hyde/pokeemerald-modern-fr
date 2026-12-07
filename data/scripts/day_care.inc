@@ -319,8 +319,8 @@ Route117_Text_FriendlyWithOtherTrainersMon:
 
 @ Unused
 Route117_Text_SeeWifeIfYouWantToPickUpMon:
-	.string "If you want to pick up your Pokémon,\n"
-	.string "have a word with my wife.$"
+	.string "Si tu veux récupérer ton Pokémon,\n"
+	.string "adresse-toi à ma femme.$"
 
 Route117_Text_YourMonsAreDoingFine:
 	.string "Ah, c'est toi! Ton {STR_VAR_1} et ton\n"
@@ -379,7 +379,7 @@ Route117_PokemonDayCare_Text_YourTeamIsFull:
 
 @ Unused
 Route117_PokemonDayCare_Text_TakeBackWhichMon:
-	.string "Which Pokémon will you take back?$"
+	.string "Quel Pokémon veux-tu récupérer?$"
 
 Route117_PokemonDayCare_Text_ItWillCostX:
 	.string "Si tu veux récupérer ton {STR_VAR_1},\n"

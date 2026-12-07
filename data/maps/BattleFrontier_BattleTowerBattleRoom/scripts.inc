@@ -442,8 +442,8 @@ BattleFrontier_BattleTowerBattleRoom_Text_RestoreMonsToFullHealth:
 
 @ Unused
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent:
-	.string "You will be facing opponent no. {STR_VAR_1}.\n"
-	.string "Are you ready?$"
+	.string "Vous allez affronter l'adversaire\n"
+	.string "nº {STR_VAR_1}. Êtes-vous prêt?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor2ndOpponent:
 	.string "Vous allez affronter l'adversaire nº 2.\n"

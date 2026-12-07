@@ -10,17 +10,18 @@ PacifidlogTown_House1_EventScript_Woman::
 	end
 
 PacifidlogTown_House1_Text_RegiStory:
-	.string "In the Hoenn region, there are five\n"
-	.string "Pokémon that represent the power of\l"
-	.string "rock, ice, steel, electricity,\l"
-	.string "and dragon energy.\p"
-	.string "Each of them is said to hide away deep\n"
-	.string "inside caves.\p"
-	.string "That's the story I heard when I was\n"
-	.string "just a little kid.$"
+	.string "Dans la région de Hoenn, il existe\n"
+	.string "cinq Pokémon qui symbolisent la\l"
+	.string "puissance de la roche, de la glace,\l"
+	.string "de l'acier, de l'électricité et\l"
+	.string "de l'énergie draconique.\p"
+	.string "On raconte qu'ils se cachent au\n"
+	.string "fond de grottes.\p"
+	.string "C'est une histoire que j'ai entendue\n"
+	.string "quand j'étais petit.$"
 
 PacifidlogTown_House1_Text_SixDotsOpenThreeDoors:
-	.string "“Six dots open five doors.”\p"
-	.string "Grandpa used to say that, but I don't\n"
-	.string "know what he meant.$"
+	.string "“Six points ouvrent cinq portes.”\p"
+	.string "Pépé disait souvent ça, mais je ne\n"
+	.string "sais pas ce que ça veut dire.$"
 

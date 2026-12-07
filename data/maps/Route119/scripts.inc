@@ -89,12 +89,12 @@ Route119_EventScript_SapphireKecleon5::
 	end
 
 Route119_EventScript_SapphireKecleon_Text1:
-	.string "The Kecleon dropped a\n"
-	.string "Shiny object!$"
+	.string "Le Kecleon a laissé tomber\n"
+	.string "un objet brillant!$"
 
 Route119_EventScript_SapphireKecleon_Text2:
-	.string "The invisible Kecleon\n"
-	.string "is still here…$"
+	.string "Le Kecleon invisible est\n"
+	.string "toujours là…$"
 
 Route119_EventScript_RivalTrigger1::
 	setvar VAR_TEMP_1, 1

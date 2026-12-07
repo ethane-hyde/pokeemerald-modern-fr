@@ -30,9 +30,9 @@ gText_TheDecorWasTransferredToThePC::
 	.string "Transfert de {STR_VAR_2} sur le PC.$"
 
 gText_PutItemInPC::
-	.string "{PLAYER} put away the {STR_VAR_2}\n"
-	.string "in the PC since bag is full.$"
+	.string "{PLAYER} range l'objet {STR_VAR_2}\n"
+	.string "dans le PC: le Sac est plein.$"
 
 gText_TooBadBagAndPCAreFull::
-	.string "Too bad!\n"
-	.string "The Bag and PC are full…$"
+	.string "Dommage!\n"
+	.string "Le Sac et le PC sont pleins…$"

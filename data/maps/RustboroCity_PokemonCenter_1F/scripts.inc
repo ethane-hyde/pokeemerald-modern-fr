@@ -15,17 +15,18 @@ RustboroCity_PokemonCenter_1F_ProbopassEvo::
 	end
 
 RustboroCity_PokemonCenter_1F_ProbopassEvo_Text:
-	.string "Nosepass evolves and changes\n"
-	.string "its type to Rock and Steel.\p"
-	.string "To evolve, it must be near a\n"
-	.string "strong magnetic field.\p"
-	.string "Such places are rare in Hoenn,\n"
-	.string "so scientists found another way:\l"
-	.string "making Nosepass hold a Thunder\l"
-	.string "Stone boosts its magnetic field\l"
-	.string "enough to trigger evolution!\p"
-	.string "I still wonder what Thunder\n"
-	.string "Stones are made of…$"
+	.string "Tarinor évolue et devient de type\n"
+	.string "Roche et Acier.\p"
+	.string "Pour évoluer, il doit se trouver\n"
+	.string "près d'un champ magnétique puissant.\p"
+	.string "Ces lieux sont rares à Hoenn, alors\n"
+	.string "des scientifiques ont trouvé une\l"
+	.string "autre solution: faire tenir une\l"
+	.string "Pierrefoudre à Tarinor renforce\l"
+	.string "assez son champ magnétique pour\l"
+	.string "déclencher l'évolution!\p"
+	.string "Je me demande de quoi sont faites\n"
+	.string "les Pierrefoudres…$"
 
 RustboroCity_PokemonCenter_1F_EventScript_Nurse::
 	setvar VAR_0x800B, LOCALID_NURSE

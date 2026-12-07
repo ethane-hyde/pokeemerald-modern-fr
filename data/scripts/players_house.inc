@@ -62,8 +62,8 @@ LittlerootTown_MaysHouse_2F_EventScript_WallClock::
 	end
 
 LittlerootTown_BrendansHouse_2F_ClockChange:
-	.string "Press the R Button to set the\n"
-	.string "clock when looking at the time.$"
+	.string "Appuie sur R en regardant l'heure\n"
+	.string "pour régler l'horloge.$"
 
 PlayersHouse_2F_EventScript_WallClock::
 	goto_if_set FLAG_SET_WALL_CLOCK, PlayersHouse_2F_EventScript_CheckWallClock
@@ -339,16 +339,17 @@ PlayersHouse_1F_EventScript_Mom_GiveOutfitBox::
 	end
 
 PlayersHouse_1F_Mom_OutfitBox_Text:
-	.string "Mom: Oh! I just realized I haven't\n"
-	.string "given you the Outfit Box yet.\p"
-	.string "Here you go, dear!$"
+	.string "Maman: Oh! Je viens de me rendre\n"
+	.string "compte que je ne t'ai pas encore\l"
+	.string "donné la Boîte Tenues.\p"
+	.string "Tiens, mon chéri!$"
 
 PlayersHouse_1F_Mom_OutfitBox_Text_HowToUse:
-	.string "Mom: Now you can change your clothes\n"
-	.string "whenever you like.\p"
-	.string "Just remember, you need to use the\n"
-	.string "Outfit Box from your Bag.\p"
-	.string "Take care, honey!$"
+	.string "Maman: Tu peux maintenant changer\n"
+	.string "de tenue quand tu veux.\p"
+	.string "N'oublie pas: il faut utiliser\n"
+	.string "la Boîte Tenues depuis ton Sac.\p"
+	.string "Prends soin de toi, mon chéri!$"
 
 PlayersHouse_1F_EventScript_DontPushYourselfTooHard::
 	msgbox PlayersHouse_1F_Text_DontPushYourselfTooHard, MSGBOX_DEFAULT

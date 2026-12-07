@@ -11,9 +11,9 @@ Route117_PokemonDayCare_Incense::
 	end
 
 Route117_PokemonDayCare_Incense_Text:
-	.string "Some Pokémon can only be obtained\n"
-	.string "by breeding while holding an item\l"
-	.string "called Incense. There are 2 kinds.\p"
-	.string "How many can you get this way?\n"
-	.string "Right now, 9 different Pokémon\l"
-	.string "can be bred using Incense.$"
+	.string "Certains Pokémon ne s'obtiennent\n"
+	.string "qu'en les faisant naître avec un\l"
+	.string "Encens tenu. Il en existe 2 sortes.\p"
+	.string "Combien peut-on en obtenir ainsi?\n"
+	.string "Pour l'instant, 9 Pokémon différents\l"
+	.string "peuvent naître grâce à l'Encens.$"

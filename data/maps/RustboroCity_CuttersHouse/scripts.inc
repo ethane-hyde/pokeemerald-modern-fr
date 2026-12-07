@@ -34,15 +34,16 @@ RustboroCity_CuttersHouse_Text_YouCanPutThisHMToGoodUse:
 	.string "Allez, prends-la!$"
 
 RustboroCity_CuttersHouse_Text_ExplainCut:
-	.string "That Hidden Machine, or HM for\n"
-	.string "short, is Cut.\p"
-	.string "An HM move is one that can be used\n"
-	.string "by Pokémon outside of battle.\p"
-	.string "Any Pokémon that can learn Cut can\n"
-	.string "chop down thin trees if the Trainer\l"
-	.string "has earned the Stone Badge.\p"
-	.string "And the best thing is that you don't\n"
-	.string "have to teach the move. It just works.$"
+	.string "Cette Capsule Secrète, ou CS,\n"
+	.string "c'est Coupe.\p"
+	.string "Une CS, c'est une capacité qui peut\n"
+	.string "être utilisée en dehors des combats.\p"
+	.string "Tout Pokémon pouvant apprendre\n"
+	.string "Coupe peut abattre les petits arbres\l"
+	.string "si son Dresseur a le Badge Roche.\p"
+	.string "Et le mieux, c'est qu'il n'est pas\n"
+	.string "nécessaire de l'apprendre. Ça\l"
+	.string "marche tout seul.$"
 
 RustboroCity_CuttersHouse_Text_DadHelpedClearLandOfTrees:
 	.string "Quand ils ont agrandi Mérouville,\n"

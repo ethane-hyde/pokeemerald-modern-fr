@@ -63,14 +63,14 @@ Route104_PrettyPetalFlowerShop_EventScript_MintOwner::
 	end
 
 Route104_PrettyPetalFlowerShop_Text_Mints1:
-	.string "Our Nature Mints are back!\n"
-	.string "Have a look!$"
+	.string "Nos Aromates sont de retour!\n"
+	.string "Jetez un œil!$"
 
 Route104_PrettyPetalFlowerShop_Text_Mints2:
-	.string "Hi, dear Trainer. If you are looking\n"
-	.string "to buy Nature Mints, you should have\l"
-	.string "come earlier. I just sold the last one.\n"
-	.string "Come back later.$"
+	.string "Bonjour, cher Dresseur. Si vous\n"
+	.string "cherchez des Aromates, il fallait\l"
+	.string "venir plus tôt. Je viens de vendre\l"
+	.string "le dernier. Revenez plus tard.$"
 
 	.align 2
 Route104_PrettyPetalFlowerShop_MintShop:

@@ -65,12 +65,12 @@ SurfPichu_Slot5:
 	return
 
 sText_MysteryGiftEgg:
-	.string "Congratulations on becoming\n"
-	.string "Champion!\p"
-	.string "From the Pokémon Center we\n"
-	.string "have a gift--a Pokémon Egg!\p"
-	.string "Please raise it with love and\n"
-	.string "kindness.$"
+	.string "Félicitations pour votre titre\n"
+	.string "de Maître!\p"
+	.string "Le Centre Pokémon vous offre\n"
+	.string "un cadeau: un Œuf de Pokémon!\p"
+	.string "Élevez-le avec amour et\n"
+	.string "gentillesse.$"
 
 sText_FullParty:
 	.string "Oh, l'équipe est pleine.\p"
@@ -78,5 +78,5 @@ sText_FullParty:
 	.string "un Pokémon dans votre PC.$"
 
 MysteryGiftEggObtained_Text:
-	.string "Please raise it with love and\n"
-	.string "kindness.$"
+	.string "Élevez-le avec amour et\n"
+	.string "gentillesse.$"

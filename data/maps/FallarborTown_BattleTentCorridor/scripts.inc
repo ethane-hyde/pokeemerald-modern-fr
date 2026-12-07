@@ -44,27 +44,29 @@ FallarborTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 FallarborTown_ContestHall_Text_DoAllRightInPreliminary:
-	.string "We do all right in the preliminary round,\n"
-	.string "but we can never win the appeals…\p"
-	.string "Maybe it means I have to watch what\n"
-	.string "other contestants are doing…$"
+	.string "On se débrouille bien au premier tour,\n"
+	.string "mais on ne gagne jamais les\l"
+	.string "démonstrations…\p"
+	.string "Je devrais peut-être observer ce\n"
+	.string "que font les autres concurrents…$"
 
 @ Unused
 FallarborTown_ContestHall_Text_MonAllTheseRibbons:
-	.string "See!\n"
-	.string "My Pokémon won all these Ribbons!\p"
-	.string "Have your Pokémon earned any Ribbons?\n"
-	.string "You can check them on your Pokénav.$"
+	.string "Regarde!\n"
+	.string "Mon Pokémon a gagné tous ces Rubans!\p"
+	.string "Tes Pokémon ont gagné des Rubans?\n"
+	.string "Tu peux les voir sur ton PokéNav.$"
 
 @ Unused
 FallarborTown_ContestHall_Text_CantWinEverywhere:
-	.string "I can't beat Gym Leaders…\p"
-	.string "I can't win any Contests…\p"
-	.string "I've been here, there, and everywhere,\n"
-	.string "and it's all for naught…$"
+	.string "Je n'arrive pas à battre les\n"
+	.string "Champions d'Arène…\p"
+	.string "Je ne gagne aucun Concours…\p"
+	.string "Je suis allé partout, vraiment\n"
+	.string "partout, et tout ça pour rien…$"
 
 @ Unused
 FallarborTown_ContestHall_Text_SuperRankStage:
-	.string "Pokémon Contests\n"
-	.string "Super Rank Stage!$"
+	.string "Concours Pokémon\n"
+	.string "Catégorie Super!$"
 

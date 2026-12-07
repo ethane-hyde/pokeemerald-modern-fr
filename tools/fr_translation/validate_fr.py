@@ -95,7 +95,8 @@ MACRO_PIXEL_ESTIMATES = {
 
 ZERO_WIDTH_MACROS = {
     "COLOR", "HIGHLIGHT", "SHADOW", "COLOR_HIGHLIGHT_SHADOW", "PALETTE",
-    "FONT", "RESET_FONT", "PAUSE", "PAUSE_UNTIL_PRESS", "WAIT_SE",
+    "FONT", "FONT_NORMAL", "FONT_SMALL", "FONT_SHORT", "FONT_NARROW", "FONT_SMALL_NARROW",
+    "RESET_FONT", "PAUSE", "PAUSE_UNTIL_PRESS", "WAIT_SE",
     "PLAY_BGM", "ESCAPE", "SHIFT_RIGHT", "SHIFT_DOWN", "FILL_WINDOW",
     "PLAY_SE", "CLEAR", "SKIP", "CLEAR_TO", "MIN_LETTER_SPACING",
     "JPN", "ENG", "PAUSE_MUSIC", "RESUME_MUSIC", "DYNAMIC",
@@ -275,9 +276,13 @@ def extract_c_strings(content: str):
         pos = content.find("_(", idx)
         if pos == -1:
             break
-        if pos > 0 and (content[pos - 1].isalnum() or content[pos - 1] == "_"):
+        if pos > 0 and content[pos - 1].isalnum():
             idx = pos + 2
             continue
+        if pos > 0 and content[pos - 1] == "_":
+            if pos >= 2 and (content[pos - 2].isalnum() or content[pos - 2] == "_"):
+                idx = pos + 2
+                continue
         line_no = content.count("\n", 0, pos) + 1
         j = pos + 2
         parts = []
@@ -379,15 +384,17 @@ def looks_english(body: str) -> bool:
 
 
 def get_master_content(rel: str) -> str:
-    try:
-        return subprocess.check_output(
-            ["git", "show", f"master:{rel}"],
-            cwd=REPO_ROOT,
-            stderr=subprocess.DEVNULL,
-            text=True,
-        )
-    except subprocess.CalledProcessError:
-        return ""
+    for ref in ("master", "origin/master"):
+        try:
+            return subprocess.check_output(
+                ["git", "show", f"{ref}:{rel}"],
+                cwd=REPO_ROOT,
+                stderr=subprocess.DEVNULL,
+                text=True,
+            )
+        except subprocess.CalledProcessError:
+            continue
+    return ""
 
 
 def audit_english_file(filepath: Path):
@@ -621,6 +628,70 @@ def validate_region_map_json(char_to_bytes, valid_macros, valid_escapes):
     return errors
 
 
+def validate_pokedex_widths(char_to_bytes, valid_macros, valid_escapes, font_widths, max_px=224):
+    """Vérifie que toutes les descriptions du Pokédex tiennent dans <= 224 px (FONT_NORMAL)."""
+    errors = []
+    path = REPO_ROOT / "src/data/pokemon/pokedex_text.h"
+    if not path.exists() or not font_widths:
+        return errors
+    text = path.read_text(encoding="utf-8")
+    for line_no, body in extract_c_strings(text):
+        _, line_px, widest, _ = measure_gba_string(body, char_to_bytes, valid_macros, valid_escapes, font_widths)
+        if line_px > max_px:
+            errors.append(
+                f"src/data/pokemon/pokedex_text.h:{line_no}: POKEDEX OVERFLOW {line_px}px > {max_px}px | {widest[:60]!r}"
+            )
+    return errors
+
+
+PLACEHOLDER_RE = re.compile(r'\{(?:STR_VAR_[123]|B_[A-Z0-9_]+)\}')
+
+
+def validate_string_append_placeholders():
+    """Détecte tout StringAppend(..., sym) où sym contient un placeholder {STR_VAR_*}/{B_*} non expansé."""
+    errors = []
+    str_def_re = re.compile(
+        r'\b(?:const\s+)?u8\s+([A-Za-z_][A-Za-z0-9_]*)\[\s*\]\s*=\s*_\(((?:\s*"(?:[^"\\]|\\.)*"\s*)+)\);'
+    )
+    append_re = re.compile(r'\bStringAppend\s*\(\s*([^,]+?)\s*,\s*([A-Za-z_][A-Za-z0-9_]*)\s*\)')
+
+    global_defs = {}
+    strings_c = REPO_ROOT / "src/strings.c"
+    if strings_c.exists():
+        for m in str_def_re.finditer(strings_c.read_text(encoding="utf-8", errors="ignore")):
+            body = "".join(re.findall(r'"((?:[^"\\]|\\.)*)"', m.group(2)))
+            global_defs[m.group(1)] = body
+
+    src_dir = REPO_ROOT / "src"
+    for dirpath, _, filenames in os.walk(src_dir):
+        for fname in sorted(filenames):
+            if not fname.endswith(".c"):
+                continue
+            fpath = Path(dirpath) / fname
+            rel = fpath.relative_to(REPO_ROOT).as_posix()
+            if rel in IGNORED_ENGLISH_FILES:
+                continue
+            text = fpath.read_text(encoding="utf-8", errors="ignore")
+            if "StringAppend" not in text:
+                continue
+            local_defs = {}
+            for m in str_def_re.finditer(text):
+                body = "".join(re.findall(r'"((?:[^"\\]|\\.)*)"', m.group(2)))
+                local_defs[m.group(1)] = body
+            for m in append_re.finditer(text):
+                dst_expr, sym = m.group(1), m.group(2)
+                body = local_defs.get(sym, global_defs.get(sym))
+                if body and PLACEHOLDER_RE.search(body):
+                    after = text[m.end():m.end() + 400]
+                    if re.search(r'\bStringExpandPlaceholders\s*\([^,]+,\s*' + re.escape(dst_expr) + r'\s*\)', after):
+                        continue
+                    line_no = text.count("\n", 0, m.start()) + 1
+                    errors.append(
+                        f"{rel}:{line_no}: StringAppend({sym}) contient un placeholder non expansé | {body[:60]!r}"
+                    )
+    return errors
+
+
 def iter_target_files(single_file=None):
     if single_file:
         yield REPO_ROOT / single_file
@@ -645,7 +716,7 @@ def main():
     args = parser.parse_args()
 
     char_to_bytes, valid_macros, valid_escapes = load_charmap(REPO_ROOT / "charmap.txt")
-    font_widths = load_font_widths(REPO_ROOT / "src/fonts.c") if args.max_px else None
+    font_widths = load_font_widths(REPO_ROOT / "src/fonts.c")
     all_errors = []
     all_warnings = []
     en_by_file = Counter()
@@ -655,7 +726,7 @@ def main():
 
     for fpath in iter_target_files(args.file):
         errs, warns = validate_file(
-            fpath, char_to_bytes, valid_macros, valid_escapes, font_widths, args.max_px or None
+            fpath, char_to_bytes, valid_macros, valid_escapes, font_widths if args.max_px else None, args.max_px or None
         )
         all_errors.extend(errs)
         all_warnings.extend(warns)
@@ -679,6 +750,8 @@ def main():
     if not args.file:
         all_errors.extend(validate_fixed_buffers(char_to_bytes, valid_macros, valid_escapes))
         all_errors.extend(validate_region_map_json(char_to_bytes, valid_macros, valid_escapes))
+        all_errors.extend(validate_pokedex_widths(char_to_bytes, valid_macros, valid_escapes, font_widths))
+        all_errors.extend(validate_string_append_placeholders())
 
     if all_warnings:
         print(f"Found {len(all_warnings)} pixel-width warning(s) (> {args.max_px}px):")

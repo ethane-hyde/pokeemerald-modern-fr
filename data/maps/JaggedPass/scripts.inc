@@ -161,7 +161,7 @@ JaggedPass_Text_EricDefeat:
 	.string "La défaite me laisse amer!$"
 
 JaggedPass_Text_EricPostBattle:
-	.string "Oui, je peux perdre avec les POKéMON…\p"
+	.string "Oui, je peux perdre avec les Pokémon…\p"
 	.string "Mais s'il s'agissait de notre amour pour\n"
 	.string "la montagne, je te battrais!$"
 
@@ -175,7 +175,7 @@ JaggedPass_Text_DianaDefeat:
 
 JaggedPass_Text_DianaPostBattle:
 	.string "Tu savais ça?\p"
-	.string "Les plus habiles utilisent leur VELO\n"
+	.string "Les plus habiles utilisent leur Vélo\n"
 	.string "pour passer ce col très accidenté.$"
 
 JaggedPass_Text_DianaRegister:
@@ -185,7 +185,7 @@ JaggedPass_Text_DianaRegister:
 
 JaggedPass_Text_DianaRematchIntro:
 	.string "Un pique-nique, c'est toujours sympa.\n"
-	.string "Exactement comme les POKéMON!$"
+	.string "Exactement comme les Pokémon!$"
 
 JaggedPass_Text_DianaRematchDefeat:
 	.string "Si j'ai perdu, c'est juste à cause de ce\n"
@@ -196,8 +196,8 @@ JaggedPass_Text_DianaPostRematch:
 	.string "cette randonnée à travers les bosses.$"
 
 JaggedPass_Text_EthanIntro:
-	.string "C'est dur de marcher sur le SENTIER\n"
-	.string "SINUROC.\p"
+	.string "C'est dur de marcher sur le Sentier\n"
+	.string "Sinuroc.\p"
 	.string "Mais c'est super pour s'entraîner!$"
 
 JaggedPass_Text_EthanDefeat:
@@ -206,14 +206,14 @@ JaggedPass_Text_EthanDefeat:
 	.string "déjà terminé.$"
 
 JaggedPass_Text_EthanPostBattle:
-	.string "Si j'avais un VELO CROSS, je pourrais\n"
+	.string "Si j'avais un Vélo Cross, je pourrais\n"
 	.string "sauter sur ces rebords rocheux.$"
 
 JaggedPass_Text_EthanRegister:
 	.string "J'arriverai à te battre quand je me\n"
 	.string "serai habitué à ces bosses!\p"
 	.string "Tu peux m'enregistrer dans ton\n"
-	.string "POKéNAV?$"
+	.string "PokéNav?$"
 
 JaggedPass_Text_EthanRematchIntro:
 	.string "Je suis habitué à toutes ces bosses.\n"
@@ -224,8 +224,8 @@ JaggedPass_Text_EthanRematchDefeat:
 	.string "battre sur ce sol tout bosselé…$"
 
 JaggedPass_Text_EthanPostRematch:
-	.string "Il faudrait que j'aille à LAVANDIA pour\n"
-	.string "que RODOLPHE me donne un VELO CROSS.$"
+	.string "Il faudrait que j'aille à Lavandia pour\n"
+	.string "que Rodolphe me donne un Vélo Cross.$"
 
 JaggedPass_Text_GruntIntro:
 	.string "Quoi?\n"
@@ -237,7 +237,7 @@ JaggedPass_Text_GruntIntro:
 JaggedPass_Text_GruntDefeat:
 	.string "Urrrgh…\p"
 	.string "J'aurais dû rester caché dans la\n"
-	.string "PLANQUE…$"
+	.string "Planque…$"
 
 JaggedPass_Text_GoWhereverYouWant:
 	.string "OK, OK…\n"
@@ -247,7 +247,7 @@ JaggedPass_Text_GoWhereverYouWant:
 
 JaggedPass_Text_BoulderShakingInResponseToEmblem:
 	.string "Oh! Ce rocher semble réagir à la\n"
-	.string "présence du SCEAU MAGMA!$"
+	.string "présence du Sceau Magma!$"
 
 JaggedPass_Text_JulioIntro:
 	.string "Ça fait super peur de descendre la\n"

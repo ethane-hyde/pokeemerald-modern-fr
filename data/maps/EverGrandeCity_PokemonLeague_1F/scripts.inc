@@ -138,19 +138,19 @@ EverGrandeCity_PokemonLeague_1F_Movement_RightGuardOutOfWay:
 	step_end
 
 EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges:
-	.string "A partir d'ici, seuls les DRESSEURS\n"
-	.string "ayant obtenu les BADGES de toutes les\l"
-	.string "ARENES sont autorisés à entrer.\p"
-	.string "DRESSEUR, voyons si tu as bien tous\n"
-	.string "les BADGES.$"
+	.string "À partir d'ici, seuls les Dresseurs\n"
+	.string "ayant obtenu les Badges de toutes les\l"
+	.string "Arènes sont autorisés à entrer.\p"
+	.string "Dresseur, voyons si tu as bien tous\n"
+	.string "les Badges.$"
 
 EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges:
-	.string "Tu n'as pas obtenu tous les BADGES.\p"
-	.string "Si tu étais en route pour la LIGUE\n"
-	.string "POKéMON, il faut que tu retournes\l"
+	.string "Tu n'as pas obtenu tous les Badges.\p"
+	.string "Si tu étais en route pour la Ligue\n"
+	.string "Pokémon, il faut que tu retournes\l"
 	.string "les chercher tous.$"
 
 EverGrandeCity_PokemonLeague_1F_Text_GoForth:
-	.string "DRESSEUR! Crois en toi et tes\n"
-	.string "POKéMON, et en avant!$"
+	.string "Dresseur! Crois en toi et tes\n"
+	.string "Pokémon, et en avant!$"
 

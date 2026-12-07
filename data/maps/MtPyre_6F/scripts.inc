@@ -38,13 +38,13 @@ MtPyre_6F_Text_ValerieDefeat:
 
 MtPyre_6F_Text_ValeriePostBattle:
 	.string "Ce pouvoir vient peut-être des esprits\n"
-	.string "errants des POKéMON qui reposent ici…$"
+	.string "errants des Pokémon qui reposent ici…$"
 
 MtPyre_6F_Text_ValerieRegister:
 	.string "… J'ai perdu ce match, mais…\n"
 	.string "J'ai ce petit don en moi…\p"
 	.string "Et sans même poser les mains\n"
-	.string "sur ton POKéNAV…$"
+	.string "sur ton PokéNav…$"
 
 MtPyre_6F_Text_ValerieRematchIntro:
 	.string "Derrière toi…\n"
@@ -54,7 +54,7 @@ MtPyre_6F_Text_ValerieRematchDefeat:
 	.string "Quelque chose a disparu…$"
 
 MtPyre_6F_Text_ValeriePostRematch:
-	.string "Les POKéMON qui reposent ici…\n"
+	.string "Les Pokémon qui reposent ici…\n"
 	.string "Parfois, ils s'amusent…$"
 
 MtPyre_6F_Text_CedricIntro:
@@ -65,7 +65,7 @@ MtPyre_6F_Text_CedricDefeat:
 	.string "Tu n'avais pas perdu ton chemin?$"
 
 MtPyre_6F_Text_CedricPostBattle:
-	.string "Je pensais qu'un DRESSEUR perdu\n"
+	.string "Je pensais qu'un Dresseur perdu\n"
 	.string "serait plus facile à battre.\p"
 	.string "Je m'étais trompé et je ne\n"
 	.string "recommencerai plus…$"

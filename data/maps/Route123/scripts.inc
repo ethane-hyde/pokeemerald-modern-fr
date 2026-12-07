@@ -173,18 +173,18 @@ Route123_EventScript_RematchFernando::
 	end
 
 Route123_Text_LoveGrassMonsHaveAny:
-	.string "J'adore les POKéMON du type PLANTE!\p"
-	.string "As-tu des POKéMON du type PLANTE?$"
+	.string "J'adore les Pokémon du type Plante!\p"
+	.string "As-tu des Pokémon du type Plante?$"
 
 Route123_Text_YouLikeGrassMonsTooHaveThis:
 	.string "Oh?\p"
-	.string "Tu aimes aussi les POKéMON du \n"
-	.string "type PLANTE?\p"
+	.string "Tu aimes aussi les Pokémon du \n"
+	.string "type Plante?\p"
 	.string "J'en suis contente, alors prends ça!\n"
 	.string "C'est un témoignage de notre amitié.$"
 
 Route123_Text_CheckTreesWithMyGrassMon:
-	.string "Avec mes POKéMON du type PLANTE, \n"
+	.string "Avec mes Pokémon du type Plante, \n"
 	.string "j'examine les arbres, un peu comme si\l"
 	.string "j'étais un médecin pour les arbres.$"
 
@@ -193,7 +193,7 @@ Route123_Text_RouteSign:
 	.string "{LEFT_ARROW} Route 118$"
 
 Route123_Text_RouteSignMtPyre:
-	.string "{UP_ARROW} MT. PYRE\n"
+	.string "{UP_ARROW} Mt. Pyre\n"
 	.string "«Forbidden to the faint of heart.»$"
 
 Route123_Text_BerryMastersHouse:

@@ -43,10 +43,10 @@ MagmaHideout_3F_1R_Text_Grunt9PostBattle:
 	.string "des bonnets dans cette fournaise?$"
 
 MagmaHideout_3F_1R_Text_Grunt16Intro:
-	.string "Nous avons rejoint la TEAM pour aider\n"
+	.string "Nous avons rejoint la Team pour aider\n"
 	.string "notre leader à concrétiser sa vision.\p"
 	.string "Je me moque que tu appartiennes\n"
-	.string "ou non à la TEAM AQUA.\p"
+	.string "ou non à la Team Aqua.\p"
 	.string "Je ne laisserai personne interférer\n"
 	.string "dans nos plans!$"
 
@@ -55,8 +55,8 @@ MagmaHideout_3F_1R_Text_Grunt16Defeat:
 	.string "Je n'ai rien pu faire.$"
 
 MagmaHideout_3F_1R_Text_Grunt16PostBattle:
-	.string "Ecoute-moi bien.\n"
+	.string "Écoute-moi bien.\n"
 	.string "Ne te trompe pas d'ennemi.\p"
-	.string "N'écoute pas la TEAM AQUA.\n"
+	.string "N'écoute pas la Team Aqua.\n"
 	.string "Ne crois pas leurs mensonges!$"
 

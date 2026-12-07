@@ -15,7 +15,7 @@ BattleFrontier_Lounge4_EventScript_Man::
 
 BattleFrontier_Lounge4_Text_WonderIfInterviewsAiring:
 	.string "Je me demande s'il y aura des interviews\n"
-	.string "de bons DRESSEURS aujourd'hui.$"
+	.string "de bons Dresseurs aujourd'hui.$"
 
 BattleFrontier_Lounge4_Text_IfIOpenedRestaurantHere:
 	.string "Si j'ouvrais un restaurant ici, je\n"

@@ -424,148 +424,148 @@ LilycoveCity_EventScript_DontKnowAboutBerryBlender::
 	return
 
 LilycoveCity_Text_MayShoppingLetsBattle:
-	.string "MAY: Oh, hey?\n"
+	.string "May: Oh, hey?\n"
 	.string "{PLAYER}{KUN}, are you shopping, too?\p"
-	.string "I bought a whole bunch of DOLLS and\n"
-	.string "POSTERS.\p"
+	.string "I bought a whole bunch of Dolls and\n"
+	.string "Posters.\p"
 	.string "Of course, I've also caught a lot of\n"
-	.string "POKéMON, and I'm raising them\l"
+	.string "Pokémon, and I'm raising them\l"
 	.string "properly, too.\p"
 	.string "Actually, I'm more worried if you're\n"
-	.string "raising POKéMON properly, {PLAYER}{KUN}.\p"
+	.string "raising Pokémon properly, {PLAYER}{KUN}.\p"
 	.string "I'll battle with you, so you can show\n"
-	.string "me your POKéMON, {PLAYER}{KUN}.$"
+	.string "me your Pokémon, {PLAYER}{KUN}.$"
 
 LilycoveCity_Text_MayNotRaisingPokemon:
-	.string "MAY: Oh, why? {PLAYER}{KUN}, haven't you\n"
-	.string "been raising your POKéMON?\p"
+	.string "May: Oh, why? {PLAYER}{KUN}, haven't you\n"
+	.string "been raising your Pokémon?\p"
 	.string "That's not a very good showing as a\n"
-	.string "TRAINER…$"
+	.string "Trainer…$"
 
 LilycoveCity_Text_MayBattleMe:
-	.string "MAY: Come on, battle with me, so I can\n"
-	.string "check out your POKéMON!$"
+	.string "May: Come on, battle with me, so I can\n"
+	.string "check out your Pokémon!$"
 
 LilycoveCity_Text_MayWontBeBeaten:
-	.string "MAY: The POKéMON I raised won't be\n"
-	.string "beaten by your POKéMON, {PLAYER}{KUN}!$"
+	.string "May: The Pokémon I raised won't be\n"
+	.string "beaten by your Pokémon, {PLAYER}{KUN}!$"
 
 LilycoveCity_Text_MayDefeat:
 	.string "… … … … … … … …\p"
 	.string "Je me rappelle, {PLAYER}{KUN}, la fois où on\n"
-	.string "a combattu sur la ROUTE 103.\p"
+	.string "a combattu sur la Route 103.\p"
 	.string "Ce combat, {PLAYER}{KUN}, t'a permis de\n"
 	.string "progresser, n'est-ce pas?$"
 
 LilycoveCity_Text_MayGoingBackToLittleroot:
-	.string "MAY: I'm thinking of going back to\n"
-	.string "LITTLEROOT soon.\p"
-	.string "I've caught a decent group of POKéMON,\n"
-	.string "and my POKéDEX is coming along, so\l"
+	.string "May: I'm thinking of going back to\n"
+	.string "Littleroot soon.\p"
+	.string "I've caught a decent group of Pokémon,\n"
+	.string "and my Pokédex is coming along, so\l"
 	.string "I'm going home to show my dad.$"
 
 LilycoveCity_Text_MayYouGoingToCollectBadges:
 	.string "{PLAYER}{KUN}, que vas-tu faire?\p"
-	.string "Rassembler tous les BADGES et relever\n"
-	.string "le défi de la LIGUE POKéMON?\p"
+	.string "Rassembler tous les Badges et relever\n"
+	.string "le défi de la Ligue Pokémon?\p"
 	.string "{PLAYER}{KUN}, pendant que tu rassembles\n"
-	.string "les BADGES, je continue à remplir\l"
-	.string "mon POKéDEX. J'aurai fini avant toi!\p"
-	.string "A plus tard!$"
+	.string "les Badges, je continue à remplir\l"
+	.string "mon Pokédex. J'aurai fini avant toi!\p"
+	.string "À plus tard!$"
 
 LilycoveCity_Text_MayYouGoingToPokemonLeague:
 	.string "{PLAYER}{KUN}, que vas-tu faire?\p"
-	.string "Vas-tu relever le défi de la LIGUE\n"
-	.string "POKéMON?\p"
+	.string "Vas-tu relever le défi de la Ligue\n"
+	.string "Pokémon?\p"
 	.string "Ou vas-tu plutôt remplir ton\n"
-	.string "POKéDEX?\p"
+	.string "Pokédex?\p"
 	.string "Tu as peut-être gagné le combat, mais\n"
-	.string "je complèterai mon POKéDEX avant toi!\p"
-	.string "A plus tard!$"
+	.string "je complèterai mon Pokédex avant toi!\p"
+	.string "À plus tard!$"
 
 LilycoveCity_Text_MayYouGoingToBattleFrontier:
 	.string "{PLAYER}{KUN}, que vas-tu faire?\p"
-	.string "Vas-tu relever le défi de la ZONE DE\n"
-	.string "COMBAT?\p"
+	.string "Vas-tu relever le défi de la Zone de\n"
+	.string "Combat?\p"
 	.string "Ou vas-tu plutôt remplir ton\n"
-	.string "POKéDEX?\p"
+	.string "Pokédex?\p"
 	.string "Tu as peut-être gagné le combat, mais\n"
-	.string "je complèterai mon POKéDEX avant toi!\p"
-	.string "A plus tard!$"
+	.string "je complèterai mon Pokédex avant toi!\p"
+	.string "À plus tard!$"
 
 LilycoveCity_Text_BrendanShoppingLetsBattle:
-	.string "BRENDAN: Oh, hey, it's {PLAYER}.\p"
+	.string "Brendan: Oh, hey, it's {PLAYER}.\p"
 	.string "I'm running an errand for my dad.\n"
-	.string "No, I'm not buying any DOLLS.\p"
+	.string "No, I'm not buying any Dolls.\p"
 	.string "Anyways, it's been a while.\p"
 	.string "Want to have a battle to see who's been\n"
-	.string "raising POKéMON better?$"
+	.string "raising Pokémon better?$"
 
 LilycoveCity_Text_BrendanNoConfidence:
-	.string "BRENDAN: Oh, what's the matter?\n"
+	.string "Brendan: Oh, what's the matter?\n"
 	.string "Don't have the confidence?$"
 
 LilycoveCity_Text_BrendanBattleMe:
-	.string "BRENDAN: Want to battle to see who's\n"
-	.string "been raising POKéMON better?$"
+	.string "Brendan: Want to battle to see who's\n"
+	.string "been raising Pokémon better?$"
 
 LilycoveCity_Text_BrendanWontBeBeaten:
-	.string "BRENDAN: Aww, but you know I'm not\n"
+	.string "Brendan: Aww, but you know I'm not\n"
 	.string "going to lose to no {PLAYER}.$"
 
 LilycoveCity_Text_BrendanDefeat:
 	.string "Hum…\n"
 	.string "T'as bien progressé.\p"
 	.string "Je suis dégoûté! J'avais pourtant un\n"
-	.string "avantage sur toi en tant que DRESSEUR.$"
+	.string "avantage sur toi en tant que Dresseur.$"
 
 LilycoveCity_Text_BrendanGoingBackToLittleroot:
-	.string "BRENDAN: I…\n"
-	.string "I plan on going home to LITTLEROOT.\p"
+	.string "Brendan: I…\n"
+	.string "I plan on going home to Littleroot.\p"
 	.string "You know I'm helping out my dad on his\n"
-	.string "POKéDEX. It's coming together pretty\l"
+	.string "Pokédex. It's coming together pretty\l"
 	.string "decently, so I should go show him.$"
 
 LilycoveCity_Text_BrendanYouGoingToCollectBadges:
 	.string "{PLAYER}, que vas-tu faire?\p"
-	.string "Rassembler tous les BADGES et relever\n"
-	.string "le défi de la LIGUE POKéMON?\p"
+	.string "Rassembler tous les Badges et relever\n"
+	.string "le défi de la Ligue Pokémon?\p"
 	.string "Je vais peut-être faire ça aussi…\p"
 	.string "Enfin, de toute façon, il faut tenir bon!$"
 
 LilycoveCity_Text_BrendanYouGoingToPokemonLeague:
 	.string "{PLAYER}, que vas-tu faire?\p"
 	.string "Maintenant que tu es si robuste, tu vas\n"
-	.string "relever le défi de la LIGUE POKéMON?\p"
+	.string "relever le défi de la Ligue Pokémon?\p"
 	.string "Hé, même moi, si j'entraînais un peu plus\n"
-	.string "mes POKéMON, je pourrais être plus fort\l"
+	.string "mes Pokémon, je pourrais être plus fort\l"
 	.string "que toi, {PLAYER}.\p"
 	.string "Enfin, de toute façon, il faut tenir bon!$"
 
 LilycoveCity_Text_BrendanYouGoingToBattleFrontier:
 	.string "{PLAYER}, que vas-tu faire?\p"
 	.string "Maintenant que tu es si robuste, tu\n"
-	.string "vas t'attaquer à la ZONE DE COMBAT?\p"
+	.string "vas t'attaquer à la Zone de Combat?\p"
 	.string "Ou est-ce que tu vas compléter\n"
-	.string "ton POKéDEX?\p"
-	.string "Comme tu es un très bon DRESSEUR,\n"
-	.string "tu devrais aller à la ZONE DE COMBAT.\p"
+	.string "ton Pokédex?\p"
+	.string "Comme tu es un très bon Dresseur,\n"
+	.string "tu devrais aller à la Zone de Combat.\p"
 	.string "Hé, si j'entraînais un peu plus mes\n"
-	.string "POKéMON, je serais plus fort que toi.\p"
-	.string "J'irai peut-être à la ZONE DE COMBAT.\n"
+	.string "Pokémon, je serais plus fort que toi.\p"
+	.string "J'irai peut-être à la Zone de Combat.\n"
 	.string "Enfin, de toute façon, il faut tenir bon!$"
 
 LilycoveCity_Text_MovedLootIntoHideoutToday:
 	.string "Hum, hum, hum…\p"
 	.string "Aujourd'hui, on a ramené un plus gros\n"
-	.string "butin dans notre PLANQUE secrète…\p"
+	.string "butin dans notre Planque secrète…\p"
 	.string "Qu… Qui es-tu?!\n"
 	.string "Je parlais tout seul!$"
 
 LilycoveCity_Text_ChanceToDoBigThings:
-	.string "Je suis juste un SBIRE, alors je ne\n"
-	.string "sais pas ce que le CHEF pense…\p"
-	.string "Mais en étant dans la TEAM AQUA, je\n"
+	.string "Je suis juste un Sbire, alors je ne\n"
+	.string "sais pas ce que le Chef pense…\p"
+	.string "Mais en étant dans la Team Aqua, je\n"
 	.string "vais réaliser de grandes choses.\p"
 	.string "Qu… Qui es-tu?!\n"
 	.string "Je parlais tout seul!$"
@@ -578,11 +578,11 @@ LilycoveCity_Text_DontGoNearCaveInCove:
 
 LilycoveCity_Text_IfWorldBecomesOurs:
 	.string "Si le monde entier nous appartient,\n"
-	.string "à nous la TEAM AQUA, ce sera aussi un\l"
-	.string "endroit plus agréable pour les POKéMON.$"
+	.string "à nous la Team Aqua, ce sera aussi un\l"
+	.string "endroit plus agréable pour les Pokémon.$"
 
 LilycoveCity_Text_WailmerLeapOutOfWater:
-	.string "Là! WAILMER!\n"
+	.string "Là! Wailmer!\n"
 	.string "Sortez de l'eau maintenant!$"
 
 LilycoveCity_Text_GetLostMessingUpTraining:
@@ -592,9 +592,9 @@ LilycoveCity_Text_GetLostMessingUpTraining:
 
 LilycoveCity_Text_ContestHallInTown:
 	.string "Il y a une SALLE DE CONCOURS\n"
-	.string "POKéMON dans cette ville.\p"
+	.string "Pokémon dans cette ville.\p"
 	.string "Ça veut dire qu'on peut y voir des\n"
-	.string "POKéMON bien dressés venant\l"
+	.string "Pokémon bien dressés venant\l"
 	.string "des quatre coins du pays.\p"
 	.string "Mon cœur déborde d'enthousiasme!$"
 
@@ -604,50 +604,50 @@ LilycoveCity_Text_StrangeCaveInCove:
 
 LilycoveCity_Text_GoingToMoveDeleterForHMs:
 	.string "Je vais apprendre de nouvelles\n"
-	.string "capacités à mon POKéMON pour\l"
-	.string "qu'il participe à un CONCOURS.\p"
-	.string "Alors je vais aller voir l'EFFACEUR DE \n"
-	.string "CAPACITES, pour qu'il lui fasse oublier\l"
+	.string "capacités à mon Pokémon pour\l"
+	.string "qu'il participe à un Concours.\p"
+	.string "Alors je vais aller voir l'Effaceur de \n"
+	.string "Capacités, pour qu'il lui fasse oublier\l"
 	.string "certaines CS.$"
 
 LilycoveCity_Text_ImFromKanto:
-	.string "Je viens de KANTO.\p"
-	.string "La région de HOENN est très belle\n"
+	.string "Je viens de Kanto.\p"
+	.string "La région de Hoenn est très belle\n"
 	.string "avec son eau et sa nature verdoyante.\p"
 	.string "Hum? Attends une seconde…\p"
-	.string "Y aurait-il des POKéMON rares qui\n"
+	.string "Y aurait-il des Pokémon rares qui\n"
 	.string "ne vivent que dans cette zone?$"
 
 LilycoveCity_Text_TeamAquaBeenTrainingWailmer:
-	.string "La TEAM AQUA entraîne ses WAILMER\n"
+	.string "La Team Aqua entraîne ses Wailmer\n"
 	.string "dans la crique.\p"
-	.string "Nous, les MARINS, ça nous gêne! On ne\n"
+	.string "Nous, les Marins, ça nous gêne! On ne\n"
 	.string "peut pas aller en mer avec nos bateaux.$"
 
 LilycoveCity_Text_SomeonePuntedTeamAquaOut:
 	.string "Eh, t'es au courant?\p"
-	.string "Quelqu'un a chassé la TEAM AQUA\n"
+	.string "Quelqu'un a chassé la Team Aqua\n"
 	.string "de la voie que nous empruntons!\p"
-	.string "Les WAILMER ne sont plus dans la\n"
+	.string "Les Wailmer ne sont plus dans la\n"
 	.string "crique, alors on peut à nouveau sortir\l"
 	.string "en mer.$"
 
 LilycoveCity_Text_SomeoneStoleMyPokemon:
 	.string "Je faisais une petite sieste sur la\n"
 	.string "plage, bercée par le bruit des vagues…\p"
-	.string "quand quelqu'un m'a volé mon POKéMON!\p"
+	.string "quand quelqu'un m'a volé mon Pokémon!\p"
 	.string "Qui est le ravisseur?\n"
 	.string "La TEAM AQUA? Est-ce la TEAM AQUA?$"
 
 LilycoveCity_Text_MissingPokemonCameBack:
-	.string "Le POKéMON qui me manquait…\n"
+	.string "Le Pokémon qui me manquait…\n"
 	.string "Il est revenu sans que j'm'en aperçoive!$"
 
 LilycoveCity_Text_ImArtDealer:
 	.string "Je suis MARCHAND D'ART.\p"
 	.string "J'achète et je vends des œuvres d'art,\n"
 	.string "essentiellement des tableaux.\p"
-	.string "J'ai entendu dire que le MUSEE, ici,\n"
+	.string "J'ai entendu dire que le Musée, ici,\n"
 	.string "exposait de magnifiques œuvres…$"
 
 LilycoveCity_Text_SeaRemainsForeverYoung:
@@ -666,10 +666,10 @@ LilycoveCity_Text_TeamAquaRenovatedCavern:
 	.string "Hm, you know of the peculiar cavern\n"
 	.string "in this cove?\p"
 	.string "That had been a natural formation,\n"
-	.string "but then that TEAM AQUA lot came\l"
+	.string "but then that Team Aqua lot came\l"
 	.string "along and made their renovations.\p"
 	.string "They call themselves\n"
-	.string "the «nature-loving TEAM AQUA»!\p"
+	.string "the «nature-loving Team Aqua»!\p"
 	.string "But what they do and what they say\n"
 	.string "don't match at all!$"
 
@@ -677,52 +677,52 @@ LilycoveCity_Text_TeamAquaLotGoneForGood:
 	.string "Cette caverne dans la crique…\p"
 	.string "Je n'avais pas remarqué, mais elle\n"
 	.string "est complètement vide maintenant.\p"
-	.string "Ces vauriens de la TEAM AQUA, ils ont\n"
+	.string "Ces vauriens de la Team Aqua, ils ont\n"
 	.string "dû partir pour de bon.$"
 
 LilycoveCity_Text_CitySign:
-	.string "LILYCOVE CITY\p"
+	.string "Lilycove City\p"
 	.string "«Where the land ends and the\n"
 	.string "sea begins.»$"
 
 LilycoveCity_Text_ContestHallSign:
-	.string "POKéMON CONTEST HALL\n"
-	.string "«The gathering place for TRAINERS!»$"
+	.string "Pokémon Contest Hall\n"
+	.string "«The gathering place for Trainers!»$"
 
 LilycoveCity_Text_MotelSign:
-	.string "COVE LILY MOTEL\p"
-	.string "«Remember us as COVE LILY of\n"
-	.string "LILYCOVE.»$"
+	.string "Cove Lily Motel\p"
+	.string "«Remember us as Cove Lily of\n"
+	.string "Lilycove.»$"
 
 LilycoveCity_Text_MuseumSign:
-	.string "LILYCOVE MUSEUM\p"
-	.string "«POKéMON Masterpiece Collection\n"
+	.string "Lilycove Muséum\p"
+	.string "«Pokémon Masterpiece Collection\n"
 	.string "on exhibit!»$"
 
 LilycoveCity_Text_MuseumSignPlayersExhibit:
-	.string "LILYCOVE MUSEUM\p"
-	.string "«{PLAYER}'s POKéMON Collection\n"
+	.string "Lilycove Muséum\p"
+	.string "«{PLAYER}'s Pokémon Collection\n"
 	.string "on exhibit!»$"
 
 LilycoveCity_Text_HarborSignUnderConstruction:
-	.string "LILYCOVE CITY HARBOR\p"
-	.string "«The ferry S.S. TIDAL is under\n"
-	.string "construction in SLATEPORT CITY.\p"
+	.string "Lilycove City Harbor\p"
+	.string "«The ferry S.S. Tidal is under\n"
+	.string "construction in Slateport City.\p"
 	.string "«Service is scheduled to begin\n"
 	.string "shortly.»$"
 
 LilycoveCity_Text_HarborSign:
-	.string "LILYCOVE CITY HARBOR\p"
+	.string "Lilycove City Harbor\p"
 	.string "«Enjoy a delightful cruise on\n"
-	.string "the ferry S.S. TIDAL.»$"
+	.string "the ferry S.S. Tidal.»$"
 
 LilycoveCity_Text_TrainerFanClubSign:
 	.string "FAN CLUB DES DRESSEURS POKéMON\p"
-	.string "Des noms de DRESSEURS parsèment le\n"
+	.string "Des noms de Dresseurs parsèment le\n"
 	.string "panneau…$"
 
 LilycoveCity_Text_DepartmentStoreSign:
-	.string "LILYCOVE DEPARTMENT STORE\p"
+	.string "Lilycove Department Store\p"
 	.string "«Overflowing with great merchandise\n"
 	.string "and excitement!\p"
 	.string "«A great place to find that something\n"
@@ -730,11 +730,11 @@ LilycoveCity_Text_DepartmentStoreSign:
 
 LilycoveCity_Text_MoveDeletersHouseSign:
 	.string "MOVE DELETER'S HOUSE\p"
-	.string "«Unwanted POKéMON moves deleted.»$"
+	.string "«Unwanted Pokémon moves deleted.»$"
 
 LilycoveCity_Text_DoYouKnowAboutBerryBlender:
 	.string "Tu connais cet appareil appelé\n"
-	.string "MIXEUR?$"
+	.string "Mixeur?$"
 
 LilycoveCity_Text_FasterSpinBetterPokeblocks:
 	.string "Il faut s'y mettre à plusieurs pour que\n"
@@ -746,30 +746,30 @@ LilycoveCity_Text_ExplainBerryBlender:
 	.string "On l'utilise pour fabriquer une sorte de\n"
 	.string "bonbon appelé {POKEBLOCK}.\p"
 	.string "Si tu donnes un bon {POKEBLOCK} à un\n"
-	.string "POKéMON, sa condition va s'améliorer.$"
+	.string "Pokémon, sa condition va s'améliorer.$"
 
 LilycoveCity_Text_HeardTowerCalledSkyPillar:
 	.string "J'ai entendu dire qu'il y aurait une tour\n"
 	.string "au-delà de la mer.\p"
-	.string "Je crois qu'on l'appelle le PILIER\n"
-	.string "CELESTE.$"
+	.string "Je crois qu'on l'appelle le Pilier\n"
+	.string "Céleste.$"
 
 LilycoveCity_Text_SawTallTowerOnRoute131:
 	.string "J'ai vu cette tour immense quelque\n"
-	.string "part près du CHENAL 131.\p"
+	.string "part près du Chenal 131.\p"
 	.string "Est-ce possible?$"
 
 LilycoveCity_Text_JustArrivedAndSawRarePokemon:
 	.string "On vient juste d'arriver ici pour passer\n"
 	.string "notre lune de miel.\p"
-	.string "Et on a vu un POKéMON du type DRAGON\n"
+	.string "Et on a vu un Pokémon du type Dragon\n"
 	.string "voler très haut dans le ciel.\p"
-	.string "Il y a vraiment des POKéMON comme ça\n"
-	.string "à HOENN?$"
+	.string "Il y a vraiment des Pokémon comme ça\n"
+	.string "à Hoenn?$"
 
 LilycoveCity_Text_HoneymoonVowToSeeRarePokemon:
 	.string "Pour notre lune de miel, on a l'intention\n"
-	.string "de voir autant de POKéMON que possible.\p"
+	.string "de voir autant de Pokémon que possible.\p"
 	.string "Alors imagine un peu ce qu'on a pu\n"
-	.string "ressentir en voyant ce POKéMON rare.\p"
+	.string "ressentir en voyant ce Pokémon rare.\p"
 	.string "Il n'y a pas de mots pour l'expliquer!$"

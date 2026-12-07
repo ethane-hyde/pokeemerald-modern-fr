@@ -8,10 +8,10 @@ gText_AccessedSomeonesPC::
 	.string "PC de ??? connecté.$"
 
 gText_StorageSystemOpened::
-	.string "Gestion de Stocks de POKéMON en ligne.$"
+	.string "Gestion de Stocks de Pokémon en ligne.$"
 
 gText_AccessedPlayersPC::
 	.string "PC personnel connecté.$"
 
 gText_AccessedLanettesPC::
-	.string "PC d'ANNETTE connecté.$"
+	.string "PC d'Annette connecté.$"

@@ -52,7 +52,7 @@ AbandonedShip_Rooms_1F_Text_ThaliaPostBattle:
 	.string "paysage, mais j'ai du mal à le croire.$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRegister:
-	.string "Tu es si jeune pour un DRESSEUR!\n"
+	.string "Tu es si jeune pour un Dresseur!\n"
 	.string "Laisse-moi t'enregistrer!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRematchIntro:

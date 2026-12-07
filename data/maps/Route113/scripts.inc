@@ -152,18 +152,18 @@ Route113_Text_RouteSign111:
 	.string "{RIGHT_ARROW} Route 111$"
 
 Route113_Text_RouteSignFallarbor:
-	.string "ROUTE 113\n"
-	.string "{LEFT_ARROW} AUTEQUIA$"
+	.string "Route 113\n"
+	.string "{LEFT_ARROW} Autéquia$"
 
 Route113_Text_TrainerTipsRegisterKeyItems:
-	.string "CONSEILS AUX DRESSEURS\p"
-	.string "Vous pouvez enregistrer un des OBJETS\n"
-	.string "RARES de votre SAC comme fonction\l"
-	.string "du bouton SELECT.\p"
-	.string "Il suffit d'appuyer sur SELECT pour\n"
+	.string "Conseils aux Dresseurs\p"
+	.string "Vous pouvez enregistrer un des Objets\n"
+	.string "Rares de votre Sac comme fonction\l"
+	.string "du bouton Select.\p"
+	.string "Il suffit d'appuyer sur Select pour\n"
 	.string "utiliser l'objet enregistré à votre gré.$"
 
 Route113_Text_GlassWorkshopSign:
-	.string "GLASS WORKSHOP\n"
+	.string "Glass Workshop\n"
 	.string "«Turning Volcanic Ash into Glass Items»$"
 

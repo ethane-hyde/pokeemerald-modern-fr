@@ -63,10 +63,10 @@ VerdanturfTown_FriendshipRatersHouse_EventScript_Pikachu::
 	end
 
 VerdanturfTown_FriendshipRatersHouse_Text_SeeHowMuchPokemonLikesYou:
-	.string "Laisse-moi voir ton POKéMON.\n"
+	.string "Laisse-moi voir ton Pokémon.\n"
 	.string "Je vais regarder s'il t'aime bien.\p"
 	.string "Oh.\n"
-	.string "Ton POKéMON…$"
+	.string "Ton Pokémon…$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou:
 	.string "Il t'adore.\n"
@@ -75,7 +75,7 @@ VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou:
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryHappy:
 	.string "Il semble très heureux.\n"
-	.string "A l'évidence, il t'aime de tout son cœur.$"
+	.string "À l'évidence, il t'aime de tout son cœur.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_LikesYouQuiteALot:
 	.string "Il t'aime beaucoup.\n"
@@ -97,7 +97,7 @@ VerdanturfTown_FriendshipRatersHouse_Text_VeryWary:
 
 VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou:
 	.string "C'est un peu difficile à annoncer…\p"
-	.string "Ton POKéMON te déteste franchement.\n"
+	.string "Ton Pokémon te déteste franchement.\n"
 	.string "Ça ne te met pas un peu mal à l'aise?$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_Pikachu:

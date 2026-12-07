@@ -30,10 +30,10 @@ EverGrandeCity_Text_EnteringVictoryRoad:
 
 EverGrandeCity_Text_EnteringPokemonLeague:
 	.string "ENTREE DE LA LIGUE POKéMON\n"
-	.string "DROIT DEVANT$"
+	.string "Droit Devant$"
 
 EverGrandeCity_Text_CitySign:
-	.string "EVER GRANDE CITY\p"
+	.string "Ever Grande City\p"
 	.string "«The paradise of flowers, the sea,\n"
-	.string "and POKéMON.»$"
+	.string "and Pokémon.»$"
 

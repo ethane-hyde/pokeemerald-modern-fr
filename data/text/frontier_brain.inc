@@ -19,7 +19,7 @@ gText_TuckerDefeatSilver::
 	.string "Grr…\nMais…$"
 
 gText_TuckerWonGold::
-	.string "Ce n'est pas pour rien qu'on m'appelle\nla STAR DU DOME!$"
+	.string "Ce n'est pas pour rien qu'on m'appelle\nla Star du Dôme!$"
 
 gText_TuckerDefeatGold::
 	.string "Ha, ha, ha!\nTu m'amuses!$"
@@ -65,7 +65,7 @@ gText_GretaDefeatGold::
 
 @ Battle Palace
 gText_SpenserWonSilver::
-	.string "Tes POKéMON sont nuls!\nEt toi, tu es une mauviette!$"
+	.string "Tes Pokémon sont nuls!\nEt toi, tu es une mauviette!$"
 
 gText_SpenserDefeatSilver::
 	.string "Ah…\nJe ne m'attendais pas à ça…$"

@@ -123,14 +123,14 @@ VictoryRoad_1F_EventScript_Katelynn::
 	end
 
 VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore:
-	.string "TIMMY: Salut, {PLAYER}!\p"
+	.string "Timmy: Salut, {PLAYER}!\p"
 	.string "J'parie que ça t'surprend de m'voir ici!\p"
 	.string "J'ai fait le chemin jusqu'ici, et c'est\n"
 	.string "grâce à toi!\p"
 	.string "{PLAYER}, le fait de perdre contre toi\n"
 	.string "l'autre fois m'a rendu plus fort!\p"
 	.string "Mais je ne perdrai plus maintenant!\p"
-	.string "Je vais gagner! Pour les POKéMON qui\n"
+	.string "Je vais gagner! Pour les Pokémon qui\n"
 	.string "m'ont donné courage et force!\p"
 	.string "OK… Me voilà!$"
 
@@ -139,12 +139,12 @@ VictoryRoad_1F_Text_WallyEntranceDefeat:
 	.string "{PLAYER}, quelle force tu as quand même!$"
 
 VictoryRoad_1F_Text_WallyPostEntranceBattle:
-	.string "TIMMY: Je n'ai pas réussi à te battre\n"
+	.string "Timmy: Je n'ai pas réussi à te battre\n"
 	.string "aujourd'hui, {PLAYER}, mais un de ces\l"
 	.string "jours, je t'aurai!$"
 
 VictoryRoad_1F_Text_WallyIntro:
-	.string "TIMMY: Salut, {PLAYER}!\p"
+	.string "Timmy: Salut, {PLAYER}!\p"
 	.string "Je suis devenu plus fort!\n"
 	.string "Il faut que j'te montre, {PLAYER}!\p"
 	.string "OK… J'arrive!$"
@@ -154,10 +154,10 @@ VictoryRoad_1F_Text_WallyDefeat:
 	.string "{PLAYER}, quelle force tu as quand même!$"
 
 VictoryRoad_1F_Text_WallyPostBattle:
-	.string "TIMMY: Je n'ai pas réussi à te battre\n"
+	.string "Timmy: Je n'ai pas réussi à te battre\n"
 	.string "aujourd'hui, {PLAYER}, mais un de ces\l"
 	.string "jours, je t'aurai…\p"
-	.string "Et j'affronterai la LIGUE POKéMON!$"
+	.string "Et j'affronterai la Ligue Pokémon!$"
 
 VictoryRoad_1F_Text_EdgarIntro:
 	.string "J'ai fait ça plus d'une fois, mais la\n"
@@ -168,7 +168,7 @@ VictoryRoad_1F_Text_EdgarDefeat:
 
 VictoryRoad_1F_Text_EdgarPostBattle:
 	.string "T'as fait un bon bout d'chemin. Continue\n"
-	.string "sur ta lancée et deviens le MAITRE!\l"
+	.string "sur ta lancée et deviens le Maître!\l"
 	.string "S'il y en a un qui peut réussir,\l"
 	.string "c'est bien toi.$"
 
@@ -183,21 +183,21 @@ VictoryRoad_1F_Text_AlbertDefeat:
 VictoryRoad_1F_Text_AlbertPostBattle:
 	.string "J'ai perdu à ce niveau…\p"
 	.string "Je n'ai donc pas les qualifications\n"
-	.string "requises pour être le MAITRE…$"
+	.string "requises pour être le Maître…$"
 
 VictoryRoad_1F_Text_HopeIntro:
 	.string "Cette route difficile et sans fin\n"
-	.string "porte bien son nom de VICTOIRE.$"
+	.string "porte bien son nom de Victoire.$"
 
 VictoryRoad_1F_Text_HopeDefeat:
 	.string "Ton style de combat est génial…$"
 
 VictoryRoad_1F_Text_HopePostBattle:
 	.string "Tu sembles avoir le potentiel pour\n"
-	.string "devenir le MAITRE.$"
+	.string "devenir le Maître.$"
 
 VictoryRoad_1F_Text_QuincyIntro:
-	.string "Qu'est-ce que la ROUTE VICTOIRE?\n"
+	.string "Qu'est-ce que la Route Victoire?\n"
 	.string "Je te le dirai quand tu gagneras!$"
 
 VictoryRoad_1F_Text_QuincyDefeat:
@@ -206,10 +206,10 @@ VictoryRoad_1F_Text_QuincyDefeat:
 
 VictoryRoad_1F_Text_QuincyPostBattle:
 	.string "Sortir d'ici sain et sauf, c'est\n"
-	.string "le dernier test pour les DRESSEURS\l"
-	.string "qui veulent devenir MAITRE POKéMON.\p"
+	.string "le dernier test pour les Dresseurs\l"
+	.string "qui veulent devenir Maître Pokémon.\p"
 	.string "C'est pour cela qu'on appelle ce lieu\n"
-	.string "la ROUTE VICTOIRE.$"
+	.string "la Route Victoire.$"
 
 VictoryRoad_1F_Text_KatelynnIntro:
 	.string "Je n'ai rien à dire à quelqu'un qui est\n"

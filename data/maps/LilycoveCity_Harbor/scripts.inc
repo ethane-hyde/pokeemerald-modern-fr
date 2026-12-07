@@ -549,16 +549,16 @@ LilycoveCity_Harbor_Text_FerryUnavailable:
 
 LilycoveCity_Harbor_Text_MayISeeYourTicket:
 	.string "Bonjour. C'est pour le ferry?\n"
-	.string "Puis-je voir votre PASSE BATEAU?$"
+	.string "Puis-je voir votre Passe Bateau?$"
 
 LilycoveCity_Harbor_Text_NoTicket:
-	.string "{PLAYER} n'a pas le PASSE BATEAU…\p"
+	.string "{PLAYER} n'a pas le Passe Bateau…\p"
 	.string "Je suis désolée.\p"
-	.string "Il vous faut un PASSE BATEAU pour\n"
+	.string "Il vous faut un Passe Bateau pour\n"
 	.string "embarquer sur le ferry.$"
 
 LilycoveCity_Harbor_Text_FlashTicketWhereTo:
-	.string "{PLAYER} montre le PASSE BATEAU…\p"
+	.string "{PLAYER} montre le Passe Bateau…\p"
 	.string "Parfait! Tout y est!\p"
 	.string "Et où souhaitez-vous aller?$"
 
@@ -566,10 +566,10 @@ LilycoveCity_Harbor_Text_SailAnotherTime:
 	.string "Revenez une autre fois!$"
 
 LilycoveCity_Harbor_Text_SlateportItIs:
-	.string "Alors, cap sur POIVRESSEL!$"
+	.string "Alors, cap sur Poivressel!$"
 
 LilycoveCity_Harbor_Text_BattleFrontierItIs:
-	.string "Alors, cap sur la ZONE DE COMBAT!$"
+	.string "Alors, cap sur la Zone de Combat!$"
 
 LilycoveCity_Harbor_Text_PleaseBoard:
 	.string "Veuillez monter sur le ferry et\n"
@@ -585,8 +585,8 @@ LilycoveCity_Harbor_Text_SailorFerryUnavailable:
 	.string "du CHANTIER NAVAL de POIVRESSEL.$"
 
 LilycoveCity_Harbor_Text_SailorFerryAvailable:
-	.string "Le ferry LE MARINA est enfin\n"
+	.string "Le ferry Le Marina est enfin\n"
 	.string "opérationnel.\p"
-	.string "Les gens du CHANTIER NAVAL de\n"
-	.string "POIVRESSEL ont dû travailler dur.\p"
+	.string "Les gens du Chantier Naval de\n"
+	.string "Poivressel ont dû travailler dur.\p"
 	.string "Maintenant, à mon tour de bosser!$"

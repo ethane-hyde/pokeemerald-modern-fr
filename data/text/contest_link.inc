@@ -28,12 +28,12 @@ gText_MoveUsedMostOften::
 	.string "{STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
 
 gText_MostImpressiveMon::
-	.string "POKéMON le plus impressionnant:\n"
+	.string "Pokémon le plus impressionnant:\n"
 	.string "{STR_VAR_2} de {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
 
 gText_SetEventNumX2::
 	.string "Set event: No. {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
 
 gText_LinkTVProgramWillNotBeMadeTrainerLost::
-	.string "Le DRESSEUR a perdu. Aucun\n"
+	.string "Le Dresseur a perdu. Aucun\n"
 	.string "programme télé ne sera donc diffusé.{PAUSE_UNTIL_PRESS}$"

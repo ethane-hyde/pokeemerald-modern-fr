@@ -58,7 +58,7 @@ LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM:
 	.string "Une capacité offensive…\n"
 	.string "Une capacité défensive…\p"
 	.string "Ce n'est pas facile de savoir quelle CT\n"
-	.string "doit apprendre un POKéMON…$"
+	.string "doit apprendre un Pokémon…$"
 
 LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs:
 	.string "Il y a tellement de CT différentes.\p"
@@ -67,6 +67,6 @@ LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs:
 
 LilycoveCity_DepartmentStore_4F_Text_PokemonOnlyHaveFourMoves:
 	.string "J'aimerais bien avoir toutes les sortes\n"
-	.string "de CT, mais un POKéMON ne peut\l"
+	.string "de CT, mais un Pokémon ne peut\l"
 	.string "apprendre que quatre capacités.$"
 

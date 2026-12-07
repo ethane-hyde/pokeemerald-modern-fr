@@ -24,8 +24,8 @@ RustboroCity_CuttersHouse_EventScript_Lass::
 RustboroCity_CuttersHouse_Text_YouCanPutThisHMToGoodUse:
 	.string "Ton air déterminé…\n"
 	.string "La souplesse de tes mouvements…\p"
-	.string "Tes POKéMON bien entraînés…\n"
-	.string "Tu es à l'évidence un DRESSEUR averti!\p"
+	.string "Tes Pokémon bien entraînés…\n"
+	.string "Tu es à l'évidence un Dresseur averti!\p"
 	.string "Non, attends, ne dis rien!\n"
 	.string "Je devine tout rien qu'à te voir.\p"
 	.string "Je suis sûr que tu seras capable\n"
@@ -45,8 +45,8 @@ RustboroCity_CuttersHouse_Text_ExplainCut:
 	.string "have to teach the move. It just works.$"
 
 RustboroCity_CuttersHouse_Text_DadHelpedClearLandOfTrees:
-	.string "Quand ils ont agrandi MEROUVILLE,\n"
+	.string "Quand ils ont agrandi Mérouville,\n"
 	.string "mon papa les a aidés.\p"
-	.string "Il a fait utiliser COUPE à son POKéMON\n"
+	.string "Il a fait utiliser Coupe à son Pokémon\n"
 	.string "pour qu'il déboise le terrain.$"
 

@@ -221,25 +221,25 @@ BattleFrontier_BattlePyramidTop_Movement_CameraPanUp:
 BattleFrontier_BattlePyramidTop_Text_ReachedSummitUpYouGo:
 	.string "Ça me fait plaisir de vous revoir!\n"
 	.string "Vous avez atteint le sommet de la\l"
-	.string "PYRAMIDE DE COMBAT!\p"
+	.string "Pyramide de Combat!\p"
 	.string "De là-haut, la vue est formidable.\p"
-	.string "C'est un endroit réservé aux DRESSEURS\n"
-	.string "qui ont conquis la PYRAMIDE.\p"
+	.string "C'est un endroit réservé aux Dresseurs\n"
+	.string "qui ont conquis la Pyramide.\p"
 	.string "Je vous en prie!\n"
 	.string "Allez-y!$"
 
 BattleFrontier_BattlePyramidTop_Text_PlayerConqueredPyramid:
-	.string "Le nouveau conquérant de la PYRAMIDE!\n"
+	.string "Le nouveau conquérant de la Pyramide!\n"
 	.string "Vous entendrez parler de {PLAYER}!$"
 
 BattleFrontier_BattlePyramidTop_Text_ChiefBeatYouHere:
 	.string "Ça me fait plaisir de vous revoir!\p"
 	.string "Malheureusement, vous n'êtes que\n"
 	.string "deuxième!\p"
-	.string "Notre chef a conquis la PYRAMIDE\n"
+	.string "Notre chef a conquis la Pyramide\n"
 	.string "avant vous.\p"
 	.string "Cependant…\n"
-	.string "Vous êtes un vrai DRESSEUR!\p"
+	.string "Vous êtes un vrai Dresseur!\p"
 	.string "Vous pouvez vous imposer et\n"
 	.string "déposséder notre chef de sa victoire!\p"
 	.string "Je vous en prie! Faites preuve d'encore\n"
@@ -251,15 +251,15 @@ BattleFrontier_BattlePyramidTop_Text_ExplorationsAreGrandestAdventure:
 	.string "plus belle des aventures, non?\p"
 	.string "Avec pour seul bagage, son esprit…\p"
 	.string "Sa force!\p"
-	.string "Ses POKéMON!\p"
+	.string "Ses Pokémon!\p"
 	.string "Et surtout, une bonne dose de bravoure\n"
 	.string "pour pouvoir affronter l'inconnu…$"
 
 BattleFrontier_BattlePyramidTop_Text_ImPyramidKingBrandon:
 	.string "Oui, c'est une vie grandiose!\n"
 	.string "Oui, grandiose!\p"
-	.string "Je suis BAYAR!\p"
-	.string "Je suis le ROI PYRAMIDE! C'est moi qui\n"
+	.string "Je suis Bayar!\p"
+	.string "Je suis le Roi Pyramide! C'est moi qui\n"
 	.string "m'occupe de cet endroit.\p"
 	.string "Tout le monde m'appelle le chef!\p"
 	.string "Si tu es là, c'est que tu ne manques pas\n"
@@ -272,21 +272,21 @@ BattleFrontier_BattlePyramidTop_Text_BringCourageToOurBattle:
 	.string "Tu vas devoir faire preuve de bravoure!$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonFrontierPassPlease:
-	.string "BAYAR: Ah, ah, ah! Grandiose!\n"
+	.string "Bayar: Ah, ah, ah! Grandiose!\n"
 	.string "Absolument grandiose!\p"
 	.string "Bravo! On va entendre parler de toi!\n"
-	.string "Ton PASSE ZONE, s'il te plaît!$"
+	.string "Ton Passe Zone, s'il te plaît!$"
 
 BattleFrontier_BattlePyramidTop_Text_ReceivedBraveSymbol:
-	.string "Le SYMBOLE BRAVOURE a été ajouté\n"
-	.string "sur le PASSE ZONE!$"
+	.string "Le Symbole Bravoure a été ajouté\n"
+	.string "sur le Passe Zone!$"
 
 BattleFrontier_BattlePyramidTop_Text_LookForwardToNextMeeting:
 	.string "J'ai hâte de te revoir, jeune\n"
 	.string "nomade!$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonYouveReturned:
-	.string "BAYAR: Tu es enfin de retour…\p"
+	.string "Bayar: Tu es enfin de retour…\p"
 	.string "Ta soif d'aventure émane du plus\n"
 	.string "profond de ton cœur…\p"
 	.string "Oui… J'étais comme toi quand\n"
@@ -308,7 +308,7 @@ BattleFrontier_BattlePyramidTop_Text_EverythingYouHave:
 	.string "Je suis prêt!$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonRemarkableHaveThis:
-	.string "BAYAR: Ah, ah, ah!\n"
+	.string "Bayar: Ah, ah, ah!\n"
 	.string "Remarquable!\l"
 	.string "Tout simplement grandiose!\p"
 	.string "Jeune nomade…\p"
@@ -316,7 +316,7 @@ BattleFrontier_BattlePyramidTop_Text_BrandonRemarkableHaveThis:
 	.string "Tiens, prends ça!$"
 
 BattleFrontier_BattlePyramidTop_Text_BraveSymbolTookGoldenShine:
-	.string "Le SYMBOLE BRAVOURE a pris une couleur\n"
+	.string "Le Symbole Bravoure a pris une couleur\n"
 	.string "dorée!$"
 
 BattleFrontier_BattlePyramidTop_Text_FarewellForNow:

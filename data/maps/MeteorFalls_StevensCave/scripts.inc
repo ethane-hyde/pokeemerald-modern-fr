@@ -107,10 +107,10 @@ MeteorFalls_StevensCave_Text_ArceusEvent2:
 	.string "Fufufu… who knows…$"
 
 MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
-	.string "PIERRE: Oh, waouh, {PLAYER}{KUN}. Je suis\n"
+	.string "Pierre: Oh, waouh, {PLAYER}{KUN}. Je suis\n"
 	.string "surpris que tu aies su où me trouver.\p"
 	.string "Est-ce que… tu me considères juste\n"
-	.string "comme un maniaque du type ROCHE?\p"
+	.string "comme un maniaque du type Roche?\p"
 	.string "Non, je ne pense pas…\p"
 	.string "Nous nous sommes battus côte à côte\n"
 	.string "au CENTRE SPATIAL d'ALGATIA.\p"

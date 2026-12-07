@@ -301,16 +301,16 @@ BattleFrontier_BattlePikeThreePathRoom_Text_SaveChallengeAndQuit:
 
 BattleFrontier_BattlePikeThreePathRoom_Text_RetireFromChallenge:
 	.string "Voulez-vous abandonner ce\n"
-	.string "défi du COMBAT HASARD?$"
+	.string "défi du Combat Hasard?$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_AwaitingReturnSaveBeforeResume:
 	.string "Nous attendions votre retour…\p"
-	.string "Avant de reprendre le COMBAT HASARD,\n"
+	.string "Avant de reprendre le Combat Hasard,\n"
 	.string "je dois sauvegarder la partie…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_PleaseEnjoyChallenge:
-	.string "Bonne chance pour ce COMBAT\n"
-	.string "HASARD…$"
+	.string "Bonne chance pour ce Combat\n"
+	.string "Hasard…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SavingYourData:
 	.string "Je sauvegarde vos données…\n"
@@ -342,10 +342,10 @@ BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutLeftPath:
 
 BattleFrontier_BattlePikeThreePathRoom_Text_AromaOfPokemon:
 	.string "Il me semble y distinguer l'odeur\n"
-	.string "caractéristique des POKéMON…$"
+	.string "caractéristique des Pokémon…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_PresenceOfPeople:
-	.string "Il y a… un DRESSEUR?\n"
+	.string "Il y a… un Dresseur?\n"
 	.string "Je ressens une présence…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_HeardWhispering:

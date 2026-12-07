@@ -21,25 +21,25 @@ BerryBlender_Text_KnowHowToMakePokeblocks:
 	.string "Tu sais comment créer un {POKEBLOCK}?$"
 
 BerryBlender_Text_LetsBerryBlender:
-	.string "Dans ce cas, allons-y!\pC'est parti pour le MIXEUR!$"
+	.string "Dans ce cas, allons-y!\pC'est parti pour le Mixeur!$"
 
 BerryBlender_Text_ExplainBerryBlending:
-	.string "Dans ce cas, je vais t'expliquer.\pNe t'inquiète pas, c'est simple comme\nbonjour.\pLorsque la flèche du MIXEUR passe\ndevant ton marqueur, appuie simplement\lsur le bouton A.\pVoilà, c'est tout.\nEssaie, tu verras, c'est enfantin.$"
+	.string "Dans ce cas, je vais t'expliquer.\pNe t'inquiète pas, c'est simple comme\nbonjour.\pLorsque la flèche du Mixeur passe\ndevant ton marqueur, appuie simplement\lsur le bouton A.\pVoilà, c'est tout.\nEssaie, tu verras, c'est enfantin.$"
 
 BerryBlender_Text_DontHaveAnyBerries:
-	.string "Oh?\nTu n'as pas de BAIE?\pSans BAIE, il est impossible de créer\ndes {POKEBLOCK}S.$"
+	.string "Oh?\nTu n'as pas de Baie?\pSans Baie, il est impossible de créer\ndes {POKEBLOCK}S.$"
 
 BerryBlender_Text_CanHaveOneOfMyBerries:
-	.string "Bon, ça ne va pas du tout, n'est-ce pas?\pSi ça ne te gêne pas de prendre mes\nrestes, je peux te donner une BAIE.\pComme ça, on peut créer des {POKEBLOCK}S\navec le MIXEUR.$"
+	.string "Bon, ça ne va pas du tout, n'est-ce pas?\pSi ça ne te gêne pas de prendre mes\nrestes, je peux te donner une Baie.\pComme ça, on peut créer des {POKEBLOCK}S\navec le Mixeur.$"
 
 BerryBlender_Text_DontHaveAnyBerriesToSpare:
-	.string "S'il me restait des BAIES, je t'en\ndonnerais volontiers une…\pMais, aujourd'hui, je n'ai plus de BAIE\nà partager. Ce sera pour une autre fois.$"
+	.string "S'il me restait des Baies, je t'en\ndonnerais volontiers une…\pMais, aujourd'hui, je n'ai plus de Baie\nà partager. Ce sera pour une autre fois.$"
 
 BerryBlender_Text_PokeblockCaseIsFull:
-	.string "Mais ta BOITE {POKEBLOCK}S est pleine.\pTu devrais utiliser des {POKEBLOCK}S et\nrevenir me voir.$"
+	.string "Mais ta Boîte {POKEBLOCK}S est pleine.\pTu devrais utiliser des {POKEBLOCK}S et\nrevenir me voir.$"
 
 BerryBlender_Text_DontHavePokeblockCase:
-	.string "Mais tu n'as pas de BOITE {POKEBLOCK}S.\pTrouve une BOITE {POKEBLOCK}S et\nreviens me voir.$"
+	.string "Mais tu n'as pas de Boîte {POKEBLOCK}S.\pTrouve une Boîte {POKEBLOCK}S et\nreviens me voir.$"
 
 BerryBlender_Text_LetsGetBlendingAlready:
 	.string "C'est parti pour le mélange!$"
@@ -60,19 +60,19 @@ BerryBlender_Text_KnowHowToMakePokeblocks2:
 	.string "Tu sais comment créer un {POKEBLOCK}, non?$"
 
 BerryBlender_Text_LetsBerryBlender2:
-	.string "Dans ce cas, allons-y!\pC'est parti pour le MIXEUR!$"
+	.string "Dans ce cas, allons-y!\pC'est parti pour le Mixeur!$"
 
 BerryBlender_Text_ExplainBerryBlending2:
-	.string "Dans ce cas, je vais t'expliquer.\pLorsque la flèche du MIXEUR passe\ndevant ton marqueur, appuie simplement\lsur le bouton A.\pVoilà, c'est tout.\nC'est trop facile, tu verras!$"
+	.string "Dans ce cas, je vais t'expliquer.\pLorsque la flèche du Mixeur passe\ndevant ton marqueur, appuie simplement\lsur le bouton A.\pVoilà, c'est tout.\nC'est trop facile, tu verras!$"
 
 BerryBlender_Text_DontHaveAnyBerries2:
-	.string "Oh?\nTu n'as pas de BAIE?\pSans BAIE, il est impossible de créer\ndes {POKEBLOCK}S.\pRepasse quand tu auras quelques BAIES\nà mixer.$"
+	.string "Oh?\nTu n'as pas de Baie?\pSans Baie, il est impossible de créer\ndes {POKEBLOCK}S.\pRepasse quand tu auras quelques Baies\nà mixer.$"
 
 BerryBlender_Text_PokeblockCaseIsFull2:
-	.string "Mais ta BOITE {POKEBLOCK}S est pleine.\pTu devrais utiliser des {POKEBLOCK}S et\nrepasser.$"
+	.string "Mais ta Boîte {POKEBLOCK}S est pleine.\pTu devrais utiliser des {POKEBLOCK}S et\nrepasser.$"
 
 BerryBlender_Text_DontHavePokeblockCase2:
-	.string "Mais tu n'as pas de BOITE {POKEBLOCK}S.\pTrouve une BOITE {POKEBLOCK}S et\nrepasse nous voir.$"
+	.string "Mais tu n'as pas de Boîte {POKEBLOCK}S.\pTrouve une Boîte {POKEBLOCK}S et\nrepasse nous voir.$"
 
 @ Unused
 BerryBlender_Text_MakePokeblocksWithOurGroup:
@@ -89,31 +89,31 @@ BerryBlender_Text_KnowHowToMakePokeblocks3:
 	.string "Bien sûr, tu dois savoir comment créer\nun {POKEBLOCK}. N'est-ce pas que tu sais?$"
 
 BerryBlender_Text_LetsBerryBlender3:
-	.string "Dans ce cas, allons-y!\pC'est parti pour le MIXEUR!$"
+	.string "Dans ce cas, allons-y!\pC'est parti pour le Mixeur!$"
 
 BerryBlender_Text_ExplainBerryBlending3:
-	.string "Pas possible!\pDans ce cas, je vais t'expliquer.\pLorsque la flèche du MIXEUR passe\ndevant ton marqueur, appuie simplement\lsur le bouton A.\pVoilà, c'est tout.\nC'est trop facile, tu verras!$"
+	.string "Pas possible!\pDans ce cas, je vais t'expliquer.\pLorsque la flèche du Mixeur passe\ndevant ton marqueur, appuie simplement\lsur le bouton A.\pVoilà, c'est tout.\nC'est trop facile, tu verras!$"
 
 BerryBlender_Text_DontHaveAnyBerries3:
-	.string "Oh?\nTu n'as pas de BAIE?\pSans BAIE, il est impossible de créer\ndes {POKEBLOCK}S.\pJe reste ici pour faire des {POKEBLOCK}S.\nReviens dès que tu auras quelques\lBAIES!$"
+	.string "Oh?\nTu n'as pas de Baie?\pSans Baie, il est impossible de créer\ndes {POKEBLOCK}S.\pJe reste ici pour faire des {POKEBLOCK}S.\nReviens dès que tu auras quelques\lBaies!$"
 
 BerryBlender_Text_PokeblockCaseIsFull3:
-	.string "Mais ta BOITE {POKEBLOCK}S est pleine.\pTu devrais utiliser des {POKEBLOCK}S et\nrepasser.$"
+	.string "Mais ta Boîte {POKEBLOCK}S est pleine.\pTu devrais utiliser des {POKEBLOCK}S et\nrepasser.$"
 
 BerryBlender_Text_DontHavePokeblockCase3:
-	.string "Mais tu n'as pas de BOITE {POKEBLOCK}S.\pTrouve une BOITE {POKEBLOCK}S et\nrepasse.$"
+	.string "Mais tu n'as pas de Boîte {POKEBLOCK}S.\pTrouve une Boîte {POKEBLOCK}S et\nrepasse.$"
 
 BerryBlender_Text_SetNewBlenderRecord:
-	.string "Aujourd'hui, je vais battre le record\nde vitesse du MIXEUR!$"
+	.string "Aujourd'hui, je vais battre le record\nde vitesse du Mixeur!$"
 
 BerryBlender_Text_LookGoodAtBlendingJoinUs:
 	.string "Dis, toi!\nJe suis sûre que tu sais bien mixer!\lTu veux te joindre à nous?$"
 
 BerryBlender_Text_MakeDeliciousPokeblocks:
-	.string "Je vais faire de délicieux {POKEBLOCK}S\npour rendre mes POKéMON plus gracieux.$"
+	.string "Je vais faire de délicieux {POKEBLOCK}S\npour rendre mes Pokémon plus gracieux.$"
 
 BerryBlender_Text_SaveGameBeforeBerryBlenderLink:
-	.string "Il va être possible de créer des\n{POKEBLOCK}S entre amis en utilisant\ldes BAIES avec le MIXEUR.\pVoulez-vous sauvegarder la partie\navant de vous connecter avec vos amis?$"
+	.string "Il va être possible de créer des\n{POKEBLOCK}S entre amis en utilisant\ldes Baies avec le Mixeur.\pVoulez-vous sauvegarder la partie\navant de vous connecter avec vos amis?$"
 
 BerryBlender_Text_SearchingForFriends:
 	.string "Recherche d'amis…\n… … Bouton B: Annuler$"
@@ -128,28 +128,28 @@ BerryBlender_Text_AllPlayersArrived:
 	.string "{STR_VAR_1}, {STR_VAR_2} et\n{STR_VAR_3} arrivent.$"
 
 BerryBlender_Text_NoBerriesLink:
-	.string "Vous n'avez pas de BAIES.\nImpossible d'utiliser le MIXEUR.$"
+	.string "Vous n'avez pas de Baies.\nImpossible d'utiliser le Mixeur.$"
 
 BerryBlender_Text_PokeblockCaseIsFullLink:
-	.string "Votre BOITE {POKEBLOCK}S est pleine.\nImpossible d'utiliser le MIXEUR.$"
+	.string "Votre Boîte {POKEBLOCK}S est pleine.\nImpossible d'utiliser le Mixeur.$"
 
 BerryBlender_Text_DontHavePokeblockCaseLink:
-	.string "Vous n'avez pas de BOITE {POKEBLOCK}S.\nImpossible d'utiliser le MIXEUR.$"
+	.string "Vous n'avez pas de Boîte {POKEBLOCK}S.\nImpossible d'utiliser le Mixeur.$"
 
 BerryBlender_Text_LoveMakingPokeblocks:
-	.string "J'aime bien faire des {POKEBLOCK}S.\pJ'ai toujours quelques BAIES sur moi.$"
+	.string "J'aime bien faire des {POKEBLOCK}S.\pJ'ai toujours quelques Baies sur moi.$"
 
 BerryBlender_Text_MakePokeblocksUsingBerryBlender:
-	.string "Si ça te dit, on peut faire quelques\n{POKEBLOCK}S ensemble à l'aide du MIXEUR.$"
+	.string "Si ça te dit, on peut faire quelques\n{POKEBLOCK}S ensemble à l'aide du Mixeur.$"
 
 BerryBlender_Text_DontHaveAnyBerriesHaveOne:
-	.string "Oh?\nTu n'as pas de BAIES?\pBon, ça n'fait rien pour l'instant, hein?\pSi tu t'en fiches d'avoir les restes,\ntu peux prendre une de mes BAIES.$"
+	.string "Oh?\nTu n'as pas de Baies?\pBon, ça n'fait rien pour l'instant, hein?\pSi tu t'en fiches d'avoir les restes,\ntu peux prendre une de mes Baies.$"
 
 BerryBlender_Text_UseItToMakePokeblocksTogether:
-	.string "On va s'en servir pour faire des {POKEBLOCK}S\nensemble avec le MIXEUR.$"
+	.string "On va s'en servir pour faire des {POKEBLOCK}S\nensemble avec le Mixeur.$"
 
 BerryBlender_Text_DontHaveAnyBerriesNoneToSpare:
-	.string "Oh?\nTu n'as pas de BAIES?\pS'il m'en restait, je t'en donnerais\nune avec grand plaisir…\pMais je n'en ai aucune en réserve\naujourd'hui. Désolé.$"
+	.string "Oh?\nTu n'as pas de Baies?\pS'il m'en restait, je t'en donnerais\nune avec grand plaisir…\pMais je n'en ai aucune en réserve\naujourd'hui. Désolé.$"
 
 BerryBlender_EventScript_BerryBlender1::
 	lockall

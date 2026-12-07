@@ -27,14 +27,14 @@ VerdanturfTown_PokemonCenter_1F_EventScript_ExpertM::
 	end
 
 VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon:
-	.string "Tu n'es pas un vrai DRESSEUR\n"
-	.string "si tu ne crois pas en tes POKéMON.\p"
+	.string "Tu n'es pas un vrai Dresseur\n"
+	.string "si tu ne crois pas en tes Pokémon.\p"
 	.string "Pour réussir, il faut avoir une entière\n"
-	.string "confiance en ses POKéMON.$"
+	.string "confiance en ses Pokémon.$"
 
 VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent:
-	.string "Si les gens viennent à VERGAZON…\p"
-	.string "c'est pour la TENTE DE COMBAT, bien sûr.\p"
+	.string "Si les gens viennent à Vergazon…\p"
+	.string "c'est pour la Tente de Combat, bien sûr.\p"
 	.string "Tiens, toi par exemple. Que viens-tu\n"
 	.string "faire ici?$"
 

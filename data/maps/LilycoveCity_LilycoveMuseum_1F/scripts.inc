@@ -162,15 +162,15 @@ LilycoveCity_LilycoveMuseum_1F_EventScript_FatMan::
 	end
 
 LilycoveCity_LilycoveMuseum_1F_Text_WelcomeToLilycoveMuseum:
-	.string "Bienvenue au MUSEE NENUCRIQUE.\p"
+	.string "Bienvenue au Musée Nénucrique.\p"
 	.string "Prenez le temps d'apprécier notre\n"
-	.string "superbe collection sur les POKéMON.$"
+	.string "superbe collection sur les Pokémon.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings:
-	.string "Je suis le CONSERVATEUR de ce\n"
-	.string "MUSEE des beaux-arts.\p"
+	.string "Je suis le Conservateur de ce\n"
+	.string "Musée des beaux-arts.\p"
 	.string "C'est encourageant de voir quelqu'un\n"
-	.string "d'aussi jeune dans notre MUSEE.\p"
+	.string "d'aussi jeune dans notre Musée.\p"
 	.string "As-tu déjà vu notre collection de\n"
 	.string "tableaux?$"
 
@@ -179,8 +179,8 @@ LilycoveCity_LilycoveMuseum_1F_Text_NotDisturbYouTakeYourTime:
 	.string "Prends tout ton temps.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HaveYouAnInterestInPaintings:
-	.string "Oh? Tu m'as tout l'air d'un DRESSEUR\n"
-	.string "de POKéMON.\p"
+	.string "Oh? Tu m'as tout l'air d'un Dresseur\n"
+	.string "de Pokémon.\p"
 	.string "Et tu t'intéresses également à la\n"
 	.string "peinture?$"
 
@@ -204,38 +204,38 @@ LilycoveCity_LilycoveMuseum_1F_Text_OddLandscapeFantasticScenery:
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBeautifulWoman:
 	.string "C'est la représentation d'une\n"
-	.string "charmante femme avec un POKéMON\l"
+	.string "charmante femme avec un Pokémon\l"
 	.string "sur ses genoux.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfLegendaryPokemon:
-	.string "C'est la représentation d'un POKéMON\n"
+	.string "C'est la représentation d'un Pokémon\n"
 	.string "légendaire de l'ancien temps.\p"
 	.string "Il est issu de l'imagination du peintre.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfGrassPokemon:
-	.string "C'est la représentation de POKéMON du\n"
-	.string "type PLANTE qui vacillent au vent.\p"
+	.string "C'est la représentation de Pokémon du\n"
+	.string "type Plante qui vacillent au vent.\p"
 	.string "Ils ont l'air d'aimer sentir la caresse\n"
 	.string "du vent.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBerries:
 	.string "C'est une exquise représentation\n"
-	.string "de BAIES.\p"
+	.string "de Baies.\p"
 	.string "Ce tableau vous donnerait faim!$"
 
 LilycoveCity_LilycoveMuseum_Text_BirdPokemonSculptureReplica:
 	.string "C'est une réplique de sculpture connue.\p"
-	.string "C'est un antique POKéMON OISEAU.$"
+	.string "C'est un antique Pokémon Oiseau.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_BigPokeBallCarvedFromStone:
-	.string "C'est une grosse POKé BALL sculptée\n"
+	.string "C'est une grosse POKé Ball sculptée\n"
 	.string "dans une pierre noire.\p"
 	.string "Elle était apparemment utilisée jadis,\n"
 	.string "lors de festivals.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText:
 	.string "C'est une immense plaque en pierre. \n"
-	.string "Des POKéMON et un texte compact,\l"
+	.string "Des Pokémon et un texte compact,\l"
 	.string "écrit dans une langue ancienne\l"
 	.string "indéchiffrable, sont gravés dessus.$"
 
@@ -245,15 +245,15 @@ LilycoveCity_LilycoveMuseum_1F_Text_WorksOfMagnificence:
 
 LilycoveCity_LilycoveMuseum_1F_Text_MustntForgetLoveForFineArts:
 	.string "C'est un plaisir d'affronter les\n"
-	.string "POKéMON, je te l'accorde.\p"
+	.string "Pokémon, je te l'accorde.\p"
 	.string "Mais il ne faut pas oublier notre amour\n"
 	.string "pour les beaux-arts.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisMuseumIsInspiration:
-	.string "Ce MUSEE D'ART… Eh bien, tu peux y\n"
+	.string "Ce Musée D'Art… Eh bien, tu peux y\n"
 	.string "voir beaucoup de fabuleux tableaux.\p"
-	.string "Et le CONSERVATEUR est extraordinaire.\p"
-	.string "Pour les artistes tels que moi, ce MUSEE\n"
+	.string "Et le Conservateur est extraordinaire.\p"
+	.string "Pour les artistes tels que moi, ce Musée\n"
 	.string "est une véritable source d'inspiration.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty:
@@ -261,11 +261,11 @@ LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty:
 	.string "Elle est comme maman!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisPokemonIsAdorable:
-	.string "Ce POKéMON est adorable!\n"
+	.string "Ce Pokémon est adorable!\n"
 	.string "Tout comme notre petit fiston!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HeardMuseumGotNewPaintings:
-	.string "J'ai entendu dire que ce MUSEE D'ART\n"
+	.string "J'ai entendu dire que ce Musée D'Art\n"
 	.string "avait acquis de nouveaux tableaux.\p"
 	.string "Alors évidemment, je m'y suis\n"
 	.string "précipitée.\p"
@@ -273,7 +273,7 @@ LilycoveCity_LilycoveMuseum_1F_Text_HeardMuseumGotNewPaintings:
 	.string "haut, à l'étage?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_CuratorHasBeenCheerful:
-	.string "Ces temps-ci, le CONSERVATEUR est\n"
+	.string "Ces temps-ci, le Conservateur est\n"
 	.string "plus joyeux que d'habitude.\p"
 	.string "Je parie qu'il lui est arrivé quelque\n"
 	.string "chose de bien. C'est sûr!$"
@@ -285,10 +285,10 @@ LilycoveCity_LilycoveMuseum_1F_Text_AimToSeeGreatPaintings:
 	.string "exposées ici.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination:
-	.string "Le MUSEE D'ART est devenu très\n"
+	.string "Le Musée D'Art est devenu très\n"
 	.string "prisé par les touristes.\p"
-	.string "C'est super pour NENUCRIQUE.\n"
-	.string "Non, super pour la région de HOENN!\p"
+	.string "C'est super pour Nénucrique.\n"
+	.string "Non, super pour la région de Hoenn!\p"
 	.string "J'ai entendu dire que tous les tableaux\n"
-	.string "du haut proviennent du même DRESSEUR.$"
+	.string "du haut proviennent du même Dresseur.$"
 

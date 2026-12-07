@@ -212,7 +212,7 @@ BattleFrontier_ScottsHouse_EventScript_ScottFaceAwayWest::
 	return
 
 BattleFrontier_ScottsHouse_Text_WelcomeToBattleFrontier:
-	.string "SCOTT: Bonjour toi! Bienvenue!\n"
+	.string "Scott: Bonjour toi! Bienvenue!\n"
 	.string "Désolé, je sais que c'est un peu petit.\p"
 	.string "Je suis content de t'accueillir dans\n"
 	.string "la ZONE DE COMBAT, {PLAYER}{KUN}.\p"
@@ -223,7 +223,7 @@ BattleFrontier_ScottsHouse_Text_WelcomeToBattleFrontier:
 BattleFrontier_ScottsHouse_Text_HowMuchEffortItTookToMakeReal:
 	.string "Ce fut un très long voyage…\p"
 	.string "J'ai pris la route pour me mettre à la\n"
-	.string "recherche de DRESSEURS forts.\p"
+	.string "recherche de Dresseurs forts.\p"
 	.string "J'ai bâti ce rêve au prix de tant\n"
 	.string "d'efforts et de sacrifices!$"
 
@@ -241,11 +241,11 @@ BattleFrontier_ScottsHouse_Text_ObtainedXBattlePoints:
 	.string "POINT(S) DE COMBAT.$"
 
 BattleFrontier_ScottsHouse_Text_ExplainBattlePoints:
-	.string "SCOTT: Ton nombre de POINTS DE COMBAT\n"
-	.string "est inscrit sur ton PASSE ZONE.\p"
-	.string "Plus tu auras de succès dans la ZONE DE\n"
-	.string "COMBAT, plus tu accumuleras de POINTS\l"
-	.string "DE COMBAT.\p"
+	.string "Scott: Ton nombre de Points de Combat\n"
+	.string "est inscrit sur ton Passe Zone.\p"
+	.string "Plus tu auras de succès dans la Zone de\n"
+	.string "Combat, plus tu accumuleras de Points\l"
+	.string "De Combat.\p"
 	.string "Utilise-les comme bon te semble.\n"
 	.string "Tu peux les échanger contre des objets.$"
 
@@ -254,43 +254,43 @@ BattleFrontier_ScottsHouse_Text_ExpectingGreatThings:
 	.string "que beaucoup de réussites t'attendent!$"
 
 BattleFrontier_ScottsHouse_Text_WhyIGoSeekingTrainers:
-	.string "SCOTT: Chaque DRESSEUR est unique.\n"
+	.string "Scott: Chaque Dresseur est unique.\n"
 	.string "Chacun a sa propre histoire.\p"
 	.string "Mais au combat, ils doivent laisser\n"
 	.string "tout ça derrière eux!\p"
-	.string "Ils sont tous DRESSEURS!\p"
+	.string "Ils sont tous Dresseurs!\p"
 	.string "J'aime cette pureté. Face au combat, les\n"
-	.string "DRESSEURS sont tous égaux.\p"
+	.string "Dresseurs sont tous égaux.\p"
 	.string "C'est pourquoi je voyage à la recherche\n"
-	.string "de DRESSEURS dignes de ce nom et\l"
+	.string "de Dresseurs dignes de ce nom et\l"
 	.string "que je les invite ici.$"
 
 BattleFrontier_ScottsHouse_Text_HaveYouMetFrontierBrain:
-	.string "SCOTT: As-tu déjà rencontré un des\n"
-	.string "MENEURS DE ZONE?\p"
+	.string "Scott: As-tu déjà rencontré un des\n"
+	.string "Meneurs de Zone?\p"
 	.string "Encore mieux, as-tu déjà obtenu des\n"
 	.string "symboles?\p"
-	.string "Les MENEURS DE ZONE ont été triés sur\n"
+	.string "Les Meneurs de Zone ont été triés sur\n"
 	.string "le volet. Ce sont les meilleurs!\p"
 	.string "Mais je suis sûr que tu serais capable\n"
 	.string "de leur faire peur!$"
 
 BattleFrontier_ScottsHouse_Text_MayFindWildMonsInFrontier:
-	.string "SCOTT: Tu ne t'entraînes pas que pour\n"
+	.string "Scott: Tu ne t'entraînes pas que pour\n"
 	.string "les combats, n'est-ce pas?\p"
 	.string "Il me semble que tu travailles aussi à\n"
-	.string "un POKéDEX.\p"
+	.string "un Pokédex.\p"
 	.string "Eh bien, devine quoi!\p"
-	.string "Il y a des POKéMON sauvages dans la\n"
-	.string "ZONE DE COMBAT…\l"
+	.string "Il y a des Pokémon sauvages dans la\n"
+	.string "Zone de Combat…\l"
 	.string "Ouvre les yeux!$"
 
 BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols:
-	.string "SCOTT: Tout se passe bien dans la\n"
-	.string "ZONE DE COMBAT?\p"
+	.string "Scott: Tout se passe bien dans la\n"
+	.string "Zone de Combat?\p"
 	.string "Attends un instant…\n"
 	.string "Oh!\p"
-	.string "Ton PASSE ZONE!\n"
+	.string "Ton Passe Zone!\n"
 	.string "Tu as tous les symboles argent!\p"
 	.string "C'est impressionnant!\n"
 	.string "Mais ça ne me surprend pas vraiment!\p"
@@ -300,11 +300,11 @@ BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols:
 	.string "Je suis sûr que tu en feras bon usage.$"
 
 BattleFrontier_ScottsHouse_Text_YouveCollectedAllGoldSymbols:
-	.string "SCOTT: J'espère que ton séjour dans la\n"
-	.string "ZONE DE COMBAT se passe bien.\p"
+	.string "Scott: J'espère que ton séjour dans la\n"
+	.string "Zone de Combat se passe bien.\p"
 	.string "Mais, attends…\n"
 	.string "Alors là, je n'en crois pas mes yeux!\p"
-	.string "Ton PASSE ZONE!\n"
+	.string "Ton Passe Zone!\n"
 	.string "Tu as obtenu tous les symboles\l"
 	.string "or!\p"
 	.string "C'est prodigieux! Tu es plus incroyable\n"
@@ -315,25 +315,25 @@ BattleFrontier_ScottsHouse_Text_YouveCollectedAllGoldSymbols:
 	.string "cadeau à sa juste valeur!$"
 
 BattleFrontier_ScottsHouse_Text_SoGladIBroughtYouHere:
-	.string "Je sais reconnaître un bon DRESSEUR\n"
+	.string "Je sais reconnaître un bon Dresseur\n"
 	.string "quand j'en vois un.\p"
 	.string "Je me félicite d'avoir décidé de\n"
 	.string "t'inviter ici!$"
 
 BattleFrontier_ScottsHouse_Text_BerryPocketStuffed:
-	.string "La POCHE BAIES a l'air pleine.$"
+	.string "La Poche Baies a l'air pleine.$"
 
 BattleFrontier_ScottsHouse_Text_Beat50TrainersInARow:
-	.string "SCOTT: Oh, on m'a raconté tes exploits à\n"
-	.string "la TOUR DE COMBAT! Tu as battu plus de\l"
-	.string "50 DRESSEURS à la suite?\p"
+	.string "Scott: Oh, on m'a raconté tes exploits à\n"
+	.string "la Tour de Combat! Tu as battu plus de\l"
+	.string "50 Dresseurs à la suite?\p"
 	.string "C'est fantastique!\n"
 	.string "Je veux que tu acceptes ça!$"
 
 BattleFrontier_ScottsHouse_Text_Beat100TrainersInARow:
-	.string "SCOTT: Oh! Tu sais, on m'a parlé de tes\n"
-	.string "exploits à la TOUR DE COMBAT! Tu as\l"
-	.string "battu plus de 100 DRESSEURS à la suite?\p"
+	.string "Scott: Oh! Tu sais, on m'a parlé de tes\n"
+	.string "exploits à la Tour de Combat! Tu as\l"
+	.string "battu plus de 100 Dresseurs à la suite?\p"
 	.string "C'est incroyable, spectaculaire!\n"
 	.string "Il faut que tu prennes ça!$"
 

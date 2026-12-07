@@ -129,13 +129,13 @@ BattleFacility_TrainerBattle_PlaceholderText:
 	.string "C'est le message d'essai.$"
 
 gText_BattlePyramidConfirmRest::
-	.string "Votre quête à la PYRAMIDE DE COMBAT\n"
+	.string "Votre quête à la Pyramide de Combat\n"
 	.string "sera sauvegardée pour que vous\l"
 	.string "puissiez faire une pause. OK?$"
 
 gText_BattlePyramidConfirmRetire::
 	.string "Voulez-vous vraiment abandonner votre\n"
-	.string "quête à la PYRAMIDE?$"
+	.string "quête à la Pyramide?$"
 
 BattlePyramid_Text_ExitHintUp1::
 	.string "Pour sortir de ce niveau, il faut aller\n"
@@ -186,19 +186,19 @@ BattlePyramid_Text_ExitHintDown3::
 	.string "pour sortir.$"
 
 BattlePyramid_Text_ExitHintUp4::
-	.string "A ce niveau, la sortie se trouve\n"
+	.string "À ce niveau, la sortie se trouve\n"
 	.string "par là: {UP_ARROW}.$"
 
 BattlePyramid_Text_ExitHintLeft4::
-	.string "A ce niveau, la sortie se trouve\n"
+	.string "À ce niveau, la sortie se trouve\n"
 	.string "par là: {LEFT_ARROW}.$"
 
 BattlePyramid_Text_ExitHintRight4::
-	.string "A ce niveau, la sortie se trouve\n"
+	.string "À ce niveau, la sortie se trouve\n"
 	.string "par là: {RIGHT_ARROW}.$"
 
 BattlePyramid_Text_ExitHintDown4::
-	.string "A ce niveau, la sortie se trouve\n"
+	.string "À ce niveau, la sortie se trouve\n"
 	.string "par là: {DOWN_ARROW}.$"
 
 BattlePyramid_Text_ExitHintUp5::
@@ -414,39 +414,39 @@ BattlePyramid_Text_ZeroItemsRemaining4::
 	.string "à ramasser.$"
 
 BattlePyramid_Text_EightItemsRemaining5::
-	.string "A ce niveau de la PYRAMIDE,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a huit objets à trouver…$"
 
 BattlePyramid_Text_SevenItemsRemaining5::
-	.string "A ce niveau de la PYRAMIDE,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a sept objets à trouver…$"
 
 BattlePyramid_Text_SixItemsRemaining5::
-	.string "A ce niveau de la PYRAMIDE,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a six objets à trouver…$"
 
 BattlePyramid_Text_FiveItemsRemaining5::
-	.string "A ce niveau de la PYRAMIDE,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a cinq objets à trouver…$"
 
 BattlePyramid_Text_FourItemsRemaining5::
-	.string "A ce niveau de la PYRAMIDE,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a quatre objets à trouver…$"
 
 BattlePyramid_Text_ThreeItemsRemaining5::
-	.string "A ce niveau de la PYRAMIDE,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a trois objets à trouver…$"
 
 BattlePyramid_Text_TwoItemsRemaining5::
-	.string "A ce niveau de la PYRAMIDE,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a deux objets à trouver…$"
 
 BattlePyramid_Text_OneItemRemaining5::
-	.string "A ce niveau de la PYRAMIDE,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a un objet à trouver…$"
 
 BattlePyramid_Text_ZeroItemsRemaining5::
-	.string "A ce niveau de la PYRAMIDE,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il n'y a pas d'objets à trouver…$"
 
 BattlePyramid_Text_EightItemsRemaining6::
@@ -496,216 +496,216 @@ BattlePyramid_Text_ZeroItemsRemaining6::
 
 BattlePyramid_Text_SevenTrainersRemaining1::
 	.string "Tu as été formidable!\p"
-	.string "Mais il y a encore sept DRESSEURS\n"
+	.string "Mais il y a encore sept Dresseurs\n"
 	.string "à battre!$"
 
 BattlePyramid_Text_SixTrainersRemaining1::
 	.string "Tu as été formidable!\p"
-	.string "Mais il y a encore six DRESSEURS\n"
+	.string "Mais il y a encore six Dresseurs\n"
 	.string "à battre!$"
 
 BattlePyramid_Text_FiveTrainersRemaining1::
 	.string "Tu as été formidable!\p"
-	.string "Mais il y a encore cinq DRESSEURS\n"
+	.string "Mais il y a encore cinq Dresseurs\n"
 	.string "à battre!$"
 
 BattlePyramid_Text_FourTrainersRemaining1::
 	.string "Tu as été formidable!\p"
-	.string "Mais il y a encore quatre DRESSEURS\n"
+	.string "Mais il y a encore quatre Dresseurs\n"
 	.string "à battre!$"
 
 BattlePyramid_Text_ThreeTrainersRemaining1::
 	.string "Tu as été formidable!\p"
-	.string "Mais il y a encore trois DRESSEURS\n"
+	.string "Mais il y a encore trois Dresseurs\n"
 	.string "à battre!$"
 
 BattlePyramid_Text_TwoTrainersRemaining1::
 	.string "Tu as été formidable!\p"
-	.string "Mais il y a encore deux DRESSEURS\n"
+	.string "Mais il y a encore deux Dresseurs\n"
 	.string "à battre!$"
 
 BattlePyramid_Text_OneTrainersRemaining1::
 	.string "Tu as été formidable!\p"
-	.string "Mais il y a encore un DRESSEUR\n"
+	.string "Mais il y a encore un Dresseur\n"
 	.string "à battre!$"
 
 BattlePyramid_Text_ZeroTrainersRemaining1::
 	.string "Tu as été formidable!\p"
-	.string "Il n'y a plus de DRESSEUR\n"
+	.string "Il n'y a plus de Dresseur\n"
 	.string "à battre!$"
 
 BattlePyramid_Text_SevenTrainersRemaining2::
 	.string "C'est rageant!\p"
-	.string "Mais il y a sept autres DRESSEURS!\n"
+	.string "Mais il y a sept autres Dresseurs!\n"
 	.string "Tu ne résisteras pas!$"
 
 BattlePyramid_Text_SixTrainersRemaining2::
 	.string "C'est rageant!\p"
-	.string "Mais il y a six autres DRESSEURS!\n"
+	.string "Mais il y a six autres Dresseurs!\n"
 	.string "Tu ne résisteras pas!$"
 
 BattlePyramid_Text_FiveTrainersRemaining2::
 	.string "C'est rageant!\p"
-	.string "Mais il y a cinq autres DRESSEURS!\n"
+	.string "Mais il y a cinq autres Dresseurs!\n"
 	.string "Tu ne résisteras pas!$"
 
 BattlePyramid_Text_FourTrainersRemaining2::
 	.string "C'est rageant!\p"
-	.string "Mais il y a quatre autres DRESSEURS!\n"
+	.string "Mais il y a quatre autres Dresseurs!\n"
 	.string "Tu ne résisteras pas!$"
 
 BattlePyramid_Text_ThreeTrainersRemaining2::
 	.string "C'est rageant!\p"
-	.string "Mais il y a trois autres DRESSEURS!\n"
+	.string "Mais il y a trois autres Dresseurs!\n"
 	.string "Tu ne résisteras pas!$"
 
 BattlePyramid_Text_TwoTrainersRemaining2::
 	.string "C'est rageant!\p"
-	.string "Mais il y a deux autres DRESSEURS!\n"
+	.string "Mais il y a deux autres Dresseurs!\n"
 	.string "Tu ne résisteras pas!$"
 
 BattlePyramid_Text_OneTrainersRemaining2::
 	.string "C'est rageant!\p"
-	.string "Mais il y a un autre DRESSEUR!\n"
+	.string "Mais il y a un autre Dresseur!\n"
 	.string "Tu ne résisteras pas!$"
 
 BattlePyramid_Text_ZeroTrainersRemaining2::
 	.string "C'est rageant!\p"
-	.string "Il ne reste plus de DRESSEUR!$"
+	.string "Il ne reste plus de Dresseur!$"
 
 BattlePyramid_Text_SevenTrainersRemaining3::
 	.string "C'est impressionnant!\p"
-	.string "Il reste sept DRESSEURS à ce niveau.\n"
+	.string "Il reste sept Dresseurs à ce niveau.\n"
 	.string "Arriveras-tu à tous les battre?$"
 
 BattlePyramid_Text_SixTrainersRemaining3::
 	.string "C'est impressionnant!\p"
-	.string "Il reste six DRESSEURS à ce niveau.\n"
+	.string "Il reste six Dresseurs à ce niveau.\n"
 	.string "Arriveras-tu à tous les battre?$"
 
 BattlePyramid_Text_FiveTrainersRemaining3::
 	.string "C'est impressionnant!\p"
-	.string "Il reste cinq DRESSEURS à ce niveau.\n"
+	.string "Il reste cinq Dresseurs à ce niveau.\n"
 	.string "Arriveras-tu à tous les battre?$"
 
 BattlePyramid_Text_FourTrainersRemaining3::
 	.string "C'est impressionnant!\p"
-	.string "Il reste quatre DRESSEURS à ce niveau.\n"
+	.string "Il reste quatre Dresseurs à ce niveau.\n"
 	.string "Arriveras-tu à tous les battre?$"
 
 BattlePyramid_Text_ThreeTrainersRemaining3::
 	.string "C'est impressionnant!\p"
-	.string "Il reste trois DRESSEURS à ce niveau.\n"
+	.string "Il reste trois Dresseurs à ce niveau.\n"
 	.string "Arriveras-tu à tous les battre?$"
 
 BattlePyramid_Text_TwoTrainersRemaining3::
 	.string "C'est impressionnant!\p"
-	.string "Il reste deux DRESSEURS à ce niveau.\n"
+	.string "Il reste deux Dresseurs à ce niveau.\n"
 	.string "Arriveras-tu à tous les battre?$"
 
 BattlePyramid_Text_OneTrainersRemaining3::
 	.string "C'est impressionnant!\p"
-	.string "Il reste un DRESSEUR à ce niveau.\n"
+	.string "Il reste un Dresseur à ce niveau.\n"
 	.string "Arriveras-tu à le battre?$"
 
 BattlePyramid_Text_ZeroTrainersRemaining3::
 	.string "C'est impressionnant!\p"
-	.string "Il ne reste plus de DRESSEURS\n"
+	.string "Il ne reste plus de Dresseurs\n"
 	.string "à ce niveau.$"
 
 BattlePyramid_Text_SevenTrainersRemaining4::
 	.string "Peut-être réussiras-tu à résister\n"
-	.string "aux sept autres DRESSEURS du niveau.$"
+	.string "aux sept autres Dresseurs du niveau.$"
 
 BattlePyramid_Text_SixTrainersRemaining4::
 	.string "Peut-être réussiras-tu à résister\n"
-	.string "aux six autres DRESSEURS du niveau.$"
+	.string "aux six autres Dresseurs du niveau.$"
 
 BattlePyramid_Text_FiveTrainersRemaining4::
 	.string "Peut-être réussiras-tu à résister\n"
-	.string "aux cinq autres DRESSEURS du niveau.$"
+	.string "aux cinq autres Dresseurs du niveau.$"
 
 BattlePyramid_Text_FourTrainersRemaining4::
 	.string "Peut-être réussiras-tu à résister aux\n"
-	.string "quatre autres DRESSEURS du niveau.$"
+	.string "quatre autres Dresseurs du niveau.$"
 
 BattlePyramid_Text_ThreeTrainersRemaining4::
 	.string "Peut-être réussiras-tu à résister\n"
-	.string "aux trois autres DRESSEURS du niveau.$"
+	.string "aux trois autres Dresseurs du niveau.$"
 
 BattlePyramid_Text_TwoTrainersRemaining4::
 	.string "Peut-être réussiras-tu à résister\n"
-	.string "aux deux autres DRESSEURS du niveau.$"
+	.string "aux deux autres Dresseurs du niveau.$"
 
 BattlePyramid_Text_OneTrainersRemaining4::
 	.string "Peut-être réussiras-tu à résister\n"
-	.string "au dernier DRESSEUR du niveau.$"
+	.string "au dernier Dresseur du niveau.$"
 
 BattlePyramid_Text_ZeroTrainersRemaining4::
-	.string "Tu as résisté à tous les DRESSEURS\n"
+	.string "Tu as résisté à tous les Dresseurs\n"
 	.string "du niveau. Il n'en reste aucun.$"
 
 BattlePyramid_Text_SevenTrainersRemaining5::
 	.string "Si ça se trouve, tu vas battre les\n"
-	.string "sept autres DRESSEURS.$"
+	.string "sept autres Dresseurs.$"
 
 BattlePyramid_Text_SixTrainersRemaining5::
 	.string "Si ça se trouve, tu vas battre les\n"
-	.string "six autres DRESSEURS.$"
+	.string "six autres Dresseurs.$"
 
 BattlePyramid_Text_FiveTrainersRemaining5::
 	.string "Si ça se trouve, tu vas battre les\n"
-	.string "cinq autres DRESSEURS.$"
+	.string "cinq autres Dresseurs.$"
 
 BattlePyramid_Text_FourTrainersRemaining5::
 	.string "Si ça se trouve, tu vas battre les\n"
-	.string "quatre autres DRESSEURS.$"
+	.string "quatre autres Dresseurs.$"
 
 BattlePyramid_Text_ThreeTrainersRemaining5::
 	.string "Si ça se trouve, tu vas battre les\n"
-	.string "trois autres DRESSEURS.$"
+	.string "trois autres Dresseurs.$"
 
 BattlePyramid_Text_TwoTrainersRemaining5::
 	.string "Si ça se trouve, tu vas battre les\n"
-	.string "deux autres DRESSEURS.$"
+	.string "deux autres Dresseurs.$"
 
 BattlePyramid_Text_OneTrainersRemaining5::
 	.string "Si ça se trouve, tu vas battre le\n"
-	.string "dernier DRESSEUR.$"
+	.string "dernier Dresseur.$"
 
 BattlePyramid_Text_ZeroTrainersRemaining5::
 	.string "Tu te bats à la perfection.\p"
-	.string "Il ne reste aucun DRESSEUR à\n"
+	.string "Il ne reste aucun Dresseur à\n"
 	.string "battre.$"
 
 BattlePyramid_Text_SevenTrainersRemaining6::
 	.string "Je me demande si tu vas battre\n"
-	.string "les sept autres DRESSEURS!$"
+	.string "les sept autres Dresseurs!$"
 
 BattlePyramid_Text_SixTrainersRemaining6::
 	.string "Je me demande si tu vas battre\n"
-	.string "les six autres DRESSEURS!$"
+	.string "les six autres Dresseurs!$"
 
 BattlePyramid_Text_FiveTrainersRemaining6::
 	.string "Je me demande si tu vas battre\n"
-	.string "les cinq autres DRESSEURS!$"
+	.string "les cinq autres Dresseurs!$"
 
 BattlePyramid_Text_FourTrainersRemaining6::
 	.string "Je me demande si tu vas battre\n"
-	.string "les quatre autres DRESSEURS!$"
+	.string "les quatre autres Dresseurs!$"
 
 BattlePyramid_Text_ThreeTrainersRemaining6::
 	.string "Je me demande si tu vas battre\n"
-	.string "les trois autres DRESSEURS!$"
+	.string "les trois autres Dresseurs!$"
 
 BattlePyramid_Text_TwoTrainersRemaining6::
 	.string "Je me demande si tu vas battre\n"
-	.string "les deux autres DRESSEURS!$"
+	.string "les deux autres Dresseurs!$"
 
 BattlePyramid_Text_OneTrainersRemaining6::
 	.string "Je me demande si tu vas battre\n"
-	.string "le dernier DRESSEUR!$"
+	.string "le dernier Dresseur!$"
 
 BattlePyramid_Text_ZeroTrainersRemaining6::
-	.string "Il n'y a plus de DRESSEUR à\n"
+	.string "Il n'y a plus de Dresseur à\n"
 	.string "battre ici…$"

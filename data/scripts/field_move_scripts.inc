@@ -327,16 +327,16 @@ EventScript_CancelStrength::
 	end
 
 Text_WantToStrength:
-	.string "C'est un gros rocher, mais un POKéMON\npeut être apte à le déplacer.\pVoulez-vous utiliser FORCE?$"
+	.string "C'est un gros rocher, mais un Pokémon\npeut être apte à le déplacer.\pVoulez-vous utiliser Force?$"
 
 Text_MonUsedStrength:
 	.string "{STR_VAR_1} used Strength!$"
 
 Text_CantStrength:
-	.string "C'est un gros rocher, mais un POKéMON\npeut être apte à le déplacer.$"
+	.string "C'est un gros rocher, mais un Pokémon\npeut être apte à le déplacer.$"
 
 Text_StrengthActivated:
-	.string "FORCE permet de déplacer le rocher.$"
+	.string "Force permet de déplacer le rocher.$"
 
 EventScript_UseWaterfall::
 	lockall
@@ -364,10 +364,10 @@ Text_CantWaterfall:
 	.string "Un mur d'eau s'abat dans un vacarme\nassourdissant.$"
 
 Text_WantToWaterfall:
-	.string "C'est une grande cascade.\nVoulez-vous utiliser CASCADE?$"
+	.string "C'est une grande cascade.\nVoulez-vous utiliser Cascade?$"
 
 Text_MonUsedWaterfall:
-	.string "{STR_VAR_1} utilise CASCADE.$"
+	.string "{STR_VAR_1} utilise Cascade.$"
 
 EventScript_UseDive::
 	lockall
@@ -417,19 +417,19 @@ EventScript_EndSurface::
 	end
 
 Text_CantDive:
-	.string "La mer est profonde. Un POKéMON\ndoit pouvoir aller sous l'eau ici.$"
+	.string "La mer est profonde. Un Pokémon\ndoit pouvoir aller sous l'eau ici.$"
 
 Text_WantToDive:
-	.string "La mer est profonde ici.\nVoulez-vous utiliser PLONGEE?$"
+	.string "La mer est profonde ici.\nVoulez-vous utiliser Plongée?$"
 
 Text_MonUsedDive:
-	.string "{STR_VAR_1} utilise PLONGEE.$"
+	.string "{STR_VAR_1} utilise Plongée.$"
 
 Text_CantSurface:
-	.string "Une lumière vient d'en haut. Un POKéMON\ndoit pouvoir remonter à la surface.$"
+	.string "Une lumière vient d'en haut. Un Pokémon\ndoit pouvoir remonter à la surface.$"
 
 Text_WantToSurface:
-	.string "Une lumière vient d'en haut.\nVoulez-vous utiliser PLONGEE?$"
+	.string "Une lumière vient d'en haut.\nVoulez-vous utiliser Plongée?$"
 
 EventScript_FailSweetScent::
 	msgbox Text_FailSweetScent, MSGBOX_SIGN

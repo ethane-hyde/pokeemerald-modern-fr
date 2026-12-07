@@ -274,10 +274,10 @@ SlateportCity_OceanicMuseum_2F_EventScript_MuseumPatron3::
 	end
 
 SlateportCity_OceanicMuseum_2F_Text_ThankYouForTheParts:
-	.string "Oui? Si tu cherches POUPE,\n"
+	.string "Oui? Si tu cherches Poupe,\n"
 	.string "c'est bien moi.\p"
 	.string "Ah! Ça doit être ce que j'avais\n"
-	.string "commandé à M. ROCHARD de DEVON.\p"
+	.string "commandé à M. Rochard de Devon.\p"
 	.string "Merci. Formidable! Nous allons désormais\n"
 	.string "pouvoir préparer l'expédition!$"
 
@@ -286,12 +286,12 @@ SlateportCity_OceanicMuseum_2F_Text_WellTakeThoseParts:
 	.string "On va prendre ces pièces!$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternWhoAreYou:
-	.string "CAPT. POUPE: Qu… quoi?\n"
+	.string "Capt. Poupe: Qu… quoi?\n"
 	.string "Qui êtes-vous, jeunes gens?$"
 
 SlateportCity_OceanicMuseum_2F_Text_WereTeamAqua:
-	.string "On est la TEAM AQUA!\p"
-	.string "Notre CHEF veut ces pièces!\n"
+	.string "On est la Team Aqua!\p"
+	.string "Notre Chef veut ces pièces!\n"
 	.string "Ferme-la et balance-les!$"
 
 SlateportCity_OceanicMuseum_2F_Text_Grunt1Defeat:
@@ -300,7 +300,7 @@ SlateportCity_OceanicMuseum_2F_Text_Grunt1Defeat:
 
 SlateportCity_OceanicMuseum_2F_Text_BossGoingToBeFurious:
 	.string "Oh, mon dieu, quel désastre…\n"
-	.string "Le CHEF va être furieux…$"
+	.string "Le Chef va être furieux…$"
 
 SlateportCity_OceanicMuseum_2F_Text_LetMeTakeCareOfThis:
 	.string "Hum, espèce de mauviette!\n"
@@ -323,10 +323,10 @@ SlateportCity_OceanicMuseum_2F_Text_CameToSeeWhatsTakingSoLong:
 	.string "un simple mioche!$"
 
 SlateportCity_OceanicMuseum_2F_Text_ArchieWarning:
-	.string "Nous sommes la TEAM AQUA,\n"
+	.string "Nous sommes la Team Aqua,\n"
 	.string "et nous adorons la mer!\p"
-	.string "Moi, je suis ARTHUR, le leader\n"
-	.string "de la TEAM AQUA.\p"
+	.string "Moi, je suis Arthur, le leader\n"
+	.string "de la Team Aqua.\p"
 	.string "Dis-moi, pourquoi te mêles-tu de\n"
 	.string "nos affaires?\p"
 	.string "Attends un peu, appartiendrais-tu\n"
@@ -335,10 +335,10 @@ SlateportCity_OceanicMuseum_2F_Text_ArchieWarning:
 	.string "portes pas leur uniforme.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "Les POKéMON, les gens, toute la vie\n"
+	.string "Les Pokémon, les gens, toute la vie\n"
 	.string "dépend de la mer.\p"
 	.string "C'est pourquoi le but premier de la\n"
-	.string "TEAM AQUA est l'expansion de la mer.\p"
+	.string "Team Aqua est l'expansion de la mer.\p"
 	.string "Nous défendons une noble cause.\n"
 	.string "Tu ne crois pas? \p"
 	.string "Ah, oui…\n"
@@ -356,10 +356,10 @@ SlateportCity_OceanicMuseum_2F_Text_SternThankYouForSavingUs:
 	.string "En tout cas, que de tension!\n"
 	.string "Merci de nous avoir sauvés!\p"
 	.string "Ah oui, j'avais presque oublié que tu\n"
-	.string "avais apporté les pièces de DEVON!$"
+	.string "avais apporté les pièces de Devon!$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo:
-	.string "CAPT. POUPE: Zou!\n"
+	.string "Capt. Poupe: Zou!\n"
 	.string "Il n'y a pas de temps à perdre!\p"
 	.string "Il faut qu'on prépare cette expédition\n"
 	.string "sous-marine au plus vite.\p"
@@ -370,12 +370,12 @@ SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo:
 
 SlateportCity_OceanicMuseum_2F_Text_RemindsMeOfAbandonedShip:
 	.string "J'ai vu la maquette d'un bateau ici.\p"
-	.string "Ça m'a fait penser à l'EPAVE,\n"
+	.string "Ça m'a fait penser à l'Épave,\n"
 	.string "près du VILLAGE MYOKARA…$"
 
 SlateportCity_OceanicMuseum_2F_Text_DontRunInMuseum:
 	.string "N'essaie même pas de courir\n"
-	.string "dans le MUSEE!$"
+	.string "dans le Musée!$"
 
 SlateportCity_OceanicMuseum_2F_Text_WantToRideSubmarine:
 	.string "Waouh, quel sous-marin imposant!\n"
@@ -407,8 +407,8 @@ SlateportCity_OceanicMuseum_2F_Text_PressureExperiment:
 SlateportCity_OceanicMuseum_2F_Text_HoennModel:
 	.string "«MODEL OF HOENN REGION»\p"
 	.string "It's a miniature diorama of the\n"
-	.string "HOENN region.\p"
-	.string "Where is LITTLEROOT TOWN on this?$"
+	.string "Hoenn region.\p"
+	.string "Where is Littleroot Town on this?$"
 
 SlateportCity_OceanicMuseum_2F_Text_DeepSeawaterDisplay:
 	.string "It's a display on the flow of seawater.\p"
@@ -424,20 +424,20 @@ SlateportCity_OceanicMuseum_2F_Text_SurfaceSeawaterDisplay:
 SlateportCity_OceanicMuseum_2F_Text_SSTidalReplica:
 	.string "«THE FERRY S.S. TIDAL\p"
 	.string "«A scale replica of the ship under\n"
-	.string "construction at STERN'S SHIPYARD.»$"
+	.string "construction at Stern'S Shipyard.»$"
 
 SlateportCity_OceanicMuseum_2F_Text_SubmarineReplica:
-	.string "«SUBMARINE EXPLORER 1\p"
+	.string "«Submarine Explorer 1\p"
 	.string "«A replica of the high-performance\n"
 	.string "ocean floor exploration submarine.»$"
 
 SlateportCity_OceanicMuseum_2F_Text_SumbersibleReplica:
-	.string "«SUBMERSIBLE POD\p"
+	.string "«Submersible Pod\p"
 	.string "«A replica of a compact, unmanned\n"
 	.string "pod for seafloor exploration.»$"
 
 SlateportCity_OceanicMuseum_2F_Text_SSAnneReplica:
-	.string "«S.S. ANNE\p"
+	.string "«S.S. Anne\p"
 	.string "«A replica of the luxury liner that\n"
 	.string "circles the globe.»$"
 

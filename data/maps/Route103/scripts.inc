@@ -291,17 +291,17 @@ Route103_EventScript_Isabelle::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "{RIVAL}: Voyons… Les POKéMON trouvés\n"
-	.string "sur la ROUTE 103 comprennent…$"
+	.string "{RIVAL}: Voyons… Les Pokémon trouvés\n"
+	.string "sur la Route 103 comprennent…$"
 
 Route103_Text_MayLetsBattle:
 	.string "Oh, salut {PLAYER}{KUN}!\p"
 	.string "… Oh, je vois. Mon père t'a fait cadeau\n"
-	.string "d'un POKéMON.\p"
+	.string "d'un Pokémon.\p"
 	.string "Puisqu'on est là, on n'a qu'à se faire\n"
 	.string "un petit combat!\p"
 	.string "Je vais te montrer ce que c'est qu'être\n"
-	.string "un DRESSEUR.$"
+	.string "un Dresseur.$"
 
 Route103_Text_MayDefeated:
 	.string "Waouh! C'était génial!\n"
@@ -311,24 +311,24 @@ Route103_Text_MayTimeToHeadBack:
 	.string "{RIVAL}: Maintenant, je crois savoir\n"
 	.string "pourquoi mon père garde un œil sur toi.\p"
 	.string "C'est vrai, tu viens juste d'avoir ce\n"
-	.string "POKéMON et il t'aime déjà.\p"
+	.string "Pokémon et il t'aime déjà.\p"
 	.string "Tu peux peut-être nouer des liens avec\n"
-	.string "n'importe quel type de POKéMON.\p"
+	.string "n'importe quel type de Pokémon.\p"
 	.string "Bon, il est temps de retourner au\n"
-	.string "LABO.$"
+	.string "Labo.$"
 
 Route103_Text_BrendanRoute103Pokemon:
 	.string "{RIVAL}: OK! Alors c'est celui-ci et\n"
-	.string "celui-là qui vivent sur la ROUTE 103…$"
+	.string "celui-là qui vivent sur la Route 103…$"
 
 Route103_Text_BrendanLetsBattle:
 	.string "Oh, salut {PLAYER}{KUN}!\p"
 	.string "… Oh, je vois. Mon père t'a fait cadeau\n"
-	.string "d'un POKéMON.\p"
+	.string "d'un Pokémon.\p"
 	.string "Puisqu'on est là, on n'a qu'à se faire\n"
 	.string "un petit combat!\p"
 	.string "Je vais te montrer ce que c'est qu'être\n"
-	.string "un DRESSEUR.$"
+	.string "un Dresseur.$"
 
 Route103_Text_BrendanDefeated:
 	.string "Hum, {PLAYER}, t'es pas si minable que ça.$"
@@ -337,22 +337,22 @@ Route103_Text_BrendanTimeToHeadBack:
 	.string "{RIVAL}: Ça y est, je sais.\n"
 	.string "Maintenant, je sais pourquoi mon père\l"
 	.string "garde un œil sur toi.\p"
-	.string "Regarde, ton POKéMON t'aime déjà, alors\n"
+	.string "Regarde, ton Pokémon t'aime déjà, alors\n"
 	.string "que tu viens juste de l'avoir.\p"
 	.string "{PLAYER}, il me semble que tu peux nouer\n"
-	.string "des liens avec n'importe quel POKéMON.\p"
-	.string "On devrait retourner au LABO.$"
+	.string "des liens avec n'importe quel Pokémon.\p"
+	.string "On devrait retourner au Labo.$"
 
 Route103_Text_ShouldHaveBroughtPotion:
-	.string "Mon POKéMON est terriblement fatigué…\n"
-	.string "J'aurais dû apporter une POTION…$"
+	.string "Mon Pokémon est terriblement fatigué…\n"
+	.string "J'aurais dû apporter une Potion…$"
 
 Route103_Text_ShortcutToOldale:
 	.string "Si tu traverses la mer ici, tu trouveras\n"
-	.string "un raccourci pour ROSYERES.\p"
+	.string "un raccourci pour Rosyères.\p"
 	.string "Hum, hum… Utile, hein?$"
 
 Route103_Text_RouteSign:
-	.string "ROUTE 103\n"
-	.string "{DOWN_ARROW} ROSYERES$"
+	.string "Route 103\n"
+	.string "{DOWN_ARROW} Rosyères$"
 

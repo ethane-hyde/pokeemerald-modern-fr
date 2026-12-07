@@ -61,24 +61,24 @@ FallarborTown_Text_RegionKnownForMeteors:
 	.string "Cela fait très longtemps que cette\n"
 	.string "région est connue pour ses météorites.\p"
 	.string "Un météorite se serait jadis écrasé,\n"
-	.string "creusant le SITE METEORE.$"
+	.string "creusant le Site Météore.$"
 
 FallarborTown_Text_MyPreciousAzurill:
 	.string "Tu vois! Regarde!\n"
-	.string "C'est mon cher AZURILL!\p"
+	.string "C'est mon cher Azurill!\p"
 	.string "Il est adroit, et en plus il est doux!$"
 
 FallarborTown_Text_Azurill:
-	.string "AZURILL: Azuzuuu.$"
+	.string "Azurill: Azuzuuu.$"
 
 FallarborTown_Text_HaveYouChallengedFlannery:
-	.string "As-tu déjà affronté ADRIANE, le\n"
+	.string "As-tu déjà affronté Adriane, le\n"
 	.string "CHAMPION de l'ARENE de VERMILAVA?\p"
 	.string "Son grand-père était célèbre.\n"
-	.string "Il a fait partie du CONSEIL 4\l"
-	.string "de la LIGUE POKéMON.\p"
+	.string "Il a fait partie du Conseil 4\l"
+	.string "de la Ligue Pokémon.\p"
 	.string "Ça ne me surprendrait pas de voir\n"
-	.string "ADRIANE devenir un grand DRESSEUR\l"
+	.string "Adriane devenir un grand Dresseur\l"
 	.string "à son tour.$"
 
 FallarborTown_Text_BattleTentSign:
@@ -86,10 +86,10 @@ FallarborTown_Text_BattleTentSign:
 	.string "«May the Greatest Teams Gather!»$"
 
 FallarborTown_Text_TownSign:
-	.string "FALLARBOR TOWN\n"
+	.string "Fallarbor Town\n"
 	.string "«A farm community with small gardens.»$"
 
 FallarborTown_Text_MoveTutorSign:
 	.string "MOVE TUTOR'S HOUSE\n"
-	.string "«New moves taught to POKéMON.»$"
+	.string "«New moves taught to Pokémon.»$"
 

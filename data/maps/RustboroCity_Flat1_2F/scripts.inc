@@ -89,13 +89,13 @@ RustboroCity_Flat1_2F_Text_ComingUpWithMealsIsHard:
 
 RustboroCity_Flat1_2F_Text_HelloDoYouKnowFunnyPhrase:
 	.string "Oh, bonjour!\n"
-	.string "Bienvenue chez les BOFOND.\p"
+	.string "Bienvenue chez les Bofond.\p"
 	.string "J'ai une question à te poser. As-tu\n"
 	.string "déjà fait du baby-sitting?\p"
 	.string "Tu vois, je viens d'être papa, alors\n"
 	.string "élever un enfant est quelque chose\l"
 	.string "de nouveau pour moi.\p"
-	.string "Et j'ai un problème, ma fille BERCIA\n"
+	.string "Et j'ai un problème, ma fille Bercia\n"
 	.string "ne rit pas beaucoup.\p"
 	.string "Je pense qu'elle rirait plus si je lui\n"
 	.string "disais quelque chose d'amusant.\p"
@@ -137,7 +137,7 @@ RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll:
 	.string "“{STR_VAR_1}”\n"
 	.string "“{STR_VAR_1}”\p"
 	.string "Hmmm… Ça n'a pas l'air de fonctionner.\p"
-	.string "Peut-être que BERCIA est juste un\n"
+	.string "Peut-être que Bercia est juste un\n"
 	.string "bébé trop sérieux…$"
 
 RustboroCity_Flat1_2F_Text_ThinkOfMyOwnPhrase:
@@ -151,7 +151,7 @@ RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll2:
 	.string "“{STR_VAR_1}”\n"
 	.string "“{STR_VAR_1}”\p"
 	.string "Hmmm… Ça n'a pas l'air de fonctionner.\p"
-	.string "Peut-être que BERCIA est juste un\n"
+	.string "Peut-être que Bercia est juste un\n"
 	.string "bébé trop sérieux…$"
 
 RustboroCity_Flat1_2F_Text_OhYouDontKnowAny:
@@ -163,21 +163,21 @@ RustboroCity_Flat1_2F_Text_OhYouDontKnowAny:
 
 RustboroCity_Flat1_2F_Text_ThankYouIllGiveYouWallpaper:
 	.string "Thank you!\p"
-	.string "Thanks to you, my darling WALDA\n"
+	.string "Thanks to you, my darling Walda\n"
 	.string "laughed for me!\p"
 	.string "Actually, I may not look all that\n"
-	.string "special, but I'm one of DEVON\l"
-	.string "CORPORATION's top researchers.\p"
+	.string "special, but I'm one of Devon\l"
+	.string "Corporation's top researchers.\p"
 	.string "So, how about I do something in return\n"
 	.string "for you?\p"
 	.string "I know, I'll add some new wallpaper\n"
-	.string "patterns for the BOXES in the PC\l"
-	.string "POKéMON Storage System.\p"
+	.string "patterns for the Boxes in the PC\l"
+	.string "Pokémon Storage System.\p"
 	.string "In the wallpaper pattern menu,\n"
-	.string "select «FRIENDS.»\p"
+	.string "select «Friends.»\p"
 	.string "That will give you access to the new\n"
 	.string "wallpaper patterns.$"
 
 RustboroCity_Flat1_2F_Text_ItsAPokemonPlushDoll:
-	.string "C'est une POUPEE POKéMON!$"
+	.string "C'est une Poupée Pokémon!$"
 

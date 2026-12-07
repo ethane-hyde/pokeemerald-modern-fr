@@ -59,9 +59,9 @@ SootopolisCity_Mart_EventScript_GentlemanNoLegendaries::
 	end
 
 SootopolisCity_Mart_Text_PPUpIsGreat:
-	.string "Le PP PLUS est génial!\p"
-	.string "Il augmente les POINTS DE POUVOIR,\n"
-	.string "ou PP, d'une capacité d'un POKéMON.$"
+	.string "Le PP Plus est génial!\p"
+	.string "Il augmente les Points de Pouvoir,\n"
+	.string "ou PP, d'une capacité d'un Pokémon.$"
 
 SootopolisCity_Mart_Text_TooScaryOutside:
 	.string "Que… Que se passe-t-il?\p"
@@ -69,7 +69,7 @@ SootopolisCity_Mart_Text_TooScaryOutside:
 	.string "trop peur d'aller dehors!$"
 
 SootopolisCity_Mart_Text_FullRestoreItemOfDreams:
-	.string "Tu connais GUERISON?\p"
+	.string "Tu connais Guérison?\p"
 	.string "Restitution de tous les PV!\n"
 	.string "Plus de problème de statut!\p"
 	.string "C'est vraiment l'objet idéal!$"

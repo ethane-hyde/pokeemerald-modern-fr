@@ -254,24 +254,24 @@ SSTidalCorridor_Movement_SailorReturn:
 	step_end
 
 SSTidalCorridor_Text_ScottBattleFrontierInvite:
-	.string "SCOTT: Hé, bonjour, bonjour!\n"
+	.string "Scott: Hé, bonjour, bonjour!\n"
 	.string "{PLAYER}{KUN}, {PLAYER}{KUN}!\p"
 	.string "Je suis pressé là, mais ça me fait\n"
 	.string "plaisir de te voir!\p"
-	.string "Félicitations, MAITRE de la LIGUE!\p"
+	.string "Félicitations, Maître de la Ligue!\p"
 	.string "Il y a un endroit où j'aimerais t'inviter.\n"
 	.string "C'est pour les gens comme toi.\p"
 	.string "C'est la…\n"
-	.string "ZONE DE COMBAT!\p"
-	.string "A quoi ça ressemble?\n"
+	.string "Zone de Combat!\p"
+	.string "À quoi ça ressemble?\n"
 	.string "Tu verras bien quand tu y seras!\p"
 	.string "J'en ai justement parlé avec le\n"
-	.string "CAPITAINE.\p"
+	.string "Capitaine.\p"
 	.string "La prochaine fois que tu prendras ce\n"
 	.string "ferry, tu pourras demander à ce qu'on\l"
-	.string "t'emmène dans la ZONE DE COMBAT.\p"
-	.string "Bien, {PLAYER}{KUN}. A bientôt dans la \n"
-	.string "ZONE DE COMBAT, j'espère!$"
+	.string "t'emmène dans la Zone de Combat.\p"
+	.string "Bien, {PLAYER}{KUN}. À bientôt dans la \n"
+	.string "Zone de Combat, j'espère!$"
 
 SSTidal_Text_FastCurrentsHopeYouEnjoyVoyage:
 	.string "Ce ferry est conçu pour naviguer dans\n"
@@ -286,15 +286,15 @@ SSTidal_Text_HopeYouEnjoyVoyage:
 
 SSTidal_Text_MadeLandInSlateport:
 	.string "Nous avons touché terre à\n"
-	.string "POIVRESSEL.\p"
+	.string "Poivressel.\p"
 	.string "Merci d'avoir navigué avec nous.$"
 
 SSTidal_Text_MadeLandInLilycove:
-	.string "Nous avons touché terre à NENUCRIQUE.\n"
+	.string "Nous avons touché terre à Nénucrique.\n"
 	.string "Merci d'avoir navigué avec nous.$"
 
 SSTidalCorridor_Text_CanRestInCabin2:
-	.string "A mon avis, nous ne toucherons pas\n"
+	.string "À mon avis, nous ne toucherons pas\n"
 	.string "terre avant un petit moment.\p"
 	.string "Allez vous reposer dans votre cabine.\n"
 	.string "C'est la Nº 2.\p"
@@ -307,7 +307,7 @@ SSTidalCorridor_Text_WeveArrived:
 SSTidalCorridor_Text_VisitOtherCabins:
 	.string "N'hésitez pas à entrer dans les\n"
 	.string "autres cabines.\p"
-	.string "Les DRESSEURS qui s'ennuient sur le\n"
+	.string "Les Dresseurs qui s'ennuient sur le\n"
 	.string "ferry seront partants pour un combat.$"
 
 SSTidalCorridor_Text_EnjoyYourCruise:
@@ -318,10 +318,10 @@ SSTidalCorridor_Text_HorizonSpreadsBeyondPorthole:
 	.string "l'horizon.$"
 
 SSTidalCorridor_Text_BrineyWelcomeAboard:
-	.string "M. MARCO: Bienvenue à bord, {PLAYER}{KUN}!\p"
-	.string "Ils m'ont nommé capitaine du MARINA,\n"
+	.string "M. Marco: Bienvenue à bord, {PLAYER}{KUN}!\p"
+	.string "Ils m'ont nommé capitaine du Marina,\n"
 	.string "à titre honorifique!\p"
-	.string "Tu peux m'appeler CAPITAINE MARCO,\n"
+	.string "Tu peux m'appeler Capitaine Marco,\n"
 	.string "maintenant!\p"
 	.string "Tu sais, j'avais pris ma retraite, mais\n"
 	.string "quand j'ai vu ce magnifique bateau…\p"
@@ -329,7 +329,7 @@ SSTidalCorridor_Text_BrineyWelcomeAboard:
 	.string "mon âme de marin!$"
 
 SSTidalCorridor_Text_Peeko:
-	.string "PIKO: Pihioo pihikooo…$"
+	.string "Piko: Pihioo pihikooo…$"
 
 SSTidalCorridor_Text_Cabin1:
 	.string "Cabine 1$"

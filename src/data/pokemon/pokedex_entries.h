@@ -4634,7 +4634,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DEOXYS] =
     {
-        .categoryName = _("ADN"),
+        .categoryName = _("Adn"),
         .height = 17,
         .weight = 608,
         .description = gDeoxysPokedexText,
@@ -4670,7 +4670,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DEOXYS_ATTACK] =
     {
-        .categoryName = _("ADN"),
+        .categoryName = _("Adn"),
         .height = 17,
         .weight = 608,
         .description = gDeoxysAPokedexText,
@@ -4682,7 +4682,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DEOXYS_DEFENSE] =
     {
-        .categoryName = _("ADN"),
+        .categoryName = _("Adn"),
         .height = 17,
         .weight = 608,
         .description = gDeoxysDPokedexText,
@@ -4694,7 +4694,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DEOXYS_SPEED] =
     {
-        .categoryName = _("ADN"),
+        .categoryName = _("Adn"),
         .height = 17,
         .weight = 608,
         .description = gDeoxysSPokedexText,

@@ -255,14 +255,14 @@ BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn:
 	.string "Avance!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead:
-	.string "Je m'appelle SAM!\n"
+	.string "Je m'appelle Sam!\n"
 	.string "C'est moi le responsable de cet endroit,\l"
-	.string "je suis le CHEF D'USINE!\p"
-	.string "J'ai regardé tes scores au COMBAT\n"
-	.string "ECHANGE.\p"
+	.string "je suis le Chef D'Usine!\p"
+	.string "J'ai regardé tes scores au Combat\n"
+	.string "Échange.\p"
 	.string "Tu as de bonnes idées, mais ce n'est\n"
 	.string "pas encore tout à fait ça!\p"
-	.string "Ecoute-moi. Lire des livres et faire des\n"
+	.string "Écoute-moi. Lire des livres et faire des\n"
 	.string "exercices, ça ne suffit pas.\p"
 	.string "En fait…\n"
 	.string "Sans la pratique, ça ne sert à rien!\p"
@@ -270,7 +270,7 @@ BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead:
 	.string "corps, tu comprends?\p"
 	.string "Je vais me battre dans les mêmes\n"
 	.string "conditions que toi.\p"
-	.string "Moi aussi, je vais utiliser des POKéMON\n"
+	.string "Moi aussi, je vais utiliser des Pokémon\n"
 	.string "de location!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn:
@@ -278,12 +278,12 @@ BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn:
 	.string "bats-toi!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass:
-	.string "SAM: Joli combat!\n"
-	.string "Montre-moi ton PASSE ZONE.$"
+	.string "Sam: Joli combat!\n"
+	.string "Montre-moi ton Passe Zone.$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedKnowledgeSymbol:
-	.string "Le SYMBOLE SAVOIR a été ajouté sur le\n"
-	.string "PASSE ZONE!$"
+	.string "Le Symbole Savoir a été ajouté sur le\n"
+	.string "Passe Zone!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred:
 	.string "Hé…\n"
@@ -293,7 +293,7 @@ BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred:
 	.string "Continue d'étudier!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime:
-	.string "SAM: Hé! Comment vas-tu?\n"
+	.string "Sam: Hé! Comment vas-tu?\n"
 	.string "Tu continues d'étudier?\p"
 	.string "Oh?\p"
 	.string "Ton regard est plus dur que la dernière\n"
@@ -306,13 +306,13 @@ BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn:
 	.string "Au combat!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass:
-	.string "SAM: Mais…\n"
+	.string "Sam: Mais…\n"
 	.string "Tu es déjà au niveau supérieur!\p"
 	.string "Pfff!\n"
-	.string "Ton PASSE ZONE…$"
+	.string "Ton Passe Zone…$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_KnowledgeSymbolTookGoldenShine:
-	.string "Le SYMBOLE SAVOIR a pris une couleur\n"
+	.string "Le Symbole Savoir a pris une couleur\n"
 	.string "dorée!$"
 
 BattleFrontier_BattleFactoryBattleRoom_Text_LastTimeILoseToYou:

@@ -97,13 +97,13 @@ Route109_SeashoreHouse_EventScript_TrainersNotCompleted::
 	end
 
 Route109_SeashoreHouse_Text_SeashoreHouseIntro:
-	.string "Je suis le propriétaire de la MAISON\n"
-	.string "DU BORD DE MER, mais tu peux m'appeler\l"
-	.string "M. MER!\p"
+	.string "Je suis le propriétaire de la Maison\n"
+	.string "Du Bord de Mer, mais tu peux m'appeler\l"
+	.string "M. Mer!\p"
 	.string "Ce que j'aime par-dessus tout, ce sont\n"
-	.string "les combats endiablés de POKéMON.\p"
+	.string "les combats endiablés de Pokémon.\p"
 	.string "Voyons si tu as un esprit combatif!\p"
-	.string "Si tu peux vaincre tous ces DRESSEURS,\n"
+	.string "Si tu peux vaincre tous ces Dresseurs,\n"
 	.string "je t'offrirai une récompense.$"
 
 Route109_SeashoreHouse_Text_ShowMeSomeHotMatches:
@@ -118,15 +118,15 @@ Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles:
 	.string "Pour te remercier de m'avoir offert un\n"
 	.string "tel spectacle, je vais t'offrir ça.\p"
 	.string "Une demi-douzaine de bouteilles de\n"
-	.string "SODA COOL!$"
+	.string "Soda Cool!$"
 
 Route109_SeashoreHouse_Text_BagFull:
-	.string "Oh, mais dis-moi, ton SAC est plein. Je\n"
+	.string "Oh, mais dis-moi, ton Sac est plein. Je\n"
 	.string "vais garder ça pour toi.$"
 
 Route109_SeashoreHouse_Text_WantToBuySodaPop:
-	.string "Tu veux acheter du SODA COOL?\n"
-	.string "Les POKéMON adorent ça!\p"
+	.string "Tu veux acheter du Soda Cool?\n"
+	.string "Les Pokémon adorent ça!\p"
 	.string "C'est 300¥ la bouteille!\n"
 	.string "Achètes-en!$"
 
@@ -150,31 +150,31 @@ Route109_SeashoreHouse_Text_DwayneDefeated:
 	.string "J'accepte la défaite, mon pote!$"
 
 Route109_SeashoreHouse_Text_DwaynePostBattle:
-	.string "Quand je suis à POIVRESSEL,\n"
-	.string "je me bats et je bois du SODA COOL!$"
+	.string "Quand je suis à Poivressel,\n"
+	.string "je me bats et je bois du Soda Cool!$"
 
 Route109_SeashoreHouse_Text_JohannaIntro:
 	.string "Moi, je ne perds pas mon temps avec des\n"
 	.string "combats qui n'en valent pas la peine.\p"
 	.string "Au moins, les combats endiablés enri-\n"
-	.string "chissent les DRESSEURS et les POKéMON!$"
+	.string "chissent les Dresseurs et les Pokémon!$"
 
 Route109_SeashoreHouse_Text_JohannaDefeated:
 	.string "J'ai pas eu le temps de m'ennuyer!$"
 
 Route109_SeashoreHouse_Text_JohannaPostBattle:
 	.string "J'ai soif, maintenant. Je vais aller\n"
-	.string "boire un SODA COOL.$"
+	.string "boire un Soda Cool.$"
 
 Route109_SeashoreHouse_Text_SimonIntro:
 	.string "Je vais te montrer la puissance de mes\n"
-	.string "POKéMON, mais ne viens pas pleurer!$"
+	.string "Pokémon, mais ne viens pas pleurer!$"
 
 Route109_SeashoreHouse_Text_SimonDefeated:
 	.string "J'ai perdu, mais je ne vais pas pleurer…$"
 
 Route109_SeashoreHouse_Text_SimonPostBattle:
-	.string "Si un de mes POKéMON pouvait me\n"
+	.string "Si un de mes Pokémon pouvait me\n"
 	.string "transporter sur son dos, je ne serais\l"
 	.string "pas obligé de garder cette bouée.$"
 

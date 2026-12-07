@@ -53,7 +53,7 @@ AquaHideout_1F_EventScript_Grunt1Defeated::
 AquaHideout_1F_Text_OurBossIsSnatchingSomething:
 	.string "Quoi? Quoi? Qu'est-ce que tu veux\n"
 	.string "à la TEAM AQUA?\p"
-	.string "Notre CHEF n'est pas là! Il est parti\n"
+	.string "Notre Chef n'est pas là! Il est parti\n"
 	.string "chercher quelque chose d'important!\p"
 	.string "… …\n"
 	.string "Où est-il allé?\p"
@@ -62,17 +62,17 @@ AquaHideout_1F_Text_OurBossIsSnatchingSomething:
 
 AquaHideout_1F_Text_WhereMightMagmaHideoutBe:
 	.string "Qu… Quoi?\n"
-	.string "Tu appartiens à la TEAM MAGMA?\p"
-	.string "Il paraît que la TEAM MAGMA essaye\n"
-	.string "de réveiller un POKéMON formidable\l"
-	.string "dans leur PLANQUE.\p"
-	.string "Mais où est-ce que cette PLANQUE\n"
+	.string "Tu appartiens à la Team Magma?\p"
+	.string "Il paraît que la Team Magma essaye\n"
+	.string "de réveiller un Pokémon formidable\l"
+	.string "dans leur Planque.\p"
+	.string "Mais où est-ce que cette Planque\n"
 	.string "peut bien se trouver?$"
 
 AquaHideout_1F_Text_BossWentToJackASubmarine:
 	.string "Quoi? Quoi? Qu'est-ce que tu veux\n"
 	.string "à la TEAM AQUA?\p"
-	.string "Notre CHEF n'est pas là! Il est parti\n"
+	.string "Notre Chef n'est pas là! Il est parti\n"
 	.string "piquer un sous-marin!\p"
 	.string "… …\n"
 	.string "Où est-il allé?\p"
@@ -82,9 +82,9 @@ AquaHideout_1F_Text_BossWentToJackASubmarine:
 AquaHideout_1F_Text_BossIsOnRoute122:
 	.string "Quoi? Quoi? Qu'est-ce que tu veux\n"
 	.string "à la TEAM AQUA?\p"
-	.string "Notre CHEF n'est pas là!\n"
-	.string "Il est sur le CHENAL 122, en direction\l"
-	.string "du MONT MEMORIA!\p"
+	.string "Notre Chef n'est pas là!\n"
+	.string "Il est sur le Chenal 122, en direction\l"
+	.string "du Mont Mémoria!\p"
 	.string "… …\n"
 	.string "Où est-il allé au juste?\p"
 	.string "Aaaaah! Tu crois vraiment que je vais\n"
@@ -92,18 +92,18 @@ AquaHideout_1F_Text_BossIsOnRoute122:
 
 AquaHideout_1F_Text_TeamMagmaAtMtChimney:
 	.string "Qu… Quoi?\n"
-	.string "Tu appartiens à la TEAM MAGMA?\p"
-	.string "Il paraît que la TEAM MAGMA veut\n"
-	.string "attraper un POKéMON formidable\l"
-	.string "au MONT CHIMNEE.\p"
+	.string "Tu appartiens à la Team Magma?\p"
+	.string "Il paraît que la Team Magma veut\n"
+	.string "attraper un Pokémon formidable\l"
+	.string "au Mont Chimnée.\p"
 	.string "Mais à quoi peut bien ressembler\n"
-	.string "ce POKéMON?$"
+	.string "ce Pokémon?$"
 
 AquaHideout_1F_Text_BossIsInSlateportCity:
 	.string "Quoi? Quoi? Qu'est-ce que tu veux\n"
 	.string "à la TEAM AQUA?\p"
-	.string "Notre CHEF n'est pas là! Il est parti\n"
-	.string "en direction de POIVRESSEL!\p"
+	.string "Notre Chef n'est pas là! Il est parti\n"
+	.string "en direction de Poivressel!\p"
 	.string "… …\n"
 	.string "Où est-il allé au juste?\p"
 	.string "Aaaaah! Tu crois vraiment que je vais\n"
@@ -119,5 +119,5 @@ AquaHideout_1F_Text_Grunt1Defeat:
 
 AquaHideout_1F_Text_Grunt1PostBattle:
 	.string "J'ai perdu en essayant de défendre la\n"
-	.string "TEAM, mais j'ai fait de mon mieux…$"
+	.string "Team, mais j'ai fait de mon mieux…$"
 

@@ -117,32 +117,32 @@ Route112_Text_LeaderGoingToAwakenThing:
 
 Route112_Text_YeahWeNeedMeteorite:
 	.string "En tout cas, ça y ressemble. Mais il va\n"
-	.string "lui falloir une METEORITE, non?$"
+	.string "lui falloir une Météorite, non?$"
 
 Route112_Text_OhThatsWhyCrewWentToFallarbor:
 	.string "Oh, j'ai compris maintenant!\p"
-	.string "C'est pour ça que le reste de la TEAM\n"
-	.string "est parti à AUTEQUIA.$"
+	.string "C'est pour ça que le reste de la Team\n"
+	.string "est parti à Autéquia.$"
 
 Route112_Text_CantLetAnyonePassUntilTheyreBack:
 	.string "T'as compris? Et jusqu'à leur retour,\n"
 	.string "personne ne passe! OK?$"
 
 Route112_Text_NotEasyToGetBackToLavaridge:
-	.string "Hé, j'aimerais aller à LAVANDIA, mais\n"
+	.string "Hé, j'aimerais aller à Lavandia, mais\n"
 	.string "si je descends par ce rebord, ça va pas\l"
-	.string "être facile de revenir à VERMILAVA.$"
+	.string "être facile de revenir à Vermilava.$"
 
 Route112_Text_MtChimneyCableCarSign:
 	.string "MT. CHIMNEY CABLE CAR\n"
 	.string "«A short walk {UP_ARROW} way!»$"
 
 Route112_Text_MtChimneySign:
-	.string "MT. CHIMNEY\p"
-	.string "«For LAVARIDGE TOWN or the summit,\n"
-	.string "please take the CABLE CAR.»$"
+	.string "Mt. Chimney\p"
+	.string "«For Lavaridge Town or the summit,\n"
+	.string "please take the Câble Car.»$"
 
 Route112_Text_RouteSignLavaridge:
-	.string "ROUTE 112\n"
-	.string "{LEFT_ARROW} VERMILAVA$"
+	.string "Route 112\n"
+	.string "{LEFT_ARROW} Vermilava$"
 

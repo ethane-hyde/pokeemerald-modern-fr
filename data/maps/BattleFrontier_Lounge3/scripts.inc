@@ -205,117 +205,117 @@ BattleFrontier_Lounge3_Text_CantYouSeeWereBusyHere::
 
 BattleFrontier_Lounge3_Text_YouLookToughExplainGambling::
 	.string "…\n"
-	.string "Tu as l'air d'être un bon DRESSEUR.\p"
+	.string "Tu as l'air d'être un bon Dresseur.\p"
 	.string "Hé, hé…\n"
 	.string "J'ai quelque chose à te proposer.\p"
 	.string "On est un petit groupe et on joue\n"
 	.string "à un petit jeu ici. On mise sur ce qui\l"
-	.string "se passe à la ZONE DE COMBAT.\p"
+	.string "se passe à la Zone de Combat.\p"
 	.string "Les règles sont simples.\p"
 	.string "D'abord, on choisit un des bâtiments\n"
 	.string "de la ZONE DE COMBAT.\p"
-	.string "Ensuite, on choisit chacun un DRESSEUR\n"
+	.string "Ensuite, on choisit chacun un Dresseur\n"
 	.string "qui relève le défi de ce bâtiment et on\l"
-	.string "mise des POINTS DE COMBAT dessus.\p"
-	.string "Celui qui a misé sur le DRESSEUR qui\n"
+	.string "mise des Points de Combat dessus.\p"
+	.string "Celui qui a misé sur le Dresseur qui\n"
 	.string "fait le meilleur score récolte tous les\l"
-	.string "POINTS DE COMBAT mis en jeu.\p"
+	.string "Points de Combat mis en jeu.\p"
 	.string "Plutôt simple, non?\n"
 	.string "De toute façon…$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerSingle::
-	.string "Je cherche un DRESSEUR qui va relever\n"
-	.string "le défi des SALLES DE COMBAT SOLO\l"
+	.string "Je cherche un Dresseur qui va relever\n"
+	.string "le défi des Salles de Combat Solo\l"
 	.string "de la TOUR DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerDouble::
-	.string "Je cherche un DRESSEUR qui va relever\n"
-	.string "le défi des SALLES DE COMBAT DUO\l"
+	.string "Je cherche un Dresseur qui va relever\n"
+	.string "le défi des Salles de Combat Duo\l"
 	.string "de la TOUR DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerMulti::
-	.string "Je cherche un DRESSEUR qui va relever\n"
-	.string "le défi des SALLES DE COMBAT MULTI\l"
+	.string "Je cherche un Dresseur qui va relever\n"
+	.string "le défi des Salles de Combat Multi\l"
 	.string "de la TOUR DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeSingle::
-	.string "Je cherche un DRESSEUR qui va\n"
-	.string "participer au TOURNOI DE COMBAT\l"
+	.string "Je cherche un Dresseur qui va\n"
+	.string "participer au Tournoi de Combat\l"
 	.string "SOLO du DOME DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeDouble::
-	.string "Je cherche un DRESSEUR qui va\n"
-	.string "participer au TOURNOI DE COMBAT\l"
+	.string "Je cherche un Dresseur qui va\n"
+	.string "participer au Tournoi de Combat\l"
 	.string "DUO du DOME DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleFactorySingle::
-	.string "Je cherche un DRESSEUR qui va\n"
-	.string "participer au TOURNOI COMBAT\l"
+	.string "Je cherche un Dresseur qui va\n"
+	.string "participer au Tournoi Combat\l"
 	.string "ECHANGE SOLO de l'USINE DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleFactoryDouble::
-	.string "Je cherche un DRESSEUR qui va\n"
-	.string "participer au TOURNOI COMBAT\l"
+	.string "Je cherche un Dresseur qui va\n"
+	.string "participer au Tournoi Combat\l"
 	.string "ECHANGE DUO de l'USINE DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceSingle::
-	.string "Je cherche un DRESSEUR qui va relever\n"
-	.string "le défi des HALLS DE COMBAT SOLO\l"
+	.string "Je cherche un Dresseur qui va relever\n"
+	.string "le défi des Halls de Combat Solo\l"
 	.string "du PALACE DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceDouble::
-	.string "Je cherche un DRESSEUR qui va relever\n"
-	.string "le défi des HALLS DE COMBAT DUO\l"
+	.string "Je cherche un Dresseur qui va relever\n"
+	.string "le défi des Halls de Combat Duo\l"
 	.string "du PALACE DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleArena::
-	.string "Je cherche un DRESSEUR qui va\n"
-	.string "participer au TOURNOI K.O. du\l"
-	.string "DOJO DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Je cherche un Dresseur qui va\n"
+	.string "participer au Tournoi K.O. du\l"
+	.string "Dojo de Combat.\p"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePike::
-	.string "Je cherche un DRESSEUR qui va\n"
-	.string "relever le défi du COMBAT HASARD\l"
+	.string "Je cherche un Dresseur qui va\n"
+	.string "relever le défi du Combat Hasard\l"
 	.string "au REPTILE DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePyramid::
-	.string "Je cherche un DRESSEUR qui va\n"
-	.string "relever le défi du COMBAT QUETE\l"
+	.string "Je cherche un Dresseur qui va\n"
+	.string "relever le défi du Combat Quête\l"
 	.string "dans la PYRAMIDE DE COMBAT.\p"
-	.string "Mais je n'ai pas vu un seul DRESSEUR\n"
+	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_HowAboutEnteringEventForMe::
 	.string "Bien sûr, tu ne feras pas ça pour rien.\n"
 	.string "Qu'est-ce que tu en dis?\l"
-	.string "Tu veux bien être ce DRESSEUR?$"
+	.string "Tu veux bien être ce Dresseur?$"
 
 BattleFrontier_Lounge3_Text_SpotMeSomeBattlePoints::
 	.string "Très bien. Parfait.\n"
 	.string "Heu… Tu veux bien me prêter\l"
-	.string "quelques POINTS DE COMBAT?\p"
+	.string "quelques Points de Combat?\p"
 	.string "Fais-moi confiance, je te remercierai\n"
 	.string "comme il se doit.$"
 
@@ -325,7 +325,7 @@ BattleFrontier_Lounge3_Text_HowMuchCanYouSpot::
 
 BattleFrontier_Lounge3_Text_YouDontHaveEnoughPoints::
 	.string "Non mais!\n"
-	.string "Tu n'as pas assez de POINTS DE COMBAT!\p"
+	.string "Tu n'as pas assez de Points de Combat!\p"
 	.string "Ça t'amuse de faire perdre leur temps\n"
 	.string "aux honnêtes gens?$"
 
@@ -335,84 +335,84 @@ BattleFrontier_Lounge3_Text_ThanksOffYouGo::
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerSingle::
 	.string "Vite, les SALLES DE COMBAT SOLO\n"
-	.string "de la TOUR DE COMBAT t'attendent!\p"
+	.string "de la Tour de Combat t'attendent!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerDouble::
 	.string "Vite, les SALLES DE COMBAT DUO\n"
-	.string "de la TOUR DE COMBAT t'attendent!\p"
+	.string "de la Tour de Combat t'attendent!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerMulti::
 	.string "Vite, les SALLES DE COMBAT MULTI\n"
-	.string "de la TOUR DE COMBAT t'attendent!\p"
+	.string "de la Tour de Combat t'attendent!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleDomeSingle::
 	.string "Vite, le TOURNOI DE COMBAT SOLO\n"
-	.string "du DOME DE COMBAT t'attend!\p"
+	.string "du Dôme de Combat t'attend!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleDomeDouble::
 	.string "Vite, le TOURNOI DE COMBAT DUO\n"
-	.string "du DOME DE COMBAT t'attend!\p"
+	.string "du Dôme de Combat t'attend!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleFactorySingle::
 	.string "Vite, le TOURNOI COMBAT ECHANGE\n"
-	.string "SOLO de l'USINE DE COMBAT t'attend!\p"
+	.string "Solo de l'Usine de Combat t'attend!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleFactoryDouble::
 	.string "Vite, le TOURNOI COMBAT ECHANGE\n"
-	.string "DUO de l'USINE DE COMBAT t'attend!\p"
+	.string "Duo de l'Usine de Combat t'attend!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePalaceSingle::
 	.string "Vite, les HALLS DE COMBAT SOLO\n"
-	.string "du PALACE DE COMBAT t'attendent!\p"
+	.string "du Palace de Combat t'attendent!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePalaceDouble::
 	.string "Vite, les HALLS DE COMBAT DUO\n"
-	.string "du PALACE DE COMBAT t'attendent!\p"
+	.string "du Palace de Combat t'attendent!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleArena::
-	.string "Vite, le TOURNOI K.O. du DOJO DE\n"
-	.string "COMBAT t'attend!\p"
+	.string "Vite, le Tournoi K.O. du Dojo de\n"
+	.string "Combat t'attend!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePike::
-	.string "Vite, le défi du COMBAT HASARD\n"
-	.string "t'attend au REPTILE DE COMBAT!\p"
+	.string "Vite, le défi du Combat Hasard\n"
+	.string "t'attend au Reptile de Combat!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePyramid::
-	.string "Vite, le défi du COMBAT QUETE\n"
-	.string "t'attend dans la PYRAMIDE DE COMBAT!\p"
+	.string "Vite, le défi du Combat Quête\n"
+	.string "t'attend dans la Pyramide de Combat!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
@@ -436,7 +436,7 @@ BattleFrontier_Lounge3_Text_HelloChampHeresYourPoints::
 
 BattleFrontier_Lounge3_Text_ObtainedBattlePoints::
 	.string "{PLAYER} reçoit\n"
-	.string "{STR_VAR_1} POINTS DE COMBAT.$"
+	.string "{STR_VAR_1} Points de Combat.$"
 
 BattleFrontier_Lounge3_Text_ThinkOfMeForAnotherChallenge::
 	.string "Si tu as envie de relever un autre\n"
@@ -451,20 +451,20 @@ BattleFrontier_Lounge3_Text_Oh::
 
 BattleFrontier_Lounge3_Text_BackedWrongTrainer::
 	.string "J'ai encore misé sur le mauvais\n"
-	.string "DRESSEUR!\p"
+	.string "Dresseur!\p"
 	.string "Je crois que je devrais arrêter ces\n"
 	.string "bêtises…$"
 
 BattleFrontier_Lounge3_Text_TrainerGoodButRattled::
-	.string "Ce DRESSEUR…\p"
+	.string "Ce Dresseur…\p"
 	.string "Il est bon, mais il n'a pas les nerfs\n"
-	.string "assez solides pour le DOME DE COMBAT…$"
+	.string "assez solides pour le Dôme de Combat…$"
 
 BattleFrontier_Lounge3_Text_KnowWinnerWhenISeeOne::
 	.string "Hi, hi, hi!\n"
 	.string "Je sais reconnaître un gagnant!$"
 
 BattleFrontier_Lounge3_Text_ShouldBeTakingChallenges::
-	.string "Ces DRESSEURS…\n"
+	.string "Ces Dresseurs…\n"
 	.string "Mais que font-ils?\l"
 	.string "Ils devraient aller se battre.$"

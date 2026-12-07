@@ -20,9 +20,9 @@ SootopolisCity_House3_EventScript_Girl::
 	end
 
 SootopolisCity_House3_Text_JuanHasManyFansDoYou:
-	.string "Tu es DRESSEUR, non?\p"
-	.string "JUAN d'ATALANOPOLIS a de nombreux\n"
-	.string "fans. Encore plus que son élève MARC!\p"
+	.string "Tu es Dresseur, non?\p"
+	.string "Juan d'Atalanopolis a de nombreux\n"
+	.string "fans. Encore plus que son élève Marc!\p"
 	.string "Et toi, tu en as?$"
 
 SootopolisCity_House3_Text_YouMustBePrettyStrong:
@@ -36,7 +36,7 @@ SootopolisCity_House3_Text_LonesomeTryWorkingHarder:
 
 SootopolisCity_House3_Text_TrainerFanClubWasWild:
 	.string "Les fans dévoués viennent même\n"
-	.string "d'en dehors de HOENN.\p"
+	.string "d'en dehors de Hoenn.\p"
 	.string "C'était la folie quand je suis allée au\n"
 	.string "FAN CLUB DES DRESSEURS à NENUCRIQUE.$"
 

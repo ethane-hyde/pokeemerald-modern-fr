@@ -6,40 +6,40 @@ gContestPaintingContest::
 	.string "Contest$"
 
 gContestRankNormal::
-	.string "CATEGORIE NORMAL$"
+	.string "Catégorie Normal$"
 
 gContestRankSuper::
-	.string "CATEGORIE SUPER$"
+	.string "Catégorie Super$"
 
 gContestRankHyper::
-	.string "CATEGORIE HYPER$"
+	.string "Catégorie Hyper$"
 
 gContestRankMaster::
-	.string "CATEGORIE MASTER$"
+	.string "Catégorie Master$"
 
 gContestLink::
 	.string "Link$"
 
 gContestCoolness::
-	.string "SANG-FROID$"
+	.string "Sang-Froid$"
 
 gContestBeauty::
-	.string "BEAUTE$"
+	.string "Beauté$"
 
 gContestCuteness::
-	.string "GRACE$"
+	.string "Grâce$"
 
 gContestSmartness::
-	.string "INTELLIGENCE$"
+	.string "Intelligence$"
 
 gContestToughness::
-	.string "ROBUSTESSE$"
+	.string "Robustesse$"
 
 gContestPaintingCool1::
 	.string "Le super cool,\nl'inestimable {STR_VAR_1}$"
 
 gContestPaintingCool2::
-	.string "Hé!\nLe joli POKéMON {STR_VAR_1} $"
+	.string "Hé!\nLe joli Pokémon {STR_VAR_1} $"
 
 gContestPaintingCool3::
 	.string "L'extraordinaire, le merveilleux et\nsuperbe {STR_VAR_1} $"
@@ -51,7 +51,7 @@ gContestPaintingBeauty2::
 	.string "L'éblouissant et somptueux\nsourire de {STR_VAR_1} $"
 
 gContestPaintingBeauty3::
-	.string "L'idole du CENTRE POKéMON:\nl'incomparable {STR_VAR_1} $"
+	.string "L'idole du Centre Pokémon:\nl'incomparable {STR_VAR_1} $"
 
 gContestPaintingCute1::
 	.string "Le gentil et adorable {STR_VAR_1} $"
@@ -60,13 +60,13 @@ gContestPaintingCute2::
 	.string "Portrait de la victoire du joli\n{STR_VAR_1} $"
 
 gContestPaintingCute3::
-	.string "Fais-nous un clin d'œil!\nMignon POKéMON {STR_VAR_1} $"
+	.string "Fais-nous un clin d'œil!\nMignon Pokémon {STR_VAR_1} $"
 
 gContestPaintingSmart1::
-	.string "Le maestro de l'intelligence:\nle sage POKéMON {STR_VAR_1} $"
+	.string "Le maestro de l'intelligence:\nle sage Pokémon {STR_VAR_1} $"
 
 gContestPaintingSmart2::
-	.string "Le POKéMON élu:\nle seul et l'unique {STR_VAR_1} $"
+	.string "Le Pokémon élu:\nle seul et l'unique {STR_VAR_1} $"
 
 gContestPaintingSmart3::
 	.string "Toute l'élégance\nde l'excellent {STR_VAR_1} $"
@@ -78,4 +78,4 @@ gContestPaintingTough2::
 	.string "C'est incontestablement le\nplus fort, {STR_VAR_1} $"
 
 gContestPaintingTough3::
-	.string "Le puissant et robuste POKéMON\n{STR_VAR_1} $"
+	.string "Le puissant et robuste Pokémon\n{STR_VAR_1} $"

@@ -84,12 +84,12 @@ EverGrandeCity_GlaciasRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_GlaciasRoom_Text_IntroSpeech:
-	.string "Bienvenue. Je suis GLACIA du\n"
-	.string "CONSEIL 4.\p"
-	.string "J'ai fait le chemin jusqu'à HOENN pour\n"
+	.string "Bienvenue. Je suis Glacia du\n"
+	.string "Conseil 4.\p"
+	.string "J'ai fait le chemin jusqu'à Hoenn pour\n"
 	.string "apprendre à mieux utiliser la glace.\p"
-	.string "Mais je n'ai affronté que des DRESSEURS\n"
-	.string "et des POKéMON faibles.\p"
+	.string "Mais je n'ai affronté que des Dresseurs\n"
+	.string "et des Pokémon faibles.\p"
 	.string "Et toi?\p"
 	.string "Ça me ferait extrêmement plaisir de\n"
 	.string "me donner à fond contre toi!$"
@@ -111,7 +111,7 @@ EverGrandeCity_GlaciasRoom_Text_IntroSpeech2:
 	.string "This time… I will win!$"
 
 EverGrandeCity_GlaciasRoom_Text_Defeat:
-	.string "Tes POKéMON et toi… Une telle chaleur\n"
+	.string "Tes Pokémon et toi… Une telle chaleur\n"
 	.string "se dégage de vos esprits!\p"
 	.string "Ce débordement de chaleur est\n"
 	.string "accablant.\p"
@@ -125,4 +125,4 @@ EverGrandeCity_GlaciasRoom_Text_Defeat2:
 EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
 	.string "Avance jusqu'à la prochaine pièce.\p"
 	.string "Et là, tu comprendras pourquoi la\n"
-	.string "LIGUE POKéMON est si redoutable.$"
+	.string "Ligue Pokémon est si redoutable.$"

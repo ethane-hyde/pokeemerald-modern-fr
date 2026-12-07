@@ -279,7 +279,7 @@ Route110_TrickHouseEnd_Text_AllNightToShoveBoulders:
 
 Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls:
 	.string "Il m'a fallu une nuit pour fabriquer ces\n"
-	.string "MECAPOUPEES et une pour les questions.\p"
+	.string "Mecapoupees et une pour les questions.\p"
 	.string "Tu es presque aussi balèze que moi,\n"
 	.string "à un, deux endroits près!$"
 
@@ -316,8 +316,8 @@ Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent:
 	.string "entre toi, le disciple, et moi, le génie,\l"
 	.string "je te propose de garder un petit\l"
 	.string "souvenir!\p"
-	.string "Tu as le choix entre une TENTE ROUGE\n"
-	.string "ou une TENTE BLEUE.\l"
+	.string "Tu as le choix entre une Tente Rouge\n"
+	.string "ou une Tente Bleue.\l"
 	.string "Que préfères-tu?$"
 
 Route110_TrickHouseEnd_Text_NoRoomInPC:
@@ -345,7 +345,7 @@ Route110_TrickHouseEnd_Text_NoRoomForThis:
 	.string "ta récompense. Reviens me voir.$"
 
 Route110_TrickHouseEnd_Text_MakeNewTricksToStumpYou:
-	.string "Epargne-moi ce sourire narquois! Ne va\n"
+	.string "Épargne-moi ce sourire narquois! Ne va\n"
 	.string "pas t'imaginer que tu as déjà gagné!\p"
 	.string "Je trouverai de nouveaux pièges pour\n"
 	.string "te coller. Après, tu pourras te moquer.\p"

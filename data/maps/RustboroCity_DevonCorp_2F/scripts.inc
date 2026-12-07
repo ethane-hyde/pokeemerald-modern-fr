@@ -595,37 +595,37 @@ RustboroCity_DevonCorp_2F_EventScript_WorkOnNext::
 RustboroCity_DevonCorp_2F_Text_DeviceForTalkingToPokemon:
 	.string "Nous développons un appareil\n"
 	.string "permettant de communiquer avec\l"
-	.string "les POKéMON.\p"
+	.string "les Pokémon.\p"
 	.string "Mais ce n'est pas encore au point…$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopingNewBalls:
 	.string "Je mets au point de nouvelles sortes de\n"
-	.string "POKé BALLS…\p"
+	.string "POKé Balls…\p"
 	.string "Mais je n'ai pas trop progressé…$"
 
 RustboroCity_DevonCorp_2F_Text_WeFinallyMadeNewBalls:
 	.string "Nous avons élaboré de nouvelles\n"
-	.string "POKé BALLS!\p"
-	.string "La BIS BALL permet d'attraper plus\n"
-	.string "facilement un type de POKéMON que\l"
+	.string "POKé Balls!\p"
+	.string "La Bis Ball permet d'attraper plus\n"
+	.string "facilement un type de Pokémon que\l"
 	.string "tu as déjà capturé.\p"
-	.string "La CHRONO BALL est plus efficace\n"
+	.string "La Chrono Ball est plus efficace\n"
 	.string "si le combat dure longtemps.\p"
 	.string "Toutes deux sont fièrement produites\n"
-	.string "par DEVON.\p"
+	.string "par Devon.\p"
 	.string "Il faut les essayer!$"
 
 RustboroCity_DevonCorp_2F_Text_IMadePokenav:
-	.string "J'ai inventé le POKéNAV!\p"
+	.string "J'ai inventé le PokéNav!\p"
 	.string "En tant qu'ingénieur, je suis enchanté\n"
 	.string "d'avoir créé un appareil si génial!$"
 
 RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav:
 	.string "Oh, waouh!\n"
-	.string "C'est un POKéNAV!\p"
+	.string "C'est un PokéNav!\p"
 	.string "Il a été conçu pour répondre au souhait\n"
-	.string "de notre DIRECTEUR. Il voulait mieux\l"
-	.string "connaître les POKéMON.\p"
+	.string "de notre Directeur. Il voulait mieux\l"
+	.string "connaître les Pokémon.\p"
 	.string "Veux-tu que je te décrive précisément\n"
 	.string "ses caractéristiques?\p"
 	.string "Et puis non. Tu t'en rendras vite compte\n"
@@ -634,26 +634,26 @@ RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav:
 RustboroCity_DevonCorp_2F_Text_DeviceToVisualizePokemonDreams:
 	.string "J'essaie de mettre au point un appareil\n"
 	.string "permettant de reproduire visuellement\l"
-	.string "les rêves des POKéMON…\p"
+	.string "les rêves des Pokémon…\p"
 	.string "Mais ça ne marche pas bien.$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopDeviceToResurrectFossils:
 	.string "J'ai créé un appareil pour faire revivre\n"
-	.string "des POKéMON à partir de fossiles…\p"
+	.string "des Pokémon à partir de fossiles…\p"
 	.string "Et ça marche!$"
 
 RustboroCity_DevonCorp_2F_Text_WantToBringFossilBackToLife:
 	.string "Attends! Ce que tu as là…\n"
-	.string "C'est un fossile de POKéMON?\p"
-	.string "Veux-tu ramener ce POKéMON\n"
+	.string "C'est un fossile de Pokémon?\p"
+	.string "Veux-tu ramener ce Pokémon\n"
 	.string "à la vie?\p"
 	.string "Je peux le faire avec mon tout nouveau\n"
-	.string "REGENERATEUR DE FOSSILE.$"
+	.string "Régénérateur de Fossile.$"
 
 RustboroCity_DevonCorp_2F_Text_OhIsThatSo:
 	.string "Non, tu ne veux pas?\p"
 	.string "Mais le savoir-faire technologique de\n"
-	.string "DEVON est remarquable, je t'assure.$"
+	.string "Devon est remarquable, je t'assure.$"
 
 RustboroCity_DevonCorp_2F_Text_OhIsThatSo2:
 	.string "Oh, you don't have this fossil.\n"
@@ -671,7 +671,7 @@ RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher:
 	.string "Parfait!\n"
 	.string "Faisons-le tout de suite!\p"
 	.string "{PLAYER} donne {STR_VAR_1} au\n"
-	.string "CHERCHEUR DE DEVON.$"
+	.string "Chercheur de Devon.$"
 
 RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime:
 	.string "Le REGENERATEUR DE FOSSILE que\n"
@@ -683,8 +683,8 @@ RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime:
 
 RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife:
 	.string "Merci d'avoir patienté!\p"
-	.string "Ton POKéMON fossilisé a repris vie!\p"
-	.string "Le fossile était un ancien POKéMON.\n"
+	.string "Ton Pokémon fossilisé a repris vie!\p"
+	.string "Le fossile était un ancien Pokémon.\n"
 	.string "C'était un {STR_VAR_2}!$"
 
 RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher:
@@ -698,7 +698,7 @@ RustboroCity_DevonCorp_2F_Text_TooManyPokemon:
 
 RustboroCity_DevonCorp_2F_Text_DevelopNewPokenavFeature:
 	.string "J'essaie de développer une nouvelle\n"
-	.string "fonction pour le POKéNAV…\p"
+	.string "fonction pour le PokéNav…\p"
 	.string "Mais ce n'est pas très concluant…$"
 
 RustboroCity_DevonCorp_2F_Text_WhatToWorkOnNext:

@@ -356,8 +356,8 @@ BattleFrontier_Lounge7_EventScript_Gentleman::
 BattleFrontier_Lounge7_Text_LeftTutorIntro:
 	.string "Oh, oh!\p"
 	.string "Tu auras du mal à le croire, mais dans le\n"
-	.string "temps, j'étais un DRESSEUR hors pair.\p"
-	.string "On disait que j'étais le CANON le\n"
+	.string "temps, j'étais un Dresseur hors pair.\p"
+	.string "On disait que j'étais le Canon le\n"
 	.string "plus doué du coin!\p"
 	.string "… … … … … …\p"
 	.string "Comment?\n"
@@ -365,16 +365,16 @@ BattleFrontier_Lounge7_Text_LeftTutorIntro:
 	.string "Je ne suis pas comme cette vantarde en\n"
 	.string "face. Moi, j'ai vraiment du talent!\p"
 	.string "Je vais te le prouver.\n"
-	.string "Je peux enseigner à tes POKéMON des\l"
+	.string "Je peux enseigner à tes Pokémon des\l"
 	.string "capacités particulières mais mignonnes.\p"
 	.string "Bien sûr, ce ne sera pas gratuit.\n"
 	.string "Si tu payais ces capacités avec des\l"
-	.string "POINTS DE COMBAT?$"
+	.string "Points de Combat?$"
 
 BattleFrontier_Lounge7_Text_LeftTutorWelcomeBack:
 	.string "Oh, oh!\p"
 	.string "Tu veux des capacités particulières\n"
-	.string "mais mignonnes pour tes POKéMON?$"
+	.string "mais mignonnes pour tes Pokémon?$"
 
 BattleFrontier_Lounge7_Text_TeachWhichMove:
 	.string "Bien!\n"
@@ -382,19 +382,19 @@ BattleFrontier_Lounge7_Text_TeachWhichMove:
 
 BattleFrontier_Lounge7_Text_MoveWillBeXBattlePoints:
 	.string "{STR_VAR_1}, n'est-ce pas?\n"
-	.string "{STR_VAR_2} POINTS DE COMBAT, d'accord?$"
+	.string "{STR_VAR_2} Points de Combat, d'accord?$"
 
 BattleFrontier_Lounge7_Text_TeachMoveToWhichMon:
-	.string "Maintenant, choisis le POKéMON à\n"
+	.string "Maintenant, choisis le Pokémon à\n"
 	.string "qui je dois enseigner cette capacité.$"
 
 BattleFrontier_Lounge7_Text_HaventGotEnoughPoints:
 	.string "Mais enfin…\n"
-	.string "Tu n'as pas assez de POINTS DE COMBAT!$"
+	.string "Tu n'as pas assez de Points de Combat!$"
 
 BattleFrontier_Lounge7_Text_IllTakeBattlePoints:
 	.string "Je suis douée, non?\n"
-	.string "Je prends tes POINTS DE COMBAT, merci!$"
+	.string "Je prends tes Points de Combat, merci!$"
 
 BattleFrontier_Lounge7_Text_YouDontWantTo:
 	.string "Oh?\n"
@@ -405,9 +405,9 @@ BattleFrontier_Lounge7_Text_YouDontWantTo:
 BattleFrontier_Lounge7_Text_RightTutorIntro:
 	.string "Hi, hi, hi!\p"
 	.string "C'est difficile à imaginer, à présent,\n"
-	.string "mais j'ai été un DRESSEUR fantastique.\p"
+	.string "mais j'ai été un Dresseur fantastique.\p"
 	.string "On disait que j'étais la plus forte\n"
-	.string "des NAGEUSE, rien que ça!\p"
+	.string "des Nageuse, rien que ça!\p"
 	.string "… … … … … …\p"
 	.string "Comment?\n"
 	.string "Tu ne me crois pas, évidemment.\p"
@@ -415,15 +415,15 @@ BattleFrontier_Lounge7_Text_RightTutorIntro:
 	.string "en face. J'ai vraiment du talent!\p"
 	.string "Je peux te le prouver. Je peux\n"
 	.string "enseigner des capacités difficiles\l"
-	.string "mais belles à tes POKéMON.\p"
+	.string "mais belles à tes Pokémon.\p"
 	.string "Bien sûr, ce ne sera pas gratuit.\n"
 	.string "Si tu payais ces capacités avec des\l"
-	.string "POINTS DE COMBAT?$"
+	.string "Points de Combat?$"
 
 BattleFrontier_Lounge7_Text_RightTutorWelcomeBack:
 	.string "Hi, hi, hi!\p"
 	.string "Tu veux que j'enseigne des capacités\n"
-	.string "difficiles mais belles à tes POKéMON?$"
+	.string "difficiles mais belles à tes Pokémon?$"
 
 BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong:
 	.string "Ces deux vieilles dames n'arrêtent pas\n"
@@ -433,14 +433,14 @@ BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong:
 	.string "pas toujours ensemble ici, non?$"
 
 BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful:
-	.string "Quand j'étais encore un GAMIN, ces deux\n"
+	.string "Quand j'étais encore un Gamin, ces deux\n"
 	.string "femmes étaient fortes et magnifiques.\p"
 	.string "Elles faisaient des ravages parmi\n"
-	.string "les DRESSEURS.\p"
+	.string "les Dresseurs.\p"
 	.string "Mais malgré leur âge, elles sont\n"
 	.string "toujours très fortes.\p"
 	.string "On peut même dire qu'elles ont fait\n"
-	.string "mûrir leurs capacités POKéMON.\p"
+	.string "mûrir leurs capacités Pokémon.\p"
 	.string "Tout de même… Je ne peux pas\n"
 	.string "m'empêcher de penser…\p"
 	.string "Vieillir, c'est bien cruel…$"
@@ -493,12 +493,12 @@ BattleFrontier_Lounge7_Text_ThunderWaveDesc::
 BattleFrontier_Lounge7_Text_SwordsDanceDesc::
 	.string "Une danse de\n"
 	.string "combat pour\n"
-	.string "booster l'ATTAQUE.$"
+	.string "booster l'Attaque.$"
 
 BattleFrontier_Lounge7_Text_DefenseCurlDesc::
 	.string "S'enroule, cache\n"
 	.string "les faiblesses.\n"
-	.string "Monte la DEFENSE.$"
+	.string "Monte la Défense.$"
 
 BattleFrontier_Lounge7_Text_SnoreDesc::
 	.string "Attaque sonore\n"
@@ -517,7 +517,7 @@ BattleFrontier_Lounge7_Text_SwiftDesc::
 
 BattleFrontier_Lounge7_Text_IcyWindDesc::
 	.string "Attaque glaciale.\n"
-	.string "Baisse la VITESSE\n"
+	.string "Baisse la Vitesse\n"
 	.string "de l'ennemi.$"
 
 BattleFrontier_Lounge7_Text_EndureDesc::

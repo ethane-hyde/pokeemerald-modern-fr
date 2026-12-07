@@ -251,11 +251,11 @@ LilycoveCity_DepartmentStore_1F_TraderWoman_Text:
 	.string "Corp. products!$"
 
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:
-	.string "Bienvenue au CENTRE COMMERCIAL\n"
-	.string "NENUCRIQUE.$"
+	.string "Bienvenue au Centre Commercial\n"
+	.string "Nénucrique.$"
 
 LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:
-	.string "Quand je viens au CENTRE COMMERCIAL,\n"
+	.string "Quand je viens au Centre Commercial,\n"
 	.string "j'achète toujours un tas de choses.\l"
 	.string "C'est tellement sympa!$"
 
@@ -265,20 +265,20 @@ LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture:
 
 LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill:
 	.string "Je vais acheter quelque chose à mon\n"
-	.string "AZUMARILL pour le récompenser de sa\l"
-	.string "victoire au CONCOURS.$"
+	.string "Azumarill pour le récompenser de sa\l"
+	.string "victoire au Concours.$"
 
 LilycoveCity_DepartmentStore_1F_Text_Azumarill:
-	.string "AZUMARILL: Mamarill!$"
+	.string "Azumarill: Mamarill!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
-	.string "RC: ACCUEIL   \n"
-	.string "      LOTERIE\p"
-	.string "1{SUPER_ER} E: ESPACE DRESSEURS\p"
+	.string "Rc: Accueil   \n"
+	.string "      Loterie\p"
+	.string "1{SUPER_ER} E: Espace Dresseurs\p"
 	.string "2{SUPER_E} E: FOURNITURES DE COMBAT\p"
-	.string "3{SUPER_E} E: CENTRE CT\p"
-	.string "4{SUPER_E} E: ETAGE POKéPOUPEE\p"
-	.string "TOIT: TERRASSE$"
+	.string "3{SUPER_E} E: Centre CT\p"
+	.string "4{SUPER_E} E: Étage Poképoupee\p"
+	.string "Toit: Terrasse$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:

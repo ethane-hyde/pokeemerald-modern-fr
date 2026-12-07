@@ -111,13 +111,13 @@ EverGrandeCity_SidneysRoom_Text_Singles::
 
 EverGrandeCity_SidneysRoom_Text_IntroSpeech:
 	.string "Bienvenue, adversaire!\n"
-	.string "Je suis DAMIEN du CONSEIL 4.\p"
+	.string "Je suis Damien du Conseil 4.\p"
 	.string "J'aime la façon dont tu me regardes.\n"
 	.string "Tu vas sûrement faire un bon combat.\p"
 	.string "C'est bien! Vraiment bien!\p"
 	.string "Bon! Toi et moi, livrons un combat\n"
 	.string "comme on ne peut en voir qu'ici, à\l"
-	.string "la LIGUE POKéMON!$"
+	.string "la Ligue Pokémon!$"
 
 EverGrandeCity_SidneysRoom_Text_DoublesOrSingles::
 	.string "Welcome back, challenger!\n"

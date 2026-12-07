@@ -176,12 +176,12 @@ Route121_EventScript_RematchCristin::
 
 Route121_Text_OkayMoveOutToMtPyre:
 	.string "OK!\n"
-	.string "On va aller au MONT MEMORIA!$"
+	.string "On va aller au Mont Mémoria!$"
 
 Route121_Text_AheadLoomsMtPyre:
-	.string "Devant nous se profile le MONT MEMORIA.\p"
+	.string "Devant nous se profile le Mont Memoria.\p"
 	.string "C'est un monument naturel pour le salut\n"
-	.string "des âmes des POKéMON défunts…$"
+	.string "des âmes des Pokémon défunts…$"
 
 Route121_Text_MtPyrePierSign:
 	.string "DIGUE DU MONT MEMORIA\p"
@@ -189,6 +189,6 @@ Route121_Text_MtPyrePierSign:
 	.string "L'inscription est à peine lisible…$"
 
 Route121_Text_SafariZoneSign:
-	.string "«Filled with rare POKéMON!»\n"
-	.string "SAFARI ZONE$"
+	.string "«Filled with rare Pokémon!»\n"
+	.string "Safari Zone$"
 

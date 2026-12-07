@@ -276,10 +276,10 @@ EventScript_EggHatch::
 	end
 
 Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon:
-	.string "Je suis l'HOTE DE LA PENSION.\pJe m'occupe des précieux POKéMON\ndes DRESSEURS.\pSi tu veux que je m'occupe d'un de\ntes POKéMON, va parler à ma femme.$"
+	.string "Je suis l'Hôte de la Pension.\pJe m'occupe des précieux Pokémon\ndes Dresseurs.\pSi tu veux que je m'occupe d'un de\ntes Pokémon, va parler à ma femme.$"
 
 Route117_Text_DoYouWantEgg:
-	.string "Ah, c'est toi!\pNous nous occupions de ton POKéMON\net nous avons eu une énorme surprise!\pTon POKéMON a eu un OEUF!\pOn ne sait pas comment il est arrivé\nlà, mais ton POKéMON l'avait.\pTu le veux?$"
+	.string "Ah, c'est toi!\pNous nous occupions de ton Pokémon\net nous avons eu une énorme surprise!\pTon Pokémon a eu un Œuf!\pOn ne sait pas comment il est arrivé\nlà, mais ton Pokémon l'avait.\pTu le veux?$"
 
 Route117_Text_YourMonIsDoingFine:
 	.string "Ah, c'est toi! Content de te voir.\nTon {STR_VAR_1} se porte très bien.$"
@@ -291,13 +291,13 @@ Route117_Text_YouHaveNoRoomForIt:
 	.string "Ton équipe est complète…\nReviens quand tu auras fait de la place.$"
 
 Route117_Text_ReceivedEgg:
-	.string "{PLAYER} reçoit l'OEUF de la part\nde l'HOTE DE LA PENSION.$"
+	.string "{PLAYER} reçoit l'Œuf de la part\nde l'Hôte de la Pension.$"
 
 Route117_Text_TakeGoodCareOfIt:
 	.string "Prends-en bien soin.$"
 
 Route117_Text_FriendlyWithOtherTrainersMon:
-	.string "A propos, ton {STR_VAR_1} a l'air de bien\ns'entendre avec le {STR_VAR_3} de\l{STR_VAR_2}.\pJe crois même qu'il a reçu\nune LETTRE.$"
+	.string "À propos, ton {STR_VAR_1} a l'air de bien\ns'entendre avec le {STR_VAR_3} de\l{STR_VAR_2}.\pJe crois même qu'il a reçu\nune Lettre.$"
 
 @ Unused
 Route117_Text_SeeWifeIfYouWantToPickUpMon:
@@ -311,16 +311,16 @@ Route117_Text_IWillKeepDoYouWantIt:
 	.string "Je vais vraiment le garder.\nTu le veux, ou pas?$"
 
 Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon:
-	.string "Je suis l'HOTESSE DE LA PENSION.\pNous pouvons élever des POKéMON\npour toi.\pTu veux qu'on en élève un?$"
+	.string "Je suis l'Hôtesse de la Pension.\pNous pouvons élever des Pokémon\npour toi.\pTu veux qu'on en élève un?$"
 
 Route117_PokemonDayCare_Text_WhichMonShouldWeRaise:
-	.string "Quel POKéMON veux-tu que l'on élève?$"
+	.string "Quel Pokémon veux-tu que l'on élève?$"
 
 Route117_PokemonDayCare_Text_WellRaiseYourMon:
 	.string "Très bien, nous allons nous occuper de\nton {STR_VAR_1} pendant quelque temps.\pReviens le chercher plus tard.$"
 
 Route117_PokemonDayCare_Text_WeCanRaiseOneMore:
-	.string "Nous pouvons élever deux POKéMON.\nTu veux qu'on en élève un autre?$"
+	.string "Nous pouvons élever deux Pokémon.\nTu veux qu'on en élève un autre?$"
 
 Route117_PokemonDayCare_Text_HusbandWasLookingForYou:
 	.string "Mon mari te cherchait.$"
@@ -338,13 +338,13 @@ Route117_PokemonDayCare_Text_ComeAgain:
 	.string "Très bien.\nReviens plus tard.$"
 
 Route117_PokemonDayCare_Text_GoodToSeeYou:
-	.string "Ah, c'est toi! Contente de te voir.\nTon POKéMON est sûr d'être bien traité!$"
+	.string "Ah, c'est toi! Contente de te voir.\nTon Pokémon est sûr d'être bien traité!$"
 
 Route117_PokemonDayCare_Text_YourMonHasGrownXLevels:
 	.string "Ton {STR_VAR_1} est monté de\n{STR_VAR_2} niveau(x).$"
 
 Route117_PokemonDayCare_Text_YourTeamIsFull:
-	.string "Ton équipe de POKéMON est au complet.\nFais de la place et reviens me voir.$"
+	.string "Ton équipe de Pokémon est au complet.\nFais de la place et reviens me voir.$"
 
 @ Unused
 Route117_PokemonDayCare_Text_TakeBackWhichMon:
@@ -354,22 +354,22 @@ Route117_PokemonDayCare_Text_ItWillCostX:
 	.string "Si tu veux récupérer ton {STR_VAR_1},\ntu dois payer {STR_VAR_2}¥.$"
 
 Route117_PokemonDayCare_Text_HeresYourMon:
-	.string "Parfait!\nVoilà ton POKéMON.$"
+	.string "Parfait!\nVoilà ton Pokémon.$"
 
 Route117_PokemonDayCare_Text_TookBackMon:
-	.string "{PLAYER} reprend le {STR_VAR_1} à\nl'HOTESSE DE LA PENSION.$"
+	.string "{PLAYER} reprend le {STR_VAR_1} à\nl'Hôtesse de la Pension.$"
 
 Route117_PokemonDayCare_Text_YouHaveJustOneMon:
-	.string "Oh! Mais tu n'as qu'un seul POKéMON.\pReviens une autre fois.$"
+	.string "Oh! Mais tu n'as qu'un seul Pokémon.\pReviens une autre fois.$"
 
 Route117_PokemonDayCare_Text_TakeYourMonBack:
-	.string "Veux-tu reprendre ton POKéMON?$"
+	.string "Veux-tu reprendre ton Pokémon?$"
 
 Route117_PokemonDayCare_Text_WhatWillYouBattleWith:
-	.string "Si tu me laisses ce POKéMON, comment\nvas-tu faire pour te battre?\pReviens me voir une autre fois.$"
+	.string "Si tu me laisses ce Pokémon, comment\nvas-tu faire pour te battre?\pReviens me voir une autre fois.$"
 
 Text_EggHatchHuh:
 	.string "Hein?$"
 
 Route117_PokemonDayCare_Text_YoullBeLeftWithJustOne:
-	.string "Hein?\nBon.\pSi tu me laisses ce POKéMON, il ne t'en\nrestera qu'un.\pJe te conseille d'en attraper\nquelques-uns de plus."
+	.string "Hein?\nBon.\pSi tu me laisses ce Pokémon, il ne t'en\nrestera qu'un.\pJe te conseille d'en attraper\nquelques-uns de plus."

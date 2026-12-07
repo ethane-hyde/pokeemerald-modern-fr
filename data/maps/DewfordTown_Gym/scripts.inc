@@ -283,21 +283,21 @@ DewfordTown_Gym_EventScript_GymStatue::
 	end
 
 DewfordTown_Gym_Text_GymGuideAdvice:
-	.string "Hé, comment ça va, futur MAITRE\n"
+	.string "Hé, comment ça va, futur Maître\n"
 	.string "{PLAYER}?\p"
 	.string "BASTIEN, le CHAMPION D'ARENE\n"
-	.string "de MYOKARA a des POKéMON de\l"
-	.string "type COMBAT.\p"
+	.string "de Myokara a des Pokémon de\l"
+	.string "type Combat.\p"
 	.string "Si tu comptes te battre contre lui avec\n"
-	.string "des POKéMON de type NORMAL, tu\l"
+	.string "des Pokémon de type Normal, tu\l"
 	.string "risques la déception.\p"
-	.string "Les POKéMON COMBAT infligent de\n"
-	.string "sérieux dégâts aux POKéMON de type\l"
-	.string "NORMAL. Sois prudent!\p"
-	.string "En plus, l'ARENE est plongée dans\n"
+	.string "Les Pokémon Combat infligent de\n"
+	.string "sérieux dégâts aux Pokémon de type\l"
+	.string "Normal. Sois prudent!\p"
+	.string "En plus, l'Arène est plongée dans\n"
 	.string "l'obscurité la plus totale.\p"
 	.string "Mais elle s'illuminera quand tu auras\n"
-	.string "vaincu les DRESSEURS sur ton chemin.\p"
+	.string "vaincu les Dresseurs sur ton chemin.\p"
 	.string "Bon, allez, c'est parti!$"
 
 DewfordTown_Gym_Text_GymGuidePostVictory:
@@ -316,7 +316,7 @@ DewfordTown_Gym_Text_TakaoPostBattle:
 	.string "Ta technique est impressionnante!$"
 
 DewfordTown_Gym_Text_JocelynIntro:
-	.string "Inutile de déranger BASTIEN!\n"
+	.string "Inutile de déranger Bastien!\n"
 	.string "Je vais t'écraser moi-même!$"
 
 DewfordTown_Gym_Text_JocelynDefeat:
@@ -326,10 +326,10 @@ DewfordTown_Gym_Text_JocelynDefeat:
 DewfordTown_Gym_Text_JocelynPostBattle:
 	.string "Je ne vais pas rester sur une défaite.\n"
 	.string "Je vais me motiver pour l'entraînement!\p"
-	.string "Un jour, je deviendrai CHAMPION\n"
-	.string "D'ARENE…\p"
-	.string "Non, je deviendrai MAITRE de la\n"
-	.string "LIGUE POKéMON!$"
+	.string "Un jour, je deviendrai Champion\n"
+	.string "D'Arène…\p"
+	.string "Non, je deviendrai Maître de la\n"
+	.string "Ligue Pokémon!$"
 
 DewfordTown_Gym_Text_LauraIntro:
 	.string "Comment oses-tu me provoquer?\n"
@@ -343,7 +343,7 @@ DewfordTown_Gym_Text_LauraPostBattle:
 	.string "J'ai l'habitude de me battre dans le noir\n"
 	.string "pour endurcir mon cœur.\p"
 	.string "Mais il fait toujours si noir que je n'ai\n"
-	.string "jamais vu le visage de BASTIEN…$"
+	.string "jamais vu le visage de Bastien…$"
 
 DewfordTown_Gym_Text_LilithIntro:
 	.string "Ouh…\n"
@@ -367,7 +367,7 @@ DewfordTown_Gym_Text_BrendenDefeat:
 
 DewfordTown_Gym_Text_BrendenPostBattle:
 	.string "Je crois que tu as bien mérité de\n"
-	.string "voir notre CHAMPION D'ARENE.$"
+	.string "voir notre Champion D'Arène.$"
 
 DewfordTown_Gym_Text_CristianIntro:
 	.string "Si tu veux aller plus loin, tu devras\n"
@@ -379,10 +379,10 @@ DewfordTown_Gym_Text_CristianDefeat:
 
 DewfordTown_Gym_Text_CristianPostBattle:
 	.string "Tu as gagné!\n"
-	.string "Va chercher ce BADGE!$"
+	.string "Va chercher ce Badge!$"
 
 DewfordTown_Gym_Text_BrawlyIntro:
-	.string "Je suis BASTIEN!\n"
+	.string "Je suis Bastien!\n"
 	.string "Le CHAMPION D'ARENE de MYOKARA!\p"
 	.string "J'ai résisté aux vagues déchaînées\n"
 	.string "de la région et je me suis endurci dans\l"
@@ -395,35 +395,35 @@ DewfordTown_Gym_Text_BrawlyDefeat:
 	.string "vagues que je ne l'aurais imaginé!\p"
 	.string "Tu m'as submergé!\p"
 	.string "Je l'admets, tu m'as vaincu.\n"
-	.string "Prends ce BADGE!$"
+	.string "Prends ce Badge!$"
 
 DewfordTown_Gym_Text_ReceivedKnuckleBadge:
-	.string "{PLAYER} reçoit le BADGE POING\n"
-	.string "de la part de BASTIEN.$"
+	.string "{PLAYER} reçoit le Badge Poing\n"
+	.string "de la part de Bastien.$"
 
 DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis:
-	.string "Le BADGE POING oblige tous les POKéMON\n"
+	.string "Le Badge Poing oblige tous les Pokémon\n"
 	.string "jusqu'au niveau 30, même ceux échangés,\l"
 	.string "à obéir sans poser de question.\p"
-	.string "Et tu pourras aussi utiliser la CS FLASH\n"
+	.string "Et tu pourras aussi utiliser la CS Flash\n"
 	.string "en dehors des combats.\p"
 	.string "Si tu veux, tu peux aussi utiliser cette\n"
-	.string "CAPSULE TECHNIQUE.$"
+	.string "Capsule Technique.$"
 
 DewfordTown_Gym_Text_ExplainBulkUp:
-	.string "Cette CT08 contient GONFLETTE.\p"
+	.string "Cette CT08 contient Gonflette.\p"
 	.string "C'est une technique qui permet de\n"
-	.string "booster l'ATTAQUE et la DEFENSE.\p"
+	.string "booster l'Attaque et la Défense.\p"
 	.string "… … … … … …$"
 
 DewfordTown_Gym_Text_RegisteredBrawly:
-	.string "Vous avez enregistré le CHAMPION\n"
+	.string "Vous avez enregistré le Champion\n"
 	.string "D'ARENE BASTIEN dans le POKéNAV.$"
 
 DewfordTown_Gym_Text_BrawlyPostBattle:
 	.string "Je vois que tes talents ont causé un\n"
 	.string "raz-de-marée d'admiration parmi les\l"
-	.string "DRESSEURS, l'autre jour!$"
+	.string "Dresseurs, l'autre jour!$"
 
 DewfordTown_Gym_Text_GymStatue:
 	.string "ARENE POKéMON du VILLAGE MYOKARA$"
@@ -434,7 +434,7 @@ DewfordTown_Gym_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 DewfordTown_Gym_Text_BrawlyPreRematch:
-	.string "BASTIEN: La vague se retire, mais elle\n"
+	.string "Bastien: La vague se retire, mais elle\n"
 	.string "revient toujours sur le rivage.\p"
 	.string "Toi… Une telle vague de talent…\n"
 	.string "Je savais que tu reviendrais!\p"
@@ -445,16 +445,16 @@ DewfordTown_Gym_Text_BrawlyRematchDefeat:
 	.string "Je me suis de nouveau fait submerger!$"
 
 DewfordTown_Gym_Text_BrawlyPostRematch:
-	.string "BASTIEN: Les combats sont vastes et\n"
+	.string "Bastien: Les combats sont vastes et\n"
 	.string "profonds. On n'en voit pas le fond!\l"
-	.string "Exactement comme la mer de HOENN!$"
+	.string "Exactement comme la mer de Hoenn!$"
 
 DewfordTown_Gym_Text_BrawlyRematchNeedTwoMons:
-	.string "BASTIEN: La vague se replie, mais elle\n"
+	.string "Bastien: La vague se replie, mais elle\n"
 	.string "revient toujours sur le rivage.\p"
 	.string "Une telle vague de talent comme toi…\n"
 	.string "Je savais que tu reviendrais!\p"
-	.string "Oh? Tu n'as qu'un POKéMON apte\n"
+	.string "Oh? Tu n'as qu'un Pokémon apte\n"
 	.string "au combat?\p"
 	.string "Je suis désolé, mais je préfère que tu\n"
-	.string "reviennes avec au moins deux POKéMON.$"
+	.string "reviennes avec au moins deux Pokémon.$"

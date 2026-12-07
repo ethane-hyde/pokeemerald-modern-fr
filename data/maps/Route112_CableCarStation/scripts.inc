@@ -87,7 +87,7 @@ Route112_CableCarStation_Movement_ExitCableCar:
 	step_end
 
 Route112_CableCarStation_Text_CableCarReadyGetOn:
-	.string "Le TELEPHERIQUE est sur le point\n"
+	.string "Le Téléphérique est sur le point\n"
 	.string "de monter. Voulez-vous l'emprunter?$"
 
 Route112_CableCarStation_Text_StepThisWay:

@@ -356,45 +356,45 @@ BattleFrontier_BattleArenaLobby_EventScript_ExitRules::
 	end
 
 BattleFrontier_BattleArenaLobby_Text_WelcomeToBattleArena:
-	.string "Bienvenue au DOJO DE COMBAT!\p"
+	.string "Bienvenue au Dojo de Combat!\p"
 	.string "Ici, nous mettons à l'épreuve\n"
-	.string "le cran des DRESSEURS!\p"
+	.string "le cran des Dresseurs!\p"
 	.string "Je serai votre guide pour le\n"
-	.string "TOURNOI K.O.!$"
+	.string "Tournoi K.O.!$"
 
 BattleFrontier_BattleArenaLobby_Text_WishToTakeChallenge:
 	.string "Voulez-vous relever le défi du\n"
-	.string "DOJO DE COMBAT?$"
+	.string "Dojo de Combat?$"
 
 BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge:
 	.string "Nous espérons que vous relèverez\n"
 	.string "bientôt notre défi!$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainChallenge:
-	.string "Au DOJO DE COMBAT, vous participez à un\n"
-	.string "TOURNOI K.O.\p"
+	.string "Au Dojo de Combat, vous participez à un\n"
+	.string "Tournoi K.O.\p"
 	.string "Les participants s'inscrivent avec une\n"
-	.string "équipe de trois POKéMON.\p"
-	.string "Ces POKéMON doivent être placés dans\n"
+	.string "équipe de trois Pokémon.\p"
+	.string "Ces Pokémon doivent être placés dans\n"
 	.string "l'ordre dans lequel ils apparaîtront.\p"
 	.string "Pendant un combat, ils apparaîtront\n"
 	.string "l'un après l'autre dans l'ordre\l"
 	.string "prédéfini.\p"
-	.string "Un POKéMON qui entre au combat doit\n"
+	.string "Un Pokémon qui entre au combat doit\n"
 	.string "y rester jusqu'à la fin.\p"
 	.string "S'il n'y a pas de vainqueur au bout de\n"
-	.string "trois tours, l'ARBITRE intervient.\p"
+	.string "trois tours, l'Arbitre intervient.\p"
 	.string "Si vous voulez interrompre le défi,\n"
 	.string "veuillez sauvegarder la partie.\p"
 	.string "Si vous ne sauvegardez pas, vous ne\n"
 	.string "pourrez pas reprendre ce défi.\p"
-	.string "Si vous mettez K.O. sept DRESSEURS\n"
+	.string "Si vous mettez K.O. sept Dresseurs\n"
 	.string "à la suite, nous vous remettons des\l"
-	.string "POINTS DE COMBAT.$"
+	.string "Points de Combat.$"
 
 BattleFrontier_BattleArenaLobby_Text_OkayToSave:
-	.string "Avant de me suivre dans le DOJO DE\n"
-	.string "COMBAT, vous devez sauvegarder. OK?$"
+	.string "Avant de me suivre dans le Dojo de\n"
+	.string "Combat, vous devez sauvegarder. OK?$"
 
 BattleFrontier_BattleArenaLobby_Text_WhichLevelMode:
 	.string "The Battle Arena offers two levels\n"
@@ -402,18 +402,18 @@ BattleFrontier_BattleArenaLobby_Text_WhichLevelMode:
 	.string "Which is your choice?$"
 
 BattleFrontier_BattleArenaLobby_Text_SelectThreeMons:
-	.string "Veuillez choisir les trois POKéMON que\n"
+	.string "Veuillez choisir les trois Pokémon que\n"
 	.string "vous souhaitez inscrire.$"
 
 BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Je regrette, cher DRESSEUR!\p"
-	.string "Vous n'avez pas trois POKéMON\n"
+	.string "Je regrette, cher Dresseur!\p"
+	.string "Vous n'avez pas trois Pokémon\n"
 	.string "aptes à participer.\p"
-	.string "Il vous faut trois POKéMON différents\n"
+	.string "Il vous faut trois Pokémon différents\n"
 	.string "pour participer.\p"
 	.string "Ils doivent aussi tenir des objets\n"
 	.string "différents.\p"
-	.string "Les OEUFS{STR_VAR_1} inaptes au combat.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
 	.string "Revenez me voir quand vous aurez\n"
 	.string "ce qu'il faut.$"
 
@@ -430,10 +430,10 @@ BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLv50:
 	.string "please do return.$"
 
 BattleFrontier_BattleArenaLobby_Text_GuideYouToArena:
-	.string "Suivez-moi dans le DOJO DE COMBAT.$"
+	.string "Suivez-moi dans le Dojo de Combat.$"
 
 BattleFrontier_BattleArenaLobby_Text_DidntSaveBeforeShuttingDown:
-	.string "Je regrette, cher DRESSEUR!\p"
+	.string "Je regrette, cher Dresseur!\p"
 	.string "Vous n'avez pas sauvegardé avant de\n"
 	.string "quitter votre dernier défi.\p"
 	.string "Dans ce cas, c'est la disqualification.\n"
@@ -443,7 +443,7 @@ BattleFrontier_BattleArenaLobby_Text_DidntSaveBeforeShuttingDown:
 
 BattleFrontier_BattleArenaLobby_Text_CongratsOnSevenWins:
 	.string "Toutes mes félicitations! Vous avez\n"
-	.string "battu sept DRESSEURS à la suite!$"
+	.string "battu sept Dresseurs à la suite!$"
 
 BattleFrontier_BattleArenaLobby_Text_RecordAchievement:
 	.string "Votre performance va être sauvegardée.\n"
@@ -472,13 +472,13 @@ BattleFrontier_BattleArenaLobby_Text_ThankYouWaitWhileSave:
 	.string "Veuillez patienter.$"
 
 BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge2:
-	.string "J'espère vous revoir bientôt au DOJO DE\n"
-	.string "COMBAT.$"
+	.string "J'espère vous revoir bientôt au Dojo de\n"
+	.string "Combat.$"
 
 BattleFrontier_BattleArenaLobby_Text_LookingForwardToArrivalSaveGame:
 	.string "Nous vous attendions!\p"
 	.string "Vous devez sauvegarder avant de me\n"
-	.string "suivre dans le DOJO DE COMBAT.\l"
+	.string "suivre dans le Dojo de Combat.\l"
 	.string "Veuillez patienter.$"
 
 BattleFrontier_BattleArenaLobby_Text_RecordLastMatch:
@@ -486,47 +486,47 @@ BattleFrontier_BattleArenaLobby_Text_RecordLastMatch:
 	.string "DOJO DE COMBAT sur votre PASSE ZONE?$"
 
 BattleFrontier_BattleArenaLobby_Text_BadIdeaToNotAttack:
-	.string "J'ai perdu sur décision de l'ARBITRE…\n"
+	.string "J'ai perdu sur décision de l'Arbitre…\n"
 	.string "J'aurais dû attaquer…\p"
 	.string "Mais je n'ai utilisé que des capacités\n"
 	.string "défensives…$"
 
 BattleFrontier_BattleArenaLobby_Text_LandingHitsWorked:
-	.string "J'ai gagné sur décision de l'ARBITRE!\p"
+	.string "J'ai gagné sur décision de l'Arbitre!\p"
 	.string "Je n'ai pas arrêté de porter des coups\n"
 	.string "et ça lui a plu!$"
 
 BattleFrontier_BattleArenaLobby_Text_MatchWasDeclaredDraw:
 	.string "Le combat a été déclaré nul.\p"
 	.string "Il ne restait plus de temps et mes\n"
-	.string "POKéMON et ceux de l'adversaire\l"
+	.string "Pokémon et ceux de l'adversaire\l"
 	.string "avaient le même niveau de PV.$"
 
 BattleFrontier_BattleArenaLobby_Text_OrderOfMonsImportant:
-	.string "Dans le DOJO DE COMBAT, l'ordre\n"
-	.string "des POKéMON est très important.\p"
-	.string "Si ton premier POKéMON a certains\n"
+	.string "Dans le Dojo de Combat, l'ordre\n"
+	.string "des Pokémon est très important.\p"
+	.string "Si ton premier Pokémon a certains\n"
 	.string "points faibles liés à son type, ton\l"
-	.string "deuxième POKéMON doit les compenser,\l"
+	.string "deuxième Pokémon doit les compenser,\l"
 	.string "par exemple.\p"
 	.string "Ça permet de créer une équipe efficace.$"
 
 BattleFrontier_BattleArenaLobby_Text_RulesAreListed:
-	.string "Règles du TOURNOI K.O.$"
+	.string "Règles du Tournoi K.O.$"
 
 BattleFrontier_BattleArenaLobby_Text_ReadWhichHeading:
 	.string "Quel chapitre voulez-vous lire?$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainBattleRules:
-	.string "Le TOURNOI K.O. n'a pas les mêmes règles\n"
+	.string "Le Tournoi K.O. n'a pas les mêmes règles\n"
 	.string "que les combats normaux.\p"
 	.string "Tout d'abord, un combat ne dure que\n"
 	.string "trois tours.\p"
 	.string "S'il n'y a pas de vainqueur au bout de\n"
-	.string "trois tours, l'ARBITRE intervient.\p"
-	.string "L'ARBITRE basera son choix sur la façon\n"
-	.string "dont les POKéMON ont combattu.\p"
-	.string "Aussi, un POKéMON qui entre au combat\n"
+	.string "trois tours, l'Arbitre intervient.\p"
+	.string "L'Arbitre basera son choix sur la façon\n"
+	.string "dont les Pokémon ont combattu.\p"
+	.string "Aussi, un Pokémon qui entre au combat\n"
 	.string "doit y rester jusqu'à la fin.$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainMindRules:
@@ -534,13 +534,13 @@ BattleFrontier_BattleArenaLobby_Text_ExplainMindRules:
 	.string "This factor evaluates how aggressive\l"
 	.string "the battlers were.\p"
 	.string "The judging is based on how often\n"
-	.string "the TRAINERS ordered the use of\l"
+	.string "the Trainers ordered the use of\l"
 	.string "offensive moves.$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules:
 	.string "The second judging factor is «Skill.»\n"
 	.string "This factor evaluates how effectively\l"
-	.string "POKéMON moves were used.\p"
+	.string "Pokémon moves were used.\p"
 	.string "If a move worked successfully,\n"
 	.string "the Skill rating goes up.\p"
 	.string "If a move failed, the Skill rating\n"
@@ -550,9 +550,9 @@ BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules:
 	.string "effective» and goes down if it was\l"
 	.string "«not very effective.»\p"
 	.string "The Skill rating will not go up for\n"
-	.string "moves such as PROTECT and DETECT.\p"
-	.string "If the opponent used PROTECT or\n"
-	.string "DETECT, and your POKéMON failed to\l"
+	.string "moves such as Protect and Detect.\p"
+	.string "If the opponent used Protect or\n"
+	.string "Detect, and your Pokémon failed to\l"
 	.string "hit with a move, its Skill rating will not\l"
 	.string "go down.$"
 
@@ -561,15 +561,15 @@ BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules:
 	.string "This factor is based on how much HP\l"
 	.string "remained at the end of a battle.\p"
 	.string "The rating takes into account how much\n"
-	.string "HP a POKéMON had at the start of\l"
+	.string "HP a Pokémon had at the start of\l"
 	.string "battle, and what remained at the end.$"
 
 BattleFrontier_BattleArenaLobby_Text_CongratsOnDefeatingTycoon:
 	.string "Vous avez arraché la victoire à la\n"
-	.string "PRO DU DOJO et battu sept DRESSEURS!\p"
+	.string "Pro du Dojo et battu sept Dresseurs!\p"
 	.string "Félicitations pour cette magnifique\n"
 	.string "performance!$"
 
 BattleFrontier_BattleArenaLobby_Text_PleaseAcceptBattlePoints:
-	.string "Cher DRESSEUR, votre cran vous\n"
-	.string "rapporte des POINTS DE COMBAT.$"
+	.string "Cher Dresseur, votre cran vous\n"
+	.string "rapporte des Points de Combat.$"

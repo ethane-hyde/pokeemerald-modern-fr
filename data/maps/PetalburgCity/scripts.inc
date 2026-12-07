@@ -746,23 +746,23 @@ PetalburgCity_EventScript_GymBoy::
 	end
 
 PetalburgCity_Text_WhereIsWally:
-	.string "Où est passé notre TIMMY?\p"
+	.string "Où est passé notre Timmy?\p"
 	.string "Nous devons bientôt partir\n"
-	.string "pour VERGAZON…$"
+	.string "pour Vergazon…$"
 
 PetalburgCity_Text_AreYouRookieTrainer:
 	.string "Ah! Tu es peut-être…\n"
-	.string "un DRESSEUR qui débute?\p"
-	.string "Tu sais ce que font les DRESSEURS de\n"
-	.string "POKéMON en arrivant dans une ville?\p"
+	.string "un Dresseur qui débute?\p"
+	.string "Tu sais ce que font les Dresseurs de\n"
+	.string "Pokémon en arrivant dans une ville?\p"
 	.string "Ils commencent par vérifier quel type\n"
-	.string "d'ARENE se trouve dans la ville.$"
+	.string "d'Arène se trouve dans la ville.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
-	.string "Tu vois? C'est l'ARENE de CLEMENTI.$"
+	.string "Tu vois? C'est l'Arène de Clémenti.$"
 
 PetalburgCity_Text_ThisIsGymSign:
-	.string "Ce panneau indique les ARENES. Cherche\n"
+	.string "Ce panneau indique les Arènes. Cherche\n"
 	.string "ce signe quand tu veux en trouver une.$"
 
 PetalburgCity_Text_WaterReflection:
@@ -773,38 +773,38 @@ PetalburgCity_Text_WaterReflection:
 	.string "Qu'exprime le reflet de ton visage?$"
 
 PetalburgCity_Text_FullPartyExplanation:
-	.string "Disons que tu as six POKéMON.\n"
+	.string "Disons que tu as six Pokémon.\n"
 	.string "Si tu en attrapes un autre…\p"
-	.string "Il est aussitôt envoyé dans une BOITE\n"
-	.string "DE STOCKAGE par une connexion au PC.$"
+	.string "Il est aussitôt envoyé dans une Boîte\n"
+	.string "De Stockage par une connexion au PC.$"
 
 PetalburgCity_Text_GymSign:
 	.string "PETALBURG CITY POKéMON GYM\n"
-	.string "LEADER: NORMAN\l"
+	.string "Leader: Norman\l"
 	.string "«A man in pursuit of power!»$"
 
 PetalburgCity_Text_CitySign:
-	.string "PETALBURG CITY\n"
+	.string "Petalburg City\n"
 	.string "«Where people mingle with nature.»$"
 
 PetalburgCity_Text_WallyHouseSign:
-	.string "MAISON DE TIMMY$"
+	.string "Maison de Timmy$"
 
 PetalburgCity_Text_AreYouATrainer:
 	.string "Excuse-moi!\p"
 	.string "Laisse-moi deviner…\n"
 	.string "Vu les vêtements que tu portes…\p"
-	.string "Tu serais pas un DRESSEUR\n"
-	.string "POKéMON par hasard?$"
+	.string "Tu serais pas un Dresseur\n"
+	.string "Pokémon par hasard?$"
 
 PetalburgCity_Text_WellMaybeNot:
 	.string "… … … … … …\p"
 	.string "Hum… Peut-être pas.\n"
 	.string "Tes vêtements ne sont pas si sales.\p"
-	.string "Tu es soit un DRESSEUR débutant,\n"
+	.string "Tu es soit un Dresseur débutant,\n"
 	.string "soit un gamin ordinaire.$"
 
 PetalburgCity_Text_ImLookingForTalentedTrainers:
 	.string "Je parcours le monde à la recherche\n"
-	.string "de DRESSEURS de talent.\p"
+	.string "de Dresseurs de talent.\p"
 	.string "Désolé de t'avoir fait perdre ton temps.$"

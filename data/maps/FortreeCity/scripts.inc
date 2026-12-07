@@ -89,33 +89,33 @@ FortreeCity_Movement_KecleonFlee:
 
 FortreeCity_Text_SawGiganticPokemonInSky:
 	.string "Personne ne me croit, mais j'ai\n"
-	.string "vraiment vu ce POKéMON gigantesque\l"
+	.string "vraiment vu ce Pokémon gigantesque\l"
 	.string "dans le ciel.\p"
 	.string "J'ai eu l'impression qu'il volait vers\n"
-	.string "le CHENAL 131.\p"
+	.string "le Chenal 131.\p"
 	.string "Snifff…\n"
 	.string "Hum… Tu… euh… sens le brûlé.\p"
 	.string "Tu étais sur un volcan ou quelque chose\n"
 	.string "comme ça?$"
 
 FortreeCity_Text_SomethingBlockingGym:
-	.string "Je veux aller à l'ARENE POKéMON, mais\n"
+	.string "Je veux aller à l'Arène Pokémon, mais\n"
 	.string "quelque chose bloque le passage.\p"
 	.string "Après tout le mal que je me suis donné\n"
-	.string "pour venir m'entraîner sur la ROUTE 120!$"
+	.string "pour venir m'entraîner sur la Route 120!$"
 
 FortreeCity_Text_ThisTimeIllBeatWinona:
-	.string "J'ai des POKéMON qui font ma joie et ma\n"
-	.string "fierté. Cette fois, je battrai ALIZEE.$"
+	.string "J'ai des Pokémon qui font ma joie et ma\n"
+	.string "fierté. Cette fois, je battrai Alizée.$"
 
 FortreeCity_Text_TreesGrowByDrinkingRainwater:
 	.string "Le sol absorbe l'eau de pluie et les\n"
 	.string "arbres poussent en puisant cette eau…\p"
-	.string "Notre CIMETRONELLE existe grâce\n"
+	.string "Notre Cimetronelle existe grâce\n"
 	.string "à l'eau et à la terre.$"
 
 FortreeCity_Text_EveryoneHealthyAndLively:
-	.string "C'est une VILLE formée de maisons\n"
+	.string "C'est une Ville formée de maisons\n"
 	.string "construites dans les arbres.\p"
 	.string "Ici, on est tous en forme et dynamiques.\n"
 	.string "Probablement grâce à ce mode de vie!\p"
@@ -124,12 +124,12 @@ FortreeCity_Text_EveryoneHealthyAndLively:
 
 FortreeCity_Text_BugPokemonComeThroughWindow:
 	.string "C'est bien de vivre en haut des arbres.\p"
-	.string "Mais parfois, des POKéMON du type\n"
-	.string "INSECTE passent par les fenêtres.\p"
+	.string "Mais parfois, des Pokémon du type\n"
+	.string "Insecte passent par les fenêtres.\p"
 	.string "Ça peut faire très peur.$"
 
 FortreeCity_Text_PokemonThatEvolveWhenTraded:
-	.string "Certains POKéMON évoluent quand ils\n"
+	.string "Certains Pokémon évoluent quand ils\n"
 	.string "sont échangés! C'est ce qu'on raconte!$"
 
 FortreeCity_Text_SomethingUnseeable:
@@ -139,21 +139,21 @@ FortreeCity_Text_SomethingUnseeable:
 FortreeCity_Text_UnseeableUseDevonScope:
 	.string "Quelque chose d'invisible bloque la\n"
 	.string "voie.\p"
-	.string "Voulez-vous utiliser le DEVON SCOPE?$"
+	.string "Voulez-vous utiliser le Devon Scope?$"
 
 FortreeCity_Text_UsedDevonScopePokemonFled:
-	.string "{PLAYER} utilise le DEVON SCOPE.\p"
-	.string "Un POKéMON invisible devient tout à\n"
+	.string "{PLAYER} utilise le Devon Scope.\p"
+	.string "Un Pokémon invisible devient tout à\n"
 	.string "coup visible!\p"
-	.string "Le POKéMON, effrayé, s'enfuit!$"
+	.string "Le Pokémon, effrayé, s'enfuit!$"
 
 FortreeCity_Text_CitySign:
-	.string "FORTREE CITY\n"
+	.string "Fortree City\n"
 	.string "«The treetop city that frolics with\l"
 	.string "nature.»$"
 
 FortreeCity_Text_GymSign:
 	.string "FORTREE CITY POKéMON GYM\n"
-	.string "LEADER: WINONA\p"
+	.string "Leader: Winona\p"
 	.string "«The bird user taking flight into\n"
 	.string "the world.»$"

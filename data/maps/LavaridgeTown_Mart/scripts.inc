@@ -37,14 +37,14 @@ LavaridgeTown_Mart_EventScript_OldWoman::
 	end
 
 LavaridgeTown_Mart_Text_XSpeedFirstStrike:
-	.string "Utilise VITESSE + pour augmenter la\n"
-	.string "VITESSE d'un POKéMON au combat.\p"
+	.string "Utilise Vitesse + pour augmenter la\n"
+	.string "Vitesse d'un Pokémon au combat.\p"
 	.string "Ça lui donnera plus de chances de\n"
 	.string "frapper le premier, un sacré avantage!$"
 
 LavaridgeTown_Mart_Text_LocalSpecialtyOnMtChimney:
-	.string "Au sommet du MONT CHIMNEE, on\n"
+	.string "Au sommet du Mont Chimnée, on\n"
 	.string "trouve une spécialité locale qu'on ne\l"
 	.string "peut acheter que là-haut.\p"
-	.string "Donne-la à un POKéMON. Il sera ravi.$"
+	.string "Donne-la à un Pokémon. Il sera ravi.$"
 

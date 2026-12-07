@@ -51,4 +51,4 @@ GiddyText_LyingBackInTheGreenGrass::
 	.string "S'allonger sur de l'herbe bien verte…\nWaouh, ça c'est super!$"
 
 GiddyText_SecretBasesAreSoWonderful::
-	.string "Les BASES SECRETES, c'est génial!\nNon?$"
+	.string "Les Bases Secrètes, c'est génial!\nNon?$"

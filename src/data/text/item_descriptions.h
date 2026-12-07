@@ -3,19 +3,19 @@ static const u8 sDummyDesc[] = _(
 
 // Pokeballs
 static const u8 sMasterBallDesc[] = _(
-    "La meilleure BALL.\n"
+    "La meilleure Ball.\n"
     "Capture le Pokémon\n"
     "à coup sûr.");
 
 static const u8 sUltraBallDesc[] = _(
-    "BALL au taux de\n"
+    "Ball au taux de\n"
     "réussite supérieur\n"
     "à la SUPER BALL.");
 
 static const u8 sGreatBallDesc[] = _(
-    "BALL au taux de\n"
+    "Ball au taux de\n"
     "réussite supérieur\n"
-    "à la POKé BALL.");
+    "à la POKé Ball.");
 
 static const u8 sPokeBallDesc[] = _(
     "Un objet qui permet\n"
@@ -23,27 +23,27 @@ static const u8 sPokeBallDesc[] = _(
     "Pokémon sauvages.");
 
 static const u8 sSafariBallDesc[] = _(
-    "Une BALL spéciale\n"
+    "Une Ball spéciale\n"
     "utilisée juste\n"
-    "au PARC SAFARI.");
+    "au Parc Safari.");
 
 static const u8 sNetBallDesc[] = _(
-    "Une BALL qui marche\n"
+    "Une Ball qui marche\n"
     "bien sur un Pokémon\n"
-    "EAU ou INSECTE.");
+    "Eau ou Insecte.");
 
 static const u8 sDiveBallDesc[] = _(
-    "Une BALL qui marche\n"
+    "Une Ball qui marche\n"
     "mieux avec les\n"
     "{PKMN} sous-marins.");
 
 static const u8 sNestBallDesc[] = _(
-    "Une BALL qui marche\n"
+    "Une Ball qui marche\n"
     "mieux avec les\n"
     "Pokémon faibles.");
 
 static const u8 sRepeatBallDesc[] = _(
-    "Une BALL qui marche\n"
+    "Une Ball qui marche\n"
     "bien sur un Pokémon\n"
     "déjà capturé.");
 
@@ -53,12 +53,12 @@ static const u8 sTimerBallDesc[] = _(
     "combats longs.");
 
 static const u8 sLuxuryBallDesc[] = _(
-    "Une BALL confor-\n"
+    "Une Ball confor-\n"
     "table qui rend les\n"
     "Pokémon amicaux.");
 
 static const u8 sPremierBallDesc[] = _(
-    "Une BALL rare créée\n"
+    "Une Ball rare créée\n"
     "à l'occasion d'un\n"
     "grand évènement.");
 
@@ -225,12 +225,12 @@ static const u8 sSacredAshDesc[] = _(
 static const u8 sShoalSaltDesc[] = _(
     "Sel obtenu dans les\n"
     "profondeurs de la\n"
-    "GROTTE TREFONDS.");
+    "Grotte Tréfonds.");
 
 static const u8 sShoalShellDesc[] = _(
     "Coquillage trouvé\n"
     "au fin fond de la\n"
-    "GROTTE TREFONDS.");
+    "Grotte Tréfonds.");
 
 static const u8 sRedShardDesc[] = _(
     "Fragment d'objet\n"
@@ -261,19 +261,19 @@ static const u8 sHPUpDesc[] = _(
     "Pokémon.");
 
 static const u8 sProteinDesc[] = _(
-    "Monte l'ATTAQUE\n"
+    "Monte l'Attaque\n"
     "d'un Pokémon.");
 
 static const u8 sIronDesc[] = _(
-    "Monte la DEFENSE\n"
+    "Monte la Défense\n"
     "d'un Pokémon.");
 
 static const u8 sCarbosDesc[] = _(
-    "Monte la VITESSE\n"
+    "Monte la Vitesse\n"
     "d'un Pokémon.");
 
 static const u8 sCalciumDesc[] = _(
-    "Monte l'ATQ. SPE.\n"
+    "Monte l'Atq. Spé.\n"
     "d'un Pokémon.");
 
 static const u8 sRareCandyDesc[] = _(
@@ -287,7 +287,7 @@ static const u8 sPPUpDesc[] = _(
     "sélectionnée.");
 
 static const u8 sZincDesc[] = _(
-    "Monte la DEF. SPE.\n"
+    "Monte la Déf. Spé.\n"
     "d'un Pokémon.");
 
 static const u8 sPPMaxDesc[] = _(
@@ -307,15 +307,15 @@ static const u8 sDireHitDesc[] = _(
     "un combat.");
 
 static const u8 sXAttackDesc[] = _(
-    "Monte l'ATTAQUE\n"
+    "Monte l'Attaque\n"
     "pendant un combat.");
 
 static const u8 sXDefendDesc[] = _(
-    "Monte la DEFENSE\n"
+    "Monte la Défense\n"
     "pendant un combat.");
 
 static const u8 sXSpeedDesc[] = _(
-    "Monte la VITESSE\n"
+    "Monte la Vitesse\n"
     "pendant un combat.");
 
 static const u8 sXAccuracyDesc[] = _(
@@ -324,7 +324,7 @@ static const u8 sXAccuracyDesc[] = _(
     "pendant un combat.");
 
 static const u8 sXSpecialDesc[] = _(
-    "Monte l'ATQ. SPE.\n"
+    "Monte l'Atq. Spé.\n"
     "pendant un combat.");
 
 static const u8 sXSpDefDesc[] = _(
@@ -438,32 +438,32 @@ static const u8 sHeartScaleDesc[] = _(
 
 // Mail
 static const u8 sOrangeMailDesc[] = _(
-    "Papier ZIGZATON\n"
+    "Papier Zigzaton\n"
     "pouvant être tenu\n"
     "par un Pokémon.");
 
 static const u8 sHarborMailDesc[] = _(
-    "Papier ZIGZATON\n"
+    "Papier Zigzaton\n"
     "pouvant être tenu\n"
     "par un Pokémon.");
 
 static const u8 sGlitterMailDesc[] = _(
-    "Papier GOELISE\n"
+    "Papier Goélise\n"
     "pouvant être tenu\n"
     "par un Pokémon.");
 
 static const u8 sMechMailDesc[] = _(
-    "Papier MAGNETI\n"
+    "Papier Magnéti\n"
     "pouvant être tenu\n"
     "par un Pokémon.");
 
 static const u8 sWoodMailDesc[] = _(
-    "Papier PARECOOL\n"
+    "Papier Parecool\n"
     "pouvant être tenu\n"
     "par un Pokémon.");
 
 static const u8 sWaveMailDesc[] = _(
-    "Papier WAILMER\n"
+    "Papier Wailmer\n"
     "pouvant être tenu\n"
     "par un Pokémon.");
 
@@ -473,12 +473,12 @@ static const u8 sBeadMailDesc[] = _(
     "qui le tient.");
 
 static const u8 sShadowMailDesc[] = _(
-    "Papier SKELENOX\n"
+    "Papier Skelénox\n"
     "pouvant être tenu\n"
     "par un Pokémon.");
 
 static const u8 sTropicMailDesc[] = _(
-    "Papier JOLIFLOR\n"
+    "Papier Joliflor\n"
     "pouvant être tenu\n"
     "par un Pokémon.");
 
@@ -579,27 +579,27 @@ static const u8 sIapapaBerryDesc[] = _(
 static const u8 sRazzBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un FRAMBY.");
+    "avoir un Framby.");
 
 static const u8 sBlukBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un REMU.");
+    "avoir un Remu.");
 
 static const u8 sNanabBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un NANAB.");
+    "avoir un Nanab.");
 
 static const u8 sWepearBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un REPOI.");
+    "avoir un Repoi.");
 
 static const u8 sPinapBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un NANANA.");
+    "avoir un Nanana.");
 
 static const u8 sPomegBerryDesc[] = _(
     "Rend un Pokémon\n"
@@ -609,96 +609,96 @@ static const u8 sPomegBerryDesc[] = _(
 static const u8 sKelpsyBerryDesc[] = _(
     "Rend un Pokémon\n"
     "amical, baisse\n"
-    "l'ATTAQUE de base.");
+    "l'Attaque de base.");
 
 static const u8 sQualotBerryDesc[] = _(
     "Rend un Pokémon\n"
     "amical, baisse la\n"
-    "DEF. de base.");
+    "Déf. de base.");
 
 static const u8 sHondewBerryDesc[] = _(
     "Rend un Pokémon\n"
     "amical, baisse\n"
-    "l'ATQ. SPE. de base.");
+    "l'Atq. Spé. de base.");
 
 static const u8 sGrepaBerryDesc[] = _(
     "Rend un Pokémon\n"
     "amical, baisse la\n"
-    "DEF. SPE. de base.");
+    "Déf. Spé. de base.");
 
 static const u8 sTamatoBerryDesc[] = _(
     "Rend un Pokémon\n"
     "amical, baisse la\n"
-    "VITESSE de base.");
+    "Vitesse de base.");
 
 static const u8 sCornnBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un SIAM.");
+    "avoir un Siam.");
 
 static const u8 sMagostBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un MANGOU.");
+    "avoir un Mangou.");
 
 static const u8 sRabutaBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un RABUTA.");
+    "avoir un Rabuta.");
 
 static const u8 sNomelBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un TRONCI.");
+    "avoir un Tronci.");
 
 static const u8 sSpelonBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un KIWAN.");
+    "avoir un Kiwan.");
 
 static const u8 sPamtreBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un PALMA.");
+    "avoir un Palma.");
 
 static const u8 sWatmelBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un STEKPA.");
+    "avoir un Stekpa.");
 
 static const u8 sDurinBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un DURIN.");
+    "avoir un Durin.");
 
 static const u8 sBelueBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un MYRTE.");
+    "avoir un Myrte.");
 
 static const u8 sLiechiBerryDesc[] = _(
     "Objet tenu qui\n"
-    "monte l'ATTAQUE\n"
+    "monte l'Attaque\n"
     "si nécessaire.");
 
 static const u8 sGanlonBerryDesc[] = _(
     "Objet tenu qui\n"
-    "monte la DEFENSE\n"
+    "monte la Défense\n"
     "si nécessaire.");
 
 static const u8 sSalacBerryDesc[] = _(
     "Objet tenu qui\n"
-    "monte la VITESSE\n"
+    "monte la Vitesse\n"
     "si nécessaire.");
 
 static const u8 sPetayaBerryDesc[] = _(
     "Objet tenu qui\n"
-    "monte l'ATQ. SPE.\n"
+    "monte l'Atq. Spé.\n"
     "si nécessaire.");
 
 static const u8 sApicotBerryDesc[] = _(
     "Objet tenu qui\n"
-    "monte la DEF. SPE.\n"
+    "monte la Déf. Spé.\n"
     "si nécessaire.");
 
 static const u8 sLansatBerryDesc[] = _(
@@ -714,7 +714,7 @@ static const u8 sStarfBerryDesc[] = _(
 static const u8 sEnigmaBerryDesc[] = _(
     "Ingrédient {POKEBLOCK}.\n"
     "Plantez-la pour\n"
-    "avoir un ENIGMA.");
+    "avoir un Enigma.");
 
 // Hold items
 static const u8 sBrightPowderDesc[] = _(
@@ -730,11 +730,11 @@ static const u8 sWhiteHerbDesc[] = _(
 static const u8 sMachoBraceDesc[] = _(
     "Objet tenu augmen-\n"
     "tant la croissance.\n"
-    "Baisse la VITESSE.");
+    "Baisse la Vitesse.");
 
 static const u8 sExpShareDesc[] = _(
     "Objet tenu pour\n"
-    "partager l'EXP.\n"
+    "partager l'Exp.\n"
     "après un combat.");
 
 static const u8 sExpShareSmallDesc[] = _(
@@ -768,7 +768,7 @@ static const u8 sKingsRockDesc[] = _(
 static const u8 sSilverPowderDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques INSECTE.");
+    "attaques Insecte.");
 
 static const u8 sAmuletCoinDesc[] = _(
     "Double l'argent ga-\n"
@@ -783,17 +783,17 @@ static const u8 sCleanseTagDesc[] = _(
 static const u8 sSoulDewDesc[] = _(
     "Objet tenu montant\n"
     "ATQ SP et DEF SP de\n"
-    "LATIOS & LATIAS.");
+    "Latios & Latias.");
 
 static const u8 sDeepSeaToothDesc[] = _(
     "Objet tenu montant\n"
-    "l'ATQ. SPE. de\n"
-    "COQUIPERL.");
+    "l'Atq. Spé. de\n"
+    "Coquiperl.");
 
 static const u8 sDeepSeaScaleDesc[] = _(
     "Objet tenu montant\n"
-    "la DEF. SPE. de\n"
-    "COQUIPERL.");
+    "la Déf. Spé. de\n"
+    "Coquiperl.");
 
 static const u8 sSmokeBallDesc[] = _(
     "Objet tenu, utilisé\n"
@@ -812,7 +812,7 @@ static const u8 sFocusBandDesc[] = _(
 
 static const u8 sLuckyEggDesc[] = _(
     "Objet tenu pour\n"
-    "augmenter l'EXP.\n"
+    "augmenter l'Exp.\n"
     "gagnée au combat.");
 
 static const u8 sScopeLensDesc[] = _(
@@ -823,7 +823,7 @@ static const u8 sScopeLensDesc[] = _(
 static const u8 sMetalCoatDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques ACIER.");
+    "attaques Acier.");
 
 static const u8 sLeftoversDesc[] = _(
     "Objet tenu permet-\n"
@@ -833,42 +833,42 @@ static const u8 sLeftoversDesc[] = _(
 static const u8 sDragonScaleDesc[] = _(
     "Une étrange écaille\n"
     "tenue par les\n"
-    "Pokémon DRAGON.");
+    "Pokémon Dragon.");
 
 static const u8 sLightBallDesc[] = _(
     "Objet tenu pour\n"
-    "monter l'ATQ. SPE.\n"
-    "de PIKACHU.");
+    "monter l'Atq. Spé.\n"
+    "de Pikachu.");
 
 static const u8 sSoftSandDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques SOL.");
+    "attaques Sol.");
 
 static const u8 sHardStoneDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques ROCHE.");
+    "attaques Roche.");
 
 static const u8 sMiracleSeedDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques PLANTE.");
+    "attaques Plante.");
 
 static const u8 sBlackGlassesDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques TENEBRES.");
+    "attaques Tenebres.");
 
 static const u8 sBlackBeltDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques COMBAT.");
+    "attaques Combat.");
 
 static const u8 sMagnetDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques ELECTRIK.");
+    "attaques Électrik.");
 
 static const u8 sFairyGemDesc[] = _(
     "Objet tenu qui\nbooste les cap.\nde type Fée.");
@@ -876,52 +876,52 @@ static const u8 sFairyGemDesc[] = _(
 static const u8 sMysticWaterDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques EAU.");
+    "attaques Eau.");
 
 static const u8 sSharpBeakDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques VOL.");
+    "attaques Vol.");
 
 static const u8 sPoisonBarbDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques POISON.");
+    "attaques Poison.");
 
 static const u8 sNeverMeltIceDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques GLACE.");
+    "attaques Glace.");
 
 static const u8 sSpellTagDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques SPECTRE.");
+    "attaques Spectre.");
 
 static const u8 sTwistedSpoonDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques PSY.");
+    "attaques Psy.");
 
 static const u8 sCharcoalDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques FEU.");
+    "attaques Feu.");
 
 static const u8 sDragonFangDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques DRAGON.");
+    "attaques Dragon.");
 
 static const u8 sSilkScarfDesc[] = _(
     "Objet tenu montant\n"
     "la puissance des\n"
-    "attaques NORMAL.");
+    "attaques Normal.");
 
 static const u8 sUpGradeDesc[] = _(
     "Une drôle de boîte\n"
     "fabriquée par la\n"
-    "SYLPHE SARL.");
+    "Sylphe Sarl.");
 
 static const u8 sShellBellDesc[] = _(
     "Objet tenu qui res-\n"
@@ -931,7 +931,7 @@ static const u8 sShellBellDesc[] = _(
 static const u8 sSeaIncenseDesc[] = _(
     "Objet tenu montant\n"
     "un peu la puissance\n"
-    "des attaques EAU.");
+    "des attaques Eau.");
 
 static const u8 sLaxIncenseDesc[] = _(
     "Objet tenu bais-\n"
@@ -941,47 +941,47 @@ static const u8 sLaxIncenseDesc[] = _(
 static const u8 sLuckyPunchDesc[] = _(
     "Objet tenu montant\n"
     "le taux de criti-\n"
-    "ques de LEVEINARD.");
+    "ques de Leveinard.");
 
 static const u8 sMetalPowderDesc[] = _(
     "Objet tenu montant\n"
-    "la DEFENSE de\n"
-    "METAMORPH.");
+    "la Défense de\n"
+    "Métamorph.");
 
 static const u8 sThickClubDesc[] = _(
     "Objet tenu montant\n"
     "l'ATQ. d'OSSELAIT\n"
-    "et d'OSSATUEUR.");
+    "et d'Ossatueur.");
 
 static const u8 sStickDesc[] = _(
     "Objet montant le\n"
     "taux de critiques\n"
-    "de CANARTICHO.");
+    "de Canarticho.");
 
 static const u8 sRedScarfDesc[] = _(
     "Objet tenu montant\n"
-    "la stat SANG-FROID\n"
-    "dans les CONCOURS.");
+    "la stat Sang-Froid\n"
+    "dans les Concours.");
 
 static const u8 sBlueScarfDesc[] = _(
     "Objet tenu montant\n"
-    "la stat BEAUTE\n"
-    "dans les CONCOURS.");
+    "la stat Beauté\n"
+    "dans les Concours.");
 
 static const u8 sPinkScarfDesc[] = _(
     "Objet tenu montant\n"
-    "la stat GRACE\n"
-    "dans les CONCOURS.");
+    "la stat Grâce\n"
+    "dans les Concours.");
 
 static const u8 sGreenScarfDesc[] = _(
     "Objet tenu montant\n"
-    "la stat INTEL.\n"
-    "dans les CONCOURS.");
+    "la stat Intel.\n"
+    "dans les Concours.");
 
 static const u8 sYellowScarfDesc[] = _(
     "Objet tenu montant\n"
-    "la stat ROBUSTESSE\n"
-    "dans les CONCOURS.");
+    "la stat Robustesse\n"
+    "dans les Concours.");
 
 // Key items
 static const u8 sMachBikeDesc[] = _(
@@ -992,7 +992,7 @@ static const u8 sMachBikeDesc[] = _(
 static const u8 sCoinCaseDesc[] = _(
     "Une boîte qui peut\n"
     "contenir jusqu'à\n"
-    "9 999 JETONS.");
+    "9 999 Jetons.");
 
 static const u8 sItemfinderDesc[] = _(
     "Un appareil qui sig-\n"
@@ -1022,17 +1022,17 @@ static const u8 sSSTicketDesc[] = _(
 static const u8 sContestPassDesc[] = _(
     "La carte requise\n"
     "pour participer aux\n"
-    "CONCOURS Pokémon.");
+    "Concours Pokémon.");
 
 static const u8 sWailmerPailDesc[] = _(
     "Outil utilisé pour\n"
-    "arroser les BAIES\n"
+    "arroser les Baies\n"
     "et les plantes.");
 
 static const u8 sDevonGoodsDesc[] = _(
     "Un paquet avec des\n"
     "pièces détachées\n"
-    "de chez DEVON.");
+    "de chez Devon.");
 
 static const u8 sSootSackDesc[] = _(
     "Un sac utilisé pour\n"
@@ -1040,9 +1040,9 @@ static const u8 sSootSackDesc[] = _(
     "dres volcaniques.");
 
 static const u8 sBasementKeyDesc[] = _(
-    "La clé de NEW\n"
-    "LAVANDIA, située\n"
-    "sous LAVANDIA.");
+    "La clé de New\n"
+    "Lavandia, située\n"
+    "sous Lavandia.");
 
 static const u8 sAcroBikeDesc[] = _(
     "Un vélo pliable\n"
@@ -1052,12 +1052,12 @@ static const u8 sAcroBikeDesc[] = _(
 static const u8 sPokeblockCaseDesc[] = _(
     "Boîte pour ranger\n"
     "les {POKEBLOCK}S créés\n"
-    "avec le MIXEUR.");
+    "avec le Mixeur.");
 
 static const u8 sLetterDesc[] = _(
-    "Lettre pour PIERRE\n"
-    "du PRESIDENT de la\n"
-    "DEVON SARL.");
+    "Lettre pour Pierre\n"
+    "du Président de la\n"
+    "Devon Sarl.");
 
 static const u8 sEonTicketDesc[] = _(
     "Un ticket de ferry\n"
@@ -1076,7 +1076,7 @@ static const u8 sBlueOrbDesc[] = _(
 
 static const u8 sScannerDesc[] = _(
     "Un appareil trouvé\n"
-    "dans l'EPAVE.");
+    "dans l'Épave.");
 
 static const u8 sPortablePCDesc[] = _(
     "Un PC portable qui\ndonne accès au PC\nn'importe où.");
@@ -1088,32 +1088,32 @@ static const u8 sGoGogglesDesc[] = _(
 
 static const u8 sMeteoriteDesc[] = _(
     "Météorite venant \n"
-    "du SITE METEORE.");
+    "du Site Météore.");
 
 static const u8 sRoom1KeyDesc[] = _(
     "Une clé pour ouvrir\n"
     "une des portes de\n"
-    "l'EPAVE.");
+    "l'Épave.");
 
 static const u8 sRoom2KeyDesc[] = _(
     "Une clé pour ouvrir\n"
     "une des portes de\n"
-    "l'EPAVE.");
+    "l'Épave.");
 
 static const u8 sRoom4KeyDesc[] = _(
     "Une clé pour ouvrir\n"
     "une des portes de\n"
-    "l'EPAVE.");
+    "l'Épave.");
 
 static const u8 sRoom6KeyDesc[] = _(
     "Une clé pour ouvrir\n"
     "une des portes de\n"
-    "l'EPAVE.");
+    "l'Épave.");
 
 static const u8 sStorageKeyDesc[] = _(
     "La clé de\n"
     "l'entrepôt\n"
-    "de l'EPAVE.");
+    "de l'Épave.");
 
 static const u8 sRootFossilDesc[] = _(
     "Fossile d'un très\n"
@@ -1126,7 +1126,7 @@ static const u8 sClawFossilDesc[] = _(
     "sous-marin.");
 
 static const u8 sDevonScopeDesc[] = _(
-    "Un appareil DEVON\n"
+    "Un appareil Devon\n"
     "qui signale les\n"
     "Pokémon invisibles.");
 
@@ -1148,8 +1148,8 @@ static const u8 sTM03Desc[] = _(
 
 static const u8 sTM04Desc[] = _(
     "Concentration pour\n"
-    "monter l'ATQ. SPE.\n"
-    "et la DEF. SPE.");
+    "monter l'Atq. Spé.\n"
+    "et la Déf. Spé.");
 
 static const u8 sTM05Desc[] = _(
     "Un horrible hurle-\n"
@@ -1164,12 +1164,12 @@ static const u8 sTM06Desc[] = _(
 static const u8 sTM07Desc[] = _(
     "Lance une tempête\n"
     "de grêle. Ne blesse\n"
-    "pas le type GLACE.");
+    "pas le type Glace.");
 
 static const u8 sTM08Desc[] = _(
     "Se gonfle pour\n"
-    "monter l'ATTAQUE\n"
-    "et la DEFENSE.");
+    "monter l'Attaque\n"
+    "et la Défense.");
 
 static const u8 sTM09Desc[] = _(
     "Mitraille l'ennemi\n"
@@ -1183,7 +1183,7 @@ static const u8 sTM10Desc[] = _(
 
 static const u8 sTM11Desc[] = _(
     "Améliore les\n"
-    "attaques FEU\n"
+    "attaques Feu\n"
     "pendant 5 tours.");
 
 static const u8 sTM12Desc[] = _(
@@ -1209,7 +1209,7 @@ static const u8 sTM15Desc[] = _(
 static const u8 sTM16Desc[] = _(
     "Crée un mur lumi-\n"
     "neux. Baisse les\n"
-    "dégâts d'ATQ. SPE.");
+    "dégâts d'Atq. Spé.");
 
 static const u8 sTM17Desc[] = _(
     "Ignore les dégâts,\n"
@@ -1218,7 +1218,7 @@ static const u8 sTM17Desc[] = _(
 
 static const u8 sTM18Desc[] = _(
     "Améliore les\n"
-    "attaques EAU\n"
+    "attaques Eau\n"
     "pendant 5 tours.");
 
 static const u8 sTM19Desc[] = _(
@@ -1244,7 +1244,7 @@ static const u8 sTM22Desc[] = _(
 static const u8 sTM23Desc[] = _(
     "Frappe l'ennemi\n"
     "avec sa queue. Peut\n"
-    "baisser la DEFENSE.");
+    "baisser la Défense.");
 
 static const u8 sTM24Desc[] = _(
     "Forte attaque\n"
@@ -1273,18 +1273,18 @@ static const u8 sTM28Desc[] = _(
 
 static const u8 sTM29Desc[] = _(
     "Puissante attaque\n"
-    "PSY pouvant\n"
-    "baisser la DEF. SPE.");
+    "Psy pouvant\n"
+    "baisser la Déf. Spé.");
 
 static const u8 sTM30Desc[] = _(
     "Projette une gran-\n"
     "de tache qui peut\n"
-    "baisser la DEF. SPE.");
+    "baisser la Déf. Spé.");
 
 static const u8 sTM31Desc[] = _(
     "Détruit les barriè-\n"
-    "res comme MUR\n"
-    "LUMIERE et blesse.");
+    "res comme Mur\n"
+    "Lumière et blesse.");
 
 static const u8 sTM32Desc[] = _(
     "Crée de fausses\n"
@@ -1324,7 +1324,7 @@ static const u8 sTM38Desc[] = _(
 static const u8 sTM39Desc[] = _(
     "Bloque l'ennemi\n"
     "avec des rocs. Peut\n"
-    "baisser la VITESSE.");
+    "baisser la Vitesse.");
 
 static const u8 sTM40Desc[] = _(
     "Une attaque\n"
@@ -1337,7 +1337,7 @@ static const u8 sTM41Desc[] = _(
     "d'une attaque.");
 
 static const u8 sTM42Desc[] = _(
-    "Améliore l'ATTAQUE\n"
+    "Améliore l'Attaque\n"
     "si brûlé, paralysé\n"
     "ou empoisonné.");
 
@@ -1379,7 +1379,7 @@ static const u8 sTM49Desc[] = _(
 static const u8 sTM50Desc[] = _(
     "Attaque à pleine\n"
     "puissance, mais\n"
-    "baisse ATQ. SPE.");
+    "baisse Atq. Spé.");
 
 
 static const u8 sHM01Desc[] = _(
@@ -1410,7 +1410,7 @@ static const u8 sHM05Desc[] = _(
 static const u8 sHM06Desc[] = _(
     "Une attaque\n"
     "puissante qui peut\n"
-    "baisser la DEFENSE.");
+    "baisser la Défense.");
 
 static const u8 sHM07Desc[] = _(
     "Attaque rapide qui\n"
@@ -1425,8 +1425,8 @@ static const u8 sHM08Desc[] = _(
 // FireRed/LeafGreen key items
 static const u8 sOaksParcelDesc[] = _(
     "Un paquet pour le\n"
-    "PROF. CHEN d'une\n"
-    "BOUTIQUE {PKMN}.");
+    "Prof. Chen d'une\n"
+    "Boutique {PKMN}.");
 
 static const u8 sPokeFluteDesc[] = _(
     "Une flûte pouvant\n"
@@ -1435,32 +1435,32 @@ static const u8 sPokeFluteDesc[] = _(
 
 static const u8 sSecretKeyDesc[] = _(
     "La clé de l'entrée\n"
-    "de l'ARENE de\n"
-    "CRAMOIS'ILE.");
+    "de l'Arène de\n"
+    "Cramois'Île.");
 
 static const u8 sBikeVoucherDesc[] = _(
     "Bon à échanger\n"
     "contre un vélo aux\n"
-    "CYCLES A GOGO.");
+    "Cycles A Gogo.");
 
 static const u8 sGoldTeethDesc[] = _(
     "Une dent en or\n"
     "du gardien du\n"
-    "PARC SAFARI.");
+    "Parc Safari.");
 
 static const u8 sOldAmberDesc[] = _(
     "Une pierre\n"
-    "contenant l'ADN\n"
+    "contenant l'Adn\n"
     "d'un ancien {PKMN}.");
 
 static const u8 sCardKeyDesc[] = _(
     "Carte magnétique\n"
     "pouvant ouvrir\n"
-    "la SYLPHE SARL.");
+    "la Sylphe Sarl.");
 
 static const u8 sLiftKeyDesc[] = _(
     "Clé pour l'ascen-\n"
-    "seur du REPAIRE\n"
+    "seur du Repaire\n"
     "de la TEAM ROCKET.");
 
 static const u8 sHelixFossilDesc[] = _(
@@ -1475,13 +1475,13 @@ static const u8 sDomeFossilDesc[] = _(
 
 static const u8 sSilphScopeDesc[] = _(
     "Un appareil de la\n"
-    "SYLPHE pour voir\n"
+    "Sylphe pour voir\n"
     "les {PKMN} invisibles.");
 
 static const u8 sBicycleDesc[] = _(
     "Un vélo pour aller\n"
     "plus vite qu'avec\n"
-    "les CHAUSSURES.");
+    "les Chaussures.");
 
 static const u8 sTownMapDesc[] = _(
     "Carte pouvant être\n"
@@ -1506,42 +1506,42 @@ static const u8 sTMCaseDesc[] = _(
 static const u8 sBerryPouchDesc[] = _(
     "Un petit sac pour\n"
     "transporter les\n"
-    "BAIES.");
+    "Baies.");
 
 static const u8 sTeachyTVDesc[] = _(
     "Un programme qui\n"
     "donne des conseils\n"
-    "aux DRESSEURS.");
+    "aux Dresseurs.");
 
 static const u8 sTriPassDesc[] = _(
     "Un passe pour\n"
     "accéder aux\n"
-    "ILES 1, 2 et 3.");
+    "Iles 1, 2 et 3.");
 
 static const u8 sRainbowPassDesc[] = _(
     "Passe pour le ferry\n"
     "de CARMIN SUR MER\n"
-    "aux ILES SEVII.");
+    "aux Iles Sevii.");
 
 static const u8 sTeaDesc[] = _(
     "Un thé préparé par\n"
     "une vieille femme.\n"
-    "Etanche la soif.");
+    "Étanche la soif.");
 
 static const u8 sMysticTicketDesc[] = _(
     "Le ticket requis\n"
     "pour aller au\n"
-    "ROC NOMBRI.");
+    "Roc Nombri.");
 
 static const u8 sAuroraTicketDesc[] = _(
     "Le ticket requis\n"
     "pour aller sur\n"
-    "l'ILE AURORE.");
+    "l'Île Aurore.");
 
 static const u8 sPowderJarDesc[] = _(
     "Un pot pour\n"
     "conserver la\n"
-    "POUDRE BAIE.");
+    "Poudre Baie.");
 
 static const u8 sRubyDesc[] = _(
     "Une pierre rouge\n"
@@ -1557,7 +1557,7 @@ static const u8 sSapphireDesc[] = _(
 static const u8 sMagmaEmblemDesc[] = _(
     "Un objet portant le\n"
     "sceau de la\n"
-    "TEAM MAGMA.");
+    "Team Magma.");
 
 static const u8 sOldSeaMapDesc[] = _(
     "Une vieille carte\n"

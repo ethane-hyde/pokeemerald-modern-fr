@@ -102,7 +102,7 @@ Route110_TrickHousePuzzle2_EventScript_Georgia::
 Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened:
 	.string "{PLAYER} wrote down the secret code\n"
 	.string "on the door.\p"
-	.string "«TRICK MASTER is smart.»\n"
+	.string "«Trick Master is smart.»\n"
 	.string "… … … … … … … …\p"
 	.string "The lock clicked open!$"
 
@@ -120,17 +120,17 @@ Route110_TrickHousePuzzle2_Text_TedPostBattle:
 
 Route110_TrickHousePuzzle2_Text_PaulIntro:
 	.string "Oh! C'est ton deuxième défi dans la\n"
-	.string "MAISON DES PIEGES?$"
+	.string "Maison des Pièges?$"
 
 Route110_TrickHousePuzzle2_Text_PaulDefeat:
 	.string "Et en plus, tu sais te battre?$"
 
 Route110_TrickHousePuzzle2_Text_PaulPostBattle:
-	.string "Le MAITRE DES PIEGES a fabriqué tous\n"
+	.string "Le Maître des Pièges a fabriqué tous\n"
 	.string "les pièges de ce bâtiment tout seul.$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaIntro:
-	.string "Un jour, j'aurai ma propre ARENE.\n"
+	.string "Un jour, j'aurai ma propre Arène.\n"
 	.string "Alors je suis ici pour apprendre à faire\l"
 	.string "des pièges.$"
 
@@ -139,5 +139,5 @@ Route110_TrickHousePuzzle2_Text_GeorgiaDefeat:
 
 Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle:
 	.string "Pfffiou! Quelle force! Tu pourrais\n"
-	.string "peut-être devenir CHAMPION D'ARENE!$"
+	.string "peut-être devenir Champion D'Arène!$"
 

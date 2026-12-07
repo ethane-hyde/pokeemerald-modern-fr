@@ -279,7 +279,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_Partner8::
 	end
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner:
-	.string "Veuillez choisir le DRESSEUR qui sera\n"
+	.string "Veuillez choisir le Dresseur qui sera\n"
 	.string "votre partenaire.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_QuitLookingForPartner:
@@ -290,7 +290,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_QuitLookingForPartner:
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner2:
 	.string "Alors je vous prie de choisir l'un de ces\n"
-	.string "DRESSEURS comme partenaire.$"
+	.string "Dresseurs comme partenaire.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ThankYouForChoosingPartner::
 	.string "Merci d'avoir choisi un partenaire.\p"
@@ -463,7 +463,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Reject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Intro::
 	.string "Je m'appelle {STR_VAR_3}. Je suis\n"
-	.string "TRIATHLETE. Je n'arrête pas!\l"
+	.string "Triathlète. Je n'arrête pas!\l"
 	.string "Footing, entraînement, danse…\p"
 	.string "Et je suis aussi l'apprenti nº {STR_VAR_2}\n"
 	.string "de {STR_VAR_1}.$"
@@ -495,8 +495,8 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Intro::
 	.string "de {STR_VAR_1}. Enchantée!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon1::
-	.string "Ecoute, écoute! C'est {STR_VAR_3} qui\n"
-	.string "a composé mon équipe POKéMON.\l"
+	.string "Écoute, écoute! C'est {STR_VAR_3} qui\n"
+	.string "a composé mon équipe Pokémon.\l"
 	.string "J'ai un {STR_VAR_2} avec {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon2Ask::
@@ -608,7 +608,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon2Ask::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Accept::
 	.string "Youpi!\n"
-	.string "Allez, je te donne un POKéMON!\p"
+	.string "Allez, je te donne un Pokémon!\p"
 	.string "Tu m'as pas cru, j'espère! Je passe au\n"
 	.string "guichet d'inscription et je reviens!$"
 
@@ -618,10 +618,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Reject::
 	.string "Mais non, je rigole! Ha, ha, ha!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Intro::
-	.string "Salut, DRESSEUR!\n"
+	.string "Salut, Dresseur!\n"
 	.string "J'attends ici depuis des heures!\p"
 	.string "Non, je ne suis pas un requin blanc…\n"
-	.string "Je suis {STR_VAR_3}, le MARIN chantant!\p"
+	.string "Je suis {STR_VAR_3}, le Marin chantant!\p"
 	.string "Je suis l'apprenti nº {STR_VAR_2} de {STR_VAR_1}.\n"
 	.string "Avec moi, ça va swinguer!$"
 
@@ -674,7 +674,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Reject::
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Intro::
 	.string "Oh, je tousse!\p"
 	.string "Désolé, j'ai pris froid.\n"
-	.string "Mes POKéMON vont bien, eux.\p"
+	.string "Mes Pokémon vont bien, eux.\p"
 	.string "Je m'appelle {STR_VAR_3}. Je suis\n"
 	.string "l'apprenti nº {STR_VAR_2} de {STR_VAR_1}!$"
 
@@ -751,7 +751,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Reject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassIntro::
 	.string "Je m'appelle {STR_VAR_1}.\n"
-	.string "Je suis une FILLETTE!$"
+	.string "Je suis une Fillette!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassMon1::
 	.string "J'ai un {STR_VAR_2} qui utilise\n"
@@ -772,7 +772,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterIntro::
 	.string "Salut!\p"
-	.string "Je suis GAMIN {STR_VAR_1}!$"
+	.string "Je suis Gamin {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterMon1::
 	.string "Tu veux savoir ce que j'ai?\n"
@@ -788,12 +788,12 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterAccept::
 	.string "Je vais nous inscrire, alors!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterReject::
-	.string "Tu as tort! Avec tes POKéMON et les\n"
+	.string "Tu as tort! Avec tes Pokémon et les\n"
 	.string "miens, on serait invincibles!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerIntro::
 	.string "Bien le bonjour!\n"
-	.string "Je suis MONTAGNARD {STR_VAR_1}!$"
+	.string "Je suis Montagnard {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerMon1::
 	.string "Tu veux savoir ce que j'ai avec moi?\n"
@@ -815,7 +815,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyIntro::
 	.string "Bonjour! Je m'appelle {STR_VAR_1}\n"
-	.string "et je suis un CANON!$"
+	.string "et je suis un Canon!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyMon1::
 	.string "Tu sais ce que j'ai dressé?\n"
@@ -838,7 +838,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyReject::
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanIntro::
 	.string "Bonjour, toi!\p"
 	.string "Tu sais qui je suis?\n"
-	.string "Je suis {STR_VAR_1} le PECHEUR!$"
+	.string "Je suis {STR_VAR_1} le Pêcheur!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanMon1::
 	.string "Mon équipe se compose d'un\n"
@@ -859,7 +859,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyIntro::
 	.string "Ravie de te rencontrer.\n"
-	.string "Je suis MADEMOISELLE {STR_VAR_1}.$"
+	.string "Je suis Mademoiselle {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyMon1::
 	.string "Je suis accompagnée d'un\n"
@@ -881,7 +881,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFIntro::
 	.string "Je m'appelle {STR_VAR_1}. Je suis\n"
-	.string "TRIATHLETE!$"
+	.string "Triathlète!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFMon1::
 	.string "Voyons ce que j'ai…\n"
@@ -903,7 +903,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherIntro::
 	.string "Bonjour!\n"
-	.string "Je suis le SCOUT {STR_VAR_1}!$"
+	.string "Je suis le Scout {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherMon1::
 	.string "Regarde ce que j'ai!\n"
@@ -920,12 +920,12 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherAccept::
 	.string "partenaire.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherReject::
-	.string "Tu sais, mes POKéMON valent le détour.\n"
+	.string "Tu sais, mes Pokémon valent le détour.\n"
 	.string "J'espère que tu ne le regretteras pas!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMIntro::
 	.string "Bonjour!\n"
-	.string "Je suis l'ELEVE {STR_VAR_1}!$"
+	.string "Je suis l'Eleve {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMMon1::
 	.string "J'ai dressé un {STR_VAR_2}\n"
@@ -948,7 +948,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyIntro::
 	.string "Bonjour.\n"
-	.string "Je suis RICHARD {STR_VAR_1}.$"
+	.string "Je suis Richard {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyMon1::
 	.string "Tu ne devineras jamais ce que j'ai!\n"
@@ -971,7 +971,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltIntro::
 	.string "Hiyah!\n"
-	.string "Je suis KARATEKA {STR_VAR_1}.$"
+	.string "Je suis Karatéka {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltMon1::
 	.string "J'ai un {STR_VAR_2} qui utilise\n"
@@ -993,7 +993,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFIntro::
 	.string "Bonjour!\n"
-	.string "Je suis FLOTTEUR {STR_VAR_1}!$"
+	.string "Je suis Flotteur {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFMon1::
 	.string "Voilà ce que j'ai…\n"
@@ -1013,7 +1013,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacIntro::
 	.string "Bien le bonjour…\n"
-	.string "Je suis MYSTIMANIAC {STR_VAR_1}…$"
+	.string "Je suis Mystimaniac {STR_VAR_1}…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacMon1::
 	.string "J'ai sur moi un {STR_VAR_2} qui\n"
@@ -1033,10 +1033,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMIntro::
 	.string "Comment ça va? Je m'appelle\n"
-	.string "{STR_VAR_1}. Je suis un ELEVEUR!$"
+	.string "{STR_VAR_1}. Je suis un Éleveur!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon1::
-	.string "J'ai deux POKéMON pas mal du tout!\n"
+	.string "J'ai deux Pokémon pas mal du tout!\n"
 	.string "Un {STR_VAR_2} avec {STR_VAR_1} et$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon2Ask::
@@ -1055,7 +1055,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFIntro::
 	.string "Bonjour! Je m'appelle {STR_VAR_1}.\n"
-	.string "Je suis TRIATHLETE!$"
+	.string "Je suis Triathlète!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFMon1::
 	.string "Tu veux savoir ce que j'ai?\n"
@@ -1076,10 +1076,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMIntro::
 	.string "Bonjour! Je m'appelle {STR_VAR_1}!\n"
-	.string "Je suis TRIATHLETE!$"
+	.string "Je suis Triathlète!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon1::
-	.string "J'ai bien entraîné mes POKéMON! J'ai\n"
+	.string "J'ai bien entraîné mes Pokémon! J'ai\n"
 	.string "un {STR_VAR_2} qui utilise {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon2Ask::
@@ -1097,7 +1097,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMReject::
 	.string "à tes côtés…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlIntro::
-	.string "Je suis COMBATTANTE {STR_VAR_1}!$"
+	.string "Je suis Combattante {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlMon1::
 	.string "J'ai dressé un {STR_VAR_2} qui utilise\n"
@@ -1119,7 +1119,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMIntro::
 	.string "Je m'appelle {STR_VAR_1}.\n"
-	.string "Je suis TRIATHLETE!$"
+	.string "Je suis Triathlète!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMMon1::
 	.string "J'ai un {STR_VAR_2} à qui j'ai appris\n"
@@ -1141,7 +1141,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMIntro::
 	.string "Moi?\n"
-	.string "Je suis FLOTTEUR {STR_VAR_1}!$"
+	.string "Je suis Flotteur {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMMon1::
 	.string "Ce que j'ai? Un {STR_VAR_2} qui\n"
@@ -1158,12 +1158,12 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMAccept::
 	.string "Ça va déménager!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMReject::
-	.string "Mes POKéMON sont forts…\n"
+	.string "Mes Pokémon sont forts…\n"
 	.string "C'est bête que tu ne veuilles pas de moi.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristIntro::
 	.string "Bonjour!\n"
-	.string "Je suis GUITARISTE {STR_VAR_1}!$"
+	.string "Je suis Guitariste {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristMon1::
 	.string "Regarde qui est là…\n"
@@ -1179,12 +1179,12 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristAccept::
 	.string "au guichet. Je reviens!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristReject::
-	.string "Mes POKéMON sont les meilleurs!\n"
+	.string "Mes Pokémon sont les meilleurs!\n"
 	.string "Tu risques de le regretter!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanIntro::
 	.string "Ravi de faire ta connaissance.\n"
-	.string "Je suis {STR_VAR_1}, un vrai GENTLEMAN.$"
+	.string "Je suis {STR_VAR_1}, un vrai Gentleman.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanMon1::
 	.string "Mon cher {STR_VAR_2} avec\n"
@@ -1207,7 +1207,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMIntro::
 	.string "Bonjour, je m'appelle {STR_VAR_1}.\n"
-	.string "Je suis POKéFAN!$"
+	.string "Je suis Pokéfan!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMMon1::
 	.string "Avec moi, j'ai un {STR_VAR_2}\n"
@@ -1225,10 +1225,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMAccept::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMReject::
 	.string "Tu ne sais pas reconnaître de bons\n"
-	.string "POKéMON quand tu en vois…$"
+	.string "Pokémon quand tu en vois…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMIntro::
-	.string "Je suis {STR_VAR_1}. Je suis un EXPERT!$"
+	.string "Je suis {STR_VAR_1}. Je suis un Expert!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMMon1::
 	.string "J'ai élevé un {STR_VAR_2} qui connaît\n"
@@ -1247,10 +1247,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFIntro::
 	.string "Bonjour, bonjour!\n"
-	.string "Je suis EXPERT {STR_VAR_1}.$"
+	.string "Je suis Expert {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon1::
-	.string "J'ai élevé mes POKéMON avec soin.\n"
+	.string "J'ai élevé mes Pokémon avec soin.\n"
 	.string "J'ai un {STR_VAR_2} avec {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon2Ask::
@@ -1267,7 +1267,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFReject::
 	.string "fois, alors.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerIntro::
-	.string "Je suis DRACOLOGUE {STR_VAR_1}!$"
+	.string "Je suis Dracologue {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerMon1::
 	.string "Mon équipe se compose d'un\n"
@@ -1288,10 +1288,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerReject::
 	.string "moi, ici!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperIntro::
-	.string "Je suis l'ORNITHOLOGUE {STR_VAR_1}!$"
+	.string "Je suis l'Ornithologue {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperMon1::
-	.string "Quels POKéMON j'ai? Un\n"
+	.string "Quels Pokémon j'ai? Un\n"
 	.string "{STR_VAR_2} avec {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperMon2Ask::
@@ -1304,14 +1304,14 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperAccept::
 	.string "Je vais m'occuper de l'inscription!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperReject::
-	.string "Mes POKéMON et moi sommes très\n"
+	.string "Mes Pokémon et moi sommes très\n"
 	.string "forts. Quel dommage pour toi!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyIntro::
-	.string "Je suis NINJA FAN {STR_VAR_1}!$"
+	.string "Je suis Ninja Fan {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon1::
-	.string "Mon équipe de POKéMON comporte\n"
+	.string "Mon équipe de Pokémon comporte\n"
 	.string "un {STR_VAR_2} avec {STR_VAR_1} et$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon2Ask::
@@ -1324,7 +1324,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyAccept::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyReject::
 	.string "Tu vas regretter de ne pas avoir mes\n"
-	.string "POKéMON à tes côtés!$"
+	.string "Pokémon à tes côtés!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyIntro::
 	.string "Bonjour!\n"
@@ -1346,15 +1346,15 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyAccept::
 	.string "Nous ferons de notre mieux!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyReject::
-	.string "Mes POKéMON sont incroyablement forts.\n"
+	.string "Mes Pokémon sont incroyablement forts.\n"
 	.string "Quelle déception…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacIntro::
 	.string "Bonjour!\n"
-	.string "Je suis {STR_VAR_1} l'ENTOMOMANIAC!$"
+	.string "Je suis {STR_VAR_1} l'Entomomaniac!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacMon1::
-	.string "Oui, j'ai trouvé mes POKéMON.\n"
+	.string "Oui, j'ai trouvé mes Pokémon.\n"
 	.string "J'ai un {STR_VAR_2} avec {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacMon2Ask::
@@ -1370,15 +1370,15 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacAccept::
 	.string "Ça ne prendra pas longtemps!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacReject::
-	.string "Avec mes POKéMON, on aurait gagné à\n"
+	.string "Avec mes Pokémon, on aurait gagné à\n"
 	.string "coup sûr, tu sais?…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorIntro::
 	.string "Bonjour!\n"
-	.string "Je suis MARIN {STR_VAR_1}!$"
+	.string "Je suis Marin {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon1::
-	.string "Mes POKéMON sont ma fierté! J'ai un\n"
+	.string "Mes Pokémon sont ma fierté! J'ai un\n"
 	.string "{STR_VAR_2} utilisant {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon2Ask::
@@ -1392,11 +1392,11 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorAccept::
 	.string "Je m'occupe de l'inscription.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorReject::
-	.string "Avec mes POKéMON et moi, c'était\n"
+	.string "Avec mes Pokémon et moi, c'était\n"
 	.string "pourtant la victoire assurée!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorIntro::
-	.string "Bonjour, je suis COLLEC {STR_VAR_1}.$"
+	.string "Bonjour, je suis Collec {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon1::
 	.string "J'ai ici deux beaux spécimens: un\n"
@@ -1405,7 +1405,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon1::
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon2Ask::
 	.string "un {STR_VAR_2} avec {STR_VAR_1}!\p"
 	.string "C'est le nec plus ultra en matière de\n"
-	.string "POKéMON, non? On fait équipe?$"
+	.string "Pokémon, non? On fait équipe?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorAccept::
 	.string "Oh, super!\p"
@@ -1414,11 +1414,11 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorAccept::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorReject::
 	.string "Ça me chiffonne un peu…\n"
-	.string "Tu n'aimes pas mes POKéMON…$"
+	.string "Tu n'aimes pas mes Pokémon…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMIntro::
 	.string "Bonjour, je m'appelle {STR_VAR_1}.\n"
-	.string "Je suis un POKéMON RANGER.$"
+	.string "Je suis un Pokémon Ranger.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMMon1::
 	.string "Je suis escorté par un\n"
@@ -1435,12 +1435,12 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMAccept::
 	.string "Je vais m'occuper de l'inscription.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMReject::
-	.string "La prochaine fois, choisis mes POKéMON\n"
+	.string "La prochaine fois, choisis mes Pokémon\n"
 	.string "où je risque de me vexer…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFIntro::
 	.string "Je suis {STR_VAR_1}, une\n"
-	.string "POKéMON RANGER!$"
+	.string "Pokémon Ranger!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFMon1::
 	.string "Voici mon équipe: j'ai un\n"
@@ -1461,7 +1461,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyIntro::
 	.string "Ravie de faire ta connaissance. Je suis\n"
-	.string "AROMA {STR_VAR_1}.$"
+	.string "Aroma {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyMon1::
 	.string "Je sillonne les chemins avec un\n"
@@ -1483,10 +1483,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacIntro::
 	.string "Tu veux savoir qui je suis?\n"
-	.string "Je suis RUINEMANIAC {STR_VAR_1}!$"
+	.string "Je suis Ruinemaniac {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacMon1::
-	.string "Les POKéMON qui m'accompagnent sont\n"
+	.string "Les Pokémon qui m'accompagnent sont\n"
 	.string "un {STR_VAR_2} utilisant {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacMon2Ask::
@@ -1501,10 +1501,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacAccept::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacReject::
 	.string "Hum…\n"
-	.string "Mes POKéMON sont très forts pourtant…$"
+	.string "Mes Pokémon sont très forts pourtant…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMIntro::
-	.string "Je suis TOPDRESSEUR {STR_VAR_1}!$"
+	.string "Je suis Topdresseur {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMMon1::
 	.string "J'ai amené un {STR_VAR_2}\n"
@@ -1525,7 +1525,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMReject::
 	.string "ensemble.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFIntro::
-	.string "Je suis TOPDRESSEUR {STR_VAR_1}!$"
+	.string "Je suis Topdresseur {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFMon1::
 	.string "L'équipe que j'ai formée comporte un\n"
@@ -1546,7 +1546,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacIntro::
 	.string "Bonjour!\n"
-	.string "Je suis POKéMANIAC {STR_VAR_1}!$"
+	.string "Je suis Pokémaniac {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacMon1::
 	.string "Tu te demandes ce que j'ai?\n"
@@ -1563,12 +1563,12 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacAccept::
 	.string "Je vais nous inscrire!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacReject::
-	.string "Rien ne peut arrêter mes POKéMON!\n"
+	.string "Rien ne peut arrêter mes Pokémon!\n"
 	.string "Tu vas regretter ta décision!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerIntro::
 	.string "Salut, toi! Je m'appelle {STR_VAR_1}!\n"
-	.string "Je suis un SALTIMBANQUE.$"
+	.string "Je suis un Saltimbanque.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerMon1::
 	.string "Voici le fruit de mon entraînement:\n"
@@ -1589,7 +1589,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerReject::
 	.string "fera équipe la prochaine fois.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperIntro::
-	.string "Je suis CAMPEUR {STR_VAR_1}!$"
+	.string "Je suis Campeur {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperMon1::
 	.string "J'ai dressé un {STR_VAR_2} qui sait\n"
@@ -1611,7 +1611,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerIntro::
 	.string "Bonjour!\n"
-	.string "Je suis PIQUE-NIQUE {STR_VAR_1}!$"
+	.string "Je suis Pique-Nique {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon1::
 	.string "J'ai avec moi un {STR_VAR_2}\n"
@@ -1631,10 +1631,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerReject::
 	.string "une prochaine fois.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMIntro::
-	.string "Je suis KINESISTE {STR_VAR_1}!$"
+	.string "Je suis Kinésiste {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon1::
-	.string "Les deux POKéMON que j'ai dressés sont\n"
+	.string "Les deux Pokémon que j'ai dressés sont\n"
 	.string "un {STR_VAR_2} utilisant {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon2Ask::
@@ -1652,7 +1652,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMReject::
 	.string "qu'on fera équipe bientôt.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFIntro::
-	.string "Je suis KINESISTE {STR_VAR_1}.$"
+	.string "Je suis Kinésiste {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon1::
 	.string "J'ai avec moi…\n"
@@ -1673,10 +1673,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFReject::
 	.string "occasion. Tu m'intrigues…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFIntro::
-	.string "Je suis ELEVE {STR_VAR_1}!$"
+	.string "Je suis Élève {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon1::
-	.string "Mes POKéMON? J'ai un\n"
+	.string "Mes Pokémon? J'ai un\n"
 	.string "{STR_VAR_2} qui utilise {STR_VAR_1} et$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon2Ask::
@@ -1695,10 +1695,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFIntro::
 	.string "Coucou! Je suis {STR_VAR_1}, un\n"
-	.string "ELEVEUR!$"
+	.string "Éleveur!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon1::
-	.string "Voici les POKéMON que j'ai dressés: un\n"
+	.string "Voici les Pokémon que j'ai dressés: un\n"
 	.string " {STR_VAR_2} qui utilise {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon2Ask::
@@ -1717,10 +1717,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFIntro::
 	.string "Je suis {STR_VAR_1}. Je suis une\n"
-	.string "POKéFAN.$"
+	.string "Pokéfan.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon1::
-	.string "Mes POKéMON chéris sont un\n"
+	.string "Mes Pokémon chéris sont un\n"
 	.string "{STR_VAR_2} qui utilise {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon2Ask::
@@ -1734,12 +1734,12 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFAccept::
 	.string "Je m'occupe de l'inscription!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFReject::
-	.string "Mes POKéMON chéris sont les meilleurs,\n"
+	.string "Mes Pokémon chéris sont les meilleurs,\n"
 	.string "crois-moi. Mais c'est toi qui décides!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFIntro::
 	.string "Bonjour! Je suis {STR_VAR_1},\n"
-	.string "une NAGEUSE.$"
+	.string "une Nageuse.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFMon1::
 	.string "J'ai entraîné un {STR_VAR_2} qui\n"
@@ -1760,10 +1760,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMIntro::
 	.string "Oui? Je m'appelle {STR_VAR_1}\n"
-	.string "et je suis TRIATHLETE.$"
+	.string "et je suis Triathlète.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon1::
-	.string "J'ai quelques POKéMON qui se défendent:\n"
+	.string "J'ai quelques Pokémon qui se défendent:\n"
 	.string "un {STR_VAR_2} avec {STR_VAR_1} et$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon2Ask::
@@ -1781,7 +1781,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMReject::
 	.string "la prochaine fois, j'espère.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFIntro::
-	.string "Je suis {STR_VAR_1}, une TRIATHLETE!$"
+	.string "Je suis {STR_VAR_1}, une Triathlète!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFMon1::
 	.string "Un {STR_VAR_2} qui utilise {STR_VAR_1}$"
@@ -1802,10 +1802,10 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMIntro::
 	.string "Bonjour, bonjour!\n"
-	.string "Je suis {STR_VAR_1}, un NAGEUR!$"
+	.string "Je suis {STR_VAR_1}, un Nageur!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon1::
-	.string "Regarde quels POKéMON j'ai dressés!\n"
+	.string "Regarde quels Pokémon j'ai dressés!\n"
 	.string "Un {STR_VAR_2} qui utilise {STR_VAR_1}$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon2Ask::

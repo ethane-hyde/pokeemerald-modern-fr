@@ -28,7 +28,7 @@ DewfordTown_House2_EventScript_Boy::
 
 DewfordTown_House2_Text_WantYouToHaveSilkScarf:
 	.string "Regarde-moi cette merveille!\p"
-	.string "C'est un MOUCH. SOIE. C'est à la pointe\n"
+	.string "C'est un Mouch. Soie. C'est à la pointe\n"
 	.string "de la mode!\p"
 	.string "Oh, je vois une lueur dans tes yeux!\n"
 	.string "Mon style éblouissant te plaît!\p"
@@ -42,16 +42,16 @@ DewfordTown_House2_Text_NoRoom:
 	.string "objets que j'ai sur moi.$"
 
 DewfordTown_House2_Text_ExplainSilkScarf:
-	.string "Le MOUCH. SOIE augmente la puissance\n"
-	.string "des attaques de type NORMAL.\p"
-	.string "C'est un MOUCHOIR merveilleux assorti à\n"
-	.string "presque tous les POKéMON!$"
+	.string "Le Mouch. Soie augmente la puissance\n"
+	.string "des attaques de type Normal.\p"
+	.string "C'est un Mouchoir merveilleux assorti à\n"
+	.string "presque tous les Pokémon!$"
 
 DewfordTown_House2_Text_BrawlySoCool:
 	.string "Ouah, tu as franchi la mer pour\n"
-	.string "venir visiter MYOKARA?\p"
+	.string "venir visiter Myokara?\p"
 	.string "Tu es peut-être ici parce que tu\n"
-	.string "as entendu parler de BASTIEN?\p"
+	.string "as entendu parler de Bastien?\p"
 	.string "Il est super cool…\n"
 	.string "Tout le monde l'adore.$"
 

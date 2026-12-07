@@ -288,7 +288,7 @@ BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForFinals:
 	.string "Pouvons-nous commencer?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ChooseTwoMons:
-	.string "Veuillez choisir les deux POKéMON\n"
+	.string "Veuillez choisir les deux Pokémon\n"
 	.string "qui vont entrer en combat.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_RightThisWay:
@@ -296,7 +296,7 @@ BattleFrontier_BattleDomePreBattleRoom_Text_RightThisWay:
 
 BattleFrontier_BattleDomePreBattleRoom_Text_RestoreMonsToFullHealth:
 	.string "Merci pour votre participation!\p"
-	.string "Je vais soigner vos POKéMON.$"
+	.string "Je vais soigner vos Pokémon.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_Round1Complete:
 	.string "Les combats du premier tour sont\n"
@@ -339,7 +339,7 @@ BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForFinals:
 
 BattleFrontier_BattleDomePreBattleRoom_Text_PlayersNextOpponentIsTrainer:
 	.string "Le prochain adversaire de {PLAYER} sera\n"
-	.string "ce DRESSEUR.$"
+	.string "ce Dresseur.$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound1:
 	.string "Premier tour en cours.$"
@@ -359,7 +359,7 @@ BattleFrontier_BattleDomePreBattleRoom_Text_SaveAndQuitGame:
 
 BattleFrontier_BattleDomePreBattleRoom_Text_RetireYourChallenge:
 	.string "Voulez-vous abandonner ce\n"
-	.string "TOURNOI DE COMBAT?$"
+	.string "Tournoi de Combat?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_SavingDataPleaseWait:
 	.string "Je sauvegarde vos données.\n"
@@ -367,27 +367,27 @@ BattleFrontier_BattleDomePreBattleRoom_Text_SavingDataPleaseWait:
 
 BattleFrontier_BattleDomePreBattleRoom_Text_RecordLastMatch:
 	.string "J'enregistre votre dernier combat sur\n"
-	.string "votre PASSE ZONE?$"
+	.string "votre Passe Zone?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilver:
 	.string "Vous arrivez en finale!\p"
 	.string "Pour le combat final, vous allez\n"
-	.string "affronter la STAR DU DOME, TAKIM.\p"
+	.string "affronter la Star du Dôme, Takim.\p"
 	.string "Pouvons-nous commencer?$"
 
 @ Identical to ReadyForTuckerSilver
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGold:
 	.string "Vous arrivez en finale!\p"
 	.string "Pour le combat final, vous allez\n"
-	.string "affronter la STAR DU DOME, TAKIM.\p"
+	.string "affronter la Star du Dôme, Takim.\p"
 	.string "Pouvons-nous commencer?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilverShort:
-	.string "Le combat final contre TAKIM va avoir\n"
+	.string "Le combat final contre Takim va avoir\n"
 	.string "lieu. Pouvons-nous commencer?$"
 
 @ Identical again
 BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGoldShort:
-	.string "Le combat final contre TAKIM va avoir\n"
+	.string "Le combat final contre Takim va avoir\n"
 	.string "lieu. Pouvons-nous commencer?$"
 

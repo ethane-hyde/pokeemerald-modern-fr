@@ -35,13 +35,13 @@ AuroraTicket_Obtained:
 	end
 
 sText_AuroraTicketForYou:
-	.string "Merci d'utiliser le système\nCADEAU MYST.\pVous devez être {PLAYER}.\nIl y a un ticket pour vous.$"
+	.string "Merci d'utiliser le système\nCadeau Myst.\pVous devez être {PLAYER}.\nIl y a un ticket pour vous.$"
 
 sText_AuroraTicketUseAtPort:
-	.string "Il peut être utilisé au port de\nNENUCRIQUE.\pEssayez-le pour voir de quoi \nil s'agit.$"
+	.string "Il peut être utilisé au port de\nNénucrique.\pEssayez-le pour voir de quoi \nil s'agit.$"
 
 sText_AuroraTicketThankYou:
-	.string "Merci d'utiliser le système\nCADEAU MYST.$"
+	.string "Merci d'utiliser le système\nCadeau Myst.$"
 
 sText_AuroraTicketBagFull:
-	.string "Oh, je regrette, {PLAYER}. La POCHE\nOBJ. RARES du SAC est pleine.\pFaites de la place dans votre SAC\net revenez me voir.$"
+	.string "Oh, je regrette, {PLAYER}. La Poche\nObj. Rares du Sac est pleine.\pFaites de la place dans votre Sac\net revenez me voir.$"

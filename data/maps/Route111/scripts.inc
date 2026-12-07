@@ -578,7 +578,7 @@ Route111_EventScript_TrainerHillSign::
 Route111_Text_BattleOurFamily:
 	.string "Salut! Je suppose que tu voyages.\p"
 	.string "Que dirais-tu de livrer quatre\n"
-	.string "combats de POKéMON à la suite\l"
+	.string "combats de Pokémon à la suite\l"
 	.string "avec les membres de notre famille?$"
 
 Route111_Text_IsThatSo:
@@ -594,20 +594,20 @@ Route111_Text_VictorDefeat:
 
 Route111_Text_VictorPostBattle:
 	.string "Hé, vous tous!\n"
-	.string "J'ai trouvé un DRESSEUR très fort!$"
+	.string "J'ai trouvé un Dresseur très fort!$"
 
 Route111_Text_VictoriaIntro:
 	.string "Oh, ciel! Ce que tu es jeune!\p"
 	.string "Tu dois pourtant bien être un vrai\n"
-	.string "DRESSEUR pour avoir battu mon mari.\p"
-	.string "A mon tour de combattre maintenant!$"
+	.string "Dresseur pour avoir battu mon mari.\p"
+	.string "À mon tour de combattre maintenant!$"
 
 Route111_Text_VictoriaDefeat:
 	.string "Oh, mince alors! Je ne peux pas croire\n"
 	.string "que tu aies tant de force!$"
 
 Route111_Text_VictoriaPostBattle:
-	.string "On a un DRESSEUR très fort!\n"
+	.string "On a un Dresseur très fort!\n"
 	.string "Oui, drôlement fort!$"
 
 Route111_Text_ViviIntro:
@@ -639,20 +639,20 @@ Route111_Text_VickyPostBattle:
 
 Route111_Text_ToughToKeepWinningUpTheRanks:
 	.string "Si tu ne fais pas progresser tes\n"
-	.string "POKéMON davantage, ça pourrait\l"
+	.string "Pokémon davantage, ça pourrait\l"
 	.string "devenir dur de passer les étapes.\p"
-	.string "J'ai entendu dire qu'au CONSEIL 4 de\n"
-	.string "la LIGUE POKéMON, ils sont bien plus\l"
-	.string "forts que n'importe quel CHAMPION.$"
+	.string "J'ai entendu dire qu'au Conseil 4 de\n"
+	.string "la Ligue Pokémon, ils sont bien plus\l"
+	.string "forts que n'importe quel Champion.$"
 
 Route111_Text_WinstrateFamilyDestroyedMe:
 	.string "Je me suis battu contre la famille\n"
-	.string "STRATEGE, mais quatre combats à la\l"
+	.string "Stratege, mais quatre combats à la\l"
 	.string "suite, c'est trop dur. Ils m'ont anéanti.$"
 
 Route111_Text_RouteSignMauville:
-	.string "ROUTE 111\n"
-	.string "{DOWN_ARROW} LAVANDIA$"
+	.string "Route 111\n"
+	.string "{DOWN_ARROW} Lavandia$"
 
 Route111_Text_WinstrateHouseSign:
 	.string "«Our family's hearts beat as one!»\n"
@@ -671,12 +671,12 @@ Route111_Text_OldLadysRestStopSign:
 	.string "«Come in and rest your tired bones.»$"
 
 Route111_Text_TrainerTipsSpAtkSpDef:
-	.string "TRAINER TIPS\p"
-	.string "One of the indicators of a POKéMON's\n"
-	.string "powerfulness is SP. ATK. It stands for\l"
-	.string "«SPECIAL ATTACK.»\p"
-	.string "Likewise, SP. DEF stands for «SPECIAL\n"
-	.string "DEFENSE.»$"
+	.string "Trainer Tips\p"
+	.string "One of the indicators of a Pokémon's\n"
+	.string "powerfulness is SP. Atk. It stands for\l"
+	.string "«Spécial Attack.»\p"
+	.string "Likewise, SP. Déf stands for «Spécial\n"
+	.string "Défense.»$"
 
 Route111_Text_ShouldBeMirageTowerAroundHere:
 	.string "Il devrait y avoir une tour de sable\n"
@@ -684,7 +684,7 @@ Route111_Text_ShouldBeMirageTowerAroundHere:
 	.string "Mais pour une raison inconnue, elle\n"
 	.string "n'est pas toujours visible.\p"
 	.string "C'est pour ça que je l'appelle la\n"
-	.string "TOUR MIRAGE.$"
+	.string "Tour Mirage.$"
 
 Route111_Text_MirageTowerClearlyVisible:
 	.string "Je la vois!\n"
@@ -711,23 +711,23 @@ Route111_Text_MirageTowerHasntBeenSeenSince:
 	.string "mirage…$"
 
 Route111_Text_ClawFossilDisappeared:
-	.string "Le FOSS. GRIFFE a disparu dans\n"
+	.string "Le Foss. Griffe a disparu dans\n"
 	.string "le sable…$"
 
 Route111_Text_RootFossilDisappeared:
-	.string "Le FOSS. RACINE a disparu dans\n"
+	.string "Le Foss. Racine a disparu dans\n"
 	.string "le sable…$"
 
 Route111_Text_MauvilleUncleToldMeToTakeRockSmash:
 	.string "Oh non!\p"
-	.string "Mon oncle de LAVANDIA m'a dit de\n"
-	.string "prendre ECLATE-ROC avec moi si\l"
-	.string "je voulais aller sur la ROUTE 111!\p"
+	.string "Mon oncle de Lavandia m'a dit de\n"
+	.string "prendre Éclate-Roc avec moi si\l"
+	.string "je voulais aller sur la Route 111!\p"
 	.string "Mon oncle? Il habite près du\n"
-	.string "marchand de vélo de LAVANDIA.$"
+	.string "marchand de vélo de Lavandia.$"
 
 Route111_Text_TrainerHillSign:
-	.string "{RIGHT_ARROW} TRAINER HILL ENTRANCE\p"
+	.string "{RIGHT_ARROW} Trainer Hill Entrance\p"
 	.string "«Scale the heights, you hot-blooded\n"
-	.string "TRAINERS!»$"
+	.string "Trainers!»$"
 

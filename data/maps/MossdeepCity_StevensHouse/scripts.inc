@@ -166,47 +166,47 @@ MossdeepCity_StevensHouse_EventScript_DiveItemBall::
 	end
 
 MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
-	.string "PIERRE: {PLAYER}{KUN}…\p"
+	.string "Pierre: {PLAYER}{KUN}…\p"
 	.string "Comme tu vois, il n'y a pas grand\n"
 	.string "chose ici, mais je m'y sens bien.\p"
 	.string "Merci pour tout ce que tu as fait.\p"
 	.string "Pour te prouver ma gratitude, je\n"
 	.string "voudrais te donner cette CS!\p"
-	.string "Elle contient PLONGEE. Tu la mérites\n"
+	.string "Elle contient Plongée. Tu la mérites\n"
 	.string "vraiment, tu ne peux pas refuser.$"
 
 MossdeepCity_StevensHouse_Text_ExplainDive:
-	.string "PIERRE: Quand tu utiliseras SURF,\n"
+	.string "Pierre: Quand tu utiliseras Surf,\n"
 	.string "tu verras des zones d'eau plus sombres.\p"
-	.string "Utilise PLONGEE si tu es au-dessus des\n"
+	.string "Utilise Plongée si tu es au-dessus des\n"
 	.string "profondeurs. Tu iras au fond de la mer.\p"
 	.string "Si tu veux remonter à la surface,\n"
-	.string "utilise PLONGEE à nouveau.\p"
+	.string "utilise Plongée à nouveau.\p"
 	.string "Cependant, à certains endroits, il ne\n"
 	.string "sera pas possible de remonter.$"
 
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
-	.string "PIERRE: Apparemment, il y a une caverne\n"
-	.string "sous l'eau entre ALGATIA et\l"
-	.string "ATALANOPOLIS.\p"
-	.string "Tu sais, celle que le CAPT. POUPE\n"
+	.string "Pierre: Apparemment, il y a une caverne\n"
+	.string "sous l'eau entre Algatia et\l"
+	.string "Atalanopolis.\p"
+	.string "Tu sais, celle que le Capt. Poupe\n"
 	.string "a découverte avec son sous-marin.$"
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
-	.string "{PLAYER} examine la POKé BALL.\p"
-	.string "Elle contient le POKéMON\n"
-	.string "TERHAL.\p"
-	.string "Prendre la POKé BALL?$"
+	.string "{PLAYER} examine la POKé Ball.\p"
+	.string "Elle contient le Pokémon\n"
+	.string "Terhal.\p"
+	.string "Prendre la POKé Ball?$"
 
 MossdeepCity_StevensHouse_Text_ObtainedBeldum:
-	.string "{PLAYER} reçoit un TERHAL.$"
+	.string "{PLAYER} reçoit un Terhal.$"
 
 @ Unused
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
 	.string "There is no space for another Pokémon.$"
 
 MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas:
-	.string "{PLAYER} laisse la POKé BALL à sa place.$"
+	.string "{PLAYER} laisse la POKé Ball à sa place.$"
 
 MossdeepCity_StevensHouse_Text_LetterFromSteven:
 	.string "C'est une lettre.\p"
@@ -217,16 +217,16 @@ MossdeepCity_StevensHouse_Text_LetterFromSteven:
 	.string "Je ne prévois pas de rentrer chez moi\n"
 	.string "tout de suite.\p"
 	.string "J'ai un service à te demander.\p"
-	.string "Je veux que tu prennes la POKé BALL\n"
+	.string "Je veux que tu prennes la POKé Ball\n"
 	.string "qui est sur le bureau.\p"
-	.string "A l'intérieur, il y a un TERHAL, mon\n"
-	.string "POKéMON préféré.\p"
+	.string "À l'intérieur, il y a un Terhal, mon\n"
+	.string "Pokémon préféré.\p"
 	.string "Je compte sur toi.\p"
 	.string "Nos chemins se croiseront peut-être\n"
 	.string "à nouveau.\p"
-	.string "PIERRE ROCHARD$"
+	.string "Pierre Rochard$"
 
 MossdeepCity_StevensHouse_Text_CollectionOfRareRocks:
 	.string "C'est une collection de roches et de\n"
-	.string "pierres rares réunies par PIERRE.$"
+	.string "pierres rares réunies par Pierre.$"
 

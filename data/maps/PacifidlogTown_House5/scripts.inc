@@ -20,11 +20,11 @@ PacifidlogTown_House5_EventScript_Gentleman::
 	end
 
 PacifidlogTown_House5_Text_CantSeeMirageIslandToday:
-	.string "Je n'vois pas l'ILE MIRAGE aujourd'hui…$"
+	.string "Je n'vois pas l'Ile Mirage aujourd'hui…$"
 
 PacifidlogTown_House5_Text_CanSeeMirageIslandToday:
 	.string "Oh! Oh mon Dieu! On peut voir\n"
-	.string "l'ILE MIRAGE aujourd'hui!$"
+	.string "l'Ile Mirage aujourd'hui!$"
 
 PacifidlogTown_House5_Text_MirageIslandAppearDependingOnWeather:
 	.string "Mirage Island…\p"

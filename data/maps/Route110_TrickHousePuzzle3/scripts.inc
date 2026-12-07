@@ -304,7 +304,7 @@ Route110_TrickHousePuzzle3_EventScript_Alan::
 Route110_TrickHousePuzzle3_Text_WroteSecretCodeLockOpened:
 	.string "{PLAYER} wrote down the secret code\n"
 	.string "on the door.\p"
-	.string "«TRICK MASTER is coveted.»\n"
+	.string "«Trick Master is coveted.»\n"
 	.string "… … … … … … … …\p"
 	.string "The lock clicked open!$"
 
@@ -317,7 +317,7 @@ Route110_TrickHousePuzzle3_Text_JustinDefeat:
 
 Route110_TrickHousePuzzle3_Text_JustinPostBattle:
 	.string "Il y a trop de portes, ici! C'est trop\n"
-	.string "petit et on n'y voit rien! A l'aide!$"
+	.string "petit et on n'y voit rien! À l'aide!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaIntro:
 	.string "Je ne sais pas ce qui se passe ici.\n"

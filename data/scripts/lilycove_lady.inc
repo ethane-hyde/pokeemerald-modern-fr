@@ -530,7 +530,7 @@ LilycoveCity_PokemonCenter_1F_EventScript_Pikachu::
 	end
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheFavorLady:
-	.string "Je suis DAME FAVEUR…$"
+	.string "Je suis Dame Faveur…$"
 
 LilycoveCity_PokemonCenter_1F_Text_ObsessedWithThing:
 	.string "Depuis quelque temps, je me passionne\npour tout ce qui est {STR_VAR_1}…$"
@@ -569,10 +569,10 @@ LilycoveCity_PokemonCenter_1F_Text_IllGiveYouThisInReturn:
 	.string "Pour te remercier, je te donne\nce fabuleux objet.\pJ'espère qu'il te plaît…$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouDontHaveSpaceForIt:
-	.string "Oh, tu n'as malheureusement pas de\nplace pour cet objet.\pReviens me voir quand tu auras fait de\nla place dans ton SAC…$"
+	.string "Oh, tu n'as malheureusement pas de\nplace pour cet objet.\pReviens me voir quand tu auras fait de\nla place dans ton Sac…$"
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheQuizLady:
-	.string "Je suis DAME QUIZ!\nJ'adore les quiz!$"
+	.string "Je suis Dame Quiz!\nJ'adore les quiz!$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitingToTakeYourQuiz:
 	.string "Oh?\pJ'attends que quelqu'un vienne jouer\nau quiz que tu as fait.\pOn discutera une autre fois, d'accord?$"
@@ -608,7 +608,7 @@ LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY:
 	.string "one {STR_VAR_2}!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YourBagIsFilledUp:
-	.string "Oh, ton SAC est plein.\pFais de la place dans ton SAC et\nreviens me voir.$"
+	.string "Oh, ton Sac est plein.\pFais de la place dans ton Sac et\nreviens me voir.$"
 
 LilycoveCity_PokemonCenter_1F_Text_WrongTheCorrectAnswerIs:
 	.string "Hum… Mauvaise réponse!\nIl fallait répondre «{STR_VAR_3}»!$"
@@ -617,7 +617,7 @@ LilycoveCity_PokemonCenter_1F_Text_IGetToKeepPrize:
 	.string "Quel dommage!\pJe vais devoir garder le prix\n{STR_VAR_1}!$"
 
 LilycoveCity_PokemonCenter_1F_Text_MakeYourOwnQuiz:
-	.string "Ecoute, écoute!\nÇa te dirait, de créer ton propre quiz?$"
+	.string "Écoute, écoute!\nÇa te dirait, de créer ton propre quiz?$"
 
 LilycoveCity_PokemonCenter_1F_Text_MaybeNextTime:
 	.string "Je vois…\nUne prochaine fois, peut-être!$"
@@ -640,10 +640,10 @@ LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer:
 	.string "your quiz answer?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllLookForAChallenger:
-	.string "Merci!\nTu as fait un bon quiz.\pA moi de trouver une personne qui va\nessayer de répondre aux questions!$"
+	.string "Merci!\nTu as fait un bon quiz.\pÀ moi de trouver une personne qui va\nessayer de répondre aux questions!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheContestLady:
-	.string "Je suis DAME CONCOURS!\nJ'adore les CONCOURS!$"
+	.string "Je suis Dame Concours!\nJ'adore les Concours!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ThankForPokeblock:
 	.string "Encore merci pour le {POKEBLOCK}!$"
@@ -652,7 +652,7 @@ LilycoveCity_PokemonCenter_1F_Text_MyFriendDisplaysQuality:
 	.string "Voilà {STR_VAR_1}!\nOn pourrait l'appeler {STR_VAR_2}!\pMais je pense qu'il pourrait encore\ngagner en {STR_VAR_2}!$"
 
 LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase:
-	.string "Pour cela, j'ai besoin de ton aide!\pPourrais-je avoir un {POKEBLOCK}?\nJe ne t'en demande qu'un!\p… Oh, mais…\nTu n'as pas de BOITE {POKEBLOCK}S?\lTu devrais. A la prochaine, alors!$"
+	.string "Pour cela, j'ai besoin de ton aide!\pPourrais-je avoir un {POKEBLOCK}?\nJe ne t'en demande qu'un!\p… Oh, mais…\nTu n'as pas de Boîte {POKEBLOCK}S?\lTu devrais. À la prochaine, alors!$"
 
 LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock:
 	.string "J'ai besoin de ton aide!\pPourrais-je avoir un {POKEBLOCK}?\nRien qu'un seul!$"
@@ -664,7 +664,7 @@ LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate:
 	.string "L'avarice est un vilain défaut,\ntu sais!?!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllUseYourPokeblock:
-	.string "Super!\nMerci!\pJe vais donner ton {POKEBLOCK} à mon\nPOKéMON immédiatement.$"
+	.string "Super!\nMerci!\pJe vais donner ton {POKEBLOCK} à mon\nPokémon immédiatement.$"
 
 LilycoveCity_PokemonCenter_1F_Text_NoChangeThanks:
 	.string "On dirait que rien n'a changé…\pHum…\pBon!\nMerci quand même!$"
@@ -673,7 +673,7 @@ LilycoveCity_PokemonCenter_1F_Text_ReallyImprovedThanks:
 	.string "Oh!\nOn dirait que ça lui plaît!\pJe pense que {STR_VAR_1} a gagné en\n{STR_VAR_2}.\pMerci beaucoup!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ReadyToEnterContests:
-	.string "Hum…\pJe pense qu'on est prêts à faire des\nCONCOURS.\pSi tu nous vois en CONCOURS un jour,\nj'espère que tu nous encourageras.$"
+	.string "Hum…\pJe pense qu'on est prêts à faire des\nConcours.\pSi tu nous vois en Concours un jour,\nj'espère que tu nous encourageras.$"
 
 LilycoveCity_PokemonCenter_1F_Text_Zigzagoon:
 	.string "{STR_VAR_1}: Zaaaton!$"

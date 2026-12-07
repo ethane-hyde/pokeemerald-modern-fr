@@ -641,67 +641,67 @@ DewfordTown_EventScript_PhraseNotTrendyEnough::
 	end
 
 DewfordTown_Text_TinyIslandCommunity:
-	.string "Le VILLAGE MYOKARA est une petite\n"
+	.string "Le Village Myokara est une petite\n"
 	.string "communauté insulaire.\p"
 	.string "Ici, quand un truc est à la mode,\n"
 	.string "tout le monde se l'arrache.$"
 
 DewfordTown_Text_TownSign:
-	.string "DEWFORD TOWN\n"
+	.string "Dewford Town\n"
 	.string "«A tiny island in the blue sea.»$"
 
 DewfordTown_Text_GymSign:
 	.string "DEWFORD TOWN POKéMON GYM\n"
-	.string "LEADER: BRAWLY\l"
+	.string "Leader: Brawly\l"
 	.string "«A big wave in fighting!»$"
 
 DewfordTown_Text_HallSign:
-	.string "DEWFORD HALL\n"
+	.string "Dewford Hall\n"
 	.string "«Everyone's information exchange!»$"
 
 Route104_Text_LandedInDewfordDeliverLetter:
-	.string "M. MARCO: Oyé!\n"
-	.string "Nous sommes arrivés à MYOKARA.\p"
+	.string "M. Marco: Oyé!\n"
+	.string "Nous sommes arrivés à Myokara.\p"
 	.string "Je suppose que tu vas aller remettre\n"
-	.string "cette LETTRE à ce… comment… PIERRE!$"
+	.string "cette Lettre à ce… comment… Pierre!$"
 
 DewfordTown_Text_SetSailBackToPetalburg:
-	.string "M. MARCO: As-tu donné ta LETTRE?\p"
-	.string "Ou comptes-tu retourner à CLEMENTI?$"
+	.string "M. Marco: As-tu donné ta Lettre?\p"
+	.string "Ou comptes-tu retourner à Clémenti?$"
 
 DewfordTown_Text_PetalburgWereSettingSail2:
-	.string "M. MARCO: Allons-y pour\n"
-	.string "CLEMENTI-VILLE!\p"
+	.string "M. Marco: Allons-y pour\n"
+	.string "Clémenti-Ville!\p"
 	.string "On lève l'ancre!\n"
-	.string "PIKO, on embarque, mon chou!$"
+	.string "Piko, on embarque, mon chou!$"
 
 DewfordTown_Text_GoDeliverIllBeWaiting:
-	.string "M. MARCO: Alors tu y vas et tu donnes la\n"
-	.string "LETTRE. Je t'attendrai.$"
+	.string "M. Marco: Alors tu y vas et tu donnes la\n"
+	.string "Lettre. Je t'attendrai.$"
 
 DewfordTown_Text_BrineyLandedInDewford:
-	.string "M. MARCO: Oyé!\n"
-	.string "Nous sommes arrivés à MYOKARA!\p"
+	.string "M. Marco: Oyé!\n"
+	.string "Nous sommes arrivés à Myokara!\p"
 	.string "Tu y vas et tu n'auras qu'à me prévenir\n"
 	.string "quand tu voudras repartir en mer!$"
 
 DewfordTown_Text_WhereAreWeBound:
-	.string "M. MARCO: Ohé!\n"
+	.string "M. Marco: Ohé!\n"
 	.string "Pour toi, je sors en mer quand tu veux!\p"
 	.string "Alors, mon camarade, où partons-nous?$"
 
 DewfordTown_Text_PetalburgWereSettingSail:
 	.string "M. MARCO: CLEMENTI-VILLE, c'est ça?\p"
 	.string "On lève l'ancre!\n"
-	.string "PIKO, on embarque, mon chou!$"
+	.string "Piko, on embarque, mon chou!$"
 
 DewfordTown_Text_SlateportWereSettingSail:
-	.string "M. MARCO: POIVRESSEL, c'est bien ça?\p"
+	.string "M. Marco: Poivressel, c'est bien ça?\p"
 	.string "On lève l'ancre!\n"
-	.string "PIKO, on embarque, mon chou!$"
+	.string "Piko, on embarque, mon chou!$"
 
 DewfordTown_Text_JustTellMeWhenYouNeedToSetSail:
-	.string "M. MARCO: Tu n'auras qu'à me prévenir\n"
+	.string "M. Marco: Tu n'auras qu'à me prévenir\n"
 	.string "quand tu auras besoin d'embarquer!$"
 
 DewfordTown_Text_GettingItchToFish:
@@ -711,7 +711,7 @@ DewfordTown_Text_GettingItchToFish:
 DewfordTown_Text_GiveYouOneOfMyRods:
 	.string "J'ai entendu ce que tu as dit\n"
 	.string "et j'ai apprécié tes paroles!\p"
-	.string "Je te donne une de mes CANNES à pêche.$"
+	.string "Je te donne une de mes Cannes à pêche.$"
 
 DewfordTown_Text_ThrowInFishingAdvice:
 	.string "And, as an added bonus, I'll even throw\n"

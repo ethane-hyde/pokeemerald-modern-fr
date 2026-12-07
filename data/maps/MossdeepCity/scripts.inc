@@ -450,19 +450,19 @@ MossdeepCity_Movement_ScottExitEast:
 	step_end
 
 MossdeepCity_Text_WantKingsRockStevenGaveMe:
-	.string "C'est PIERRE qui m'a donné ça, mais\n"
+	.string "C'est Pierre qui m'a donné ça, mais\n"
 	.string "je ne sais pas à quoi ça sert au juste.\p"
-	.string "Je crois qu'on appelle ça la ROCHE\n"
-	.string "ROYALE. Tu la veux?$"
+	.string "Je crois qu'on appelle ça la Roche\n"
+	.string "Royale. Tu la veux?$"
 
 MossdeepCity_Text_YouCanKeepIt:
 	.string "Pourquoi en voudrais-tu?\n"
 	.string "C'est bizarre.\p"
 	.string "Tu peux la garder, mais il ne faut pas\n"
-	.string "que PIERRE le sache.$"
+	.string "que Pierre le sache.$"
 
 MossdeepCity_Text_StevensHouseOverThere:
-	.string "La maison de PIERRE est juste là!$"
+	.string "La maison de Pierre est juste là!$"
 
 MossdeepCity_Text_WhatToDoWithWeirdRock:
 	.string "Hé, tu trouves aussi! Qu'est-ce qu'on\n"
@@ -470,35 +470,35 @@ MossdeepCity_Text_WhatToDoWithWeirdRock:
 	.string "de pierres?$"
 
 MossdeepCity_Text_WailmerWatching:
-	.string "Aux alentours d'ALGATIA, tu peux\n"
-	.string "voir des WAILMER sauvages.\p"
+	.string "Aux alentours d'Algatia, tu peux\n"
+	.string "voir des Wailmer sauvages.\p"
 	.string "Ça s'appelle, euh…\n"
 	.string "Comment c'est déjà…\p"
 	.string "Attends, attends, attends…\p"
-	.string "L'observation de WAILMER!$"
+	.string "L'observation de Wailmer!$"
 
 MossdeepCity_Text_SpaceCenterReceivedLetter:
-	.string "Ce CENTRE SPATIAL insulaire a lancé\n"
+	.string "Ce Centre Spatial insulaire a lancé\n"
 	.string "de très grosses fusées.\p"
 	.string "Mais ils sont très inquiets depuis qu'ils\n"
 	.string "ont reçu une certaine lettre.$"
 
 MossdeepCity_Text_SpaceCenterLaunchingRockets:
-	.string "Ce CENTRE SPATIAL insulaire a lancé\n"
+	.string "Ce Centre Spatial insulaire a lancé\n"
 	.string "de très grosses fusées.$"
 
 MossdeepCity_Text_MossdeepTargetedByMagma:
-	.string "J'ai appris d'un ami MARIN que la\n"
-	.string "TEAM AQUA s'est installée à NENUCRIQUE.\p"
+	.string "J'ai appris d'un ami Marin que la\n"
+	.string "Team Aqua s'est installée à Nénucrique.\p"
 	.string "J'ai aussi appris que quelqu'un s'est\n"
 	.string "mêlé de leurs affaires!\p"
-	.string "Mais ALGATIA est déjà la cible de la\n"
-	.string "TEAM MAGMA.\p"
+	.string "Mais Algatia est déjà la cible de la\n"
+	.string "Team Magma.\p"
 	.string "Si tu veux savoir ce qu'ils manigancent,\n"
-	.string "tu devrais aller au CENTRE SPATIAL.$"
+	.string "tu devrais aller au Centre Spatial.$"
 
 MossdeepCity_Text_FeelReliefOnLand:
-	.string "Je suis MARIN, la mer est donc très\n"
+	.string "Je suis Marin, la mer est donc très\n"
 	.string "importante pour moi.\p"
 	.string "Mais tu sais, après un long voyage\n"
 	.string "en mer, je me sens soulagé de poser\l"
@@ -519,14 +519,14 @@ MossdeepCity_Text_LifeNeedsSeaToLive:
 
 MossdeepCity_Text_SurfExhilarating:
 	.string "C'est sympa de voyager sur un bateau.\p"
-	.string "Mais traverser la mer avec un POKéMON\n"
-	.string "qui utilise SURF…\p"
+	.string "Mais traverser la mer avec un Pokémon\n"
+	.string "qui utilise Surf…\p"
 	.string "Là, c'est un voyage grisant!\n"
 	.string "T'es pas d'accord, mon p'tit?$"
 
 MossdeepCity_Text_SpecialSpaceCenterRock:
 	.string "Cette pierre a un sens particulier\n"
-	.string "pour les gens du CENTRE SPATIAL.\p"
+	.string "pour les gens du Centre Spatial.\p"
 	.string "Ils l'ont posée là et fait le vœu que\n"
 	.string "leurs fusées volent en toute sécurité.\p"
 	.string "Tu fais comment, toi, pour faire un\n"
@@ -544,27 +544,27 @@ MossdeepCity_Text_ItsAWhiteRock:
 
 MossdeepCity_Text_GymSign:
 	.string "MOSSDEEP CITY POKéMON GYM\n"
-	.string "LEADERS: LIZA & TATE\p"
+	.string "Leaders: Liza & Tâte\p"
 	.string "«The mystic combination!»$"
 
 MossdeepCity_Text_CitySign:
-	.string "MOSSDEEP CITY\n"
-	.string "«Our slogan: Cherish POKéMON!»$"
+	.string "Mossdeep City\n"
+	.string "«Our slogan: Cherish Pokémon!»$"
 
 MossdeepCity_Text_SpaceCenterSign:
-	.string "MOSSDEEP SPACE CENTER\n"
+	.string "Mossdeep Space Center\n"
 	.string "«The closest place to space.»$"
 
 MossdeepCity_Text_ScottSomethingWrongWithTown:
-	.string "SCOTT: Comment ça va, {PLAYER}{KUN}?\n"
+	.string "Scott: Comment ça va, {PLAYER}{KUN}?\n"
 	.string "Pour moi ça roule en tout cas!\p"
-	.string "J'ai entendu dire que le CHAMPION\n"
-	.string "D'ARENE d'ALGATIA est assez fort, alors\l"
+	.string "J'ai entendu dire que le Champion\n"
+	.string "D'Arène d'Algatia est assez fort, alors\l"
 	.string "je viens voir ça de mes propres yeux.\p"
 	.string "Mais il y a quelque chose d'étrange\n"
 	.string "qui se passe ici.\p"
 	.string "Les gens parlent d'une lettre et du\n"
-	.string "CENTRE SPATIAL…\p"
+	.string "Centre Spatial…\p"
 	.string "Mais tout ça ne me concerne pas de\n"
 	.string "toute façon.$"
 
@@ -572,8 +572,8 @@ MossdeepCity_Text_SootopolisNewGymLeader:
 	.string "Ahhh… C'est tellement bon de laisser\n"
 	.string "les embruns caresser mon visage…\p"
 	.string "En parlant de la mer, tu connais cette\n"
-	.string "ville insulaire, ATALANOPOLIS?\p"
-	.string "Je crois qu'ils ont un nouveau CHAMPION\n"
-	.string "dans leur ARENE.\p"
-	.string "Il paraît que ce nouveau CHAMPION\n"
-	.string "était le mentor de MARC.$"
+	.string "ville insulaire, Atalanopolis?\p"
+	.string "Je crois qu'ils ont un nouveau Champion\n"
+	.string "dans leur Arène.\p"
+	.string "Il paraît que ce nouveau Champion\n"
+	.string "était le mentor de Marc.$"

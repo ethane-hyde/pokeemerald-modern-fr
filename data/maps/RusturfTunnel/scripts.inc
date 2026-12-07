@@ -431,11 +431,11 @@ RusturfTunnel_Text_ComeAndGetSome:
 	.string "Alors, tu me suis?$"
 
 RusturfTunnel_Text_Peeko:
-	.string "PIKO: Pii pikooo!$"
+	.string "Piko: Pii pikooo!$"
 
 RusturfTunnel_Text_GruntIntro:
 	.string "C'est pas possible…\p"
-	.string "Ce POKéMON pris en otage ne me\n"
+	.string "Ce Pokémon pris en otage ne me\n"
 	.string "sert à rien!\p"
 	.string "Et quand je pense que je me suis enfui\n"
 	.string "par ce tunnel qui ne mène nulle part!\p"
@@ -447,19 +447,19 @@ RusturfTunnel_Text_GruntDefeat:
 
 RusturfTunnel_Text_GruntTakePackage:
 	.string "C'est vraiment pas juste…\p"
-	.string "Le CHEF m'avait dit que ce serait simple\n"
+	.string "Le Chef m'avait dit que ce serait simple\n"
 	.string "comme bonjour.\p"
 	.string "Tout ce que j'avais à faire, c'était de\n"
-	.string "voler un paquet chez DEVON.\p"
+	.string "voler un paquet chez Devon.\p"
 	.string "Pff! Si tu l'veux vraiment,\n"
 	.string "t'as qu'à l'prendre!$"
 
 RusturfTunnel_Text_PeekoGladToSeeYouSafe:
-	.string "PIKO! Tu es sauf! Quelle joie!$"
+	.string "Piko! Tu es sauf! Quelle joie!$"
 
 RusturfTunnel_Text_ThankYouLetsGoHomePeeko:
-	.string "PIKO te doit la vie!\p"
-	.string "On m'appelle M. MARCO.\n"
+	.string "Piko te doit la vie!\p"
+	.string "On m'appelle M. Marco.\n"
 	.string "Et toi, comment t'appelles-tu?\p"
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
@@ -468,26 +468,26 @@ RusturfTunnel_Text_ThankYouLetsGoHomePeeko:
 	.string "Désormais, s'il y a quoi que ce soit,\n"
 	.string "n'hésite pas à m'en parler!\p"
 	.string "Tu peux me trouver dans ma maison\n"
-	.string "en bord de mer près du BOIS CLEMENTI.\p"
-	.string "Allez, viens PIKO. On rentre.\p"
-	.string "PIKO: Pihikoh!$"
+	.string "en bord de mer près du Bois Clémenti.\p"
+	.string "Allez, viens Piko. On rentre.\p"
+	.string "Piko: Pihikoh!$"
 
 RusturfTunnel_Text_WhyCantTheyKeepDigging:
 	.string "… …\p"
 	.string "Pourquoi ne peuvent-ils plus creuser?\n"
 	.string "La roche est-elle trop dure?\p"
-	.string "Ma petite amie m'attend à VERGAZON,\n"
+	.string "Ma petite amie m'attend à Vergazon,\n"
 	.string "qui se trouve juste derrière…\p"
-	.string "Si ce tunnel pouvait relier MEROUVILLE\n"
-	.string "et VERGAZON, je pourrais aller la\l"
+	.string "Si ce tunnel pouvait relier Mérouville\n"
+	.string "et Vergazon, je pourrais aller la\l"
 	.string "voir tous les jours…\p"
 	.string "Mais comme ça…\n"
 	.string "Que faire?$"
 
 RusturfTunnel_Text_ToGetToVerdanturf:
-	.string "Pour aller de MEROUVILLE à VERGAZON,\n"
-	.string "il faut aller à MYOKARA et ensuite\l"
-	.string "passer par POIVRESSEL et LAVANDIA…$"
+	.string "Pour aller de Mérouville à Vergazon,\n"
+	.string "il faut aller à Myokara et ensuite\l"
+	.string "passer par Poivressel et Lavandia…$"
 
 RusturfTunnel_Text_YouShatteredBoulderTakeHM:
 	.string "Waouh! Tu as pulvérisé ce bloc de pierre\n"
@@ -496,14 +496,14 @@ RusturfTunnel_Text_YouShatteredBoulderTakeHM:
 	.string "j'aimerais que tu prennes cette CS.$"
 
 RusturfTunnel_Text_ExplainStrength:
-	.string "Cette CS contient FORCE.\p"
-	.string "Si un POKéMON musclé l'apprend, il sera\n"
+	.string "Cette CS contient Force.\p"
+	.string "Si un Pokémon musclé l'apprend, il sera\n"
 	.string "capable de déplacer de gros rochers.$"
 
 RusturfTunnel_Text_WandaReunion:
-	.string "SYLVIE! Maintenant, on peut\n"
+	.string "Sylvie! Maintenant, on peut\n"
 	.string "se voir quand on veut!\p"
-	.string "SYLVIE: C'est… merveilleux.\p"
+	.string "Sylvie: C'est… merveilleux.\p"
 	.string "Repose-toi un peu chez moi.$"
 
 RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:
@@ -519,15 +519,15 @@ RusturfTunnel_Text_MikeIntro:
 	.string "dans les montagnes?\p"
 	.string "Un homme des montagnes?\n"
 	.string "Alors pourquoi n'appelle-t-on pas un\l"
-	.string "POKéMON vivant dans les montagnes\l"
-	.string "un POKéMON des montagnes?$"
+	.string "Pokémon vivant dans les montagnes\l"
+	.string "un Pokémon des montagnes?$"
 
 RusturfTunnel_Text_MikeDefeat:
-	.string "Mes POKéMON…\n"
+	.string "Mes Pokémon…\n"
 	.string "n'ont plus de pouvoir…$"
 
 RusturfTunnel_Text_MikePostBattle:
 	.string "Ici, ils ont interrompu l'aménagement\n"
-	.string "pour protéger les POKéMON, pas vrai?\p"
+	.string "pour protéger les Pokémon, pas vrai?\p"
 	.string "C'est une question de bien-être!$"
 

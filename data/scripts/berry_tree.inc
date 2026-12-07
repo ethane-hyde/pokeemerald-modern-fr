@@ -209,7 +209,7 @@ BerryTree_Text_PickedTheBerry:
 	.string "{PLAYER} a cueilli {STR_VAR_2} {STR_VAR_1}.$"
 
 BerryTree_Text_BerryPocketFull:
-	.string "La POCHE BAIES du SAC est pleine.\pImpossible de cueillir {STR_VAR_1}.$"
+	.string "La Poche Baies du Sac est pleine.\pImpossible de cueillir {STR_VAR_1}.$"
 
 BerryTree_Text_ExclamationPoint:
 	.string "!$"

@@ -45,7 +45,7 @@ Route110_TrickHousePuzzle6_EventScript_Sebastian::
 Route110_TrickHousePuzzle6_Text_WroteSecretCodeLockOpened:
 	.string "{PLAYER} wrote down the secret code\n"
 	.string "on the door.\p"
-	.string "«TRICK MASTER is my life.»\n"
+	.string "«Trick Master is my life.»\n"
 	.string "… … … … … … … …\p"
 	.string "The lock clicked open!$"
 
@@ -54,7 +54,7 @@ Route110_TrickHousePuzzle6_Text_SophiaIntro:
 	.string "je me suis sentie obligée d'y aller.$"
 
 Route110_TrickHousePuzzle6_Text_SophiaDefeat:
-	.string "J'ai découvert un DRESSEUR balèze!$"
+	.string "J'ai découvert un Dresseur balèze!$"
 
 Route110_TrickHousePuzzle6_Text_SophiaPostBattle:
 	.string "Je suis sûre de m'amuser quand\n"
@@ -63,8 +63,8 @@ Route110_TrickHousePuzzle6_Text_SophiaPostBattle:
 	.string "C'est toujours aussi bien!$"
 
 Route110_TrickHousePuzzle6_Text_BennyIntro:
-	.string "Je pourrais demander à mes POKéMON\n"
-	.string "OISEAU de voler au-dessus du mur…$"
+	.string "Je pourrais demander à mes Pokémon\n"
+	.string "Oiseau de voler au-dessus du mur…$"
 
 Route110_TrickHousePuzzle6_Text_BennyDefeat:
 	.string "Gniiiii! J'ai tout raté!$"

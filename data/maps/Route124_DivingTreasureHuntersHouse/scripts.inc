@@ -300,17 +300,17 @@ Route124_DivingTreasureHuntersHouse_Text_Greeting:
 	.string "y trouver des trésors.$"
 
 Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards:
-	.string "Dis-moi, as-tu trouvé des TESSONS\n"
+	.string "Dis-moi, as-tu trouvé des Tessons\n"
 	.string "d'ustensiles anciens?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards:
 	.string "Tu n'as aucun trésor pour moi…\p"
-	.string "Si tu trouves des TESSONS, comme\n"
-	.string "un TESSON ROUGE, viens me les échanger!$"
+	.string "Si tu trouves des Tessons, comme\n"
+	.string "un Tesson Rouge, viens me les échanger!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou:
 	.string "Hé, mais! C'est…\n"
-	.string "C'est un TESSON! J'en cherche!\p"
+	.string "C'est un Tesson! J'en cherche!\p"
 	.string "Oh, s'il te plaît, échange-le moi!\n"
 	.string "Je te donnerai un super truc!$"
 
@@ -329,7 +329,7 @@ Route124_DivingTreasureHuntersHouse_Text_TradeSomethingElse:
 	.string "Tu veux échanger autre chose?$"
 
 Route124_DivingTreasureHuntersHouse_Text_BagFull:
-	.string "Mince, ton SAC est plein.\n"
+	.string "Mince, ton Sac est plein.\n"
 	.string "Enlève des objets, mon pote!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind:

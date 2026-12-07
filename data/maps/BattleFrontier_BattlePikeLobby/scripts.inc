@@ -272,29 +272,29 @@ BattleFrontier_BattlePike_EventScript_CloseCurtain::
 	return
 
 BattleFrontier_BattlePikeLobby_Text_WelcomeToBattlePike:
-	.string "Bienvenue au REPTILE DE COMBAT…\p"
+	.string "Bienvenue au Reptile de Combat…\p"
 	.string "Ici, nous mettons à l'épreuve la chance\n"
-	.string "des DRESSEURS…\p"
+	.string "des Dresseurs…\p"
 	.string "Je serai votre guide dans le\n"
-	.string "REPTILE DE COMBAT…$"
+	.string "Reptile de Combat…$"
 
 BattleFrontier_BattlePikeLobby_Text_TakeChallenge:
 	.string "Voulez-vous relever le défi du\n"
-	.string "COMBAT HASARD?$"
+	.string "Combat Hasard?$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainBattlePike:
 	.string "Ici, nous vous proposons le\n"
-	.string "COMBAT HASARD.\p"
-	.string "Les règles du COMBAT HASARD sont\n"
+	.string "Combat Hasard.\p"
+	.string "Les règles du Combat Hasard sont\n"
 	.string "très simples…\p"
 	.string "Il faut choisir l'un des trois chemins et\n"
 	.string "rejoindre la dernière salle à l'extrémité\l"
-	.string "du REPTILE DE COMBAT. C'est tout.\p"
+	.string "du Reptile de Combat. C'est tout.\p"
 	.string "Cependant, ce qui se passe sur le\n"
 	.string "chemin choisi n'est qu'une question\l"
 	.string "de chance…\p"
 	.string "Si vous rejoignez l'arrivée, vous\n"
-	.string "recevez des POINTS DE COMBAT.\p"
+	.string "recevez des Points de Combat.\p"
 	.string "Si vous voulez interrompre votre défi,\n"
 	.string "veuillez parler avec notre personnel\l"
 	.string "dans les grandes salles.\p"
@@ -323,22 +323,22 @@ BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50:
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Je regrette…\p"
-	.string "Vous n'avez pas trois POKéMON\n"
-	.string "aptes à participer au COMBAT HASARD.\p"
-	.string "Il vous faut trois POKéMON différents\n"
+	.string "Vous n'avez pas trois Pokémon\n"
+	.string "aptes à participer au Combat Hasard.\p"
+	.string "Il vous faut trois Pokémon différents\n"
 	.string "pour participer.\p"
 	.string "Ils doivent aussi tenir des objets\n"
 	.string "différents.\p"
-	.string "Les OEUFS{STR_VAR_1} inaptes au combat.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
 	.string "Revenez me voir quand vous aurez\n"
 	.string "ce qu'il faut…$"
 
 BattleFrontier_BattlePikeLobby_Text_PleaseChooseThreeMons:
-	.string "Veuillez choisir les trois POKéMON\n"
+	.string "Veuillez choisir les trois Pokémon\n"
 	.string "qui vous accompagneront…$"
 
 BattleFrontier_BattlePikeLobby_Text_SaveBeforeChallenge:
-	.string "Avant de commencer un COMBAT HASARD,\n"
+	.string "Avant de commencer un Combat Hasard,\n"
 	.string "la partie doit être sauvegardée.\l"
 	.string "Cela vous convient-il?$"
 
@@ -382,7 +382,7 @@ BattleFrontier_BattlePikeLobby_Text_FailedToSaveBeforeQuitting:
 BattleFrontier_BattlePikeLobby_Text_SnatchedVictoryFromQueen:
 	.string "Félicitations…\p"
 	.string "Vous avez arraché la victoire à la\n"
-	.string "REINE VENIN et réussi ce défi…$"
+	.string "Reine Venin et réussi ce défi…$"
 
 BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints:
 	.string "Votre chance va être récompensée par\n"
@@ -396,12 +396,12 @@ BattleFrontier_BattlePikeLobby_Text_OneRoomAwayFromGoal:
 BattleFrontier_BattlePikeLobby_Text_NeverHadToBattleTrainer:
 	.string "J'ai terminé le défi 10 fois, mais je\n"
 	.string "ne me suis battue contre aucun\l"
-	.string "DRESSEUR.$"
+	.string "Dresseur.$"
 
 BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere:
-	.string "Ecoute! Ecoute!\p"
+	.string "Écoute! Écoute!\p"
 	.string "Tu ne penses pas que les capacités\n"
-	.string "spéciales des POKéMON risquent\l"
+	.string "spéciales des Pokémon risquent\l"
 	.string "d'être utiles ici?$"
 
 @ Unused
@@ -413,24 +413,24 @@ BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose:
 	.string "Trainers whichever path I choose.$"
 
 BattleFrontier_BattlePikeLobby_Text_RulesAreListed:
-	.string "Règles du COMBAT HASARD.$"
+	.string "Règles du Combat Hasard.$"
 
 BattleFrontier_BattlePikeLobby_Text_ReadWhichHeading:
 	.string "Quel chapitre voulez-vous lire?$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainPokenavBagRules:
-	.string "Vous ne pouvez utiliser ni le SAC ni le\n"
-	.string "POKéNAV lors du défi du COMBAT\l"
-	.string "HASARD.$"
+	.string "Vous ne pouvez utiliser ni le Sac ni le\n"
+	.string "PokéNav lors du défi du Combat\l"
+	.string "Hasard.$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainHeldItemRules:
-	.string "Lors du défi du COMBAT HASARD,\n"
-	.string "chaque BAIE ou HERBE tenue par un\l"
-	.string "POKéMON n'aura d'effet qu'une fois.$"
+	.string "Lors du défi du Combat Hasard,\n"
+	.string "chaque Baie ou Herbe tenue par un\l"
+	.string "Pokémon n'aura d'effet qu'une fois.$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainMonOrderRules:
-	.string "Lors du défi du COMBAT HASARD,\n"
-	.string "l'ordre des POKéMON ne peut pas\l"
+	.string "Lors du défi du Combat Hasard,\n"
+	.string "l'ordre des Pokémon ne peut pas\l"
 	.string "être modifié.\p"
 	.string "L'ordre doit être décidé avant le\n"
 	.string "début du défi.$"

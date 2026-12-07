@@ -83,57 +83,57 @@ VerdanturfTown_WandasHouse_EventScript_WallysAuntEverGrande::
 	end
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeech:
-	.string "TIMMY: J'ai perdu contre toi, {PLAYER},\n"
+	.string "Timmy: J'ai perdu contre toi, {PLAYER},\n"
 	.string "mais je ne me sens plus déprimé.\p"
 	.string "Maintenant, j'ai un nouveau but dans\n"
-	.string "la vie. Avec mon TARSAL, je vais\p"
-	.string "parcourir les ARENES et devenir un\n"
-	.string "grand DRESSEUR.\p"
+	.string "la vie. Avec mon Tarsal, je vais\p"
+	.string "parcourir les Arènes et devenir un\n"
+	.string "grand Dresseur.\p"
 	.string "Regarde-moi bien, {PLAYER}.\n"
 	.string "Je vais devenir plus fort que toi.\p"
 	.string "Quand ce sera le cas, je te défierai\n"
 	.string "encore une fois.$"
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeechShort:
-	.string "TIMMY: Regarde-moi bien, {PLAYER}.\n"
+	.string "Timmy: Regarde-moi bien, {PLAYER}.\n"
 	.string "Je vais devenir plus fort que toi.\p"
 	.string "Quand ce sera le cas, je te défierai\n"
 	.string "encore une fois.$"
 
 VerdanturfTown_WandasHouse_Text_WallysNextDoor:
-	.string "TONTON: Oh! {PLAYER}{KUN}!\n"
-	.string "TIMMY est juste à côté.\p"
+	.string "Tonton: Oh! {PLAYER}{KUN}!\n"
+	.string "Timmy est juste à côté.\p"
 	.string "Mais avant, j'ai quelque chose à te dire.\p"
 	.string "Cet environnement naturel fait des\n"
-	.string "merveilles sur la santé de TIMMY.\p"
+	.string "merveilles sur la santé de Timmy.\p"
 	.string "Mais ce n'est pas seulement\n"
-	.string "l'environnement. Les POKéMON lui\l"
+	.string "l'environnement. Les Pokémon lui\l"
 	.string "donnent aussi beaucoup d'espoir.$"
 
 VerdanturfTown_WandasHouse_Text_WallySlippedOff:
-	.string "TIMMY est parti…\n"
+	.string "Timmy est parti…\n"
 	.string "Il suit son propre chemin…$"
 
 VerdanturfTown_WandasHouse_Text_WallyGoneThatFar:
-	.string "TONTON: C'est vrai?\n"
-	.string "TIMMY est allé aussi loin tout seul…\p"
+	.string "Tonton: C'est vrai?\n"
+	.string "Timmy est allé aussi loin tout seul…\p"
 	.string "Eh bien, il faudra que je le félicite.\n"
 	.string "C'est bien le fils de mon frère.$"
 
 VerdanturfTown_WandasHouse_Text_MeetWanda:
-	.string "SYLVIE: Qui es-tu?\n"
+	.string "Sylvie: Qui es-tu?\n"
 	.string "Oh, d'accord, j'y suis!\p"
-	.string "Tu es {PLAYER}. TIMMY m'a parlé de toi.\p"
-	.string "Je suis la cousine de TIMMY.\n"
+	.string "Tu es {PLAYER}. Timmy m'a parlé de toi.\p"
+	.string "Je suis la cousine de Timmy.\n"
 	.string "Enchantée de te rencontrer!\p"
-	.string "Je crois que TIMMY est bien plus enjoué\n"
+	.string "Je crois que Timmy est bien plus enjoué\n"
 	.string "et solide depuis qu'il est arrivé ici.$"
 
 VerdanturfTown_WandasHouse_Text_DontWorryAboutWally:
-	.string "SYLVIE: Ne t'inquiète pas pour\n"
-	.string "TIMMY. Tout ira bien pour lui.\p"
+	.string "Sylvie: Ne t'inquiète pas pour\n"
+	.string "Timmy. Tout ira bien pour lui.\p"
 	.string "Je connais bien mon petit cousin.\n"
-	.string "En plus, il a un POKéMON avec lui.$"
+	.string "En plus, il a un Pokémon avec lui.$"
 
 VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay:
 	.string "Grâce à toi, je peux voir ma copine\n"
@@ -154,12 +154,12 @@ VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging:
 	.string "C'est hallucinant!$"
 
 VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally:
-	.string "Si quelque chose arrivait à TIMMY,\n"
+	.string "Si quelque chose arrivait à Timmy,\n"
 	.string "je ne pourrais plus regarder ses\l"
 	.string "parents en face…$"
 
 VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande:
-	.string "TIMMY était à ETERNARA?\p"
-	.string "Ses parents, qui sont à CLEMENTI,\n"
+	.string "Timmy était à Éternara?\p"
+	.string "Ses parents, qui sont à Clémenti,\n"
 	.string "seraient stupéfaits d'entendre ça!$"
 

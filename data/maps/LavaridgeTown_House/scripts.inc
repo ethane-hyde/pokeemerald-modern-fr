@@ -16,12 +16,12 @@ LavaridgeTown_House_EventScript_Zigzagoon::
 	end
 
 LavaridgeTown_House_Text_WifeWarmingEggInHotSprings:
-	.string "Ma femme tente de faire éclore un OEUF\n"
+	.string "Ma femme tente de faire éclore un Œuf\n"
 	.string "dans les sources chaudes. Elle\l"
 	.string "vient de me le dire.\p"
-	.string "Elle a laissé deux POKéMON à la PENSION.\n"
-	.string "Et ils ont découvert cet OEUF!$"
+	.string "Elle a laissé deux Pokémon à la Pension.\n"
+	.string "Et ils ont découvert cet Œuf!$"
 
 LavaridgeTown_House_Text_Zigzagoon:
-	.string "ZIGZATON: Zigzaaa!$"
+	.string "Zigzaton: Zigzaaa!$"
 

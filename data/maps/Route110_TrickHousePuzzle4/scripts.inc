@@ -30,7 +30,7 @@ Route110_TrickHousePuzzle4_EventScript_Paula::
 Route110_TrickHousePuzzle4_Text_WroteSecretCodeLockOpened:
 	.string "{PLAYER} wrote down the secret code\n"
 	.string "on the door.\p"
-	.string "«TRICK MASTER is cool.»\n"
+	.string "«Trick Master is cool.»\n"
 	.string "… … … … … … … …\p"
 	.string "The lock clicked open!$"
 
@@ -43,7 +43,7 @@ Route110_TrickHousePuzzle4_Text_CoraDefeat:
 
 Route110_TrickHousePuzzle4_Text_CoraPostBattle:
 	.string "Tu n'es pas d'accord? Ce que tu\n"
-	.string "cherches, c'est surtout des DRESSEURS.$"
+	.string "cherches, c'est surtout des Dresseurs.$"
 
 Route110_TrickHousePuzzle4_Text_YujiIntro:
 	.string "Hé, hé! Des rochers comme ça, je peux\n"
@@ -58,7 +58,7 @@ Route110_TrickHousePuzzle4_Text_YujiPostBattle:
 	.string "Il faut utiliser sa tête et être malin!$"
 
 Route110_TrickHousePuzzle4_Text_PaulaIntro:
-	.string "La MAISON DES PIEGES est de plus en\n"
+	.string "La Maison des Pièges est de plus en\n"
 	.string "plus compliquée, n'est-ce pas?$"
 
 Route110_TrickHousePuzzle4_Text_PaulaDefeat:

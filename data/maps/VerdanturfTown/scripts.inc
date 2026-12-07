@@ -74,7 +74,7 @@ VerdanturfTown_EventScript_RusturfTunnelSign::
 VerdanturfTown_Text_ManTryingToDigTunnel:
 	.string "Mon papa m'a tout raconté.\p"
 	.string "Il dit que ce tunnel est rempli de\n"
-	.string "POKéMON craintifs.\p"
+	.string "Pokémon craintifs.\p"
 	.string "Ils ont tous peur du bruit et font\n"
 	.string "beaucoup de brouhaha.\p"
 	.string "Alors ils ont été obligés d'arrêter le\n"
@@ -96,43 +96,43 @@ VerdanturfTown_Text_AirCleanHere:
 	.string "pour les personnes chétives et malades.$"
 
 VerdanturfTown_Text_MakeBattleTentDebut:
-	.string "Mes POKéMON et moi venons de réussir\n"
+	.string "Mes Pokémon et moi venons de réussir\n"
 	.string "une grande série de victoires\l"
 	.string "consécutives.\p"
 	.string "Alors j'ai décidé de nous essayer à la\n"
-	.string "TENTE DE COMBAT de cette ville.$"
+	.string "Tente de Combat de cette ville.$"
 
 VerdanturfTown_Text_GuyTryingToBustThroughCave:
 	.string "As-tu vu la caverne près de la\n"
-	.string "BOUTIQUE POKéMON?\p"
+	.string "Boutique Pokémon?\p"
 	.string "Il y a un type là-bas qui essaie de\n"
 	.string "casser des rochers pour pouvoir passer\l"
 	.string "et se rendre de ce côté.\p"
 	.string "Ce serait super de pouvoir passer…\n"
-	.string "Ça serait facile d'aller à MEROUVILLE.$"
+	.string "Ça serait facile d'aller à Mérouville.$"
 
 VerdanturfTown_Text_EasyToGetToRustboroNow:
 	.string "Tu sais, cette caverne près de la\n"
-	.string "BOUTIQUE POKéMON, elle relie\l"
+	.string "Boutique Pokémon, elle relie\l"
 	.string "désormais les deux côtés.\p"
 	.string "C'est super! Plus de problème pour faire\n"
-	.string "des courses chez DEVON à MEROUVILLE.$"
+	.string "des courses chez Devon à Mérouville.$"
 
 VerdanturfTown_Text_TownSign:
-	.string "VERDANTURF TOWN\p"
+	.string "Verdanturf Town\p"
 	.string "«The windswept highlands with the\n"
 	.string "sweet fragrance of grass.»$"
 
 VerdanturfTown_Text_WandasHouse:
-	.string "MAISON DE SYLVIE$"
+	.string "Maison de Sylvie$"
 
 VerdanturfTown_Text_BattleTentSign:
 	.string "BATTLE TENT VERDANTURF SITE\n"
 	.string "«Feast Your Eyes on Battles!»$"
 
 VerdanturfTown_Text_RusturfTunnelSign:
-	.string "RUSTURF TUNNEL\n"
-	.string "«Linking RUSTBORO and VERDANTURF\p"
+	.string "Rusturf Tunnel\n"
+	.string "«Linking Rustboro and Verdanturf\p"
 	.string "«The tunnel project has been\n"
 	.string "canceled.»$"
 

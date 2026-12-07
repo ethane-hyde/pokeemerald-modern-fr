@@ -92,13 +92,13 @@ ProfileMan_EventScript_Ret::
 	return
 
 ProfileMan_Text_CollectTrainerProfiles:
-	.string "Salut, DRESSEUR!\nQuel magnifique sourire tu as là!\pJ'ai une passion. Je rassemble les\nprofils de DRESSEURS de POKéMON.$"
+	.string "Salut, Dresseur!\nQuel magnifique sourire tu as là!\pJ'ai une passion. Je rassemble les\nprofils de Dresseurs de Pokémon.$"
 
 ProfileMan_Text_MayISeeYourProfile:
 	.string "Alors, qu'en dis-tu?\nJe peux voir ton profil?$"
 
 ProfileMan_Text_EasyChatExplanation:
-	.string "Pour créer son propre profil,\nil faut associer quatre mots ou\lgroupes de mots.\pJe vais donner un exemple de profil\nconstitué de quatre segments de texte.\pChacun remplace, à sa guise, ces quatre\nsegments de texte par d'autres, de\lfaçon à dépeindre son propre profil.\pLes mots que l'on peut utiliser sont\nnombreux.\pIls sont classés par catégories, telles\nque POKéMON, vie quotidienne, hobbies,\lpermettant de les trouver facilement.\pIl faut d'abord choisir une catégorie\npour afficher une liste de choix.\pEnsuite, il faut sélectionner son choix.\pIl suffit de refaire pareil pour les\nautres choix et le profil est déterminé.$"
+	.string "Pour créer son propre profil,\nil faut associer quatre mots ou\lgroupes de mots.\pJe vais donner un exemple de profil\nconstitué de quatre segments de texte.\pChacun remplace, à sa guise, ces quatre\nsegments de texte par d'autres, de\lfaçon à dépeindre son propre profil.\pLes mots que l'on peut utiliser sont\nnombreux.\pIls sont classés par catégories, telles\nque Pokémon, vie quotidienne, hobbies,\lpermettant de les trouver facilement.\pIl faut d'abord choisir une catégorie\npour afficher une liste de choix.\pEnsuite, il faut sélectionner son choix.\pIl suffit de refaire pareil pour les\nautres choix et le profil est déterminé.$"
 
 ProfileMan_Text_LetsSeeItThen:
 	.string "Oui! Merci!\nAlors, voyons ton profil!$"
@@ -110,7 +110,7 @@ ProfileMan_Text_NotIntoItRightNow:
 	.string "Oh? Tu ne veux pas le faire maintenant?\pComme tu veux!$"
 
 ProfileMan_Text_YouHaveWonderfulSmile:
-	.string "Salut, DRESSEUR!\nQuel magnifique sourire tu as!$"
+	.string "Salut, Dresseur!\nQuel magnifique sourire tu as!$"
 
 ProfileMan_Text_MayISeeYourNewProfile:
 	.string "Puis-je voir ton nouveau profil?$"

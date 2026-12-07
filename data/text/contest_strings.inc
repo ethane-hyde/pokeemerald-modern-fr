@@ -5,7 +5,7 @@ gText_HighlyAppealingMove::
 	.string "plaît énormément.$"
 
 gText_UserMoreEasilyStartled::
-	.string "Le POKéMON est facilement\n"
+	.string "Le Pokémon est facilement\n"
 	.string "effrayé après cette démo.$"
 
 gText_GreatAppealButNoMoreToEnd::
@@ -14,7 +14,7 @@ gText_GreatAppealButNoMoreToEnd::
 
 gText_UsedRepeatedlyWithoutBoringJudge::
 	.string "Peut être utilisé plusieurs\n"
-	.string "fois sans ennuyer le JUGE.$"
+	.string "fois sans ennuyer le Juge.$"
 
 gText_AvoidStartledByOthersOnce::
 	.string "Peut éviter une fois d'être\n"
@@ -29,48 +29,48 @@ gText_AvoidStartledByOthersLittle::
 	.string "effrayé par les autres.$"
 
 gText_UserLessLikelyStartled::
-	.string "Le POKéMON a moins de\n"
+	.string "Le Pokémon a moins de\n"
 	.string "chances d'être effrayé.$"
 
 gText_SlightlyStartleFrontMon::
 	.string "Effraie légèrement le\n"
-	.string "POKéMON précédent.$"
+	.string "Pokémon précédent.$"
 
 gText_SlightlyStartleAppealed::
 	.string "Effraie légèrement ceux\n"
 	.string "qui ont déjà fait leur démo.$"
 
 gText_StartleAppealedBeforeUser::
-	.string "Effraie le POKéMON ayant\n"
+	.string "Effraie le Pokémon ayant\n"
 	.string "fait sa démo avant.$"
 
 gText_StartleAllAppealed::
-	.string "Effraie les POKéMON ayant\n"
+	.string "Effraie les Pokémon ayant\n"
 	.string "fait leur démonstration.$"
 
 gText_BadlyStartleFrontMon::
 	.string "Effraie beaucoup le\n"
-	.string "POKéMON précédent.$"
+	.string "Pokémon précédent.$"
 
 gText_BadlyStartleAppealed::
 	.string "Effraie beaucoup ceux\n"
 	.string "qui ont déjà fait leur démo.$"
 
 gText_StartleAppealedBeforeUser2::
-	.string "Effraie le POKéMON ayant\n"
+	.string "Effraie le Pokémon ayant\n"
 	.string "fait sa démo avant.$"
 
 gText_StartleAllAppealed2::
-	.string "Effraie tous les POKéMON\n"
+	.string "Effraie tous les Pokémon\n"
 	.string "ayant fait leur démo avant.$"
 
 gText_ShiftJudgesAttentionFromOthers::
 	.string "Détourne l'attention du\n"
-	.string "JUGE des autres POKéMON.$"
+	.string "Juge des autres Pokémon.$"
 
 gText_StartleMonHasJudgesAttention::
-	.string "Effraie le POKéMON qui\n"
-	.string "a l'attention du JUGE.$"
+	.string "Effraie le Pokémon qui\n"
+	.string "a l'attention du Juge.$"
 
 gText_JamOthersMissesTurn::
 	.string "Bloque les autres, mais\n"
@@ -82,31 +82,31 @@ gText_StartleMonsMadeSameTypeAppeal::
 
 gText_BadlyStartleCoolAppeals::
 	.string "Effraie beaucoup ceux qui\n"
-	.string "ont fait une démo SG-FD.$"
+	.string "ont fait une démo Sg-Fd.$"
 
 gText_BadlyStartleBeautyAppeals::
 	.string "Effraie beaucoup ceux qui\n"
-	.string "ont fait une démo BEAUTE.$"
+	.string "ont fait une démo Beauté.$"
 
 gText_BadlyStartleCuteAppeals::
 	.string "Effraie beaucoup ceux qui\n"
-	.string "ont fait une démo GRACE.$"
+	.string "ont fait une démo Grâce.$"
 
 gText_BadlyStartleSmartAppeals::
 	.string "Effraie beaucoup ceux qui\n"
-	.string "ont fait une démo INTEL.$"
+	.string "ont fait une démo Intel.$"
 
 gText_BadlyStartleToughAppeals::
 	.string "Effraie beaucoup ceux qui\n"
-	.string "ont fait une démo ROBUS.$"
+	.string "ont fait une démo Robus.$"
 
 gText_MakeMonAfterUserNervous::
-	.string "Rend nerveux le POKéMON\n"
+	.string "Rend nerveux le Pokémon\n"
 	.string "suivant.$"
 
 gText_MakeAllMonsAfterUserNervous::
 	.string "Rend nerveux tous les\n"
-	.string "POKéMON suivants.$"
+	.string "Pokémon suivants.$"
 
 gText_WorsenConditionOfThoseMadeAppeals::
 	.string "Diminue la condition de\n"
@@ -158,7 +158,7 @@ gText_UpsConditionHelpsPreventNervousness::
 
 gText_AppealWorksWellIfConditionGood::
 	.string "Démo réussie si la condi-\n"
-	.string "tion du POKéMON est bonne.$"
+	.string "tion du Pokémon est bonne.$"
 
 gText_NextAppealMadeEarlier::
 	.string "Prochaine démo exécutée\n"
@@ -178,11 +178,11 @@ gText_ScrambleOrderOfNextAppeals::
 
 gText_AppealExcitesAudienceInAnyContest::
 	.string "Une démo qui enthousiasme\n"
-	.string "le public de tout CONCOURS.$"
+	.string "le public de tout Concours.$"
 
 gText_BadlyStartlesMonsGoodAppeals::
 	.string "Effraie beaucoup tous les\n"
-	.string "POKéMON qui ont plu.$"
+	.string "Pokémon qui ont plu.$"
 
 gText_AppealBestMoreCrowdExcited::
 	.string "La démo est plus réussie si\n"
@@ -195,60 +195,60 @@ gText_TemporarilyStopCrowdExcited::
 @ Unused move names
 
 gText_RainDance::
-	.string "DANSE PLUIE$"
+	.string "Danse Pluie$"
 
 gText_Rage::
-	.string "FRENESIE$"
+	.string "Frénésie$"
 
 gText_FocusEnergy::
-	.string "PUISSANCE$"
+	.string "Puissance$"
 
 gText_Hypnosis::
-	.string "HYPNOSE$"
+	.string "Hypnose$"
 
 gText_Softboiled::
-	.string "E-COQUE$"
+	.string "E-Coque$"
 
 gText_HornAttack::
-	.string "KOUD'KORNE$"
+	.string "Koud'Korne$"
 
 gText_SwordsDance::
-	.string "DANSE-LAMES$"
+	.string "Danse-Lames$"
 
 gText_Conversion::
-	.string "ADAPTATION$"
+	.string "Adaptation$"
 
 gText_SunnyDay::
-	.string "ZENITH$"
+	.string "Zénith$"
 
 gText_Rest2::
-	.string "REPOS$"
+	.string "Repos$"
 
 gText_Vicegrip::
-	.string "FORCE POIGNE$"
+	.string "Force Poigne$"
 
 gText_DefenseCurl::
-	.string "BOUL'ARMURE$"
+	.string "Boul'Armure$"
 
 gText_LockOn::
-	.string "VERROUILLAGE$"
+	.string "Verrouillage$"
 
 @ Contest type names
 
 gContestMoveTypeCoolText::
-	.string "SG-FD$"
+	.string "Sg-Fd$"
 
 gContestMoveTypeBeautyText::
-	.string "BEAUTE$"
+	.string "Beauté$"
 
 gContestMoveTypeCuteText::
-	.string "GRACE$"
+	.string "Grâce$"
 
 gContestMoveTypeSmartText::
-	.string "INTEL.$"
+	.string "Intel.$"
 
 gContestMoveTypeToughText::
-	.string "ROBUS.$"
+	.string "Robus.$"
 
 gText_AppealNumWhichMoveWillBePlayed::
 	.string "Démonstration nº {STR_VAR_1}!\n"
@@ -278,7 +278,7 @@ gText_ButAppealWasJammed::
 
 gText_FollowedAnotherMonsLead::
 	.string "Il a suivi l'exemple d'un\n"
-	.string "autre POKéMON.$"
+	.string "autre Pokémon.$"
 
 gText_ButItMessedUp::
 	.string "Mais ça n'a pas marché.$"
@@ -288,7 +288,7 @@ gText_WentBetterThanUsual::
 	.string "d'habitude.$"
 
 gText_JudgeLookedAwayForSomeReason::
-	.string "Le JUGE a détourné\n"
+	.string "Le Juge a détourné\n"
 	.string "le regard.$"
 
 gText_WorkedHardToBuildOnPastMistakes::
@@ -304,10 +304,10 @@ gText_WorkedFrighteninglyWell::
 
 gText_WorkedHardAsStandoutMon::
 	.string "C'était aussi bien que le\n"
-	.string "POKéMON en tête.$"
+	.string "Pokémon en tête.$"
 
 gText_JudgedLookedOnExpectantly::
-	.string "Le JUGE lance un regard\n"
+	.string "Le Juge lance un regard\n"
 	.string "intéressé.$"
 
 gText_WorkedRatherWell::
@@ -352,7 +352,7 @@ gText_EmptyContestString::
 	.string "$"
 
 gText_JudgesViewsOnMonHeldFirm::
-	.string "Le JUGE n'a pas changé\n"
+	.string "Le Juge n'a pas changé\n"
 	.string "d'opinion sur {STR_VAR_1}.$"
 
 gText_MonsXChangedPerceptions::
@@ -401,7 +401,7 @@ gText_CheapenedAppealOfThoseAhead2::
 
 gText_CheapenedJudgesFavoriteAppeal::
 	.string "Ça a déprécié la démo\n"
-	.string "favorite du JUGE.$"
+	.string "favorite du Juge.$"
 
 gText_AppealsOfOthersCheapenedByHalf::
 	.string "Les démos des autres ont\n"
@@ -417,7 +417,7 @@ gText_CantParticipateInAppealsAnyMore::
 
 gText_TouchedJudgeForFantasticAppeal::
 	.string "Sa superbe démonstration\n"
-	.string "a ému le JUGE.$"
+	.string "a ému le Juge.$"
 
 gText_AnticipationRoseForUpcomingAppeals::
 	.string "Tout le monde a hâte de\n"
@@ -443,7 +443,7 @@ gText_EveryonesAppealsMadeSame::
 
 gText_BecameMoreConsciousOfOtherMons::
 	.string "Il est plus conscient\n"
-	.string "des autres POKéMON.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "des autres Pokémon.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonCantMakeAnAppealAfterThis::
 	.string "{STR_VAR_1} ne peut rien\n"
@@ -455,31 +455,31 @@ gText_SettledDownJustLittleBit::
 
 gText_BecameObliviousToOtherMons::
 	.string "Il a oublié la présence\n"
-	.string "des autres POKéMON.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "des autres Pokémon.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_BecameLessAwareOfOtherMons::
 	.string "Il a un peu oublié les\n"
-	.string "autres POKéMON.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "autres Pokémon.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_StoppedCaringAboutOtherMons::
 	.string "Il a arrêté de penser\n"
-	.string "aux autres POKéMON.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "aux autres Pokémon.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_TriedToStartleOtherMons::
 	.string "Il a essayé d'effrayer \n"
-	.string "les autres POKéMON.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "les autres Pokémon.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_TriedToDazzleOthers::
 	.string "Il a essayé d'éblouir\n"
 	.string "les autres.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_JudgeLookedAwayFromMon::
-	.string "Le JUGE n'a pas\n"
+	.string "Le Juge n'a pas\n"
 	.string "regardé {STR_VAR_1}.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_TriedToUnnerveNextMon::
 	.string "Il a essayé de troubler\n"
-	.string "le prochain POKéMON.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "le prochain Pokémon.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonBecameNervous::
 	.string "{STR_VAR_1} est devenu\n"
@@ -487,11 +487,11 @@ gText_MonBecameNervous::
 
 gText_AppealTriedToUnnerveWaitingMons::
 	.string "Il a essayé de troubler\n"
-	.string "les POKéMON suivants.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "les Pokémon suivants.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_TauntedMonsDoingWell::
 	.string "Il s'est moqué des\n"
-	.string "POKéMON qui réussissent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "Pokémon qui réussissent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonRegainedItsForm::
 	.string "{STR_VAR_1} a repris\n"
@@ -499,7 +499,7 @@ gText_MonRegainedItsForm::
 
 gText_TriedToJamMonDoingWell::
 	.string "Il a essayé de bloquer les\n"
-	.string "POKéMON qui réussissent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "Pokémon qui réussissent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_StandoutMonHustledEvenMore::
 	.string "{STR_VAR_1}, en tête,\n"
@@ -511,7 +511,7 @@ gText_LargelyUnnoticedMonWorkedHard::
 
 gText_WorkedAsMuchAsMonBefore::
 	.string "Il a fait aussi bien que\n"
-	.string "le POKéMON précédent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "le Pokémon précédent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealDidNotGoWell::
 	.string "La démo du {STR_VAR_1} \n"
@@ -519,7 +519,7 @@ gText_MonsAppealDidNotGoWell::
 
 gText_WorkedAsMuchAsPrecedingMon::
 	.string "Il a réussi aussi bien que\n"
-	.string "le POKéMON d'avant.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "le Pokémon d'avant.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealDidNotGoWell2::
 	.string "La démo du {STR_VAR_1} \n"
@@ -567,7 +567,7 @@ gText_MonsAppealWentExcellently2::
 
 gText_SameTypeAsOneBeforeGood::
 	.string "C'est le même type que le\n"
-	.string "POKéMON précédent. Bien!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "Pokémon précédent. Bien!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_NotSameTypeAsOneBeforeGood::
 	.string "Ce n'est pas le même type\n"
@@ -575,11 +575,11 @@ gText_NotSameTypeAsOneBeforeGood::
 
 gText_StoodOutMuchMoreThanMonBefore::
 	.string "C'était beaucoup mieux\n"
-	.string "que le POKéMON précédent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "que le Pokémon précédent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_DidntDoAsWellAsMonBefore::
 	.string "C'était moins bien que\n"
-	.string "le POKéMON précédent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "le Pokémon précédent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsConditionRoseAboveUsual::
 	.string "La condition du\n"
@@ -735,38 +735,38 @@ gText_Contest_Fear::
 	.string "peur$"
 
 gText_Contest_Coolness::
-	.string "SANG-FROID$"
+	.string "Sang-Froid$"
 
 gText_Contest_Beauty::
-	.string "BEAUTE$"
+	.string "Beauté$"
 
 gText_Contest_Cuteness::
-	.string "GRACE$"
+	.string "Grâce$"
 
 gText_Contest_Smartness::
-	.string "INTEL.$"
+	.string "Intel.$"
 
 gText_Contest_Toughness::
-	.string "ROBUSTESSE$"
+	.string "Robustesse$"
 
 @ Unused
 gText_Tension::
 	.string "Tension$"
 
 gText_CoolMove::
-	.string "Cap. SG-FD$"
+	.string "Cap. Sg-Fd$"
 
 gText_BeautyMove::
-	.string "Cap. BEAUTE$"
+	.string "Cap. Beauté$"
 
 gText_CuteMove::
-	.string "Cap. GRACE$"
+	.string "Cap. Grâce$"
 
 gText_SmartMove::
-	.string "Cap. INTEL.$"
+	.string "Cap. Intel.$"
 
 gText_ToughMove::
-	.string "Cap. ROBUS.$"
+	.string "Cap. Robus.$"
 
 gText_3QuestionMarks::
 	.string "???$"

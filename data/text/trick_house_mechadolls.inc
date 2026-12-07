@@ -1,62 +1,62 @@
 gTrickHouse_Mechadoll_Oddish::
-	.string "MYSTHERBE$"
+	.string "Mystherbe$"
 
 gTrickHouse_Mechadoll_Poochyena::
-	.string "MEDHYENA$"
+	.string "Medhyèna$"
 
 gTrickHouse_Mechadoll_Taillow::
-	.string "NIRONDELLE$"
+	.string "Nirondelle$"
 
 gTrickHouse_Mechadoll_Azurill::
 	.string "Azurill$"
 
 gTrickHouse_Mechadoll_Lotad::
-	.string "NENUPIOT$"
+	.string "Nénupiot$"
 
 gTrickHouse_Mechadoll_Wingull::
-	.string "GOELISE$"
+	.string "Goélise$"
 
 gTrickHouse_Mechadoll_Dustox::
-	.string "PAPINOX$"
+	.string "Papinox$"
 
 gTrickHouse_Mechadoll_Zubat::
-	.string "NOSFERAPTI$"
+	.string "Nosferapti$"
 
 gTrickHouse_Mechadoll_Nincada::
-	.string "NINGALE$"
+	.string "Ningale$"
 
 gTrickHouse_Mechadoll_Ralts::
-	.string "TARSAL$"
+	.string "Tarsal$"
 
 gTrickHouse_Mechadoll_Zigzagoon::
-	.string "ZIGZATON$"
+	.string "Zigzaton$"
 
 gTrickHouse_Mechadoll_Slakoth::
-	.string "PARECOOL$"
+	.string "Parecool$"
 
 gTrickHouse_Mechadoll_Poochyena2::
-	.string "MEDHYENA$"
+	.string "Medhyèna$"
 
 gTrickHouse_Mechadoll_Shroomish::
-	.string "BALIGNON$"
+	.string "Balignon$"
 
 gTrickHouse_Mechadoll_Zigzagoon2::
-	.string "ZIGZATON$"
+	.string "Zigzaton$"
 
 gTrickHouse_Mechadoll_Poochyena3::
-	.string "MEDHYENA$"
+	.string "Medhyèna$"
 
 gTrickHouse_Mechadoll_Zubat2::
-	.string "NOSFERAPTI$"
+	.string "Nosferapti$"
 
 gTrickHouse_Mechadoll_Carvanha::
 	.string "Carvanha$"
 
 gTrickHouse_Mechadoll_BurnHeal::
-	.string "ANTI-BRULE$"
+	.string "Anti-Brûle$"
 
 gTrickHouse_Mechadoll_HarborMail::
-	.string "LETTRES PORT$"
+	.string "Lettres Port$"
 
 gTrickHouse_Mechadoll_SamePrice::
 	.string "Même prix$"

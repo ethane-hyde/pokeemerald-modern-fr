@@ -17,7 +17,7 @@ PetalburgCity_House1_Text_TravelingIsWonderful:
 PetalburgCity_House1_Text_GoOnAdventure:
 	.string "Oooh…\p"
 	.string "J'aimerais tant partir à l'aventure\n"
-	.string "avec des POKéMON…\p"
+	.string "avec des Pokémon…\p"
 	.string "Ramper dans l'herbe humide…\n"
 	.string "Gravir les montagnes escarpées…\p"
 	.string "Traverser les eaux déchaînées…\n"

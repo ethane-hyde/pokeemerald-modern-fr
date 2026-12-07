@@ -44,7 +44,7 @@ Route106_EventScript_Ned::
 	end
 
 Route106_Text_TrainerTips:
-	.string "CONSEILS AUX DRESSEURS\p"
-	.string "Pour attraper un POKéMON avec la CANNE,\n"
+	.string "Conseils aux Dresseurs\p"
+	.string "Pour attraper un Pokémon avec la Canne,\n"
 	.string "appuyez sur le bouton A quand ça mord.$"
 

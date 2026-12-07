@@ -125,22 +125,22 @@ LilycoveCity_House3_Text_ExplainPokeblocks:
 	.string "onctueux et mieux c'est. N'oublie pas!\p"
 	.string "Un bon {POKEBLOCK} est très onctueux\n"
 	.string "et a un niveau élevé.\p"
-	.string "Un POKéMON peut manger plus de\n"
+	.string "Un Pokémon peut manger plus de\n"
 	.string "bons {POKEBLOCK}S que de normaux.\p"
 	.string "Et c'est important.\p"
 	.string "Pour faire des {POKEBLOCK}S onctueux, il\n"
 	.string "faut utiliser plusieurs sortes de\l"
-	.string "BAIES.\p"
-	.string "Ne sois pas avare! La variété des BAIES\n"
+	.string "Baies.\p"
+	.string "Ne sois pas avare! La variété des Baies\n"
 	.string "influe sur l'onctuosité des {POKEBLOCK}S.\p"
 	.string "Et autre chose…\p"
 	.string "Plus il y a de personnes qui mixent les\n"
-	.string "BAIES, plus les {POKEBLOCK}S sont onctueux.\p"
+	.string "Baies, plus les {POKEBLOCK}S sont onctueux.\p"
 	.string "C'est pourquoi tu dois parler aux\n"
 	.string "autres et faire des {POKEBLOCK}S avec eux.\p"
 	.string "Voilà à peu près tout ce que tu dois\n"
 	.string "savoir pour faire de bons {POKEBLOCK}S.\p"
-	.string "Si chacun avait des POKéMON qu'il\n"
+	.string "Si chacun avait des Pokémon qu'il\n"
 	.string "aime, d'onctueux {POKEBLOCK}S et une famille\l"
 	.string "aimante, le monde ne serait que bonheur.\p"
 	.string "N'abandonne pas, mon p'tit.$"
@@ -152,7 +152,7 @@ LilycoveCity_House3_Text_HappyToHaveQuadruplets:
 	.string "voir jouer ensemble.$"
 
 LilycoveCity_House3_Text_GoingToWinMultiBattles:
-	.string "On va faire des COMBATS MULTI, mais\n"
+	.string "On va faire des Combats Multi, mais\n"
 	.string "je sais que je vais gagner.$"
 
 LilycoveCity_House3_Text_LikeMixingAtRecordCorner:
@@ -163,10 +163,10 @@ LilycoveCity_House3_Text_LikeMixingAtRecordCorner:
 
 LilycoveCity_House3_Text_MakePokeblocksWithBerryBlender:
 	.string "On va faire de super {POKEBLOCK}S\n"
-	.string "avec un MIXEUR!$"
+	.string "avec un Mixeur!$"
 
 LilycoveCity_House3_Text_GoingToEnterContest:
 	.string "Je veux que tu voies à quel point mon\n"
-	.string "POKéMON est fort. Alors on va tous\l"
-	.string "les deux participer à un CONCOURS.$"
+	.string "Pokémon est fort. Alors on va tous\l"
+	.string "les deux participer à un Concours.$"
 

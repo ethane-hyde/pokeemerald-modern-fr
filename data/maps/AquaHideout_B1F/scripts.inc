@@ -108,13 +108,13 @@ AquaHideout_B1F_EventScript_Grunt7::
 
 AquaHideout_B1F_Text_Grunt2Intro:
 	.string "Si tu veux connaître le secret de notre\n"
-	.string "PLANQUE, il faut que tu me battes!$"
+	.string "Planque, il faut que tu me battes!$"
 
 AquaHideout_B1F_Text_Grunt2Defeat:
 	.string "Je ne peux absolument pas gagner…$"
 
 AquaHideout_B1F_Text_Grunt2PostBattle:
-	.string "Le secret de notre PLANQUE?\p"
+	.string "Le secret de notre Planque?\p"
 	.string "Eh bien, disons que…\n"
 	.string "Il y a un sous-marin tout au bout!\p"
 	.string "Mais, pour le moment…\n"
@@ -136,7 +136,7 @@ AquaHideout_B1F_Text_Grunt3PostBattle:
 
 AquaHideout_B1F_Text_Grunt5Intro:
 	.string "Bâillement… J'en ai marre de monter la\n"
-	.string "garde dans la PLANQUE. Je te défie!$"
+	.string "garde dans la Planque. Je te défie!$"
 
 AquaHideout_B1F_Text_Grunt5Defeat:
 	.string "Bâillement…\n"
@@ -144,14 +144,14 @@ AquaHideout_B1F_Text_Grunt5Defeat:
 
 AquaHideout_B1F_Text_Grunt5PostBattle:
 	.string "Si tu te précipites trop, d'autres types\n"
-	.string "de la TEAM AQUA pourraient t'avoir.$"
+	.string "de la Team Aqua pourraient t'avoir.$"
 
 AquaHideout_B1F_Text_Grunt7Intro:
 	.string "Hé!\n"
 	.string "Toi là!\p"
 	.string "Tu préfères quoi?\n"
-	.string "L'uniforme de la TEAM AQUA ou celui\l"
-	.string "de la TEAM MAGMA?$"
+	.string "L'uniforme de la Team Aqua ou celui\l"
+	.string "de la Team Magma?$"
 
 AquaHideout_B1F_Text_Grunt7Defeat:
 	.string "J'ai perdu avec panache!$"

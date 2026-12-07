@@ -17,11 +17,11 @@ Route119_House_EventScript_Wingull::
 
 Route119_House_Text_RumorAboutCaveOfOrigin:
 	.string "J'ai entendu parler d'une grotte\n"
-	.string "appelée la GROTTE ORIGINE.\p"
+	.string "appelée la Grotte Origine.\p"
 	.string "Les gens racontent que les esprits des\n"
-	.string "POKéMON y sont ranimés.\p"
+	.string "Pokémon y sont ranimés.\p"
 	.string "C'est possible, une chose pareille?$"
 
 Route119_House_Text_Wingull:
-	.string "GOELISE: Liiise?$"
+	.string "Goélise: Liiise?$"
 

@@ -81,7 +81,7 @@ RustboroCity_DevonCorp_1F_EventScript_ProductsDisplay::
 	end
 
 RustboroCity_DevonCorp_1F_Text_WelcomeToDevonCorp:
-	.string "Bonjour et bienvenue à la DEVON SARL.\p"
+	.string "Bonjour et bienvenue à la Devon Sarl.\p"
 	.string "Nous produisons avec fierté des objets\n"
 	.string "et médicaments qui simplifient la vie.$"
 
@@ -104,7 +104,7 @@ RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright:
 
 RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered:
 	.string "Ils ont l'air d'avoir retrouvé le\n"
-	.string "PACK DEVON qui avait été volé.$"
+	.string "Pack Devon qui avait été volé.$"
 
 RustboroCity_DevonCorp_1F_Text_OnlyAuthorizedPeopleEnter:
 	.string "Désolé, mais seules les personnes\n"
@@ -123,13 +123,13 @@ RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay:
 	.string "displayed in the glass case.\p"
 	.string "There's a panel with some writing\n"
 	.string "on it…\p"
-	.string "«DEVON CORPORATION got its start as\n"
+	.string "«Devon Corporation got its start as\n"
 	.string "a producer of stones from quarries.\p"
 	.string "«The company also produced iron from\n"
 	.string "filings in the sand.\p"
 	.string "«From that humble start as a producer\n"
-	.string "of raw materials, DEVON developed.\p"
-	.string "«DEVON is now a manufacturer of a wide\n"
+	.string "of raw materials, Devon developed.\p"
+	.string "«Devon is now a manufacturer of a wide\n"
 	.string "range of industrial products.»$"
 
 RustboroCity_DevonCorp_1F_Text_ProductDisplay:
@@ -137,9 +137,9 @@ RustboroCity_DevonCorp_1F_Text_ProductDisplay:
 	.string "the glass display case.\p"
 	.string "There's a panel with a description…\p"
 	.string "«In addition to industrial products,\n"
-	.string "DEVON now markets sundries and\l"
+	.string "Devon now markets sundries and\l"
 	.string "pharmaceuticals for better lifestyles.\p"
-	.string "«Recently, DEVON has begun marketing\n"
-	.string "tools for POKéMON TRAINERS, including\l"
-	.string "POKé BALLS and POKéNAV systems.»$"
+	.string "«Recently, Devon has begun marketing\n"
+	.string "tools for Pokémon Trainers, including\l"
+	.string "POKé Balls and PokéNav systems.»$"
 

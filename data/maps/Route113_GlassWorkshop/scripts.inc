@@ -319,7 +319,7 @@ Route113_GlassWorkshop_Text_NotEnoughAshNeedX:
 	.string "Je ne peux pas faire de verre, rheu-teu.\p"
 	.string "Voyons un peu… Tu dois faire {STR_VAR_1} pas\n"
 	.string "dans la cendre si tu veux que je te\l"
-	.string "fabrique une FLUTE BLEUE, rheu-teu.$"
+	.string "fabrique une Flûte Bleue, rheu-teu.$"
 
 Route113_GlassWorkshop_Text_WhichGlassItemWoudYouLike:
 	.string "Oh!\n"
@@ -370,7 +370,7 @@ Route113_GlassWorkshop_Text_NoRoomInPC:
 	.string "plus tard, rheu-teu.$"
 
 Route113_GlassWorkshop_Text_HaventGotYourSootSack:
-	.string "Hein? Tu n'as pas ton SAC A SUIE sur\n"
+	.string "Hein? Tu n'as pas ton Sac A Suie sur\n"
 	.string "toi, rheu-teu.\p"
 	.string "Tu dois l'avoir sur toi pour ramasser\n"
 	.string "des cendres volcaniques, rheu-teu.$"

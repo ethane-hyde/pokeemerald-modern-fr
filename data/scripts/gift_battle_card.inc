@@ -24,7 +24,7 @@ MysteryGiftScript_BattleCardInfo:
 	end
 
 sText_MysteryGiftBattleCountCard:
-	.string "Merci d'utiliser le système\nCADEAU MYST.\pLa CARTE COMBAT garde la trace\nde vos combats contre les\pDRESSEURS ayant la même\nCARTE.\pRecherchez les DRESSEURS ayant\nla même carte que vous.\pVous pouvez voir le classement\ngénéral en lisant les JOURNAUX.\pVous devriez essayer!$"
+	.string "Merci d'utiliser le système\nCadeau Myst.\pLa Carte Combat garde la trace\nde vos combats contre les\pDresseurs ayant la même\nCarte.\pRecherchez les Dresseurs ayant\nla même carte que vous.\pVous pouvez voir le classement\ngénéral en lisant les Journaux.\pVous devriez essayer!$"
 
 sText_MysteryGiftBattleCountCard_WonPrize:
-	.string "Merci d'utiliser le système\nCADEAU MYST.\pFélicitations!\pVous recevez un prix pour avoir\ngagné trois combats!\pOn espère que ça vous donnera\nencore plus envie de combattre.$"
+	.string "Merci d'utiliser le système\nCadeau Myst.\pFélicitations!\pVous recevez un prix pour avoir\ngagné trois combats!\pOn espère que ça vous donnera\nencore plus envie de combattre.$"

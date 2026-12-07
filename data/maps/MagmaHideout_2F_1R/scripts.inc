@@ -25,7 +25,7 @@ MagmaHideout_2F_1R_EventScript_Grunt5::
 
 MagmaHideout_2F_1R_Text_Grunt14Intro:
 	.string "Pas si vite!\p"
-	.string "Seuls les membres de la TEAM MAGMA\n"
+	.string "Seuls les membres de la Team Magma\n"
 	.string "sont autorisés à être ici!\p"
 	.string "Mais tu ne portes pas notre uniforme…\p"
 	.string "Il vaut mieux que je sois sûre!\n"
@@ -37,7 +37,7 @@ MagmaHideout_2F_1R_Text_Grunt14Defeat:
 
 MagmaHideout_2F_1R_Text_Grunt14PostBattle:
 	.string "Si tu n'aimes pas avoir froid,\n"
-	.string "rejoins la TEAM MAGMA!$"
+	.string "rejoins la Team Magma!$"
 
 MagmaHideout_2F_1R_Text_Grunt3Intro:
 	.string "Attends un peu toi!\p"

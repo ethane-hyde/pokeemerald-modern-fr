@@ -388,55 +388,55 @@ OldaleTown_Text_SavingMyProgress:
 	.string "sauvegarde ma partie.$"
 
 OldaleTown_Text_IWorkAtPokemonMart:
-	.string "Bonjour! Je travaille dans une BOUTIQUE\n"
-	.string "POKéMON.\p"
+	.string "Bonjour! Je travaille dans une Boutique\n"
+	.string "Pokémon.\p"
 	.string "Je peux t'emmener avec moi?$"
 
 OldaleTown_Text_ThisIsAPokemonMart:
-	.string "C'est une BOUTIQUE POKéMON.\n"
+	.string "C'est une Boutique Pokémon.\n"
 	.string "On la reconnaît à son toit bleu.\p"
 	.string "Nous vendons divers produits, dont les\n"
-	.string "POKé BALLS pour attraper les POKéMON.\p"
+	.string "POKé Balls pour attraper les Pokémon.\p"
 	.string "J'aimerais que tu prennes ça, comme\n"
 	.string "si c'était une offre promotionnelle.$"
 
 OldaleTown_Text_PotionExplanation:
-	.string "Une POTION s'utilise à tout moment.\n"
+	.string "Une Potion s'utilise à tout moment.\n"
 	.string "Alors dans certaines situations, c'est\l"
-	.string "plus pratique qu'un CENTRE POKéMON.$"
+	.string "plus pratique qu'un Centre Pokémon.$"
 
 OldaleTown_Text_WaitDontComeInHere:
 	.string "Aaaaaah! Attends!\n"
 	.string "Ne va pas par là!\p"
 	.string "Je viens de découvrir les empreintes\n"
-	.string "d'un POKéMON rare!\p"
+	.string "d'un Pokémon rare!\p"
 	.string "Attends que je finisse de les\n"
 	.string "reproduire, d'accord?$"
 
 OldaleTown_Text_DiscoveredFootprints:
 	.string "Je viens juste de découvrir les\n"
-	.string "empreintes d'un POKéMON rare!\p"
+	.string "empreintes d'un Pokémon rare!\p"
 	.string "Attends que je finisse de les\n"
 	.string "reproduire, d'accord?$"
 
 OldaleTown_Text_FinishedSketchingFootprints:
 	.string "J'ai fini de reproduire les empreintes\n"
-	.string "d'un POKéMON rare.\p"
+	.string "d'un Pokémon rare.\p"
 	.string "Mais je pense qu'il ne s'agit en fait\n"
 	.string "que de mes propres pas…$"
 
 OldaleTown_Text_MayLetsGoBack:
-	.string "MAY: {PLAYER}{KUN}!\n"
+	.string "May: {PLAYER}{KUN}!\n"
 	.string "Over here!\l"
 	.string "Let's hurry home!$"
 
 OldaleTown_Text_BrendanLetsGoBack:
-	.string "BRENDAN: I'm heading back to my dad's\n"
-	.string "LAB now.\l"
+	.string "Brendan: I'm heading back to my dad's\n"
+	.string "Lab now.\l"
 	.string "{PLAYER}, you should hustle back, too.$"
 
 OldaleTown_Text_TownSign:
-	.string "ROSYERES\n"
+	.string "Rosyères\n"
 	.string "“Là où les choses se font rares.”$"
 
 OldaleTown_Text_InfiniteItems1:

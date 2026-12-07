@@ -24,10 +24,10 @@ GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
 	.string "Il fait terriblement sombre là-dedans.\l"
 	.string "Ça va être difficile à explorer.\p"
 	.string "Ce type qui est passé tout à l'heure…\n"
-	.string "PIERRE, je crois que c'était ça.\p"
-	.string "Il savait utiliser FLASH, alors il n'a pas\n"
+	.string "Pierre, je crois que c'était ça.\p"
+	.string "Il savait utiliser Flash, alors il n'a pas\n"
 	.string "dû avoir de problème, mais…\p"
-	.string "Pour nous, les MONTAGNARDS, la devise\n"
+	.string "Pour nous, les Montagnards, la devise\n"
 	.string "est d'aider ceux que l'on rencontre.\p"
 	.string "Vas-y et bon courage!$"
 

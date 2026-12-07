@@ -225,7 +225,7 @@ SlateportCity_OceanicMuseum_1F_Movement_FamiliarGruntExitNorth:
 	step_end
 
 SlateportCity_OceanicMuseum_1F_Text_WouldYouLikeToEnter:
-	.string "Bienvenue au MUSEE OCEANOGRAPHIQUE.\p"
+	.string "Bienvenue au Musée Océanographique.\p"
 	.string "L'entrée coûte 50¥.\n"
 	.string "Voulez-vous entrer?$"
 
@@ -243,13 +243,13 @@ SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup:
 	.string "Vous feriez bien de les rattraper!$"
 
 SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll:
-	.string "Nous, la TEAM AQUA, nous existons \n"
+	.string "Nous, la Team Aqua, nous existons \n"
 	.string "pour le bien de tous!$"
 
 SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere:
 	.string "On nous a dit de nous regrouper ici,\n"
 	.string "alors on l'a fait, mais…\p"
-	.string "Notre CHEF, le pivot du groupe,\n"
+	.string "Notre Chef, le pivot du groupe,\n"
 	.string "n'est pas là.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WouldStuffHereMakeMeRich:
@@ -262,7 +262,7 @@ SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds:
 
 SlateportCity_OceanicMuseum_1F_Text_RustboroBungled:
 	.string "Si cet imbécile n'avait pas échoué\n"
-	.string "à MEROUVILLE, on n'en serait pas là.$"
+	.string "à Mérouville, on n'en serait pas là.$"
 
 SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney:
 	.string "Je n'avais pas les 50¥, alors j'ai dû\n"
@@ -275,25 +275,25 @@ SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
 SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel:
 	.string "Je suis tout excité quand je vois\n"
 	.string "la mer!\p"
-	.string "Le CAPT. POUPE est un exemple pour moi!$"
+	.string "Le Capt. Poupe est un exemple pour moi!$"
 
 SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow:
 	.string "La mer est sans limite et d'une\n"
 	.string "infinie profondeur…\p"
-	.string "Il doit y avoir de nombreux POKéMON\n"
+	.string "Il doit y avoir de nombreux Pokémon\n"
 	.string "dont on ignore tout.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WantSeaPokemon:
-	.string "Je veux un POKéMON de la mer.\p"
+	.string "Je veux un Pokémon de la mer.\p"
 	.string "Je crois que ce serait sympa de le tenir\n"
 	.string "contre moi.$"
 
 SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis:
 	.string "Héééé!\n"
 	.string "Qu'est-ce que tu fais là?\p"
-	.string "Moi? Je suis le membre de la TEAM AQUA\n"
+	.string "Moi? Je suis le membre de la Team Aqua\n"
 	.string "que tu as déjà affronté. Tu t'souviens?\l"
-	.string "C'était dans le TUNNEL MERAZON!\p"
+	.string "C'était dans le Tunnel Mérazon!\p"
 	.string "Tiens, prends ça!\n"
 	.string "Et pardonne-moi!$"
 
@@ -310,13 +310,13 @@ SlateportCity_OceanicMuseum_1F_Text_WhirlpoolExperiment:
 	.string "A blue fluid is spiraling inside\n"
 	.string "a glass vessel.\p"
 	.string "«This is an experiment to create a\n"
-	.string "WHIRLPOOL artificially using wind.»$"
+	.string "Whirlpool artificially using wind.»$"
 
 SlateportCity_OceanicMuseum_1F_Text_WaterfallExperiment:
 	.string "A red ball is bobbing up and down\n"
 	.string "inside a glass vessel.\p"
 	.string "«This is an experiment simulating a\n"
-	.string "WATERFALL using the ball's buoyancy.»$"
+	.string "Waterfall using the ball's buoyancy.»$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanSoilDisplay:
 	.string "It's a sample of soil from the ocean\n"
@@ -336,7 +336,7 @@ SlateportCity_OceanicMuseum_1F_Text_BeachSandDisplay:
 	.string "up as sand on beaches.»$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1:
-	.string "«OCEANIC MINIFACT 1\n"
+	.string "«Oceanic Minifact 1\n"
 	.string "Why is seawater blue?\p"
 	.string "«Light is composed of many colors.\p"
 	.string "«When light passes through water,\n"
@@ -345,7 +345,7 @@ SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1:
 	.string "color, making the sea appear blue.»$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2:
-	.string "«OCEANIC MINIFACT 2\n"
+	.string "«Oceanic Minifact 2\n"
 	.string "Why is the sea salty?\p"
 	.string "«Seawater contains dissolved salt in\n"
 	.string "the form of sodium and chlorine ions.\p"
@@ -355,7 +355,7 @@ SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2:
 	.string "makes the sea salty.»$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact3:
-	.string "«OCEANIC MINIFACT 3\n"
+	.string "«Oceanic Minifact 3\n"
 	.string "Which is bigger? The sea or land?\p"
 	.string "«The sea covers about 70% of\n"
 	.string "the planet, and the rest is land.\p"

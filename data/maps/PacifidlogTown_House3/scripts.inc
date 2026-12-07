@@ -76,12 +76,12 @@ PacifidlogTown_House3_Text_NotDesperateOrAnything:
 PacifidlogTown_House3_Text_ReallyWantedToGetBagon:
 	.string "Je sais que j'aurais pu m'en trouver un\n"
 	.string "moi-même…\p"
-	.string "Mais je voulais un DRABY attrapé par un\n"
-	.string "autre DRESSEUR…$"
+	.string "Mais je voulais un Draby attrapé par un\n"
+	.string "autre Dresseur…$"
 
 PacifidlogTown_House3_Text_IsThatAPokedex:
-	.string "C'est un POKéDEX?\p"
-	.string "Tu as rencontré beaucoup de POKéMON\n"
+	.string "C'est un Pokédex?\p"
+	.string "Tu as rencontré beaucoup de Pokémon\n"
 	.string "différents?\p"
 	.string "J'aimerais bien être comme toi.$"
 

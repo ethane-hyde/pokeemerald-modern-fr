@@ -67,36 +67,36 @@ MtPyre_3F_Text_GabrielleIntro:
 
 MtPyre_3F_Text_GabrielleDefeat:
 	.string "C'était époustouflant!\n"
-	.string "Tu es un DRESSEUR d'exception!$"
+	.string "Tu es un Dresseur d'exception!$"
 
 MtPyre_3F_Text_GabriellePostBattle:
-	.string "Les POKéMON qui ne sont plus de\n"
+	.string "Les Pokémon qui ne sont plus de\n"
 	.string "ce monde…\l"
-	.string "Les POKéMON à tes côtés maintenant…\p"
-	.string "Et les POKéMON que tu rencontreras\n"
+	.string "Les Pokémon à tes côtés maintenant…\p"
+	.string "Et les Pokémon que tu rencontreras\n"
 	.string "dans le futur…\p"
 	.string "Ils méritent tous d'être aimés de la\n"
 	.string "même façon. Ne l'oublie pas!$"
 
 MtPyre_3F_Text_GabrielleRegister:
-	.string "J'aimerais revoir tes POKéMON quand\n"
+	.string "J'aimerais revoir tes Pokémon quand\n"
 	.string "ils auront plus d'expérience…\p"
-	.string "Laisse-moi voir ton POKéNAV.$"
+	.string "Laisse-moi voir ton PokéNav.$"
 
 MtPyre_3F_Text_GabrielleRematchIntro:
 	.string "Oh, c'est toi…\p"
 	.string "Tu es là pour me montrer comme tes\n"
-	.string "POKéMON ont progressé?$"
+	.string "Pokémon ont progressé?$"
 
 MtPyre_3F_Text_GabrielleRematchDefeat:
 	.string "Incroyable! Je suis vraiment heureuse\n"
 	.string "de connaître quelqu'un comme toi!$"
 
 MtPyre_3F_Text_GabriellePostRematch:
-	.string "Les POKéMON qui ne sont plus de\n"
+	.string "Les Pokémon qui ne sont plus de\n"
 	.string "ce monde…\l"
-	.string "Les POKéMON à tes côtés maintenant…\p"
-	.string "Et les POKéMON que tu rencontreras\n"
+	.string "Les Pokémon à tes côtés maintenant…\p"
+	.string "Et les Pokémon que tu rencontreras\n"
 	.string "dans le futur…\p"
 	.string "Ils méritent tous d'être aimés de la\n"
 	.string "même façon. Je vois que tu n'as\l"

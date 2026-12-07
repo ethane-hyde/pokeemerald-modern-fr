@@ -326,7 +326,7 @@ TrainerHill_Entrance_Pokemart_Basic:
 TrainerHill_Entrance_Text_StillGettingReady:
 	.string "C'est le MONT DRESSEURS.\n"
 	.string "Ici, vous pouvez combattre contre\l"
-	.string "plein de DRESSEURS.\p"
+	.string "plein de Dresseurs.\p"
 	.string "Malheureusement, on est en pleine\n"
 	.string "préparation. Revenez plus tard!$"
 
@@ -334,7 +334,7 @@ TrainerHill_Entrance_Text_WelcomeToTrainerHill:
 	.string "Bienvenue!\p"
 	.string "C'est le MONT DRESSEURS.\n"
 	.string "Ici, vous pouvez combattre contre\l"
-	.string "plein de DRESSEURS.$"
+	.string "plein de Dresseurs.$"
 
 TrainerHill_Entrance_Text_SaveGameBeforeEnter:
 	.string "C'est votre première visite ici?\p"
@@ -343,24 +343,24 @@ TrainerHill_Entrance_Text_SaveGameBeforeEnter:
 
 TrainerHill_Entrance_Text_TrainersUpToFloorX:
 	.string "Voyons voir…\n"
-	.string "Les DRESSEURS ici présents sont…\p"
+	.string "Les Dresseurs ici présents sont…\p"
 	.string "Ils sont jusqu'au niveau nº {STR_VAR_1}.$"
 
 TrainerHill_Entrance_Text_TrainersInEveryRoom:
 	.string "Voyons voir…\n"
-	.string "Les DRESSEURS ici présents sont…\p"
-	.string "On dirait qu'il y a des DRESSEURS dans\n"
+	.string "Les Dresseurs ici présents sont…\p"
+	.string "On dirait qu'il y a des Dresseurs dans\n"
 	.string "toutes les salles.$"
 
 TrainerHill_Entrance_Text_LikeToChallengeTrainers:
 	.string "Voulez-vous affronter les\n"
-	.string "DRESSEURS qui patientent?$"
+	.string "Dresseurs qui patientent?$"
 
 TrainerHill_Entrance_Text_TimeProgessGetSetGo:
 	.string "OK, je compte sur vous pour\n"
 	.string "avoir un beau spectacle.\p"
 	.string "Je mets le chrono en marche.\p"
-	.string "A vos marques…\p"
+	.string "À vos marques…\p"
 	.string "Prêts…\p"
 	.string "Partez!$"
 
@@ -379,7 +379,7 @@ TrainerHill_Entrance_Text_HopeYouGiveItYourBest:
 
 TrainerHill_Entrance_Text_MovedReceptionHereForSwitch:
 	.string "Ça peut être assez mouvementé\n"
-	.string "quand les DRESSEURS changent\p"
+	.string "quand les Dresseurs changent\p"
 	.string "de place. C'est pour ça qu'on est\n"
 	.string "installés ici.\p"
 	.string "Désolé pour ça.$"
@@ -397,8 +397,8 @@ TrainerHill_Entrance_Text_ExplainTrainerHill:
 	.string "le Panneau des Temps. Essayez de\l"
 	.string "défier vos amis!\p"
 	.string "Vous ne gagnerez pas de points\n"
-	.string "EXP. ni d'argent en battant les\l"
-	.string "DRESSEURS sur votre chemin.$"
+	.string "Exp. ni d'argent en battant les\l"
+	.string "Dresseurs sur votre chemin.$"
 
 @ Unused
 TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon:
@@ -415,7 +415,7 @@ TrainerHill_Roof_Text_YouFinallyCameBravo:
 	.string "Je sais pourquoi tu as fait tout ce\l"
 	.string "chemin!\p"
 	.string "Tu voulais me voir, moi le propriétaire\n"
-	.string "du MONT DRESSEURS…\p"
+	.string "du Mont Dresseurs…\p"
 	.string "Tu veux faire équipe avec moi!\n"
 	.string "Youhou!\p"
 	.string "Hein?\n"
@@ -435,7 +435,7 @@ TrainerHill_Roof_Text_HaveTheMostMarvelousGift_NoBP:
 	.string "plus some money for your effort!$"
 
 TrainerHill_Roof_Text_FullUpBeBackLaterForThis:
-	.string "Oh? Ton SAC est carrément plein.\n"
+	.string "Oh? Ton Sac est carrément plein.\n"
 	.string "J'attendrai que tu reviennes!$"
 
 TrainerHill_Roof_Text_GotHereMarvelouslyQuickly:
@@ -468,14 +468,14 @@ TrainerHill_Entrance_Text_ChallengeTime:
 	.string "{STR_VAR_1} min {STR_VAR_2},{STR_VAR_3} s$"
 
 TrainerHill_Entrance_Text_WhatSortOfTrainersAreAhead:
-	.string "Qui sait quels DRESSEURS et quels\n"
-	.string "POKéMON se trouvent sur mon chemin…\p"
+	.string "Qui sait quels Dresseurs et quels\n"
+	.string "Pokémon se trouvent sur mon chemin…\p"
 	.string "Tout ce que je sais, c'est que rien ne\n"
 	.string "m'arrêtera!$"
 
 TrainerHill_Entrance_Text_CantWaitToTestTheWaters:
-	.string "Les DRESSEURS viennent de partout\n"
-	.string "pour grimper sur le MONT DRESSEURS.\p"
+	.string "Les Dresseurs viennent de partout\n"
+	.string "pour grimper sur le Mont Dresseurs.\p"
 	.string "J'ai hâte de commencer!\p"
 	.string "J'écraserai tout ceux qui se trouveront\n"
 	.string "sur mon passage!$"
@@ -489,7 +489,7 @@ TrainerHill_Entrance_Text_DoYouKnowWhenTheyOpen:
 	.string "Tu sais quand est-ce que ça va\n"
 	.string "ouvrir?\p"
 	.string "J'attends ici car je veux être le\n"
-	.string "premier DRESSEUR à entrer!$"
+	.string "premier Dresseur à entrer!$"
 
 TrainerHill_Elevator_Text_ReturnToReception:
 	.string "Voulez-vous retourner à la réception?$"

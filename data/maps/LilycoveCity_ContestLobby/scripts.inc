@@ -989,15 +989,15 @@ LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
 
 LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries:
 	.string "Fais des {POKEBLOCK}S et mets-les\n"
-	.string "dans la BOITE {POKEBLOCK}S.\p"
+	.string "dans la Boîte {POKEBLOCK}S.\p"
 	.string "Pour faire un {POKEBLOCK}, chacun\n"
-	.string "doit mettre une BAIE différente.$"
+	.string "doit mettre une Baie différente.$"
 
 LilycoveCity_ContestLobby_Text_YourPokemonSpurredMeToPaint:
 	.string "Félicitations!\p"
-	.string "J'ai peint ton POKéMON pour\n"
+	.string "J'ai peint ton Pokémon pour\n"
 	.string "commémorer sa victoire…\p"
-	.string "Les démonstrations de ton POKéMON\n"
+	.string "Les démonstrations de ton Pokémon\n"
 	.string "étaient si formidables que j'ai peint\l"
 	.string "comme jamais auparavant. Je me suis\l"
 	.string "surpassé! Tiens, regarde!$"
@@ -1024,13 +1024,13 @@ LilycoveCity_ContestLobby_Text_IllTakePaintingToMuseum:
 LilycoveCity_ContestLobby_Text_TakeMementoOfPainting:
 	.string "Oh, c'est vrai!\p"
 	.string "Comme souvenir du tableau\n"
-	.string "de ton POKéMON, accepte ceci.$"
+	.string "de ton Pokémon, accepte ceci.$"
 
 LilycoveCity_ContestLobby_Text_ReceivedARibbon:
-	.string "{PLAYER} reçoit un RUBAN.$"
+	.string "{PLAYER} reçoit un Ruban.$"
 
 LilycoveCity_ContestLobby_Text_PutTheRibbonOnMon:
-	.string "{PLAYER} met le RUBAN sur\n"
+	.string "{PLAYER} met le Ruban sur\n"
 	.string "{STR_VAR_1}.$"
 
 LilycoveCity_ContestLobby_Text_OkaySeeYou:
@@ -1049,23 +1049,23 @@ LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs:
 	.string "fois. Allez, à plus tard.$"
 
 LilycoveCity_ContestLobby_Text_MasterRankHereICome:
-	.string "Attention, participants aux CONCOURS\n"
-	.string "catégorie MASTER, me voilà!\p"
+	.string "Attention, participants aux Concours\n"
+	.string "catégorie Master, me voilà!\p"
 	.string "Le monde entier va enfin savoir que mon\n"
-	.string "cher POKéMON est l'être le plus gracieux\l"
+	.string "cher Pokémon est l'être le plus gracieux\l"
 	.string "qui puisse exister. Le moment est venu!\p"
 	.string "Hé, hé, hé.$"
 
 LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere:
-	.string "Il y a une grande variété de POKéMON,\n"
+	.string "Il y a une grande variété de Pokémon,\n"
 	.string "ici.\p"
 	.string "C'est pourquoi je viens tous les jours,\n"
 	.string "lors de ma promenade.$"
 
 LilycoveCity_ContestLobby_Text_ContestFeastForEyes:
-	.string "Venir voir un CONCOURS est un\n"
+	.string "Venir voir un Concours est un\n"
 	.string "festival pour les yeux!\p"
-	.string "On voit plein de superbes POKéMON qui\n"
+	.string "On voit plein de superbes Pokémon qui\n"
 	.string "crient pour qu'on les peigne.$"
 
 LilycoveCity_ContestLobby_Text_ToughContestIsExtreme:
@@ -1076,7 +1076,7 @@ LilycoveCity_ContestLobby_Text_ToughContestIsExtreme:
 
 LilycoveCity_ContestLobby_Text_LavishedCareOnMon:
 	.string "Jour après jour, j'ai prodigué mes\n"
-	.string "soins à ce POKéMON.\p"
+	.string "soins à ce Pokémon.\p"
 	.string "Il approche de la perfection.\n"
 	.string "Aujourd'hui, la victoire est à moi!$"
 

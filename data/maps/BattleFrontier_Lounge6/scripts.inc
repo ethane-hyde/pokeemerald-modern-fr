@@ -46,7 +46,7 @@ BattleFrontier_Lounge6_EventScript_TradeCompleted::
 	end
 
 BattleFrontier_Lounge6_Text_WouldYouLikeToTrade:
-	.string "Mon POKéMON est un {STR_VAR_2}.\n"
+	.string "Mon Pokémon est un {STR_VAR_2}.\n"
 	.string "Tu connais?\l"
 	.string "C'est assez mignon et plutôt joli.\p"
 	.string "Celui-là, je serais fière de l'échanger!\p"
@@ -72,5 +72,5 @@ BattleFrontier_Lounge6_Text_WellThatsFineToo:
 
 BattleFrontier_Lounge6_Text_SkittySoMuchCuterThanImagined:
 	.string "Hi, hi!\n"
-	.string "Un SKITTY, c'est encore plus mignon\l"
+	.string "Un Skitty, c'est encore plus mignon\l"
 	.string "que je ne le pensais!$"

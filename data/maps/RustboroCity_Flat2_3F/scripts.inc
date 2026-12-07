@@ -10,10 +10,10 @@ RustboroCity_Flat2_3F_EventScript_Woman::
 	end
 
 RustboroCity_Flat2_3F_Text_PresidentCollectsRareStones:
-	.string "Le DIRECTEUR de DEVON collectionne\n"
+	.string "Le Directeur de Devon collectionne\n"
 	.string "les pierres rares.$"
 
 RustboroCity_Flat2_3F_Text_PresidentsSonAlsoCollectsRareStones:
-	.string "Je crois que le fils du DIRECTEUR\n"
+	.string "Je crois que le fils du Directeur\n"
 	.string "collectionne aussi les pierres rares.$"
 

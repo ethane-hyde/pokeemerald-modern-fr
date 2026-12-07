@@ -39,12 +39,12 @@ Route110_TrickHousePuzzle1_EventScript_Robin::
 Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened::
 	.string "{PLAYER} wrote down the secret code\n"
 	.string "on the door.\p"
-	.string "«TRICK MASTER is fabulous.»\n"
+	.string "«Trick Master is fabulous.»\n"
 	.string "… … … … … … … …\p"
 	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle1_Text_SallyIntro:
-	.string "Grâce à COUPE, que je viens d'apprendre,\n"
+	.string "Grâce à Coupe, que je viens d'apprendre,\n"
 	.string "je vais vaincre à la force de ma lame!$"
 
 Route110_TrickHousePuzzle1_Text_SallyDefeat:
@@ -66,7 +66,7 @@ Route110_TrickHousePuzzle1_Text_EddiePostBattle:
 	.string "la tête… Je n'arrive pas à sortir…$"
 
 Route110_TrickHousePuzzle1_Text_RobinIntro:
-	.string "Mais qui est le MAITRE DES PIEGES?$"
+	.string "Mais qui est le Maître des Pièges?$"
 
 Route110_TrickHousePuzzle1_Text_RobinDefeat:
 	.string "Tu as gagné parce que j'étais perdue\n"

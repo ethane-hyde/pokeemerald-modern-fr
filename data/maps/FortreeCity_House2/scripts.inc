@@ -42,7 +42,7 @@ FortreeCity_House2_EventScript_WrongGuess::
 	end
 
 FortreeCity_House2_Text_HiddenPowersArousedByNature:
-	.string "Les humains… Les POKéMON…\p"
+	.string "Les humains… Les Pokémon…\p"
 	.string "Leurs pouvoirs cachés se développent\n"
 	.string "lorsqu'ils vivent en milieu naturel…$"
 
@@ -69,11 +69,11 @@ FortreeCity_House2_Text_YourHiddenPowerHasAwoken:
 	.string "Oh! Superbe!\n"
 	.string "Ton pouvoir caché s'est réveillé!\p"
 	.string "Tiens, prends ça et révèle le pouvoir\n"
-	.string "caché de tes POKéMON.$"
+	.string "caché de tes Pokémon.$"
 
 FortreeCity_House2_Text_ExplainHiddenPower:
-	.string "PUISSANCE CACHEE est une capacité\n"
-	.string "qui diffère selon les POKéMON.$"
+	.string "Puissance Cachée est une capacité\n"
+	.string "qui diffère selon les Pokémon.$"
 
 FortreeCity_House2_Text_YouGuessedWrong:
 	.string "Non, dommage.\n"

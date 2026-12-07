@@ -35,13 +35,13 @@ OldSeaMap_Obtained:
 	end
 
 sText_MysteryGiftOldSeaMapForYou:
-	.string "Merci d'utiliser le système\nCADEAU MYST.\pVous devez être {PLAYER}.\nIl y a une VIEILLECARTE pour vous.$"
+	.string "Merci d'utiliser le système\nCadeau Myst.\pVous devez être {PLAYER}.\nIl y a une Vieillecarte pour vous.$"
 
 sText_MysteryGiftOldSeaMapUseAtPort:
-	.string "Elle peut être utilisée au port de\nNENUCRIQUE.\pEssayez-la pour voir de quoi \nil s'agit.$"
+	.string "Elle peut être utilisée au port de\nNénucrique.\pEssayez-la pour voir de quoi \nil s'agit.$"
 
 sText_MysteryGiftOldSeaMapThankYou:
-	.string "Merci d'utiliser le système\nCADEAU MYST.$"
+	.string "Merci d'utiliser le système\nCadeau Myst.$"
 
 sText_MysteryGiftOldSeaMapBagFull:
-	.string "Oh, je regrette, {PLAYER}. La POCHE\nOBJ. RARES du SAC est pleine.\pFaites de la place dans votre SAC\net revenez me voir.$"
+	.string "Oh, je regrette, {PLAYER}. La Poche\nObj. Rares du Sac est pleine.\pFaites de la place dans votre Sac\net revenez me voir.$"

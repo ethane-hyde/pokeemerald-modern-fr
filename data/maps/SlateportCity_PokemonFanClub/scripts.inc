@@ -253,47 +253,47 @@ SlateportCity_PokemonFanClub_EventScript_Azumarill::
 	end
 
 SlateportCity_PokemonFanClub_Text_MeetChairman:
-	.string "Heu! Je suis le PRESIDENT du\n"
-	.string "FAN CLUB POKéMON!\p"
-	.string "En tant que PRESIDENT, je suis bien sûr\n"
+	.string "Heu! Je suis le Président du\n"
+	.string "Fan Club Pokémon!\p"
+	.string "En tant que Président, je suis bien sûr\n"
 	.string "la personne la plus importante!\p"
 	.string "Personne ne sait mieux que moi comment\n"
-	.string "dresser un POKéMON. Personne!\p"
+	.string "dresser un Pokémon. Personne!\p"
 	.string "Mais laisse-moi te parler des\n"
-	.string "CONCOURS POKéMON.\p"
+	.string "Concours Pokémon.\p"
 	.string "Il y a des évènements où l'on peut\n"
-	.string "montrer ses POKéMON à tout le monde.\p"
+	.string "montrer ses Pokémon à tout le monde.\p"
 	.string "Mais ils ont lieu loin d'ici, alors je ne\n"
 	.string "peux pas y participer souvent.\p"
 	.string "C'est pour cela que nous nous\n"
 	.string "réunissons ici, pour montrer nos\l"
-	.string "POKéMON aux autres.$"
+	.string "Pokémon aux autres.$"
 
 SlateportCity_PokemonFanClub_Text_LikeToSeeEnteredContestPokemon:
-	.string "Le POKéMON d'un DRESSEUR ayant\n"
-	.string "participé à un CONCOURS POKéMON,\l"
+	.string "Le Pokémon d'un Dresseur ayant\n"
+	.string "participé à un Concours Pokémon,\l"
 	.string "voilà ce que j'aimerais voir.$"
 
 SlateportCity_PokemonFanClub_Text_AllowMeToExamineYourPokemon:
 	.string "Hum, je vois que tu as participé à\n"
-	.string "un CONCOURS POKéMON!\p"
+	.string "un Concours Pokémon!\p"
 	.string "S'il te plaît, laisse-moi voir comme\n"
-	.string "tu as dressé tes POKéMON.\p"
+	.string "tu as dressé tes Pokémon.\p"
 	.string "J'adore voir comment les autres\n"
-	.string "dressent leurs POKéMON.\p"
-	.string "L'enthousiasme des POKéMON\n"
+	.string "dressent leurs Pokémon.\p"
+	.string "L'enthousiasme des Pokémon\n"
 	.string "bien dressés…\p"
 	.string "Les regards attentionnés et\n"
-	.string "affectueux des DRESSEURS…\p"
+	.string "affectueux des Dresseurs…\p"
 	.string "Mon cœur déborde. C'est un bonheur\n"
 	.string "intense!\p"
 	.string "Oh, pardon! Ça fait déjà trop\n"
 	.string "longtemps que je parle!\p"
-	.string "Pourrais-je examiner tes POKéMON\n"
+	.string "Pourrais-je examiner tes Pokémon\n"
 	.string "pour voir s'ils progressent bien?$"
 
 SlateportCity_PokemonFanClub_Text_HowIsYourPokemonGrowing:
-	.string "Ton POKéMON se développe-t-il bien?\n"
+	.string "Ton Pokémon se développe-t-il bien?\n"
 	.string "Laisse-moi l'examiner!$"
 
 SlateportCity_PokemonFanClub_Text_HmHmISee:
@@ -303,17 +303,17 @@ SlateportCity_PokemonFanClub_Text_HmHmISee:
 SlateportCity_PokemonFanClub_Text_GiveMonMorePokeblocks:
 	.string "Hum… Ce n'est pas trop mal, mais cela\n"
 	.string "dit, ce n'est pas excellent non plus…\p"
-	.string "Toi, le DRESSEUR, tu dois t'efforcer\n"
-	.string "de faire progresser tes POKéMON!\p"
+	.string "Toi, le Dresseur, tu dois t'efforcer\n"
+	.string "de faire progresser tes Pokémon!\p"
 	.string "Tu devrais, par exemple, leur donner\n"
 	.string "plus de {POKEBLOCK}S.$"
 
 SlateportCity_PokemonFanClub_Text_NoSpaceForReward:
 	.string "Oh, ça alors…\p"
-	.string "Tes POKéMON progressent vite.\n"
+	.string "Tes Pokémon progressent vite.\n"
 	.string "Tu mérites une récompense.\p"
 	.string "Mais tu n'as pas assez de place dans\n"
-	.string "ton SAC pour la recevoir.$"
+	.string "ton Sac pour la recevoir.$"
 
 SlateportCity_PokemonFanClub_Text_MonMostImpressiveGiveItThis:
 	.string "Ton {STR_VAR_1}, il progresse\n"
@@ -322,80 +322,80 @@ SlateportCity_PokemonFanClub_Text_MonMostImpressiveGiveItThis:
 	.string "encore plus vite! C'est garanti!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainRedScarf:
-	.string "Fais porter ce FOUL. ROUGE\n"
-	.string "à un POKéMON.\p"
+	.string "Fais porter ce Foul. Rouge\n"
+	.string "à un Pokémon.\p"
 	.string "Tout le monde reconnaîtra son\n"
-	.string "SANG-FROID!$"
+	.string "Sang-Froid!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainBlueScarf:
-	.string "Fais porter ce FOUL. BLEU\n"
-	.string "à un POKéMON.\p"
-	.string "Sa BEAUTE n'en sera qu'accentuée!$"
+	.string "Fais porter ce Foul. Bleu\n"
+	.string "à un Pokémon.\p"
+	.string "Sa Beauté n'en sera qu'accentuée!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainPinkScarf:
-	.string "Fais porter ce FOUL. ROSE\n"
-	.string "à un POKéMON.\p"
-	.string "Ça fera un peu ressortir sa GRACE!$"
+	.string "Fais porter ce Foul. Rose\n"
+	.string "à un Pokémon.\p"
+	.string "Ça fera un peu ressortir sa Grâce!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainGreenScarf:
-	.string "Fais porter ce FOUL. VERT\n"
-	.string "à un POKéMON.\p"
-	.string "Ça augmentera son INTELLIGENCE!$"
+	.string "Fais porter ce Foul. Vert\n"
+	.string "à un Pokémon.\p"
+	.string "Ça augmentera son Intelligence!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainYellowScarf:
-	.string "Fais porter ce FOUL. JAUNE\n"
-	.string "à un POKéMON.\p"
-	.string "Ça lui redonnera de la ROBUSTESSE!$"
+	.string "Fais porter ce Foul. Jaune\n"
+	.string "à un Pokémon.\p"
+	.string "Ça lui redonnera de la Robustesse!$"
 
 SlateportCity_PokemonFanClub_Text_NothingElseToGiveYou:
 	.string "Désolé, mais je n'ai rien d'autre à\n"
 	.string "te donner! Rien du tout!\p"
 	.string "Après tout, tu as aussi la possibilité\n"
-	.string "de dresser tes POKéMON sans avoir \l"
+	.string "de dresser tes Pokémon sans avoir \l"
 	.string "recours au moindre objet.$"
 
 SlateportCity_PokemonFanClub_Text_ShowMePokemonThatLoveYou:
-	.string "J'apprécie de voir des POKéMON qui\n"
-	.string "aiment leur DRESSEUR.\p"
-	.string "Les POKéMON sont très sensibles\n"
-	.string "aux sentiments de leur DRESSEUR.\p"
+	.string "J'apprécie de voir des Pokémon qui\n"
+	.string "aiment leur Dresseur.\p"
+	.string "Les Pokémon sont très sensibles\n"
+	.string "aux sentiments de leur Dresseur.\p"
 	.string "Si tu donnes amour et attention à tes\n"
-	.string "POKéMON, ils t'aimeront en retour.\p"
-	.string "Quand l'amour de tes POKéMON aura\n"
+	.string "Pokémon, ils t'aimeront en retour.\p"
+	.string "Quand l'amour de tes Pokémon aura\n"
 	.string "grandi, passe me voir.$"
 
 SlateportCity_PokemonFanClub_Text_PokemonAdoresYou:
-	.string "Ton POKéMON t'adore vraiment.\p"
-	.string "Voilà un cadeau de la part du FAN CLUB\n"
-	.string "pour toi, le DRESSEUR attentionné!$"
+	.string "Ton Pokémon t'adore vraiment.\p"
+	.string "Voilà un cadeau de la part du Fan Club\n"
+	.string "pour toi, le Dresseur attentionné!$"
 
 SlateportCity_PokemonFanClub_Text_TreatPokemonWithLove:
-	.string "Les POKéMON sont très sensibles\n"
-	.string "aux sentiments de leur DRESSEUR.\p"
+	.string "Les Pokémon sont très sensibles\n"
+	.string "aux sentiments de leur Dresseur.\p"
 	.string "Si tu donnes amour et attention à tes\n"
-	.string "POKéMON, ils t'aimeront en retour.$"
+	.string "Pokémon, ils t'aimeront en retour.$"
 
 SlateportCity_PokemonFanClub_Text_PokemonDontLikeFainting:
-	.string "Si tu laisses un POKéMON se faire\n"
+	.string "Si tu laisses un Pokémon se faire\n"
 	.string "mettre K.O. au combat,\l"
 	.string "il n'appréciera pas.\p"
 	.string "Il aura alors moins confiance en\n"
-	.string "son DRESSEUR.\p"
+	.string "son Dresseur.\p"
 	.string "En d'autres termes, il ne t'aimera\n"
 	.string "pas trop.$"
 
 SlateportCity_PokemonFanClub_Text_MonEnjoyedProtein:
-	.string "Les POKéMON aiment-ils recevoir\n"
+	.string "Les Pokémon aiment-ils recevoir\n"
 	.string "des objets?\p"
 	.string "Les miens sont ravis quand je leur\n"
-	.string "donne des PROTEINES.$"
+	.string "donne des Protéines.$"
 
 SlateportCity_PokemonFanClub_Text_Skitty:
-	.string "SKITTY: Skiiittyyy…$"
+	.string "Skitty: Skiiittyyy…$"
 
 SlateportCity_PokemonFanClub_Text_Zigzagoon:
-	.string "ZIGZATON: Zigzaaatooon…$"
+	.string "Zigzaton: Zigzaaatooon…$"
 
 SlateportCity_PokemonFanClub_Text_Azumarill:
-	.string "AZUMARILL: Azuumaariill?$"
+	.string "Azumarill: Azuumaariill?$"
 

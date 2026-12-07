@@ -317,12 +317,12 @@ Route110_TrickHousePuzzle7_EventScript_Everett::
 Route110_TrickHousePuzzle7_Text_WroteSecretCodeLockOpened::
 	.string "{PLAYER} écrit le code secret\n"
 	.string "sur la porte.\p"
-	.string "“Le MAITRE DES PIEGES est trognon!”\n"
+	.string "“Le Maître des Pièges est trognon!”\n"
 	.string "… … … … … … … …\p"
 	.string "La porte s'ouvre!$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaIntro:
-	.string "Le MAITRE DES PIEGES disparaît dans\n"
+	.string "Le Maître des Pièges disparaît dans\n"
 	.string "un nuage de fumée. Comment fait-il?$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaDefeat:
@@ -356,7 +356,7 @@ Route110_TrickHousePuzzle7_Text_AlexisDefeat:
 Route110_TrickHousePuzzle7_Text_AlexisPostBattle:
 	.string "Je pense que tu finiras par résoudre\n"
 	.string "toutes les énigmes de la\l"
-	.string "MAISON DES PIEGES.$"
+	.string "Maison des Pièges.$"
 
 Route110_TrickHousePuzzle7_Text_MarielaIntro:
 	.string "Tiens, te voilà enfin, toi!\n"

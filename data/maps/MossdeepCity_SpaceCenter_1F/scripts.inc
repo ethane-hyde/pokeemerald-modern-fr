@@ -313,7 +313,7 @@ MossdeepCity_SpaceCenter_1F_Text_RocketLaunchDemandsPerfection:
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaHaveSightsOnSpaceCenter:
 	.string "Ces types sont intéressés par le\n"
-	.string "CENTRE SPATIAL.\p"
+	.string "Centre Spatial.\p"
 	.string "Mais on ne peut pas se permettre\n"
 	.string "de les laisser gêner le lancement\l"
 	.string "de notre fusée.$"
@@ -325,27 +325,27 @@ MossdeepCity_SpaceCenter_1F_Text_FoundThisYouCanHaveIt:
 	.string "que ce soit toi qui l'aies.$"
 
 MossdeepCity_SpaceCenter_1F_Text_HoennFamousForMeteorShowers:
-	.string "La région de HOENN a longtemps été\n"
+	.string "La région de Hoenn a longtemps été\n"
 	.string "réputée pour ses pluies de météorites.$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaCantStealFuelTakeThis:
-	.string "On ne peut pas laisser la TEAM MAGMA\n"
+	.string "On ne peut pas laisser la Team Magma\n"
 	.string "voler le carburant pour la fusée.\p"
 	.string "Oh, au fait, j'ai trouvé cette pierre sur\n"
 	.string "la plage. Je te la donne si tu veux.$"
 
 MossdeepCity_SpaceCenter_1F_Text_CantStrollOnBeachWithMagma:
-	.string "Avec la TEAM MAGMA dans le coin,\n"
+	.string "Avec la Team Magma dans le coin,\n"
 	.string "les promenades sur la plage ne sont\l"
 	.string "plus vraiment sûres.$"
 
 MossdeepCity_SpaceCenter_1F_Text_DidPokemonComeFromSpace:
-	.string "Certains prétendent que les POKéMON\n"
+	.string "Certains prétendent que les Pokémon\n"
 	.string "viennent de l'espace. Est-ce possible?$"
 
 MossdeepCity_SpaceCenter_1F_Text_AquaShouldBeatMagma:
-	.string "La TEAM AQUA devrait s'occuper de\n"
-	.string "la TEAM MAGMA!\p"
+	.string "La Team Aqua devrait s'occuper de\n"
+	.string "la Team Magma!\p"
 	.string "Mais s'ils font ça, ils risquent de\n"
 	.string "croire qu'ils ont tous les droits, non?$"
 
@@ -359,14 +359,14 @@ MossdeepCity_SpaceCenter_1F_Text_MagmaWantsToSpoilMyDream:
 	.string "Un gigantesque bloc de métal qui\n"
 	.string "franchit l'atmosphère et flotte dans\l"
 	.string "l'espace…\p"
-	.string "Mais la TEAM MAGMA veut gâcher mon\n"
+	.string "Mais la Team Magma veut gâcher mon\n"
 	.string "rêve de voir la fusée décoller!\p"
 	.string "Je ne les laisserai pas faire!$"
 
 MossdeepCity_SpaceCenter_1F_Text_StevenMagmaCantBeAllowedToTakeFuel:
-	.string "PIERRE: {PLAYER}{KUN}, as-tu déjà lu cette\n"
+	.string "Pierre: {PLAYER}{KUN}, as-tu déjà lu cette\n"
 	.string "annonce?\p"
-	.string "La TEAM MAGMA veut s'approprier le\n"
+	.string "La Team Magma veut s'approprier le\n"
 	.string "carburant destiné à la fusée.\p"
 	.string "Je ne sais pas pourquoi ils en ont\n"
 	.string "besoin, mais ils ne peuvent pas faire ça.\p"
@@ -399,7 +399,7 @@ MossdeepCity_SpaceCenter_1F_Text_Grunt1PostBattle:
 	.string "viendra sans prévenir personne.$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt4Intro:
-	.string "Le carburant que le CENTRE SPATIAL\n"
+	.string "Le carburant que le Centre Spatial\n"
 	.string "garde pour la fusée…\p"
 	.string "C'est ça qui nous intéresse, on n'en\n"
 	.string "laissera pas une goutte.$"
@@ -416,7 +416,7 @@ MossdeepCity_SpaceCenter_1F_Text_Grunt4PostBattle:
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2Intro:
 	.string "Notre chef a dit que personne ne\n"
-	.string "devait passer… PERSONNE!$"
+	.string "devait passer… Personne!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2Defeat:
 	.string "Aille aïe aïe!$"
@@ -429,11 +429,11 @@ MossdeepCity_SpaceCenter_1F_Text_Grunt2PostBattle:
 MossdeepCity_SpaceCenter_1F_Text_MagmaIntentToStealNotice:
 	.string "This is…\n"
 	.string "An intent-to-steal notice?\p"
-	.string "«To the staff of the SPACE CENTER:\n"
+	.string "«To the staff of the Space Center:\n"
 	.string "How are you? We are doing fine.\p"
 	.string "«We will soon visit you to take your\n"
 	.string "rocket fuel.\p"
 	.string "«Please don't try to stop us.\n"
 	.string "We will take the fuel no matter what.\p"
 	.string "«Let there be more land!\n"
-	.string "                                          TEAM MAGMA»$"
+	.string "                                          Team Magma»$"

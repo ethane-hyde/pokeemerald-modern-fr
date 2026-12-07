@@ -70,20 +70,20 @@ PetalburgCity_Mart_EventScript_Man::
 	end
 
 PetalburgCity_Mart_Text_WeakWillGrowStronger:
-	.string "Même si un POKéMON est faible pour\n"
+	.string "Même si un Pokémon est faible pour\n"
 	.string "le moment, il deviendra plus fort.\p"
 	.string "Le plus important, c'est l'amour!\n"
-	.string "L'amour pour tes POKéMON!$"
+	.string "L'amour pour tes Pokémon!$"
 
 PetalburgCity_Mart_Text_RepelIsUseful:
-	.string "Utilises-tu REPOUSSE?\n"
-	.string "Ça maintient les POKéMON éloignés.\p"
+	.string "Utilises-tu Repousse?\n"
+	.string "Ça maintient les Pokémon éloignés.\p"
 	.string "Très utile quand tu veux te dépêcher!$"
 
 PetalburgCity_Mart_Text_TakeSomeAntidotesWithYou:
-	.string "As-tu des ANTIDOTES avec toi?\p"
-	.string "Si tu avances avec un POKéMON\n"
+	.string "As-tu des Antidotes avec toi?\p"
+	.string "Si tu avances avec un Pokémon\n"
 	.string "empoisonné, il va perdre ses PV\l"
 	.string "jusqu'à ce qu'il soit K.O. Alors\l"
-	.string "prends des ANTIDOTES avec toi!$"
+	.string "prends des Antidotes avec toi!$"
 

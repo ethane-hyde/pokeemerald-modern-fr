@@ -13,4 +13,4 @@ MysteryGiftScript_AlteringCave_:
 	end
 
 sText_MysteryGiftAlteringCave:
-	.string "Merci d'utiliser le système\nCADEAU MYST.\pIl y a de plus en plus de rumeurs\nsur l'apparition de POKéMON rares.\pLes rumeurs parlent de la GROTTE\nMETAMO sur la ROUTE 103.\pVous devriez y aller pour vérifier\nsi les rumeurs sont vraies.$"
+	.string "Merci d'utiliser le système\nCadeau Myst.\pIl y a de plus en plus de rumeurs\nsur l'apparition de Pokémon rares.\pLes rumeurs parlent de la Grotte\nMetamo sur la Route 103.\pVous devriez y aller pour vérifier\nsi les rumeurs sont vraies.$"

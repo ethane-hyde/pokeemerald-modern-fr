@@ -2,10 +2,10 @@ ALIGNED(4) static const u8 sText_EmptyString[] = _("");
 ALIGNED(4) static const u8 sText_Colon[] = _(":");
 ALIGNED(4) static const u8 sText_ID[] = _("{ID}");
 ALIGNED(4) static const u8 sText_PleaseStartOver[] = _("Veuillez recommencer depuis le début.");
-ALIGNED(4) static const u8 sText_WirelessSearchCanceled[] = _("La recherche de la COMMUNICATION\nSANS FIL a été annulée.");
+ALIGNED(4) static const u8 sText_WirelessSearchCanceled[] = _("La recherche de la Communication\nSans Fil a été annulée.");
 ALIGNED(4) static const u8 sText_AwaitingCommunucation2[] = _("Awaiting communication\nfrom another player."); // Unused
 ALIGNED(4) static const u8 sText_AwaitingCommunication[] = _("{STR_VAR_1}! Attente \nd'un autre joueur.");
-ALIGNED(4) static const u8 sText_AwaitingLinkPressStart[] = _("{STR_VAR_1}! Attente de\nlink! App. sur START une fois prêts.");
+ALIGNED(4) static const u8 sText_AwaitingLinkPressStart[] = _("{STR_VAR_1}! Attente de\nlink! App. sur Start une fois prêts.");
 ALIGNED(4) static const u8 sJPText_SingleBattle[] = _("シングルバトルを かいさいする");
 ALIGNED(4) static const u8 sJPText_DoubleBattle[] = _("ダブルバトルを かいさいする");
 ALIGNED(4) static const u8 sJPText_MultiBattle[] = _("マルチバトルを かいさいする");
@@ -42,10 +42,10 @@ static const u8 sText_1PlayerNeeded[] = _("Manque\n1 J.");
 static const u8 sText_2PlayersNeeded[] = _("Manque\n2 J.");
 static const u8 sText_3PlayersNeeded[] = _("Manque\n3 J.");
 static const u8 sText_4PlayersNeeded[] = _("4 players\nneeded.");
-static const u8 sText_2PlayerMode[] = _("MODE\n2 JOUEURS");
-static const u8 sText_3PlayerMode[] = _("MODE\n3 JOUEURS");
-static const u8 sText_4PlayerMode[] = _("MODE\n4 JOUEURS");
-static const u8 sText_5PlayerMode[] = _("MODE\n5 JOUEURS");
+static const u8 sText_2PlayerMode[] = _("Mode\n2 Joueurs");
+static const u8 sText_3PlayerMode[] = _("Mode\n3 Joueurs");
+static const u8 sText_4PlayerMode[] = _("Mode\n4 Joueurs");
+static const u8 sText_5PlayerMode[] = _("Mode\n5 Joueurs");
 
 static const u8 *const sPlayersNeededOrModeTexts[][5] = {
     // 2 players required
@@ -85,24 +85,24 @@ static const u8 *const sPlayersNeededOrModeTexts[][5] = {
     }
 };
 
-ALIGNED(4) static const u8 sText_BButtonCancel[] = _("{B_BUTTON}RETOUR");
+ALIGNED(4) static const u8 sText_BButtonCancel[] = _("{B_BUTTON}Retour");
 ALIGNED(4) static const u8 sJPText_SearchingForParticipants[] = _("ため\nさんかしゃ ぼしゅうちゅう です！"); // Unused, may have been cut off
 ALIGNED(4) static const u8 sText_PlayerContactedYouForXAccept[] = _("{STR_VAR_2} vous contacte pour:\n{STR_VAR_1}.\lAccepter?");
 ALIGNED(4) static const u8 sText_PlayerContactedYouShareX[] = _("{STR_VAR_2} vous a contacté.\nPartager {STR_VAR_1}?");
 ALIGNED(4) static const u8 sText_PlayerContactedYouAddToMembers[] = _("{STR_VAR_2} vous a contacté.\nL'ajouter aux membres?");
 ALIGNED(4) static const u8 sText_AreTheseMembersOK[] = _("{STR_VAR_1}!\nOK avec ces membres?");
-ALIGNED(4) static const u8 sText_CancelModeWithTheseMembers[] = _("Annuler le MODE\n{STR_VAR_1}\lavec ces membres?");
+ALIGNED(4) static const u8 sText_CancelModeWithTheseMembers[] = _("Annuler le Mode\n{STR_VAR_1}\lavec ces membres?");
 ALIGNED(4) static const u8 sText_AnOKWasSentToPlayer[] = _("An «OK» was sent\nto {STR_VAR_1}.");
-ALIGNED(4) static const u8 sText_OtherTrainerUnavailableNow[] = _("L'autre DRESSEUR ne semble\npas être disponible…\p");
-ALIGNED(4) static const u8 sText_CantTransmitTrainerTooFar[] = _("Transmission impossible avec\nun DRESSEUR trop éloigné.\p");
-ALIGNED(4) static const u8 sText_TrainersNotReadyYet[] = _("Tous les DRESSEURS\nne sont pas prêts.\p");
+ALIGNED(4) static const u8 sText_OtherTrainerUnavailableNow[] = _("L'autre Dresseur ne semble\npas être disponible…\p");
+ALIGNED(4) static const u8 sText_CantTransmitTrainerTooFar[] = _("Transmission impossible avec\nun Dresseur trop éloigné.\p");
+ALIGNED(4) static const u8 sText_TrainersNotReadyYet[] = _("Tous les Dresseurs\nne sont pas prêts.\p");
 
 static const u8 *const sCantTransmitToTrainerTexts[] = {
     [UR_TRADE_PLAYER_NOT_READY - 1]  = sText_CantTransmitTrainerTooFar,
     [UR_TRADE_PARTNER_NOT_READY - 1] = sText_TrainersNotReadyYet
 };
 
-ALIGNED(4) static const u8 sText_ModeWithTheseMembersWillBeCanceled[] = _("Le MODE {STR_VAR_1}\navec ces membres va être annulé.{PAUSE 60}");
+ALIGNED(4) static const u8 sText_ModeWithTheseMembersWillBeCanceled[] = _("Le Mode {STR_VAR_1}\navec ces membres va être annulé.{PAUSE 60}");
 ALIGNED(4) static const u8 sText_MemberNoLongerAvailable[] = _("Un des membres ne sera\nbientôt plus disponible.\p");
 
 static const u8 *const sPlayerUnavailableTexts[] = {
@@ -110,7 +110,7 @@ static const u8 *const sPlayerUnavailableTexts[] = {
     sText_MemberNoLongerAvailable
 };
 
-ALIGNED(4) static const u8 sText_TrainerAppearsUnavailable[] = _("L'autre DRESSEUR est\nindisponible…\p");
+ALIGNED(4) static const u8 sText_TrainerAppearsUnavailable[] = _("L'autre Dresseur est\nindisponible…\p");
 ALIGNED(4) static const u8 sText_PlayerSentBackOK[] = _("{STR_VAR_1} sent back an «OK»!");
 ALIGNED(4) static const u8 sText_PlayerOKdRegistration[] = _("{STR_VAR_1} vous accepte comme\nmembre.");
 ALIGNED(4) static const u8 sText_PlayerRepliedNo[] = _("{STR_VAR_1} replied, «No…»\p");
@@ -131,8 +131,8 @@ static const u8 *const sPlayerDisconnectedTexts[] = {
     [RFU_STATUS_LEAVE_GROUP]         = sText_StoppedBeingMember
 };
 
-ALIGNED(4) static const u8 sText_WirelessLinkEstablished[] = _("Le réseau de COMMUNICATION SANS\nFIL a été établi.");
-ALIGNED(4) static const u8 sText_WirelessLinkDropped[] = _("Le réseau de COMMUNICATION SANS\nFIL a été interrompu.");
+ALIGNED(4) static const u8 sText_WirelessLinkEstablished[] = _("Le réseau de Communication Sans\nFil a été établi.");
+ALIGNED(4) static const u8 sText_WirelessLinkDropped[] = _("Le réseau de Communication Sans\nFil a été interrompu.");
 ALIGNED(4) static const u8 sText_LinkWithFriendDropped[] = _("Le link avec votre ami a été\ninterrompu…");
 ALIGNED(4) static const u8 sText_PlayerRepliedNo2[] = _("{STR_VAR_1} replied, «No…»");
 
@@ -149,8 +149,8 @@ static const u8 *const sLinkDroppedTexts[] = {
     [RFU_STATUS_LEAVE_GROUP]         = NULL
 };
 
-ALIGNED(4) static const u8 sText_DoYouWantXMode[] = _("Voulez-vous le MODE\n{STR_VAR_2}?");
-ALIGNED(4) static const u8 sText_DoYouWantXMode2[] = _("Voulez-vous le MODE\n{STR_VAR_2}?");
+ALIGNED(4) static const u8 sText_DoYouWantXMode[] = _("Voulez-vous le Mode\n{STR_VAR_2}?");
+ALIGNED(4) static const u8 sText_DoYouWantXMode2[] = _("Voulez-vous le Mode\n{STR_VAR_2}?");
 
 // Unused
 static const u8 *const sDoYouWantModeTexts[] = {
@@ -212,7 +212,7 @@ static const u8 *const sPlayerContactedYouTexts[] = {
     sText_PlayerHasContactedYou
 };
 
-ALIGNED(4) static const u8 sText_AwaitingResponseFromTrainer[] = _("En attente d'une réponse de\nl'autre DRESSEUR…");
+ALIGNED(4) static const u8 sText_AwaitingResponseFromTrainer[] = _("En attente d'une réponse de\nl'autre Dresseur…");
 ALIGNED(4) static const u8 sText_AwaitingResponseFromPlayer[] = _("En attente d'une réponse de\n{STR_VAR_1}…");
 
 static const u8 *const sAwaitingResponseTexts[] = {
@@ -220,11 +220,11 @@ static const u8 *const sAwaitingResponseTexts[] = {
     sText_AwaitingResponseFromPlayer
 };
 
-ALIGNED(4) static const u8 sText_ShowTrainerCard[] = _("L'autre DRESSEUR vous montre\nsa CARTE DE DRESSEUR.\pVoulez-vous montrer votre\nCARTE DE DRESSEUR?");
-ALIGNED(4) static const u8 sText_BattleChallenge[] = _("L'autre DRESSEUR veut se\nbattre contre vous.\pAccepter le combat?");
-ALIGNED(4) static const u8 sText_ChatInvitation[] = _("L'autre DRESSEUR vous invite\nà discuter.\pAccepter l'invitation?");
+ALIGNED(4) static const u8 sText_ShowTrainerCard[] = _("L'autre Dresseur vous montre\nsa Carte de Dresseur.\pVoulez-vous montrer votre\nCarte de Dresseur?");
+ALIGNED(4) static const u8 sText_BattleChallenge[] = _("L'autre Dresseur veut se\nbattre contre vous.\pAccepter le combat?");
+ALIGNED(4) static const u8 sText_ChatInvitation[] = _("L'autre Dresseur vous invite\nà discuter.\pAccepter l'invitation?");
 ALIGNED(4) static const u8 sText_OfferToTradeMon[] = _("Il y a une offre d'échange pour\nvotre {DYNAMIC 1} de N. {DYNAMIC 0}\pcontre un\n{DYNAMIC 3} de N. {DYNAMIC 2}.\pAccepter l'échange?");
-ALIGNED(4) static const u8 sText_OfferToTradeEgg[] = _("Il y a une offre d'échange pour\nvotre OEUF enregistré.\lAccepter l'offre d'échange?");
+ALIGNED(4) static const u8 sText_OfferToTradeEgg[] = _("Il y a une offre d'échange pour\nvotre Œuf enregistré.\lAccepter l'offre d'échange?");
 ALIGNED(4) static const u8 sText_ChatDropped[] = _("La communication est abandonnée.\p");
 ALIGNED(4) static const u8 sText_OfferDeclined1[] = _("Vous déclinez l'offre.\p");
 ALIGNED(4) static const u8 sText_OfferDeclined2[] = _("L'offre est déclinée.\p");
@@ -253,13 +253,13 @@ static const u8 *const sJoinChatTexts[][GENDER_COUNT] = {
     }
 };
 
-ALIGNED(4) static const u8 sText_TrainerAppearsBusy[] = _("……\nLe DRESSEUR est occupé…\p");
+ALIGNED(4) static const u8 sText_TrainerAppearsBusy[] = _("……\nLe Dresseur est occupé…\p");
 ALIGNED(4) static const u8 sText_WaitForBattleMale[] = _("Un combat, hein?\nTrès bien, juste un instant.");
 ALIGNED(4) static const u8 sText_WaitForChatMale[] = _("Un tchat?\nPas de problème, juste un instant.");
-ALIGNED(4) static const u8 sText_ShowTrainerCardMale[] = _("Sure thing! As my «Greetings,»\nhere's my TRAINER CARD.");
+ALIGNED(4) static const u8 sText_ShowTrainerCardMale[] = _("Sure thing! As my «Greetings,»\nhere's my Trainer Card.");
 ALIGNED(4) static const u8 sText_WaitForBattleFemale[] = _("Un combat? Bien sûr!\nJuste un instant, je me prépare.");
 ALIGNED(4) static const u8 sText_WaitForChatFemale[] = _("Un tchat?\nPas de problème, juste un instant.");
-ALIGNED(4) static const u8 sText_ShowTrainerCardFemale[] = _("On se présente?\nVoilà ma CARTE DE DRESSEUR.");
+ALIGNED(4) static const u8 sText_ShowTrainerCardFemale[] = _("On se présente?\nVoilà ma Carte de Dresseur.");
 
 static const u8 *const sText_WaitOrShowCardTexts[GENDER_COUNT][4] = {
     {
@@ -308,16 +308,16 @@ static const u8 *const sStartActivityTexts[][GENDER_COUNT][3] = {
     }
 };
 
-ALIGNED(4) static const u8 sText_BattleDeclinedMale[] = _("Dommage! Mes POKéMON ne sont\npas vraiment en forme.\lJe t'écraserai une prochaine fois.\p");
-ALIGNED(4) static const u8 sText_BattleDeclinedFemale[] = _("Je suis désolée, mais mes POKéMON\nne se sentent pas bien…\pBattons-nous une prochaine fois!\p");
+ALIGNED(4) static const u8 sText_BattleDeclinedMale[] = _("Dommage! Mes Pokémon ne sont\npas vraiment en forme.\lJe t'écraserai une prochaine fois.\p");
+ALIGNED(4) static const u8 sText_BattleDeclinedFemale[] = _("Je suis désolée, mais mes Pokémon\nne se sentent pas bien…\pBattons-nous une prochaine fois!\p");
 
 static const u8 *const sBattleDeclinedTexts[GENDER_COUNT] = {
     sText_BattleDeclinedMale,
     sText_BattleDeclinedFemale
 };
 
-ALIGNED(4) static const u8 sText_ShowTrainerCardDeclinedMale[] = _("Hein? Ma CARTE DE DRESSEUR…\nJ'l'ai mise où?\lTant pis, la prochaine fois alors!\p");
-ALIGNED(4) static const u8 sText_ShowTrainerCardDeclinedFemale[] = _("Oh! Mais où est passée ma\nCARTE DE DRESSEUR?\lDésolée! La prochaine fois alors!\p");
+ALIGNED(4) static const u8 sText_ShowTrainerCardDeclinedMale[] = _("Hein? Ma Carte de Dresseur…\nJ'l'ai mise où?\lTant pis, la prochaine fois alors!\p");
+ALIGNED(4) static const u8 sText_ShowTrainerCardDeclinedFemale[] = _("Oh! Mais où est passée ma\nCarte de Dresseur?\lDésolée! La prochaine fois alors!\p");
 
 static const u8 *const sShowTrainerCardDeclinedTexts[GENDER_COUNT] = {
     sText_ShowTrainerCardDeclinedMale,
@@ -333,11 +333,11 @@ static const u8 *const sIfYouWantToDoSomethingTexts[GENDER_COUNT] = {
 };
 
 ALIGNED(4) static const u8 sText_TrainerBattleBusy[] = _("Oups! Dommage, j'ai autre \nchose à faire.\lUne autre fois, OK?\p");
-ALIGNED(4) static const u8 sText_NeedTwoMonsOfLevel30OrLower1[] = _("Si tu veux te battre, il te faut\ndeux POKéMON de niveau\linférieur à 30.\p");
-ALIGNED(4) static const u8 sText_NeedTwoMonsOfLevel30OrLower2[] = _("Pour combattre, il te faut deux\nPOKéMON de niveau inférieur\là 30.\p");
+ALIGNED(4) static const u8 sText_NeedTwoMonsOfLevel30OrLower1[] = _("Si tu veux te battre, il te faut\ndeux Pokémon de niveau\linférieur à 30.\p");
+ALIGNED(4) static const u8 sText_NeedTwoMonsOfLevel30OrLower2[] = _("Pour combattre, il te faut deux\nPokémon de niveau inférieur\là 30.\p");
 
-ALIGNED(4) static const u8 sText_DeclineChatMale[] = _("Bon, OK.\nA la prochaine alors.\p");
-ALIGNED(4) static const u8 stext_DeclineChatFemale[] = _("Oh…\nA la prochaine alors.\p");
+ALIGNED(4) static const u8 sText_DeclineChatMale[] = _("Bon, OK.\nÀ la prochaine alors.\p");
+ALIGNED(4) static const u8 stext_DeclineChatFemale[] = _("Oh…\nÀ la prochaine alors.\p");
 
 // Response from partner when player declines chat
 static const u8 *const sDeclineChatTexts[GENDER_COUNT] = {
@@ -357,11 +357,11 @@ static const u8 *const sChatDeclinedTexts[GENDER_COUNT] = {
 ALIGNED(4) static const u8 sText_YoureToughMale[] = _("Waouh!\nT'en as dans le ventre!\p");
 ALIGNED(4) static const u8 sText_UsedGoodMoveMale[] = _("T'as utilisé cette capacité?\nBonne stratégie!\p");
 ALIGNED(4) static const u8 sText_BattleSurpriseMale[] = _("Voilà!\nC'est comme ça qu'y faut faire!\p");
-ALIGNED(4) static const u8 sText_SwitchedMonsMale[] = _("Oh! C'est pas le bon moment\npour utiliser ce POKéMON!\p");
-ALIGNED(4) static const u8 sText_YoureToughFemale[] = _("Ce POKéMON…\nIl est super bien dressé!\p");
+ALIGNED(4) static const u8 sText_SwitchedMonsMale[] = _("Oh! C'est pas le bon moment\npour utiliser ce Pokémon!\p");
+ALIGNED(4) static const u8 sText_YoureToughFemale[] = _("Ce Pokémon…\nIl est super bien dressé!\p");
 ALIGNED(4) static const u8 sText_UsedGoodMoveFemale[] = _("C'est ça!\nC'est la bonne capacité!\p");
 ALIGNED(4) static const u8 sText_BattleSurpriseFemale[] = _("Incroyable!\nTu peux te battre comme ça?\p");
-ALIGNED(4) static const u8 sText_SwitchedMonsFemale[] = _("Tu sais vraiment changer de\nPOKéMON au bon moment!\p");
+ALIGNED(4) static const u8 sText_SwitchedMonsFemale[] = _("Tu sais vraiment changer de\nPokémon au bon moment!\p");
 
 static const u8 *const sBattleReactionTexts[GENDER_COUNT][4] = {
     {
@@ -402,9 +402,9 @@ static const u8 *const sChatReactionTexts[GENDER_COUNT][4] = {
     }
 };
 
-ALIGNED(4) static const u8 sText_ShowedTrainerCardMale1[] = _("Je montre toujours ma CARTE DE\nDRESSEUR pour me présenter.\p");
+ALIGNED(4) static const u8 sText_ShowedTrainerCardMale1[] = _("Je montre toujours ma Carte de\nDresseur pour me présenter.\p");
 ALIGNED(4) static const u8 sText_ShowedTrainerCardMale2[] = _("J'espère qu'on apprendra à se\nconnaître!\p");
-ALIGNED(4) static const u8 sText_ShowedTrainerCardFemale1[] = _("On se présente notre CARTE DE\nDRESSEUR pour faire connaissance.\p");
+ALIGNED(4) static const u8 sText_ShowedTrainerCardFemale1[] = _("On se présente notre Carte de\nDresseur pour faire connaissance.\p");
 ALIGNED(4) static const u8 sText_ShowedTrainerCardFemale2[] = _("On va bien s'entendre.\nJe le sens!\p");
 
 static const u8 *const sTrainerCardReactionTexts[GENDER_COUNT][2] = {
@@ -418,10 +418,10 @@ static const u8 *const sTrainerCardReactionTexts[GENDER_COUNT][2] = {
     }
 };
 
-ALIGNED(4) static const u8 sText_MaleTraded1[] = _("Cool! \nJe le voulais vraiment ce POKéMON!\p");
-ALIGNED(4) static const u8 sText_MaleTraded2[] = _("Finalement, j'obtiens ce\nPOKéMON grâce à un échange.\p");
+ALIGNED(4) static const u8 sText_MaleTraded1[] = _("Cool! \nJe le voulais vraiment ce Pokémon!\p");
+ALIGNED(4) static const u8 sText_MaleTraded2[] = _("Finalement, j'obtiens ce\nPokémon grâce à un échange.\p");
 ALIGNED(4) static const u8 sText_FemaleTraded1[] = _("Je suis en train de faire\nun échange.\p");
-ALIGNED(4) static const u8 sText_FemaleTraded2[] = _("C'est le POKéMON que je voulais\ntellement!\p");
+ALIGNED(4) static const u8 sText_FemaleTraded2[] = _("C'est le Pokémon que je voulais\ntellement!\p");
 
 static const u8 *const sTradeReactionTexts[GENDER_COUNT][4] = {
     {
@@ -434,37 +434,37 @@ static const u8 *const sTradeReactionTexts[GENDER_COUNT][4] = {
     }
 };
 
-ALIGNED(4) static const u8 sText_XCheckedTradingBoard[] = _("{STR_VAR_1} vérifie le\nPANNEAU D'ECHANGE.\p");
-ALIGNED(4) static const u8 sText_RegisterMonAtTradingBoard[] = _("Bienvenue au PANNEAU D'ECHANGE.\pVous pouvez enregistrer vos\nPOKéMON pour un échange.\pVoulez-vous enregistrer un de vos\nPOKéMON?");
-ALIGNED(4) static const u8 sText_TradingBoardInfo[] = _("This TRADING BOARD is used for\n"
+ALIGNED(4) static const u8 sText_XCheckedTradingBoard[] = _("{STR_VAR_1} vérifie le\nPanneau D'Échange.\p");
+ALIGNED(4) static const u8 sText_RegisterMonAtTradingBoard[] = _("Bienvenue au Panneau D'Échange.\pVous pouvez enregistrer vos\nPokémon pour un échange.\pVoulez-vous enregistrer un de vos\nPokémon?");
+ALIGNED(4) static const u8 sText_TradingBoardInfo[] = _("This Trading Board is used for\n"
                                                         "offering a Pokémon for a trade.\p"
                                                         "All you need to do is register a\n"
                                                         "Pokémon for a trade.\p"
-                                                        "Another TRAINER may offer a party\n"
+                                                        "Another Trainer may offer a party\n"
                                                         "Pokémon in return for the trade.\p"
                                                         "We hope you will register Pokémon\n"
                                                         "and trade them with many, many\l"
-                                                        "other TRAINERS.\p"
+                                                        "other Trainers.\p"
                                                         "Would you like to register one of\nyour Pokémon?");
 ALIGNED(4) static const u8 sText_ThankYouForRegistering[] = _("We have registered your Pokémon for\ntrade on the Trading Board.\pThank you for using this service!\p"); // unused
 ALIGNED(4) static const u8 sText_NobodyHasRegistered[] = _("Nobody has registered any Pokémon\nfor trade on the Trading Board.\p\n"); // unused
-ALIGNED(4) static const u8 sText_ChooseRequestedMonType[] = _("Choisissez le type de POKéMON\nque vous voulez pour l'échange.\n");
-ALIGNED(4) static const u8 sText_WhichMonWillYouOffer[] = _("Quel POKéMON de votre équipe\nvoulez-vous échanger?\p");
+ALIGNED(4) static const u8 sText_ChooseRequestedMonType[] = _("Choisissez le type de Pokémon\nque vous voulez pour l'échange.\n");
+ALIGNED(4) static const u8 sText_WhichMonWillYouOffer[] = _("Quel Pokémon de votre équipe\nvoulez-vous échanger?\p");
 ALIGNED(4) static const u8 sText_RegistrationCanceled[] = _("L'enregistrement a été annulé.\p");
 ALIGNED(4) static const u8 sText_RegistraionCompleted[] = _("Registration has been completed.\p");
 ALIGNED(4) static const u8 sText_TradeCanceled[] = _("L'échange a été annulé.\p");
 ALIGNED(4) static const u8 sText_CancelRegistrationOfMon[] = _("Annuler l'enregistrement de votre\n{STR_VAR_1} de N. {STR_VAR_2}?");
-ALIGNED(4) static const u8 sText_CancelRegistrationOfEgg[] = _("Annuler l'enregistrement de votre\nOEUF?");
+ALIGNED(4) static const u8 sText_CancelRegistrationOfEgg[] = _("Annuler l'enregistrement de votre\nŒuf?");
 ALIGNED(4) static const u8 sText_RegistrationCanceled2[] = _("L'enregistrement a été annulé.\p");
 ALIGNED(4) static const u8 sText_TradeTrainersWillBeListed[] = _("Trainers wishing to make a trade\nwill be listed."); // unused
 ALIGNED(4) static const u8 sText_ChooseTrainerToTradeWith2[] = _("Please choose the Trainer with whom\nyou would like to trade Pokémon."); // unused
 ALIGNED(4) static const u8 sText_AskTrainerToMakeTrade[] = _("Voulez-vous demander à {STR_VAR_1}\nde faire un échange?");
 ALIGNED(4) static const u8 sText_AwaitingResponseFromTrainer2[] = _("Awaiting a response from\nthe other Trainer…"); // unused
 ALIGNED(4) static const u8 sText_NotRegisteredAMonForTrade[] = _("You have not registered a Pokémon\nfor trading.\p"); // unused
-ALIGNED(4) static const u8 sText_DontHaveTypeTrainerWants[] = _("Vous n'avez pas de POKéMON\ndu type {STR_VAR_2}\pque veut {STR_VAR_1}.\p");
-ALIGNED(4) static const u8 sText_DontHaveEggTrainerWants[] = _("Vous n'avez pas l'OEUF que veut\n{STR_VAR_1}.\p");
-ALIGNED(4) static const u8 sText_PlayerCantTradeForYourMon[] = _("{STR_VAR_1} ne peut pas faire d'échange\npour votre POKéMON maintenant.\p");
-ALIGNED(4) static const u8 sText_CantTradeForPartnersMon[] = _("Vous ne pouvez pas échanger le\nPOKéMON de {STR_VAR_1} maintenant.\p");
+ALIGNED(4) static const u8 sText_DontHaveTypeTrainerWants[] = _("Vous n'avez pas de Pokémon\ndu type {STR_VAR_2}\pque veut {STR_VAR_1}.\p");
+ALIGNED(4) static const u8 sText_DontHaveEggTrainerWants[] = _("Vous n'avez pas l'Œuf que veut\n{STR_VAR_1}.\p");
+ALIGNED(4) static const u8 sText_PlayerCantTradeForYourMon[] = _("{STR_VAR_1} ne peut pas faire d'échange\npour votre Pokémon maintenant.\p");
+ALIGNED(4) static const u8 sText_CantTradeForPartnersMon[] = _("Vous ne pouvez pas échanger le\nPokémon de {STR_VAR_1} maintenant.\p");
 
 // Unused
 static const u8 *const sCantTradeMonTexts[] = {
@@ -473,23 +473,23 @@ static const u8 *const sCantTradeMonTexts[] = {
 };
 
 ALIGNED(4) static const u8 sText_TradeOfferRejected[] = _("Votre offre d'échange a\nété refusée.\p");
-ALIGNED(4) static const u8 sText_EggTrade[] = _("ECHANGE D'OEUF");
-ALIGNED(4) static const u8 sText_ChooseJoinCancel[] = _("{DPAD_UPDOWN}CHOISIR  {A_BUTTON}JOINDRE  {B_BUTTON}ANNULER");
-ALIGNED(4) static const u8 sText_ChooseTrainer[] = _("Veuillez choisir un DRESSEUR.");
-ALIGNED(4) static const u8 sText_ChooseTrainerSingleBattle[] = _("Veuillez choisir un DRESSEUR\npour un COMBAT SOLO.");
-ALIGNED(4) static const u8 sText_ChooseTrainerDoubleBattle[] = _("Veuillez choisir un DRESSEUR\npour un COMBAT DUO.");
-ALIGNED(4) static const u8 sText_ChooseLeaderMultiBattle[] = _("Veuillez choisir un DRESSEUR\npour un COMBAT MULTI.");
-ALIGNED(4) static const u8 sText_ChooseTrainerToTradeWith[] = _("Veuillez choisir le DRESSEUR avec\nqui faire l'échange.");
-ALIGNED(4) static const u8 sText_ChooseTrainerToShareWonderCards[] = _("Veuillez choisir le DRESSEUR qui\npartage les CARTES MIRACLE.");
-ALIGNED(4) static const u8 sText_ChooseTrainerToShareWonderNews[] = _("Veuillez choisir le DRESSEUR qui\npartage les INFOS MIRACLE.");
-ALIGNED(4) static const u8 sText_ChooseLeaderPokemonJump[] = _("Sautez avec un mini POKéMON!\nChoisissez le MENEUR.");
-ALIGNED(4) static const u8 sText_ChooseLeaderBerryCrush[] = _("BROYEUR DE BAIES!\nChoisissez le MENEUR.");
-ALIGNED(4) static const u8 sText_ChooseLeaderBerryPicking[] = _("ATTRAPE-BAIES DODRIO!\nChoisissez le MENEUR.");
-ALIGNED(4) static const u8 sText_ChooseLeaderBerryBlender[] = _("MIXEUR!\nChoisissez le MENEUR.");
-ALIGNED(4) static const u8 sText_ChooseLeaderRecordCorner[] = _("CENTRE DE DONNEES!\nChoisissez le MENEUR.");
+ALIGNED(4) static const u8 sText_EggTrade[] = _("Échange D'Œuf");
+ALIGNED(4) static const u8 sText_ChooseJoinCancel[] = _("{DPAD_UPDOWN}Choisir  {A_BUTTON}Joindre  {B_BUTTON}Annuler");
+ALIGNED(4) static const u8 sText_ChooseTrainer[] = _("Veuillez choisir un Dresseur.");
+ALIGNED(4) static const u8 sText_ChooseTrainerSingleBattle[] = _("Veuillez choisir un Dresseur\npour un Combat Solo.");
+ALIGNED(4) static const u8 sText_ChooseTrainerDoubleBattle[] = _("Veuillez choisir un Dresseur\npour un Combat Duo.");
+ALIGNED(4) static const u8 sText_ChooseLeaderMultiBattle[] = _("Veuillez choisir un Dresseur\npour un Combat Multi.");
+ALIGNED(4) static const u8 sText_ChooseTrainerToTradeWith[] = _("Veuillez choisir le Dresseur avec\nqui faire l'échange.");
+ALIGNED(4) static const u8 sText_ChooseTrainerToShareWonderCards[] = _("Veuillez choisir le Dresseur qui\npartage les Cartes Miracle.");
+ALIGNED(4) static const u8 sText_ChooseTrainerToShareWonderNews[] = _("Veuillez choisir le Dresseur qui\npartage les Infos Miracle.");
+ALIGNED(4) static const u8 sText_ChooseLeaderPokemonJump[] = _("Sautez avec un mini Pokémon!\nChoisissez le Meneur.");
+ALIGNED(4) static const u8 sText_ChooseLeaderBerryCrush[] = _("Broyeur de Baies!\nChoisissez le Meneur.");
+ALIGNED(4) static const u8 sText_ChooseLeaderBerryPicking[] = _("Attrapé-Baies Dodrio!\nChoisissez le Meneur.");
+ALIGNED(4) static const u8 sText_ChooseLeaderBerryBlender[] = _("Mixeur!\nChoisissez le Meneur.");
+ALIGNED(4) static const u8 sText_ChooseLeaderRecordCorner[] = _("Centre de Données!\nChoisissez le Meneur.");
 ALIGNED(4) static const u8 sText_ChooseLeaderCoolContest[] = _("CONCOURS DE SANG-FROID!\nChoisissez le MENEUR.");
-ALIGNED(4) static const u8 sText_ChooseLeaderBeautyContest[] = _("CONCOURS DE BEAUTE!\nChoisissez le MENEUR.");
-ALIGNED(4) static const u8 sText_ChooseLeaderCuteContest[] = _("CONCOURS DE GRACE!\nChoisissez le MENEUR.");
+ALIGNED(4) static const u8 sText_ChooseLeaderBeautyContest[] = _("Concours de Beauté!\nChoisissez le Meneur.");
+ALIGNED(4) static const u8 sText_ChooseLeaderCuteContest[] = _("Concours de Grâce!\nChoisissez le Meneur.");
 ALIGNED(4) static const u8 sText_ChooseLeaderSmartContest[] = _("CONCOURS D'INTELLIGENCE!\nChoisissez le MENEUR.");
 ALIGNED(4) static const u8 sText_ChooseLeaderToughContest[] = _("CONCOURS DE ROBUSTESSE!\nChoisissez le MENEUR.");
 ALIGNED(4) static const u8 sText_ChooseLeaderBattleTowerLv50[] = _("Battle Tower Normal Level!\nPlease choose the Leader.");
@@ -521,53 +521,53 @@ static const u8 *const sChooseTrainerTexts[NUM_LINK_GROUP_TYPES] =
     [LINK_GROUP_BATTLE_TOWER_OPEN] = sText_ChooseLeaderBattleTowerOpenLv
 };
 
-ALIGNED(4) static const u8 sText_SearchingForWirelessSystemWait[] = _("Recherche d'un système de\nCOMMUNICATION SANS FIL. Patienter.");
+ALIGNED(4) static const u8 sText_SearchingForWirelessSystemWait[] = _("Recherche d'un système de\nCommunication Sans Fil. Patienter.");
 ALIGNED(4) static const u8 sText_MustHaveTwoMonsForDoubleBattle[] = _("For a Double Battle, you must have\nat least two Pokémon.\p"); // Unused
 ALIGNED(4) static const u8 sText_AwaitingPlayersResponse[] = _("Attente d'une réponse de {STR_VAR_1}…");
 ALIGNED(4) static const u8 sText_PlayerHasBeenAskedToRegisterYouPleaseWait[] = _("{STR_VAR_1} doit vous enregistrer\ncomme membre. Veuillez patienter.");
-ALIGNED(4) static const u8 sText_AwaitingResponseFromWirelessSystem[] = _("Attente d'une réponse d'un système\nde COMMUNICATION SANS FIL.");
+ALIGNED(4) static const u8 sText_AwaitingResponseFromWirelessSystem[] = _("Attente d'une réponse d'un système\nde Communication Sans Fil.");
 ALIGNED(4) static const u8 sText_PleaseWaitForOtherTrainersToGather[] = _("Please wait for other Trainers to\ngather and get ready."); // Unused
-ALIGNED(4) static const u8 sText_NoCardsSharedRightNow[] = _("Aucune CARTE n'est échangée pour\nl'instant.");
-ALIGNED(4) static const u8 sText_NoNewsSharedRightNow[] = _("Aucune INFO n'est échangée pour\nl'instant.");
+ALIGNED(4) static const u8 sText_NoCardsSharedRightNow[] = _("Aucune Carte n'est échangée pour\nl'instant.");
+ALIGNED(4) static const u8 sText_NoNewsSharedRightNow[] = _("Aucune Info n'est échangée pour\nl'instant.");
 
 static const u8 *const sNoWonderSharedTexts[] = {
     sText_NoCardsSharedRightNow,
     sText_NoNewsSharedRightNow
 };
 
-ALIGNED(4) static const u8 sText_Battle[] = _("COMBAT");
-ALIGNED(4) static const u8 sText_Chat2[] = _("TCHAT");
-ALIGNED(4) static const u8 sText_Greetings[] = _("SALUT");
-ALIGNED(4) static const u8 sText_Exit[] = _("RETOUR");
-ALIGNED(4) static const u8 sText_Exit2[] = _("RETOUR");
-ALIGNED(4) static const u8 sText_Info[] = _("INFOS");
+ALIGNED(4) static const u8 sText_Battle[] = _("Combat");
+ALIGNED(4) static const u8 sText_Chat2[] = _("Tchat");
+ALIGNED(4) static const u8 sText_Greetings[] = _("Salut");
+ALIGNED(4) static const u8 sText_Exit[] = _("Retour");
+ALIGNED(4) static const u8 sText_Exit2[] = _("Retour");
+ALIGNED(4) static const u8 sText_Info[] = _("Infos");
 ALIGNED(4) static const u8 sText_NameWantedOfferLv[] = _("NOM{CLEAR_TO 60}RECHERCHE{CLEAR_TO 110}OFFRE{CLEAR_TO 198}N.");
-ALIGNED(4) static const u8 sText_SingleBattle[] = _("COMBAT SOLO");
-ALIGNED(4) static const u8 sText_DoubleBattle[] = _("COMBAT DUO");
-ALIGNED(4) static const u8 sText_MultiBattle[] = _("COMBAT MULTI.");
-ALIGNED(4) static const u8 sText_PokemonTrades[] = _("ECHANGES DE PKMN");
-ALIGNED(4) static const u8 sText_Chat[] = _("TCHAT");
-ALIGNED(4) static const u8 sText_Cards[] = _("CARTES");
-ALIGNED(4) static const u8 sText_WonderCards[] = _("CARTES MIRACLE");
-ALIGNED(4) static const u8 sText_WonderNews[] = _("INFOS MIRACLE");
-ALIGNED(4) static const u8 sText_PokemonJump[] = _("SAUT POKéMON");
-ALIGNED(4) static const u8 sText_BerryCrush[] = _("BROYEUR DE BAIES");
-ALIGNED(4) static const u8 sText_BerryPicking[] = _("ATTRAPE-BAIES");
-ALIGNED(4) static const u8 sText_Search[] = _("RECHERCHE");
-ALIGNED(4) static const u8 sText_BerryBlender[] = _("MIXEUR");
-ALIGNED(4) static const u8 sText_RecordCorner[] = _("CENTRE DE DONNEES");
+ALIGNED(4) static const u8 sText_SingleBattle[] = _("Combat Solo");
+ALIGNED(4) static const u8 sText_DoubleBattle[] = _("Combat Duo");
+ALIGNED(4) static const u8 sText_MultiBattle[] = _("Combat Multi.");
+ALIGNED(4) static const u8 sText_PokemonTrades[] = _("Échanges de PKMN");
+ALIGNED(4) static const u8 sText_Chat[] = _("Tchat");
+ALIGNED(4) static const u8 sText_Cards[] = _("Cartes");
+ALIGNED(4) static const u8 sText_WonderCards[] = _("Cartes Miracle");
+ALIGNED(4) static const u8 sText_WonderNews[] = _("Infos Miracle");
+ALIGNED(4) static const u8 sText_PokemonJump[] = _("Saut Pokémon");
+ALIGNED(4) static const u8 sText_BerryCrush[] = _("Broyeur de Baies");
+ALIGNED(4) static const u8 sText_BerryPicking[] = _("Attrapé-Baies");
+ALIGNED(4) static const u8 sText_Search[] = _("Recherche");
+ALIGNED(4) static const u8 sText_BerryBlender[] = _("Mixeur");
+ALIGNED(4) static const u8 sText_RecordCorner[] = _("Centre de Données");
 ALIGNED(4) static const u8 sText_CoolContest[] = _("CONCOURS DE SANG-FROID");
-ALIGNED(4) static const u8 sText_BeautyContest[] = _("CONCOURS DE BEAUTE");
-ALIGNED(4) static const u8 sText_CuteContest[] = _("CONCOURS DE GRACE");
-ALIGNED(4) static const u8 sText_SmartContest[] = _("CONCOURS D'INTELLIGENCE");
-ALIGNED(4) static const u8 sText_ToughContest[] = _("CONCOURS DE ROBUSTESSE");
+ALIGNED(4) static const u8 sText_BeautyContest[] = _("Concours de Beauté");
+ALIGNED(4) static const u8 sText_CuteContest[] = _("Concours de Grâce");
+ALIGNED(4) static const u8 sText_SmartContest[] = _("Concours D'Intelligence");
+ALIGNED(4) static const u8 sText_ToughContest[] = _("Concours de Robustesse");
 ALIGNED(4) static const u8 sText_BattleTowerLv50[] = _("NIV. 50 à la TOUR DE COMBAT");
 ALIGNED(4) static const u8 sText_BattleTowerOpenLv[] = _("TOUR DE COMBAT NIV. LIBRE!");
-ALIGNED(4) static const u8 sText_ItsNormalCard[] = _("C'est une carte NORMALE!");
-ALIGNED(4) static const u8 sText_ItsBronzeCard[] = _("C'est une carte en BRONZE!");
-ALIGNED(4) static const u8 sText_ItsCopperCard[] = _("C'est une carte en CUIVRE!");
-ALIGNED(4) static const u8 sText_ItsSilverCard[] = _("C'est une carte en ARGENT!");
-ALIGNED(4) static const u8 sText_ItsGoldCard[] = _("C'est une carte en OR!");
+ALIGNED(4) static const u8 sText_ItsNormalCard[] = _("C'est une carte Normale!");
+ALIGNED(4) static const u8 sText_ItsBronzeCard[] = _("C'est une carte en Bronze!");
+ALIGNED(4) static const u8 sText_ItsCopperCard[] = _("C'est une carte en Cuivre!");
+ALIGNED(4) static const u8 sText_ItsSilverCard[] = _("C'est une carte en Argent!");
+ALIGNED(4) static const u8 sText_ItsGoldCard[] = _("C'est une carte en Or!");
 
 static const u8 *const sCardColorTexts[] = {
     sText_ItsNormalCard,
@@ -587,7 +587,7 @@ static const u8 *const sGladToMeetYouTexts[GENDER_COUNT] = {
     sText_GladToMeetYouFemale
 };
 
-ALIGNED(4) static const u8 sText_FinishedCheckingPlayersTrainerCard[] = _("La CARTE DE DRESSEUR de\n{DYNAMIC 1} a été lue.{PAUSE 60}");
+ALIGNED(4) static const u8 sText_FinishedCheckingPlayersTrainerCard[] = _("La Carte de Dresseur de\n{DYNAMIC 1} a été lue.{PAUSE 60}");
 
 static const u8 *const sLinkGroupActivityNameTexts[] = {
     [ACTIVITY_NONE]              = sText_EmptyString,

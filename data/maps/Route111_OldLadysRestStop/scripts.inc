@@ -41,7 +41,7 @@ Route111_OldLadysRestStop_Text_PokecenterChallenge:
 
 Route111_OldLadysRestStop_Text_RestUpHere:
 	.string "Oh, mon Dieu!\n"
-	.string "Tes POKéMON doivent être épuisés!\p"
+	.string "Tes Pokémon doivent être épuisés!\p"
 	.string "Si tu veux, tu peux les laisser se\n"
 	.string "reposer ici. Bonne idée, non?$"
 
@@ -51,7 +51,7 @@ Route111_OldLadysRestStop_Text_TakeYourTimeRestUp:
 
 Route111_OldLadysRestStop_Text_StillTiredTakeAnotherRest:
 	.string "Oh, mon Dieu!\n"
-	.string "Tes POKéMON sont toujours fatigués?\p"
+	.string "Tes Pokémon sont toujours fatigués?\p"
 	.string "Tu devrais rester te reposer ici.\n"
 	.string "Bonne idée, n'est-ce pas?$"
 

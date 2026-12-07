@@ -11,40 +11,40 @@ BattleDome_Text_Potential4::
 	.string "Candidat potentiel à la première place.$"
 
 BattleDome_Text_Potential5::
-	.string "Equipe à très fort potentiel.$"
+	.string "Équipe à très fort potentiel.$"
 
 BattleDome_Text_Potential6::
-	.string "Equipe dont on ne sait rien.$"
+	.string "Équipe dont on ne sait rien.$"
 
 BattleDome_Text_Potential7::
-	.string "Equipe au-dessus de la moyenne.$"
+	.string "Équipe au-dessus de la moyenne.$"
 
 BattleDome_Text_Potential8::
-	.string "Equipe dans la moyenne.$"
+	.string "Équipe dans la moyenne.$"
 
 BattleDome_Text_Potential9::
-	.string "Equipe à potentiel moyen.$"
+	.string "Équipe à potentiel moyen.$"
 
 BattleDome_Text_Potential10::
-	.string "Equipe en dessous de la moyenne.$"
+	.string "Équipe en dessous de la moyenne.$"
 
 BattleDome_Text_Potential11::
-	.string "Equipe n'ayant encore jamais gagné.$"
+	.string "Équipe n'ayant encore jamais gagné.$"
 
 BattleDome_Text_Potential12::
 	.string "Une victoire les rendrait très fiers.$"
 
 BattleDome_Text_Potential13::
-	.string "Equipe assez faible dans l'ensemble.$"
+	.string "Équipe assez faible dans l'ensemble.$"
 
 BattleDome_Text_Potential14::
-	.string "Equipe à potentiel très faible.$"
+	.string "Équipe à potentiel très faible.$"
 
 BattleDome_Text_Potential15::
-	.string "Equipe qui n'ira sûrement pas en finale.$"
+	.string "Équipe qui n'ira sûrement pas en finale.$"
 
 BattleDome_Text_Potential16::
-	.string "Equipe au potentiel le plus faible.$"
+	.string "Équipe au potentiel le plus faible.$"
 
 BattleDome_Text_PotentialDomeAceTucker::
 	.string "Superstar incontestée et invincible!$"
@@ -131,7 +131,7 @@ BattleDome_Text_StyleUsesAddedEffectMoves::
 	.string "Aime les capacités à effets ajoutés.$"
 
 BattleDome_Text_StyleUsesBalancedMixOfMoves::
-	.string "Eventail de capacités bien équilibré.$"
+	.string "Éventail de capacités bien équilibré.$"
 
 BattleDome_Text_StyleSampleMessage1::
 	.string "C'est le message d'essai 1.$"
@@ -146,133 +146,133 @@ BattleDome_Text_StyleSampleMessage4::
 	.string "C'est le message d'essai 4.$"
 
 BattleDome_Text_EmphasizesHPAndAtk::
-	.string "Favorise les PV et l'ATTAQUE.$"
+	.string "Favorise les PV et l'Attaque.$"
 
 BattleDome_Text_EmphasizesHPAndDef::
-	.string "Favorise les PV et la DEFENSE.$"
+	.string "Favorise les PV et la Défense.$"
 
 BattleDome_Text_EmphasizesHPAndSpeed::
-	.string "Favorise les PV et la VITESSE.$"
+	.string "Favorise les PV et la Vitesse.$"
 
 BattleDome_Text_EmphasizesHPAndSpAtk::
-	.string "Favorise les PV et l'ATQ. SPE.$"
+	.string "Favorise les PV et l'Atq. Spé.$"
 
 BattleDome_Text_EmphasizesHPAndSpDef::
-	.string "Favorise les PV et la DEF. SPE.$"
+	.string "Favorise les PV et la Déf. Spé.$"
 
 BattleDome_Text_EmphasizesAtkAndDef::
-	.string "Favorise l'ATTAQUE et la DEFENSE.$"
+	.string "Favorise l'Attaque et la Défense.$"
 
 BattleDome_Text_EmphasizesAtkAndSpeed::
-	.string "Favorise l'ATTAQUE et la VITESSE.$"
+	.string "Favorise l'Attaque et la Vitesse.$"
 
 BattleDome_Text_EmphasizesAtkAndSpAtk::
-	.string "Favorise l'ATTAQUE et l'ATQ. SPE.$"
+	.string "Favorise l'Attaque et l'Atq. Spé.$"
 
 BattleDome_Text_EmphasizesAtkAndSpDef::
-	.string "Favorise l'ATTAQUE et la DEF. SPE.$"
+	.string "Favorise l'Attaque et la Déf. Spé.$"
 
 BattleDome_Text_EmphasizesDefAndSpeed::
-	.string "Favorise la DEFENSE et la VITESSE.$"
+	.string "Favorise la Défense et la Vitesse.$"
 
 BattleDome_Text_EmphasizesDefAndSpAtk::
-	.string "Favorise la DEFENSE et l'ATQ. SPE.$"
+	.string "Favorise la Défense et l'Atq. Spé.$"
 
 BattleDome_Text_EmphasizesDefAndSpDef::
-	.string "Favorise la DEFENSE et la DEF. SPE.$"
+	.string "Favorise la Défense et la Déf. Spé.$"
 
 BattleDome_Text_EmphasizesSpeedAndSpAtk::
-	.string "Favorise la VITESSE et l'ATQ. SPE.$"
+	.string "Favorise la Vitesse et l'Atq. Spé.$"
 
 BattleDome_Text_EmphasizesSpeedAndSpDef::
-	.string "Favorise la VITESSE et la DEF. SPE.$"
+	.string "Favorise la Vitesse et la Déf. Spé.$"
 
 BattleDome_Text_EmphasizesSpAtkAndSpDef::
-	.string "Favorise l'ATQ. SPE. et la DEF. SPE.$"
+	.string "Favorise l'Atq. Spé. et la Déf. Spé.$"
 
 BattleDome_Text_EmphasizesHP::
 	.string "Favorise les PV.$"
 
 BattleDome_Text_EmphasizesAtk::
-	.string "Favorise l'ATTAQUE.$"
+	.string "Favorise l'Attaque.$"
 
 BattleDome_Text_EmphasizesDef::
-	.string "Favorise la DEFENSE.$"
+	.string "Favorise la Défense.$"
 
 BattleDome_Text_EmphasizesSpeed::
-	.string "Favorise la VITESSE.$"
+	.string "Favorise la Vitesse.$"
 
 BattleDome_Text_EmphasizesSpAtk::
-	.string "Favorise l'ATQ. SPE.$"
+	.string "Favorise l'Atq. Spé.$"
 
 BattleDome_Text_EmphasizesSpDef::
-	.string "Favorise la DEF. SPE.$"
+	.string "Favorise la Déf. Spé.$"
 
 BattleDome_Text_NeglectsHPAndAtk::
-	.string "Néglige les PV et l'ATTAQUE.$"
+	.string "Néglige les PV et l'Attaque.$"
 
 BattleDome_Text_NeglectsHPAndDef::
-	.string "Néglige les PV et la DEFENSE.$"
+	.string "Néglige les PV et la Défense.$"
 
 BattleDome_Text_NeglectsHPAndSpeed::
-	.string "Néglige les PV et la VITESSE.$"
+	.string "Néglige les PV et la Vitesse.$"
 
 BattleDome_Text_NeglectsHPAndSpAtk::
-	.string "Néglige les PV et l'ATQ. SPE.$"
+	.string "Néglige les PV et l'Atq. Spé.$"
 
 BattleDome_Text_NeglectsHPAndSpDef::
-	.string "Néglige les PV et la DEF. SPE.$"
+	.string "Néglige les PV et la Déf. Spé.$"
 
 BattleDome_Text_NeglectsAtkAndDef::
-	.string "Néglige l'ATTAQUE et la DEFENSE.$"
+	.string "Néglige l'Attaque et la Défense.$"
 
 BattleDome_Text_NeglectsAtkAndSpeed::
-	.string "Néglige l'ATTAQUE et la VITESSE.$"
+	.string "Néglige l'Attaque et la Vitesse.$"
 
 BattleDome_Text_NeglectsAtkAndSpAtk::
-	.string "Néglige l'ATTAQUE et l'ATQ. SPE.$"
+	.string "Néglige l'Attaque et l'Atq. Spé.$"
 
 BattleDome_Text_NeglectsAtkAndSpDef::
-	.string "Néglige l'ATTAQUE et la DEF. SPE.$"
+	.string "Néglige l'Attaque et la Déf. Spé.$"
 
 BattleDome_Text_NeglectsDefAndSpeed::
-	.string "Néglige la DEFENSE et la VITESSE.$"
+	.string "Néglige la Défense et la Vitesse.$"
 
 BattleDome_Text_NeglectsDefAndSpAtk::
-	.string "Néglige la DEFENSE et l'ATQ. SPE.$"
+	.string "Néglige la Défense et l'Atq. Spé.$"
 
 BattleDome_Text_NeglectsDefAndSpDef::
-	.string "Néglige la DEFENSE et la DEF. SPE.$"
+	.string "Néglige la Défense et la Déf. Spé.$"
 
 BattleDome_Text_NeglectsSpeedAndSpAtk::
-	.string "Néglige la VITESSE et l'ATQ. SPE.$"
+	.string "Néglige la Vitesse et l'Atq. Spé.$"
 
 BattleDome_Text_NeglectsSpeedAndSpDef::
-	.string "Néglige la VITESSE et la DEF. SPE.$"
+	.string "Néglige la Vitesse et la Déf. Spé.$"
 
 BattleDome_Text_NeglectsSpAtkAndSpDef::
-	.string "Néglige l'ATQ. SPE. et la DEF. SPE.$"
+	.string "Néglige l'Atq. Spé. et la Déf. Spé.$"
 
 BattleDome_Text_NeglectsHP::
 	.string "Néglige les PV.$"
 
 BattleDome_Text_NeglectsAtk::
-	.string "Néglige l'ATTAQUE.$"
+	.string "Néglige l'Attaque.$"
 
 BattleDome_Text_NeglectsDef::
-	.string "Néglige la DEFENSE.$"
+	.string "Néglige la Défense.$"
 
 BattleDome_Text_NeglectsSpeed::
-	.string "Néglige la VITESSE.$"
+	.string "Néglige la Vitesse.$"
 
 BattleDome_Text_NeglectsSpAtk::
-	.string "Néglige l'ATQ. SPE.$"
+	.string "Néglige l'Atq. Spé.$"
 
 BattleDome_Text_NeglectsSpDef::
-	.string "Néglige la DEF. SPE.$"
+	.string "Néglige la Déf. Spé.$"
 
 BattleDome_Text_RaisesMonsWellBalanced::
-	.string "Elève ses POKéMON de façon équilibrée.$"
+	.string "Elève ses Pokémon de façon équilibrée.$"
 
 BattleDome_Text_LetTheBattleBegin::
 	.string "Que le combat commence!$"

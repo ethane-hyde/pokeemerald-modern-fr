@@ -503,5 +503,5 @@ gText_LinkStandby3::
 
 gText_YourPartnerHasRetired::
 	.string "Votre partenaire a arrêté.\p"
-	.string "Votre défi dans la SALLE DE\n"
-	.string "COMBAT va être annulé.$"
+	.string "Votre défi dans la Salle de\n"
+	.string "Combat va être annulé.$"

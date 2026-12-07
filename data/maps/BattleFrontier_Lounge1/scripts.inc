@@ -151,16 +151,16 @@ BattleFrontier_Lounge1_EventScript_Boy2::
 	end
 
 BattleFrontier_Lounge1_Text_PokemonBreederIntro:
-	.string "Ça fait 70 ans que j'élève des POKéMON!\n"
-	.string "On m'appelle l'ELEVEUR DE POKéMON\l"
+	.string "Ça fait 70 ans que j'élève des Pokémon!\n"
+	.string "On m'appelle l'Eleveur de Pokémon\l"
 	.string "légendaire!\p"
 	.string "Quand tu auras pris autant de bouteille\n"
 	.string "que moi, tu reconnaîtras les capacités\l"
-	.string "d'un POKéMON au premier regard.\p"
-	.string "Tu es un DRESSEUR. Tu veux connaître\n"
-	.string "les capacités de tes POKéMON?\p"
+	.string "d'un Pokémon au premier regard.\p"
+	.string "Tu es un Dresseur. Tu veux connaître\n"
+	.string "les capacités de tes Pokémon?\p"
 	.string "Allez!\n"
-	.string "Je vais jeter un œil à tes POKéMON!$"
+	.string "Je vais jeter un œil à tes Pokémon!$"
 
 BattleFrontier_Lounge1_Text_AverageAbility:
 	.string "Hum…\p"
@@ -186,21 +186,21 @@ BattleFrontier_Lounge1_Text_BestAspectHP:
 	.string "Son point fort, ce sont ses PV…$"
 
 BattleFrontier_Lounge1_Text_BestAspectAtk:
-	.string "Son point fort, c'est son ATTAQUE…$"
+	.string "Son point fort, c'est son Attaque…$"
 
 BattleFrontier_Lounge1_Text_BestAspectDef:
-	.string "Son point fort, c'est sa DEFENSE…$"
+	.string "Son point fort, c'est sa Défense…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpAtk:
-	.string "Son point fort, c'est son ATTAQUE\n"
-	.string "SPECIALE…$"
+	.string "Son point fort, c'est son Attaque\n"
+	.string "Spéciale…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpDef:
-	.string "Son point fort, c'est sa DEFENSE\n"
-	.string "SPECIALE…$"
+	.string "Son point fort, c'est sa Défense\n"
+	.string "Spéciale…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpeed:
-	.string "Son point fort, c'est sa VITESSE…$"
+	.string "Son point fort, c'est sa Vitesse…$"
 
 BattleFrontier_Lounge1_Text_StatRelativelyGood:
 	.string "Cette stat est relativement bonne.\n"
@@ -232,21 +232,21 @@ BattleFrontier_Lounge1_Text_HaveBusinessNeedsTending:
 
 BattleFrontier_Lounge1_Text_LetsLookAtYourPokemon:
 	.string "Dis, mon petit! Tu aimerais en savoir\n"
-	.string "plus sur les capacités de tes POKéMON?\p"
+	.string "plus sur les capacités de tes Pokémon?\p"
 	.string "Bien, bien!\n"
-	.string "Jetons un œil à ces POKéMON!$"
+	.string "Jetons un œil à ces Pokémon!$"
 
 BattleFrontier_Lounge1_Text_EvenICantTell:
-	.string "Comment pourrais-je évaluer un POKéMON\n"
+	.string "Comment pourrais-je évaluer un Pokémon\n"
 	.string "qui n'a pas encore éclos!\p"
-	.string "Montre-moi un POKéMON!\n"
-	.string "C'est un POKéMON que je veux voir!$"
+	.string "Montre-moi un Pokémon!\n"
+	.string "C'est un Pokémon que je veux voir!$"
 
 BattleFrontier_Lounge1_Text_SaidMyMonIsOutstanding:
-	.string "Il a dit que mon POKéMON est\n"
+	.string "Il a dit que mon Pokémon est\n"
 	.string "excellent! Je m'en suis bien occupé!$"
 
 BattleFrontier_Lounge1_Text_DidntDoAnythingSpecialRaisingIt:
-	.string "Mon POKéMON est excellent, il a dit!\n"
+	.string "Mon Pokémon est excellent, il a dit!\n"
 	.string "Je n'ai rien fait de spécial, pourtant…$"
 

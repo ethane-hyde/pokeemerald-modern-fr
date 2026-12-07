@@ -186,11 +186,11 @@ LavaridgeTown_Gym_1F_EventScript_GymStatue::
 	end
 
 LavaridgeTown_Gym_1F_Text_GymGuideAdvice:
-	.string "Hé, comment ça va, futur MAITRE\n"
+	.string "Hé, comment ça va, futur Maître\n"
 	.string "{PLAYER}?\p"
 	.string "ADRIANE, CHAMPION D'ARENE de\n"
-	.string "VERMILAVA, utilise des POKéMON FEU.\p"
-	.string "Sa passion des POKéMON est plus\n"
+	.string "Vermilava, utilise des Pokémon Feu.\p"
+	.string "Sa passion des Pokémon est plus\n"
 	.string "ardente qu'un volcan.\p"
 	.string "Ne t'approche pas trop, tu pourrais\n"
 	.string "te brûler! Arrose-la avec de l'eau et\l"
@@ -218,7 +218,7 @@ LavaridgeTown_Gym_1F_Text_AxleIntro:
 	.string "que tu ne viens pas pour m'énerver!$"
 
 LavaridgeTown_Gym_1F_Text_AxleDefeat:
-	.string "J'espère qu'ADRIANE va te rôtir!$"
+	.string "J'espère qu'Adriane va te rôtir!$"
 
 LavaridgeTown_Gym_1F_Text_AxlePostBattle:
 	.string "Haaah… Pffiou…\p"
@@ -230,7 +230,7 @@ LavaridgeTown_Gym_B1F_Text_KeeganIntro:
 	.string "Tu préfèrerais sûrement te reposer\l"
 	.string "dans le sable chaud, n'est-ce pas?\p"
 	.string "Mais tu sais sans doute qu'en tant\n"
-	.string "que DRESSEUR, tu dois garder une\l"
+	.string "que Dresseur, tu dois garder une\l"
 	.string "volonté à toute épreuve.$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganDefeat:
@@ -238,13 +238,13 @@ LavaridgeTown_Gym_B1F_Text_KeeganDefeat:
 
 LavaridgeTown_Gym_B1F_Text_KeeganPostBattle:
 	.string "Tu as vraiment du talent…\n"
-	.string "Mais ADRIANE, notre CHAMPION,\l"
+	.string "Mais Adriane, notre Champion,\l"
 	.string "en a encore plus.\p"
 	.string "Si tu ne fais pas attention, tu vas\n"
 	.string "sérieusement te brûler.$"
 
 LavaridgeTown_Gym_1F_Text_GeraldIntro:
-	.string "Est-ce que tes POKéMON peuvent\n"
+	.string "Est-ce que tes Pokémon peuvent\n"
 	.string "supporter une chaleur de 200 degrés?$"
 
 LavaridgeTown_Gym_1F_Text_GeraldDefeat:
@@ -253,7 +253,7 @@ LavaridgeTown_Gym_1F_Text_GeraldDefeat:
 LavaridgeTown_Gym_1F_Text_GeraldPostBattle:
 	.string "La température du magma est de\n"
 	.string "200 degrés.\p"
-	.string "Tes POKéMON m'ont battu, donc ils\n"
+	.string "Tes Pokémon m'ont battu, donc ils\n"
 	.string "devraient survivre dans du magma.$"
 
 LavaridgeTown_Gym_1F_Text_DanielleIntro:
@@ -264,8 +264,8 @@ LavaridgeTown_Gym_1F_Text_DanielleDefeat:
 	.string "Ouille, quelle puissance!$"
 
 LavaridgeTown_Gym_1F_Text_DaniellePostBattle:
-	.string "En tant que DRESSEUR, je vais devenir\n"
-	.string "jolie et puissante, comme ADRIANE.$"
+	.string "En tant que Dresseur, je vais devenir\n"
+	.string "jolie et puissante, comme Adriane.$"
 
 LavaridgeTown_Gym_B1F_Text_JaceIntro:
 	.string "Allez, battons-nous!\n"
@@ -278,7 +278,7 @@ LavaridgeTown_Gym_B1F_Text_JaceDefeat:
 LavaridgeTown_Gym_B1F_Text_JacePostBattle:
 	.string "Le combat brûle dans tes veines.\n"
 	.string "Tu devrais avoir tes chances face à\l"
-	.string "notre CHAMPION.$"
+	.string "notre Champion.$"
 
 LavaridgeTown_Gym_B1F_Text_JeffIntro:
 	.string "Tu vois cette flamme dans mon regard?\n"
@@ -302,19 +302,19 @@ LavaridgeTown_Gym_B1F_Text_EliDefeat:
 
 LavaridgeTown_Gym_B1F_Text_EliPostBattle:
 	.string "Je reste ici car je suis un fan\n"
-	.string "d'ADRIANE. Quel regard de braise!\p"
+	.string "d'Adriane. Quel regard de braise!\p"
 	.string "Hé, hé, hé.$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryIntro:
 	.string "Bienvenue… Heu, non, attends.\p"
-	.string "Misérable DRESSEUR, je suis contente de\n"
+	.string "Misérable Dresseur, je suis contente de\n"
 	.string "voir que tu as réussi à arriver ici!\p"
 	.string "Par les pouvoirs qui me sont conférés…\n"
 	.string "Heu, non, attends.\p"
-	.string "Je m'appelle ADRIANE et je suis le\n"
-	.string "CHAMPION de cette ARENE!\p"
+	.string "Je m'appelle Adriane et je suis le\n"
+	.string "Champion de cette Arène!\p"
 	.string "Heu…\n"
-	.string "Je ne suis pas CHAMPION depuis très\l"
+	.string "Je ne suis pas Champion depuis très\l"
 	.string "longtemps, mais ne me sous-estime pas!\p"
 	.string "Grâce aux techniques de mon\n"
 	.string "grand-père, je vais te prouver, heu…\l"
@@ -323,31 +323,31 @@ LavaridgeTown_Gym_1F_Text_FlanneryIntro:
 LavaridgeTown_Gym_1F_Text_FlanneryDefeat:
 	.string "Oh non…\n"
 	.string "Je suppose que j'ai été prétentieuse…\p"
-	.string "Je… Je ne suis devenue CHAMPION\n"
-	.string "D'ARENE que très récemment.\p"
+	.string "Je… Je ne suis devenue Champion\n"
+	.string "D'Arène que très récemment.\p"
 	.string "J'ai essayé de devenir quelqu'un que\n"
 	.string "je ne suis pas.\p"
 	.string "Je dois agir plus spontanément.\n"
-	.string "Sinon, mes POKéMON seront confus.\p"
+	.string "Sinon, mes Pokémon seront confus.\p"
 	.string "Merci pour cette leçon.\n"
 	.string "Tu as bien mérité ceci.$"
 
 LavaridgeTown_Gym_1F_Text_ReceivedHeatBadge:
-	.string "{PLAYER} reçoit le BADGE CHALEUR\n"
-	.string "de la part d'ADRIANE.$"
+	.string "{PLAYER} reçoit le Badge Chaleur\n"
+	.string "de la part d'Adriane.$"
 
 LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis:
-	.string "Avec le BADGE CHALEUR, tous les \n"
-	.string "POKéMON jusqu'au niveau 50 t'obéiront\l"
+	.string "Avec le Badge Chaleur, tous les \n"
+	.string "Pokémon jusqu'au niveau 50 t'obéiront\l"
 	.string "sans discuter, même ceux que tu as\l"
 	.string "échangés avec tes amis.\p"
-	.string "Il permet aussi à tes POKéMON d'utiliser\n"
-	.string "FORCE en dehors des combats.\p"
+	.string "Il permet aussi à tes Pokémon d'utiliser\n"
+	.string "Force en dehors des combats.\p"
 	.string "C'est un gage de ma sympathie.\n"
 	.string "Ne sois pas timide. Prends-le!$"
 
 LavaridgeTown_Gym_1F_Text_ExplainOverheat:
-	.string "La CT50 contient SURCHAUFFE.\p"
+	.string "La CT50 contient Surchauffe.\p"
 	.string "Cette attaque inflige de sérieux\n"
 	.string "dégâts à l'adversaire.\p"
 	.string "En revanche, elle fait aussi baisser\n"
@@ -356,12 +356,12 @@ LavaridgeTown_Gym_1F_Text_ExplainOverheat:
 	.string "lors des longs combats.$"
 
 LavaridgeTown_Gym_1F_Text_RegisteredFlannery:
-	.string "Vous avez enregistré le CHAMPION\n"
+	.string "Vous avez enregistré le Champion\n"
 	.string "D'ARENE ADRIANE dans le POKéNAV.$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostBattle:
 	.string "Ta technique me rappelle quelqu'un…\p"
-	.string "Oh, je sais! Tu te bats comme NORMAN,\n"
+	.string "Oh, je sais! Tu te bats comme Norman,\n"
 	.string "le CHAMPION D'ARENE de CLEMENTI-VILLE.$"
 
 LavaridgeTown_Gym_1F_Text_GymStatue:
@@ -373,11 +373,11 @@ LavaridgeTown_Gym_1F_Text_GymStatueCertified:
 	.string "{PLAYER}$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:
-	.string "ADRIANE: Je ne vais pas me dégonfler\n"
+	.string "Adriane: Je ne vais pas me dégonfler\n"
 	.string "après une défaite.\p"
-	.string "J'aime les POKéMON.\n"
+	.string "J'aime les Pokémon.\n"
 	.string "J'aime me battre.\l"
-	.string "Et surtout… j'adore cette ARENE!\p"
+	.string "Et surtout… j'adore cette Arène!\p"
 	.string "Allez, que la fièvre du combat s'empare\n"
 	.string "de nous!$"
 
@@ -386,7 +386,7 @@ LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat:
 	.string "Un vrai volcan en éruption!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostRematch:
-	.string "ADRIANE: J'ai perdu, mais j'ai eu ce\n"
+	.string "Adriane: J'ai perdu, mais j'ai eu ce\n"
 	.string "que je voulais.\p"
 	.string "Ce combat était chaud comme la\n"
 	.string "braise.\p"
@@ -394,14 +394,14 @@ LavaridgeTown_Gym_1F_Text_FlanneryPostRematch:
 	.string "beaucoup d'autres!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
-	.string "ADRIANE: Je ne vais pas me dégonfler\n"
+	.string "Adriane: Je ne vais pas me dégonfler\n"
 	.string "après une défaite.\p"
-	.string "J'aime les POKéMON.\n"
+	.string "J'aime les Pokémon.\n"
 	.string "J'aime me battre.\l"
-	.string "Et surtout… j'adore cette ARENE!\p"
+	.string "Et surtout… j'adore cette Arène!\p"
 	.string "Allez, que le feu du combat s'empare\n"
 	.string "de nous!\p"
 	.string "Mais, attends. Tu n'as qu'un seul\n"
-	.string "POKéMON qui peut se battre?\p"
+	.string "Pokémon qui peut se battre?\p"
 	.string "Désolée, mais je ne me battrai pas tant\n"
 	.string "que tu n'en auras pas au moins deux.$"

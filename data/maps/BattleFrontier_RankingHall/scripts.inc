@@ -102,16 +102,16 @@ BattleFrontier_RankingHall_EventScript_Boy::
 
 BattleFrontier_RankingHall_Text_ExplainRankingHall:
 	.string "Voici le HALL DE CLASSEMENT.\p"
-	.string "Ici, nous immortalisons les DRESSEURS\n"
+	.string "Ici, nous immortalisons les Dresseurs\n"
 	.string "qui ont obtenu les meilleurs résultats\l"
-	.string "dans la ZONE DE COMBAT.$"
+	.string "dans la Zone de Combat.$"
 
 BattleFrontier_RankingHall_Text_DomePikeFactoryRecords:
-	.string "Records du DOME DE COMBAT, du REPTILE\n"
+	.string "Records du Dôme de Combat, du Reptile\n"
 	.string "DE COMBAT et de l'USINE DE COMBAT.$"
 
 BattleFrontier_RankingHall_Text_PalaceArenaPyramidRecords:
-	.string "Records du PALACE DE COMBAT, du DOJO\n"
+	.string "Records du Palace de Combat, du Dojo\n"
 	.string "DE COMBAT et de la PYRAMIDE DE COMBAT.$"
 
 BattleFrontier_RankingHall_Text_IsYourNameOnThisList:

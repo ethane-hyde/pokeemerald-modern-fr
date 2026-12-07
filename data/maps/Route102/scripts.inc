@@ -76,20 +76,20 @@ Route102_EventScript_Allen::
 	end
 
 Route102_Text_WatchMeCatchPokemon:
-	.string "TIMMY: {PLAYER}…\n"
-	.string "Les POKéMON se cachent dans les hautes\l"
+	.string "Timmy: {PLAYER}…\n"
+	.string "Les Pokémon se cachent dans les hautes\l"
 	.string "herbes comme celles-là, pas vrai?\p"
 	.string "Observe-moi et regarde si j'arrive à en\n"
 	.string "attraper un correctement.\p"
 	.string "… Waouh!$"
 
 Route102_Text_WallyIDidIt:
-	.string "TIMMY: J'ai réussi… C'est mon…\n"
-	.string "Mon POKéMON!$"
+	.string "Timmy: J'ai réussi… C'est mon…\n"
+	.string "Mon Pokémon!$"
 
 Route102_Text_LetsGoBack:
 	.string "Merci, {PLAYER}!\n"
-	.string "Retournons à l'ARENE!$"
+	.string "Retournons à l'Arène!$"
 
 Route102_Text_ImNotVeryTall:
 	.string "Je… ne suis pas très grand, alors je\n"
@@ -100,12 +100,12 @@ Route102_Text_ImNotVeryTall:
 
 Route102_Text_CatchWholeBunchOfPokemon:
 	.string "Je vais attraper tout un tas de\n"
-	.string "POKéMON!$"
+	.string "Pokémon!$"
 
 Route102_Text_RouteSignOldale:
-	.string "ROUTE 102\n"
-	.string "{RIGHT_ARROW} ROSYERES$"
+	.string "Route 102\n"
+	.string "{RIGHT_ARROW} Rosyères$"
 
 Route102_Text_RouteSignPetalburg:
-	.string "ROUTE 102\n"
-	.string "{LEFT_ARROW} CLEMENTI-VILLE$"
+	.string "Route 102\n"
+	.string "{LEFT_ARROW} Clémenti-Ville$"

@@ -1,5 +1,5 @@
 Text_WouldYouLikeToMixRecords:
-	.string "Voulez-vous échanger vos données\navec d'autres DRESSEURS?$"
+	.string "Voulez-vous échanger vos données\navec d'autres Dresseurs?$"
 
 Text_WeHopeToSeeYouAgain:
-	.string "A une prochaine fois peut-être!$"
+	.string "À une prochaine fois peut-être!$"

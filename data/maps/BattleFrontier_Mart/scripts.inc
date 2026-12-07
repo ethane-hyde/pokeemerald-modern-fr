@@ -128,11 +128,11 @@ BattleFrontier_Mart_Text_ChaperonGrandson:
 BattleFrontier_Mart_Text_ProteinMakeNiceGift:
 	.string "Que penses-tu de ça, chéri?\n"
 	.string "Ça ferait un joli cadeau, non?\p"
-	.string "PRO… TE… INE?\n"
+	.string "Pro… Te… Ine?\n"
 	.string "Ça m'a l'air d'être délicieux!$"
 
 BattleFrontier_Mart_Text_FacilitiesDontAllowItems:
-	.string "Dans la ZONE DE COMBAT, on n'a pas\n"
+	.string "Dans la Zone de Combat, on n'a pas\n"
 	.string "toujours le droit d'utiliser des objets\l"
 	.string "en combat.\p"
 	.string "Ça rend les choses encore plus\n"

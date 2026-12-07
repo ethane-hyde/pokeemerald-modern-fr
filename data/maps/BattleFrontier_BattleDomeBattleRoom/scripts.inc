@@ -928,8 +928,8 @@ BattleFrontier_BattleDomeBattleRoom_Movement_RefereeExit:
 	step_end
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerHasEnteredDome:
-	.string "{PLAYER} se trouve dans le DOME DE\n"
-	.string "COMBAT!$"
+	.string "{PLAYER} se trouve dans le Dôme de\n"
+	.string "Combat!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTrainer:
 	.string "{STR_VAR_1}!\p"
@@ -957,13 +957,13 @@ BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp:
 BattleFrontier_BattleDomeBattleRoom_Text_RefereeDecisionPleaseWait:
 	.string "Quelle fin incroyable!\n"
 	.string "Nous avons un double K.O.!\p"
-	.string "Les ARBITRES vont donc décider\n"
+	.string "Les Arbitres vont donc décider\n"
 	.string "du vainqueur.\p"
 	.string "Veuillez patienter. Les délibérations\n"
 	.string "vont avoir lieu.$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTrainer:
-	.string "Les ARBITRES ont pris leur\n"
+	.string "Les Arbitres ont pris leur\n"
 	.string "décision!\p"
 	.string "La victoire revient à…\n"
 	.string "Mesdames et messieurs…\l"
@@ -971,7 +971,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTrainer:
 	.string "Félicitations!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerPlayer:
-	.string "Les ARBITRES ont pris une\n"
+	.string "Les Arbitres ont pris une\n"
 	.string "décision!\p"
 	.string "Le vainqueur est…\n"
 	.string "Mesdames et messieurs…\l"
@@ -987,12 +987,12 @@ BattleFrontier_BattleDomeBattleRoom_Text_RisingStar:
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillTheyRaceToChampionship:
-	.string "Ce DRESSEUR décrochera-t-il le\n"
+	.string "Ce Dresseur décrochera-t-il le\n"
 	.string "titre de champion?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanAchieveChampionFirstTry:
-	.string "Ce DRESSEUR obtiendra-t-il le titre\n"
+	.string "Ce Dresseur obtiendra-t-il le titre\n"
 	.string "de champion dès son premier essai?\p"
 	.string "$"
 
@@ -1002,7 +1002,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_CanLossBeAvenged:
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_OnFireForChampionship:
-	.string "Ce DRESSEUR tente d'obtenir le titre de\n"
+	.string "Ce Dresseur tente d'obtenir le titre de\n"
 	.string "champion pour la première fois!\p"
 	.string "$"
 
@@ -1022,11 +1022,11 @@ BattleFrontier_BattleDomeBattleRoom_Text_TheInvincibleChampion:
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanAnyoneHopeToBeatTrainer:
 	.string "Quelqu'un arrivera-t-il à battre ce\n"
-	.string "DRESSEUR?\p"
+	.string "Dresseur?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_DoBattlesExistSolelyForTrainer:
-	.string "On dirait que ce DRESSEUR est né\n"
+	.string "On dirait que ce Dresseur est né\n"
 	.string "pour combattre!\p"
 	.string "$"
 
@@ -1044,7 +1044,7 @@ BattleFrontier_BattleDomeBattleRoom_Text_FormerToughnessReturned:
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillDoExpectedAdvanceToFinals:
-	.string "Ce DRESSEUR ira-t-il jusqu'en\n"
+	.string "Ce Dresseur ira-t-il jusqu'en\n"
 	.string "finale?\p"
 	.string "$"
 
@@ -1057,27 +1057,27 @@ BattleFrontier_BattleDomeBattleRoom_Text_FeelGlowOfTrueMaster:
 	.string "Admirez le maître!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_MakeWayForDomeAceTucker:
-	.string "Et maintenant… Le DRESSEUR qui\n"
+	.string "Et maintenant… Le Dresseur qui\n"
 	.string "vient stopper {PLAYER} dans son élan…\p"
 	.string "Le seul et l'unique!\n"
-	.string "Le maître du DOME DE COMBAT!\l"
-	.string "J'ai nommé… notre STAR DU DOME!\l"
-	.string "Faites place à TAKIM!$"
+	.string "Le maître du Dôme de Combat!\l"
+	.string "J'ai nommé… notre Star du Dôme!\l"
+	.string "Faites place à Takim!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_SpectatorTuckerChant:
-	.string "Spectateurs: TAKIM! TAKIM!\n"
-	.string "TAKIM! TAKIM! TAKIM!$"
+	.string "Spectateurs: Takim! Takim!\n"
+	.string "Takim! Takim! Takim!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TuckerSilverIntro:
-	.string "TAKIM: Ah, ah, ah!\p"
+	.string "Takim: Ah, ah, ah!\p"
 	.string "Tu entends ça? Le public est déchaîné!\n"
 	.string "Ils veulent voir notre combat!\p"
 	.string "Ah, ah, ah!\p"
 	.string "Je parie que tu trembles de peur!\n"
 	.string "Eh bien, tu as raison…\p"
 	.string "Le combat sera difficile!\p"
-	.string "Je suis la star du DOME DE COMBAT!\n"
-	.string "Moi, TAKIM, la STAR DU DOME, je vais\l"
+	.string "Je suis la star du Dôme de Combat!\n"
+	.string "Moi, Takim, la Star du Dôme, je vais\l"
 	.string "t'en mettre plein les yeux!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_LetsSeeYourStrategy:
@@ -1089,17 +1089,17 @@ BattleFrontier_BattleDomeBattleRoom_Text_IncredibleVictorIsPlayer:
 	.string "La victoire revient à {PLAYER}!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WinnerIsTucker:
-	.string "La victoire revient à TAKIM! La STAR DU\n"
-	.string "DOME a bien défendu son titre!\p"
-	.string "Félicitations, TAKIM!$"
+	.string "La victoire revient à Takim! La Star du\n"
+	.string "Dôme a bien défendu son titre!\p"
+	.string "Félicitations, Takim!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_SeeYourFrontierPass:
-	.string "TAKIM: Puisque c'est le règlement…\n"
-	.string "Montre-moi ton PASSE ZONE.$"
+	.string "Takim: Puisque c'est le règlement…\n"
+	.string "Montre-moi ton Passe Zone.$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_ReceivedTacticsSymbol:
-	.string "Le SYMBOLE TACTIQUE a été ajouté\n"
-	.string "sur le PASSE ZONE!$"
+	.string "Le Symbole Tactique a été ajouté\n"
+	.string "sur le Passe Zone!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WontUnderestimateYouNextTime:
 	.string "… … … … … …\p"
@@ -1112,19 +1112,19 @@ BattleFrontier_BattleDomeBattleRoom_Text_CanWinStreakBeStretched:
 
 BattleFrontier_BattleDomeBattleRoom_Text_LegendHasReturnedDomeAceTucker:
 	.string "Mesdames et messieurs!\n"
-	.string "Garçons, filles et POKéMON!\p"
+	.string "Garçons, filles et Pokémon!\p"
 	.string "Le moment est enfin arrivé!\n"
 	.string "Notre légende est de retour!\p"
 	.string "Et cette légende est…\n"
-	.string "La célèbre STAR DU DOME…\l"
-	.string "Je vous prie d'accueillir TAKIM!$"
+	.string "La célèbre Star du Dôme…\l"
+	.string "Je vous prie d'accueillir Takim!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TuckerGoldIntro:
-	.string "TAKIM: Ah…\n"
+	.string "Takim: Ah…\n"
 	.string "L'enthousiasme du public…\l"
 	.string "Tout ça me fait chaud au cœur…\l"
 	.string "C'est un endroit merveilleux…\p"
-	.string "Pour eux, je suis la STAR DU DOME…\n"
+	.string "Pour eux, je suis la Star du Dôme…\n"
 	.string "Ils placent tous leurs espoirs en moi…\l"
 	.string "Je ne peux pas les décevoir!\p"
 	.string "Je vais rayonner!\n"
@@ -1136,14 +1136,14 @@ BattleFrontier_BattleDomeBattleRoom_Text_UnleashAllPowerIPossess:
 	.string "Ici et maintenant!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_NeverLostWhenPowerUnleashed:
-	.string "TAKIM: Tu es un génie!\p"
+	.string "Takim: Tu es un génie!\p"
 	.string "J'étais à mon maximum et tu m'as\n"
 	.string "quand même battu.\p"
 	.string "C'est fantastique!\n"
-	.string "Ton PASSE ZONE, s'il te plaît?$"
+	.string "Ton Passe Zone, s'il te plaît?$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TacticsSymbolTookGoldenShine:
-	.string "Le SYMBOLE TACTIQUE a pris une couleur\n"
+	.string "Le Symbole Tactique a pris une couleur\n"
 	.string "dorée!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_LookForwardToNextEncounter:
@@ -1168,15 +1168,15 @@ BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp2:
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTucker:
 	.string "La finale!\p"
-	.string "{PLAYER} contre TAKIM, la STAR DU DOME!\p"
+	.string "{PLAYER} contre Takim, la Star du Dôme!\p"
 	.string "Que le combat commence!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTucker:
-	.string "Les ARBITRES ont pris leur\n"
+	.string "Les Arbitres ont pris leur\n"
 	.string "décision!\p"
 	.string "La victoire revient à…\n"
 	.string "Mesdames et messieurs…\l"
-	.string "La victoire revient à la STAR DU DOME!\l"
-	.string "A TAKIM!\p"
+	.string "La victoire revient à la Star du Dôme!\l"
+	.string "A Takim!\p"
 	.string "Félicitations! Et merci!\n"
-	.string "Vive TAKIM, notre STAR DU DOME!$"
+	.string "Vive Takim, notre Star du Dôme!$"

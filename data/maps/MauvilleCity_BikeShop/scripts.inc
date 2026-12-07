@@ -179,7 +179,7 @@ MauvilleCity_BikeShop_EventScript_ExitAcroHandbook::
 MauvilleCity_BikeShop_Text_RydelGreeting:
 	.string "Bon, bon, bon… Qu'est-ce qu'on a là?\n"
 	.string "Un client des plus énergiques!\p"
-	.string "Moi? Tu peux m'appeler RODOLPHE.\n"
+	.string "Moi? Tu peux m'appeler Rodolphe.\n"
 	.string "Je suis le propriétaire de ce magasin\l"
 	.string "de vélos.$"
 
@@ -189,9 +189,9 @@ MauvilleCity_BikeShop_Text_DidYouComeFromFarAway:
 	.string "Tu viens de loin?$"
 
 MauvilleCity_BikeShop_Text_GuessYouDontNeedBike:
-	.string "RODOLPHE: C'est vrai?\p"
+	.string "Rodolphe: C'est vrai?\p"
 	.string "Alors je suppose que tu n'as pas\n"
-	.string "besoin de mes VELOS.$"
+	.string "besoin de mes Vélos.$"
 
 MauvilleCity_BikeShop_Text_GuessYouDontNeedBike2:
 	.string "Rydel: Is that right?\p"
@@ -223,7 +223,7 @@ MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne:
 	.string "So, do you want a Bike?$"
 
 MauvilleCity_BikeShop_Text_ChoseMachBike:
-	.string "{PLAYER} choisit le VELO COURSE.$"
+	.string "{PLAYER} choisit le Vélo Course.$"
 
 MauvilleCity_BikeShop_Text_ChoseAcroBike:
 	.string "{PLAYER} got a Bike.$"
@@ -240,23 +240,23 @@ MauvilleCity_BikeShop_Text_WantToSwitchBikes:
 	.string "R button to change the Bike mode.$"
 
 MauvilleCity_BikeShop_Text_IllSwitchBikes:
-	.string "RODOLPHE: D'accord, pas de problème!\n"
-	.string "Je t'échange ton VELO contre l'autre.$"
+	.string "Rodolphe: D'accord, pas de problème!\n"
+	.string "Je t'échange ton Vélo contre l'autre.$"
 
 MauvilleCity_BikeShop_Text_ExchangedMachForAcro:
-	.string "{PLAYER} reçoit le VELO CROSS en\n"
-	.string "échange du VELO COURSE.$"
+	.string "{PLAYER} reçoit le Vélo Cross en\n"
+	.string "échange du Vélo Course.$"
 
 MauvilleCity_BikeShop_Text_ExchangedAcroForMach:
-	.string "{PLAYER} reçoit le VELO COURSE en\n"
-	.string "échange du VELO CROSS.$"
+	.string "{PLAYER} reçoit le Vélo Course en\n"
+	.string "échange du Vélo Cross.$"
 
 MauvilleCity_BikeShop_Text_HappyYouLikeIt:
-	.string "RODOLPHE: Très bien!\n"
+	.string "Rodolphe: Très bien!\n"
 	.string "Content qu'il te convienne!$"
 
 MauvilleCity_BikeShop_Text_OhYourBikeIsInPC:
-	.string "Oh? Qu'est-ce qui est arrivé au VELO\n"
+	.string "Oh? Qu'est-ce qui est arrivé au Vélo\n"
 	.string "que je t'avais donné?\p"
 	.string "Ah, je vois! Tu l'as stocké sur ton PC.\p"
 	.string "Bon, sors-le du PC et je te l'échangerai!\p"
@@ -264,25 +264,25 @@ MauvilleCity_BikeShop_Text_OhYourBikeIsInPC:
 
 MauvilleCity_BikeShop_Text_HandbooksAreInBack:
 	.string "J'apprends beaucoup de choses sur les\n"
-	.string "VELOS depuis que je travaille ici.\p"
+	.string "Vélos depuis que je travaille ici.\p"
 	.string "Si tu as besoin de conseils pour\n"
 	.string "conduire ton vélo, il y a deux ou\l"
 	.string "trois manuels derrière.$"
 
 MauvilleCity_BikeShop_Text_MachHandbookWhichPage:
-	.string "C'est un guide sur le VELO COURSE.\p"
+	.string "C'est un guide sur le Vélo Course.\p"
 	.string "Lire quelle page?$"
 
 MauvilleCity_BikeShop_Text_HowToRideMachBike:
-	.string "Le VELO prend la direction indiquée\n"
+	.string "Le Vélo prend la direction indiquée\n"
 	.string "sur la manette +.\p"
 	.string "Il accélère dès qu'il commence à rouler.\p"
 	.string "Quand la manette + n'est plus utilisée,\n"
-	.string "le VELO ralentit et s'arrête.\p"
+	.string "le Vélo ralentit et s'arrête.\p"
 	.string "Lire une autre page?$"
 
 MauvilleCity_BikeShop_Text_HowToTurnMachBike:
-	.string "Le VELO COURSE est rapide, mais il ne\n"
+	.string "Le Vélo Course est rapide, mais il ne\n"
 	.string "s'arrête pas immédiatement.\p"
 	.string "C'est aussi un peu difficile de prendre\n"
 	.string "les virages.\p"
@@ -292,15 +292,15 @@ MauvilleCity_BikeShop_Text_HowToTurnMachBike:
 
 MauvilleCity_BikeShop_Text_SandySlopes:
 	.string "De petites coulées de sable parsèment\n"
-	.string "toute la région de HOENN.\p"
+	.string "toute la région de Hoenn.\p"
 	.string "Ce sable fin empêche d'avancer\n"
 	.string "normalement.\p"
-	.string "Mais avec un VELO COURSE, il est\n"
+	.string "Mais avec un Vélo Course, il est\n"
 	.string "possible de gravir un versant de sable.\p"
 	.string "Lire une autre page?$"
 
 MauvilleCity_BikeShop_Text_AcroHandbookWhichPage:
-	.string "C'est un guide sur le VELO CROSS.\p"
+	.string "C'est un guide sur le Vélo Cross.\p"
 	.string "Lire quelle page?$"
 
 MauvilleCity_BikeShop_Text_Wheelies:

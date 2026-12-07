@@ -1372,13 +1372,13 @@ LilycoveCity_ContestLobby_EventScript_DelayForRSPlayer::
 	return
 
 LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase:
-	.string "Bonjour!\pVous êtes à la réception des\nCONCOURS POKéMON.\pOh? Mais vous n'avez pas encore\nde BOITE {POKEBLOCK}.\pDans ce cas, nous allons vous en\nfournir une!$"
+	.string "Bonjour!\pVous êtes à la réception des\nConcours Pokémon.\pOh? Mais vous n'avez pas encore\nde Boîte {POKEBLOCK}.\pDans ce cas, nous allons vous en\nfournir une!$"
 
 LilycoveCity_ContestLobby_Text_NowThatWeveClearedThatUp:
-	.string "OK, maintenant que le problème\nest réglé…\pBonjour!\pVous êtes à la réception des\nCONCOURS POKéMON.$"
+	.string "OK, maintenant que le problème\nest réglé…\pBonjour!\pVous êtes à la réception des\nConcours Pokémon.$"
 
 LilycoveCity_ContestLobby_Text_ContestReception:
-	.string "Bonjour!\pNous prenons les inscriptions aux\nCONCOURS POKéMON.$"
+	.string "Bonjour!\pNous prenons les inscriptions aux\nConcours Pokémon.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests:
@@ -1387,67 +1387,67 @@ LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests:
 	.string "for 4-player Pokémon Contests.$"
 
 LilycoveCity_ContestLobby_Text_EnterContest1:
-	.string "Voulez-vous faire participer un de vos\nPOKéMON à un CONCOURS?$"
+	.string "Voulez-vous faire participer un de vos\nPokémon à un Concours?$"
 
 LilycoveCity_ContestLobby_Text_WhichTopic1:
 	.string "A quel sujet?$"
 
 LilycoveCity_ContestLobby_Text_ExplainContests:
-	.string "Dans un CONCOURS POKéMON, il y a quatre\nDRESSEURS qui font chacun participer\lun POKéMON.\pUn CONCOURS comporte un jugement\npréliminaire et un jugement secondaire.\pLe jugement préliminaire est un\njugement auquel participe le public.\pLe jugement secondaire concerne les\ndémonstrations de capacités.\pIl faut préparer ses démonstrations\nafin d'attirer l'attention du JUGE et\ld'enthousiasmer le public.\pFaites de votre mieux pour vous\nimposer.\pLes scores obtenus au premier tour et\nau second tour sont totalisés à la fin.\pLe POKéMON obtenant le score total le\nplus élevé est déclaré vainqueur.$"
+	.string "Dans un Concours Pokémon, il y a quatre\nDresseurs qui font chacun participer\lun Pokémon.\pUn Concours comporte un jugement\npréliminaire et un jugement secondaire.\pLe jugement préliminaire est un\njugement auquel participe le public.\pLe jugement secondaire concerne les\ndémonstrations de capacités.\pIl faut préparer ses démonstrations\nafin d'attirer l'attention du Juge et\ld'enthousiasmer le public.\pFaites de votre mieux pour vous\nimposer.\pLes scores obtenus au premier tour et\nau second tour sont totalisés à la fin.\pLe Pokémon obtenant le score total le\nplus élevé est déclaré vainqueur.$"
 
 LilycoveCity_ContestLobby_Text_ExplainContestTypes:
-	.string "Il y a cinq types de CONCOURS:\pSANG-FROID, BEAUTE, GRACE,\nINTELLIGENCE et ROBUSTESSE.\pIl faut choisir le CONCOURS en fonction\ndu POKéMON que vous voulez inscrire.$"
+	.string "Il y a cinq types de Concours:\pSang-Froid, Beauté, Grâce,\nIntelligence et Robustesse.\pIl faut choisir le Concours en fonction\ndu Pokémon que vous voulez inscrire.$"
 
 LilycoveCity_ContestLobby_Text_ExplainContestRanks:
-	.string "Il y a quatre catégories de CONCOURS\nPOKéMON:\pNORMAL, SUPER, HYPER et MASTER.\pTous les POKéMON peuvent s'inscrire\ndans la catégorie NORMAL.\pUn POKéMON remportant un CONCOURS\ncatégorie NORMAL peut passer à la\lcatégorie SUPER du même CONCOURS.\pDe même, gagner la catégorie\nSUPER permet de passer à la catégorie\lHYPER et gagner la catégorie HYPER\lpermet de passer à la catégorie MASTER.\pAprès une victoire dans la catégorie\nMASTER, le POKéMON peut être présenté\ldans cette catégorie à tout moment.$"
+	.string "Il y a quatre catégories de Concours\nPokémon:\pNormal, Super, Hyper et Master.\pTous les Pokémon peuvent s'inscrire\ndans la catégorie Normal.\pUn Pokémon remportant un Concours\ncatégorie Normal peut passer à la\lcatégorie Super du même Concours.\pDe même, gagner la catégorie\nSuper permet de passer à la catégorie\lHyper et gagner la catégorie Hyper\lpermet de passer à la catégorie Master.\pAprès une victoire dans la catégorie\nMaster, le Pokémon peut être présenté\ldans cette catégorie à tout moment.$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichRank:
 	.string "Dans quelle catégorie souhaitez-vous\nparticiper?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichContest1:
-	.string "Quel CONCOURS choisissez-vous?$"
+	.string "Quel Concours choisissez-vous?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon1:
-	.string "Quel POKéMON choisissez-vous?$"
+	.string "Quel Pokémon choisissez-vous?$"
 
 LilycoveCity_ContestLobby_Text_MonNotQualifiedForRank:
-	.string "Quel dommage, votre POKéMON n'est pas\nencore assez qualifié pour concourir\ldans cette catégorie…$"
+	.string "Quel dommage, votre Pokémon n'est pas\nencore assez qualifié pour concourir\ldans cette catégorie…$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart:
-	.string "Un OEUF ne peut malheureusement pas\nparticiper à un CONCOURS POKéMON.$"
+	.string "Un Œuf ne peut malheureusement pas\nparticiper à un Concours Pokémon.$"
 
 LilycoveCity_ContestLobby_Text_MonInNoConditionForContest:
-	.string "Votre POKéMON n'est pas en \nétat de participer à un CONCOURS…$"
+	.string "Votre Pokémon n'est pas en \nétat de participer à un Concours…$"
 
 LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway:
-	.string "Oh, mais ce RUBAN…\pVotre POKéMON a déjà gagné ce\nCONCOURS, n'est-ce pas?\pVous voulez quand même l'inscrire à\nce CONCOURS?$"
+	.string "Oh, mais ce Ruban…\pVotre Pokémon a déjà gagné ce\nConcours, n'est-ce pas?\pVous voulez quand même l'inscrire à\nce Concours?$"
 
 LilycoveCity_ContestLobby_Text_ConfirmContestMon:
-	.string "Est-ce votre POKéMON DE CONCOURS?$"
+	.string "Est-ce votre Pokémon de Concours?$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNum4:
-	.string "D'accord, je vais inscrire votre POKéMON\nau CONCOURS.\pVotre POKéMON sera le concurrent Nº 4.\nLe CONCOURS va bientôt débuter.$"
+	.string "D'accord, je vais inscrire votre Pokémon\nau Concours.\pVotre Pokémon sera le concurrent Nº 4.\nLe Concours va bientôt débuter.$"
 
 LilycoveCity_ContestLobby_Text_ComeThroughHere:
 	.string "Veuillez entrer.\nBonne chance!$"
 
 LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize:
-	.string "Félicitations! Votre POKéMON remporte\nle CONCOURS!\pNous allons vous donner votre prix.\nPar ici, je vous en prie!$"
+	.string "Félicitations! Votre Pokémon remporte\nle Concours!\pNous allons vous donner votre prix.\nPar ici, je vous en prie!$"
 
 LilycoveCity_ContestLobby_Text_ComeBackForPrizeLater:
 	.string "Repassez plus tard pour prendre votre\nprix.$"
 
 ContestHall_Text_GettingStartedParticipantsAsFollows:
-	.string "ANIMATRICE: Votre attention! Je n'ai\nqu'un mot à dire: {STR_VAR_2}! Que le\lCONCOURS catégorie {STR_VAR_3} commence!\pVoici les DRESSEURS en compétition\net leurs POKéMON.$"
+	.string "Animatrice: Votre attention! Je n'ai\nqu'un mot à dire: {STR_VAR_2}! Que le\lConcours catégorie {STR_VAR_3} commence!\pVoici les Dresseurs en compétition\net leurs Pokémon.$"
 
 ContestHall_Text_GettingStartedParticipantsAsFollowsLink:
-	.string "ANIMATRICE: Votre attention! Je n'ai\nqu'un mot à dire: {STR_VAR_2}! Que le\lCONCOURS en link avec 4 joueurs\lcommence!\pVoici les DRESSEURS en compétition\net leurs POKéMON.$"
+	.string "Animatrice: Votre attention! Je n'ai\nqu'un mot à dire: {STR_VAR_2}! Que le\lConcours en link avec 4 joueurs\lcommence!\pVoici les Dresseurs en compétition\net leurs Pokémon.$"
 
 ContestHall_Text_EntryXTrainersMon:
-	.string "ANIMATRICE: Concurrent Nº {STR_VAR_2}!\n{STR_VAR_3} de {STR_VAR_1}!$"
+	.string "Animatrice: Concurrent Nº {STR_VAR_2}!\n{STR_VAR_3} de {STR_VAR_1}!$"
 
 ContestHall_Text_SeenContestantsAudienceWillVote:
-	.string "ANIMATRICE: Nous venons de voir les\nquatre concurrents POKéMON.\pMaintenant, c'est le jugement\npréliminaire!\pLes membres du public vont choisir\nleurs concurrents POKéMON préférés.\pN'attendons pas une minute de plus, que\nle vote commence!$"
+	.string "Animatrice: Nous venons de voir les\nquatre concurrents Pokémon.\pMaintenant, c'est le jugement\npréliminaire!\pLes membres du public vont choisir\nleurs concurrents Pokémon préférés.\pN'attendons pas une minute de plus, que\nle vote commence!$"
 
 ContestHall_Text_VotingUnderWay:
 	.string "Vote en cours…$"
@@ -1456,34 +1456,34 @@ ContestHall_Text_VotingCompleteLetsAppeal:
 	.string "Le vote est achevé!\pPendant le comptage des voix, \npassons au jugement secondaire!\pIl s'agit du moment très attendu des\ndémonstrations!\pQue les concurrents nous éblouissent!\pUn peu d'enthousiasme!\nPlace aux démonstrations!$"
 
 ContestHall_Text_ThatsItForJudging:
-	.string "ANIMATRICE: Le second tour est\nterminé!$"
+	.string "Animatrice: Le second tour est\nterminé!$"
 
 ContestHall_Text_ThankYouForAppeals:
 	.string "Merci à tous pour ces démonstrations\nd'une rare qualité!\pLes délibérations touchent à leur fin!\nMerci pour vos efforts!$"
 
 ContestHall_Text_JudgeLooksReady:
-	.string "Maintenant il ne reste plus qu'à\nannoncer le grand gagnant.\pLe JUGE est prêt à faire son\nannonce!$"
+	.string "Maintenant il ne reste plus qu'à\nannoncer le grand gagnant.\pLe Juge est prêt à faire son\nannonce!$"
 
 ContestHall_Text_WeWillNowDeclareWinner:
-	.string "JUGE: Je vais annoncer le vainqueur!$"
+	.string "Juge: Je vais annoncer le vainqueur!$"
 
 ContestHall_Text_CongratsTrainerXandMon:
-	.string "ANIMATRICE: Concurrent Nº {STR_VAR_2}!\pFélicitations,\n{STR_VAR_3} et {STR_VAR_1}!$"
+	.string "Animatrice: Concurrent Nº {STR_VAR_2}!\pFélicitations,\n{STR_VAR_3} et {STR_VAR_1}!$"
 
 ContestHall_Text_CongratsPleaseCompeteAgain:
-	.string "ANIMATRICE: Félicitations!\nJ'espère vous revoir bientôt!$"
+	.string "Animatrice: Félicitations!\nJ'espère vous revoir bientôt!$"
 
 ContestHall_Text_AcceptYourPrize:
-	.string "ANIMATRICE: Tenez!\nVoici votre prix!$"
+	.string "Animatrice: Tenez!\nVoici votre prix!$"
 
 ContestHall_Text_ConferRibbonAsPrize:
-	.string "Pour récompenser votre victoire,\nvoici ce RUBAN!$"
+	.string "Pour récompenser votre victoire,\nvoici ce Ruban!$"
 
 ContestHall_Text_ReceivedRibbon:
-	.string "{PLAYER} reçoit un RUBAN.$"
+	.string "{PLAYER} reçoit un Ruban.$"
 
 ContestHall_Text_PutRibbonOnMon:
-	.string "{PLAYER} met le RUBAN sur\n{STR_VAR_1}.$"
+	.string "{PLAYER} met le Ruban sur\n{STR_VAR_1}.$"
 
 ContestHall_Text_PickUpPrizeAtCounterLater:
 	.string "Venez chercher votre prix plus tard\nà l'accueil.\lJ'espère vous revoir bientôt!$"
@@ -1497,7 +1497,7 @@ ContestHall_Text_OnlyRegister4Players:
 	.string "Would you like to take part?$"
 
 LilycoveCity_ContestLobby_Text_ProgressWillBeSaved:
-	.string "Avant de débuter un CONCOURS,\nil faut sauvegarder sa partie.$"
+	.string "Avant de débuter un Concours,\nil faut sauvegarder sa partie.$"
 
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime:
 	.string "Nous espérons vous compter parmi\nnos participants une prochaine fois.$"
@@ -1533,7 +1533,7 @@ LilycoveCity_ContestLobby_Text_TransmissionError:
 	.string "Erreur de transmission…$"
 
 LilycoveCity_ContestLobby_Text_PlayersChoseDifferentContest:
-	.string "Vous avez peut-être choisi un\nCONCOURS différent des autres joueurs.$"
+	.string "Vous avez peut-être choisi un\nConcours différent des autres joueurs.$"
 
 LilycoveCity_ContestLobby_Text_PlayersMadeDifferentChoice:
 	.string "Vous avez peut-être fait un choix\ndifférent des autres joueurs.$"
@@ -1552,64 +1552,64 @@ LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain:
 	.string "Please try again.$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNumX:
-	.string "Je vais inscrire votre POKéMON au\nCONCOURS.\pVotre POKéMON sera le concurrent Nº {STR_VAR_2}.$"
+	.string "Je vais inscrire votre Pokémon au\nConcours.\pVotre Pokémon sera le concurrent Nº {STR_VAR_2}.$"
 
 LilycoveCity_ContestLobby_Text_ContestBeginShortly:
-	.string "Le CONCOURS va bientôt débuter.$"
+	.string "Le Concours va bientôt débuter.$"
 
 LilycoveCity_ContestLobby_Text_LinkContestReception:
-	.string "Bienvenue. Vous êtes à la réception\ndes CONCOURS POKéMON en link.\pVous pouvez participer aux CONCOURS\navec un ou plusieurs amis.$"
+	.string "Bienvenue. Vous êtes à la réception\ndes Concours Pokémon en link.\pVous pouvez participer aux Concours\navec un ou plusieurs amis.$"
 
 LilycoveCity_ContestLobby_Text_WhichTopic2:
 	.string "A quel sujet?$"
 
 LilycoveCity_ContestLobby_Text_EnterContest3:
-	.string "Voulez-vous participer à un CONCOURS?$"
+	.string "Voulez-vous participer à un Concours?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichContest3:
-	.string "Quel CONCOURS choisissez-vous?$"
+	.string "Quel Concours choisissez-vous?$"
 
 LilycoveCity_ContestLobby_Text_MonInNoCondition2:
-	.string "Votre POKéMON n'est pas en \nétat de participer à un CONCOURS…$"
+	.string "Votre Pokémon n'est pas en \nétat de participer à un Concours…$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart2:
-	.string "Un OEUF ne peut malheureusement pas\nparticiper à un CONCOURS POKéMON.$"
+	.string "Un Œuf ne peut malheureusement pas\nparticiper à un Concours Pokémon.$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon3:
-	.string "Quel POKéMON choisissez-vous?$"
+	.string "Quel Pokémon choisissez-vous?$"
 
 LilycoveCity_ContestLobby_Text_PleaseDecideLinkLeader:
-	.string "Veuillez choisir lequel de vous\ndeux sera le MENEUR.\pL'autre joueur devra ensuite\nchoisir «JOINDRE».$"
+	.string "Veuillez choisir lequel de vous\ndeux sera le Meneur.\pL'autre joueur devra ensuite\nchoisir «Joindre».$"
 
 LilycoveCity_ContestLobby_Text_PlayerAt4PCounterUseGMode:
-	.string "Au moins un joueur est entré en\nutilisant la réception 4-joueurs.\pQuatre joueurs doivent être connectés\navec des câbles GBA Game Link.\pQuand tous les joueurs sont prêts,\nsélectionnez MODE-G (MODE GLOBAL)\let enregistrez-vous de nouveau.$"
+	.string "Au moins un joueur est entré en\nutilisant la réception 4-joueurs.\pQuatre joueurs doivent être connectés\navec des câbles GBA Game Link.\pQuand tous les joueurs sont prêts,\nsélectionnez Mode-G (Mode Global)\let enregistrez-vous de nouveau.$"
 
 LilycoveCity_ContestLobby_Text_ExplainLinkContest:
-	.string "C'est un CONCOURS pour deux à quatre\njoueurs connectés avec des câbles GBA\lGame Link ou des adaptateurs sans fil.\pLes participants doivent d'abord\nchoisir le mode auquel ils\lveulent jouer.\pIl y a deux modes différents.\pLe MODE-E (MODE EMERAUDE) est pour\ndeux à quatre joueurs ayant chacun une\lcartouche de jeu POKéMON Emeraude.\pLe MODE-G (MODE GLOBAL) est seulement\npour quatre joueurs ayant chacun une\pcartouche de jeu POKéMON Emeraude,\nRubis ou Saphir.\pLes joueurs doivent discuter ensemble\ndu mode qu'ils veulent utiliser et\lchoisir ensuite le même.\pL'inscription se termine une fois que\ntous les joueurs ont choisi le même\lCONCOURS dans le même mode.\pAprès ça, le CONCOURS débute\nnormalement.$"
+	.string "C'est un Concours pour deux à quatre\njoueurs connectés avec des câbles GBA\lGame Link ou des adaptateurs sans fil.\pLes participants doivent d'abord\nchoisir le mode auquel ils\lveulent jouer.\pIl y a deux modes différents.\pLe Mode-E (Mode Émeraude) est pour\ndeux à quatre joueurs ayant chacun une\lcartouche de jeu Pokémon Émeraude.\pLe Mode-G (Mode Global) est seulement\npour quatre joueurs ayant chacun une\pcartouche de jeu Pokémon Émeraude,\nRubis ou Saphir.\pLes joueurs doivent discuter ensemble\ndu mode qu'ils veulent utiliser et\lchoisir ensuite le même.\pL'inscription se termine une fois que\ntous les joueurs ont choisi le même\lConcours dans le même mode.\pAprès ça, le Concours débute\nnormalement.$"
 
 LilycoveCity_ContestLobby_Text_ExplainEMode:
-	.string "Dans le MODE-E (MODE EMERAUDE),\nun CONCOURS LINK prend place avec\ldeux à quatre joueurs ayant chacun\lune cartouche de jeu POKéMON Emeraude.\pLes joueurs doivent être connectés en\nutilisant des câbles GBA Game Link ou\ldes adaptateurs sans fil.\pS'il y a moins de quatre joueurs, des\nDRESSEURS se trouvant dans le hall\lviendront pour compléter la partie.\pVeuillez noter que le MODE-E n'est\npas disponible dans POKéMON Rubis\lou Saphir.$"
+	.string "Dans le Mode-E (Mode Émeraude),\nun Concours Link prend place avec\ldeux à quatre joueurs ayant chacun\lune cartouche de jeu Pokémon Émeraude.\pLes joueurs doivent être connectés en\nutilisant des câbles GBA Game Link ou\ldes adaptateurs sans fil.\pS'il y a moins de quatre joueurs, des\nDresseurs se trouvant dans le hall\lviendront pour compléter la partie.\pVeuillez noter que le Mode-E n'est\npas disponible dans Pokémon Rubis\lou Saphir.$"
 
 LilycoveCity_ContestLobby_Text_ExplainGMode:
-	.string "Le MODE-G (MODE GLOBAL) est\nspécifiquement conçu pour quatre\pjoueurs connectés avec des\ncâbles GBA Game Link.\pChaque joueur doit utiliser une\ncartouche de jeu POKéMON Emeraude,\lRubis ou Saphir.\pLe CONCOURS commence dès que\ntous les joueurs ont choisi MODE-G\l(POKéMON Emeraude) ou sont\lentrés en passant par la réception\l4-joueurs (POKéMON Rubis ou Saphir).$"
+	.string "Le Mode-G (Mode Global) est\nspécifiquement conçu pour quatre\pjoueurs connectés avec des\ncâbles GBA Game Link.\pChaque joueur doit utiliser une\ncartouche de jeu Pokémon Émeraude,\lRubis ou Saphir.\pLe Concours commence dès que\ntous les joueurs ont choisi Mode-G\l(Pokémon Émeraude) ou sont\lentrés en passant par la réception\l4-joueurs (Pokémon Rubis ou Saphir).$"
 
 LilycoveCity_ContestLobby_Text_NoWirelessAdapterInGMode:
-	.string "Je suis terriblement désolée.\pLe MODE-G ne fonctionne pas avec\nles adaptateurs sans fil.\pVeuillez sélectionner le MODE-E ou\nessayez avec des câbles GBA Game Link.$"
+	.string "Je suis terriblement désolée.\pLe Mode-G ne fonctionne pas avec\nles adaptateurs sans fil.\pVeuillez sélectionner le Mode-E ou\nessayez avec des câbles GBA Game Link.$"
 
 LilycoveCity_ContestLobby_Text_WhichContestMode:
-	.string "A quel MODE CONCOURS\nvoulez-vous participer?$"
+	.string "A quel Mode Concours\nvoulez-vous participer?$"
 
 ContestHall_Text_GettingStartedWireless:
-	.string "ANIMATRICE: Votre attention! Je n'ai\nqu'un mot à dire: {STR_VAR_2}! Que le\lCONCOURS en link avec 4 joueurs\lcommence!$"
+	.string "Animatrice: Votre attention! Je n'ai\nqu'un mot à dire: {STR_VAR_2}! Que le\lConcours en link avec 4 joueurs\lcommence!$"
 
 ContestHall_Text_ParticipantsAsFollows:
-	.string "Voici les DRESSEURS en compétition\net leurs POKéMON:$"
+	.string "Voici les Dresseurs en compétition\net leurs Pokémon:$"
 
 ContestHall_Text_WeveSeenContestants:
-	.string "ANIMATRICE: Nous venons de voir les\nquatre concurrents POKéMON.\pMaintenant, c'est le jugement\npréliminaire!$"
+	.string "Animatrice: Nous venons de voir les\nquatre concurrents Pokémon.\pMaintenant, c'est le jugement\npréliminaire!$"
 
 ContestHall_Text_AudienceWillVote:
-	.string "Les membres du public vont choisir\nleurs concurrents POKéMON préférés.$"
+	.string "Les membres du public vont choisir\nleurs concurrents Pokémon préférés.$"
 
 ContestHall_Text_LetVotingBegin:
 	.string "N'attendons pas une minute de plus, que\nle vote commence!$"

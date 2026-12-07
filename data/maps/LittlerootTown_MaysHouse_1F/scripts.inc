@@ -339,24 +339,24 @@ RivalsHouse_1F_Text_OhYoureTheNewNeighbor:
 RivalsHouse_1F_Text_LikeChildLikeFather:
 	.string "Les chiens ne font pas des chats.\p"
 	.string "Mon mari est aussi passionné de\n"
-	.string "POKéMON que l'est notre enfant.\p"
-	.string "S'il n'est pas dans son LABO, il est\n"
+	.string "Pokémon que l'est notre enfant.\p"
+	.string "S'il n'est pas dans son Labo, il est\n"
 	.string "quelque part dans l'herbe à fouiller.$"
 
 RivalsHouse_1F_Text_TooBusyToNoticeVisit:
 	.string "{RIVAL}!\p"
 	.string "Je suppose que notre enfant s'occupe\n"
-	.string "de ses POKéMON et n'a pas le temps\l"
+	.string "de ses Pokémon et n'a pas le temps\l"
 	.string "de discuter avec toi, {PLAYER}{KUN}.$"
 
 RivalsHouse_1F_Text_WentOutToRoute103:
-	.string "Oh, {RIVAL} doit être sur la ROUTE 103.\p"
+	.string "Oh, {RIVAL} doit être sur la Route 103.\p"
 	.string "Ça doit venir de son père.\n"
 	.string "{RIVAL} ne tient pas en place non plus.$"
 
 RivalsHouse_1F_Text_ShouldGoHomeEverySoOften:
 	.string "Je trouve ça merveilleux de voyager\n"
-	.string "avec des POKéMON.\p"
+	.string "avec des Pokémon.\p"
 	.string "Mais tu devrais revenir à la maison de\n"
 	.string "temps en temps pour éviter que ta\l"
 	.string "maman ne s'inquiète.\p"
@@ -417,4 +417,4 @@ RivalsHouse_1F_Text_BrendanWhoAreYou:
 RivalsHouse_1F_Text_DoYouHavePokemon:
 	.string "Salut, toi!\p"
 	.string "Est-ce que tu as déjà des\n"
-	.string "POKéMON à toi?$"
+	.string "Pokémon à toi?$"

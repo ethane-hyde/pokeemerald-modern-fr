@@ -941,7 +941,7 @@ BattleFrontier_BattleTowerLobby_Text_DidntSaveBeforeQuitting:
 
 BattleFrontier_BattleTowerLobby_Text_CongratsBeatenSeven:
 	.string "Félicitations!\n"
-	.string "Vous avez battu les sept DRESSEURS!\p"
+	.string "Vous avez battu les sept Dresseurs!\p"
 	.string "$"
 
 @ Unused
@@ -974,25 +974,25 @@ BattleFrontier_BattleTowerLobby_Text_WeveBeenWaitingForYou:
 
 BattleFrontier_BattleTowerLobby_Text_ProgressWillBeSaved:
 	.string "Vous devez sauvegarder avant d'entrer\n"
-	.string "dans une SALLE DE COMBAT. Patientez.$"
+	.string "dans une Salle de Combat. Patientez.$"
 
 BattleFrontier_BattleTowerLobby_Text_AboutToFace50thTrainer:
 	.string "Vous êtes sur le point d'affronter le\n"
-	.string "50{SUPER_E} DRESSEUR.\p"
-	.string "A partir de maintenant, quand vous\n"
-	.string "battrez sept DRESSEURS à la suite\p"
-	.string "avec un POKéMON différent, il recevra\n"
-	.string "un RUBAN commémoratif.\p"
+	.string "50{SUPER_E} Dresseur.\p"
+	.string "À partir de maintenant, quand vous\n"
+	.string "battrez sept Dresseurs à la suite\p"
+	.string "avec un Pokémon différent, il recevra\n"
+	.string "un Ruban commémoratif.\p"
 	.string "Bonne chance!$"
 
 BattleFrontier_BattleTowerLobby_Text_HereAreSomeRibbons:
-	.string "Voici des RUBANS pour avoir battu\n"
-	.string "sept DRESSEURS costauds à la suite.\p"
-	.string "{PLAYER} reçoit des RUBANS!$"
+	.string "Voici des Rubans pour avoir battu\n"
+	.string "sept Dresseurs costauds à la suite.\p"
+	.string "{PLAYER} reçoit des Rubans!$"
 
 BattleFrontier_BattleTowerLobby_Text_PutRibbonOnMons:
-	.string "{PLAYER} met les RUBANS sur les\n"
-	.string "POKéMON ayant relevé le défi.$"
+	.string "{PLAYER} met les Rubans sur les\n"
+	.string "Pokémon ayant relevé le défi.$"
 
 BattleFrontier_BattleTowerLobby_Text_DescribeFeelingsAboutBattleTower:
 	.string "Bonjour, bonjour!\n"
@@ -1034,9 +1034,9 @@ BattleFrontier_BattleTowerLobby_Text_WinsInRowRecorded:
 	.string "embarrassant!$"
 
 BattleFrontier_BattleTowerLobby_Text_CanLeaveUntilLossOrSevenWins:
-	.string "Une fois dans la TOUR DE COMBAT,\n"
+	.string "Une fois dans la Tour de Combat,\n"
 	.string "tu ne peux pas sortir avant de perdre\l"
-	.string "ou de battre sept DRESSEURS à la suite.\p"
+	.string "ou de battre sept Dresseurs à la suite.\p"
 	.string "T'as intérêt à te motiver sérieusement\n"
 	.string "avant de décider de relever le défi.$"
 
@@ -1073,12 +1073,12 @@ BattleFrontier_BattleTowerLobby_Text_PleaseSelectMons:
 	.string "to enter.$"
 
 BattleFrontier_BattleTowerLobby_Text_OkayToSaveBeforeEntering:
-	.string "Avant d'accéder à une SALLE DE COMBAT,\n"
+	.string "Avant d'accéder à une Salle de Combat,\n"
 	.string "votre partie doit être sauvegardée. OK?$"
 
 BattleFrontier_BattleTowerLobby_Text_ShowYouToBattleRoom:
-	.string "Je vais vous mener à votre SALLE DE\n"
-	.string "COMBAT {STR_VAR_1}.$"
+	.string "Je vais vous mener à votre Salle de\n"
+	.string "Combat {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_RecordLastMatch:
 	.string "J'enregistre le dernier combat dans la\n"
@@ -1116,13 +1116,13 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Singles:
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenSingles:
 	.string "Je regrette!\p"
-	.string "Vous n'avez pas trois POKéMON\n"
+	.string "Vous n'avez pas trois Pokémon\n"
 	.string "aptes à participer.\p"
-	.string "Il vous faut trois POKéMON différents\n"
+	.string "Il vous faut trois Pokémon différents\n"
 	.string "pour participer.\p"
 	.string "Ils doivent aussi tenir des objets\n"
 	.string "différents.\p"
-	.string "Les OEUFS{STR_VAR_1} inaptes au combat.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
 	.string "Revenez me voir quand vous aurez\n"
 	.string "ce qu'il faut.$"
 
@@ -1137,13 +1137,13 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Doubles:
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenDoubles:
 	.string "Je regrette!\p"
-	.string "Vous n'avez pas quatre POKéMON\n"
+	.string "Vous n'avez pas quatre Pokémon\n"
 	.string "aptes à participer.\p"
-	.string "Il vous faut quatre POKéMON différents\n"
+	.string "Il vous faut quatre Pokémon différents\n"
 	.string "pour participer.\p"
 	.string "Ils doivent aussi tenir des objets\n"
 	.string "différents.\p"
-	.string "Les OEUFS{STR_VAR_1} inaptes au combat.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
 	.string "Revenez me voir quand vous aurez\n"
 	.string "ce qu'il faut.$"
 
@@ -1158,20 +1158,20 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Multis:
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenMultis:
 	.string "Je regrette!\p"
-	.string "Vous n'avez pas deux POKéMON\n"
+	.string "Vous n'avez pas deux Pokémon\n"
 	.string "aptes à participer.\p"
-	.string "Il vous faut deux POKéMON différents\n"
+	.string "Il vous faut deux Pokémon différents\n"
 	.string "pour participer.\p"
 	.string "Ils doivent aussi tenir des objets\n"
 	.string "différents.\p"
-	.string "Les OEUFS{STR_VAR_1} inaptes au combat.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
 	.string "Revenez me voir quand vous aurez\n"
 	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomSingleBattle:
-	.string "Bienvenue dans la TOUR DE COMBAT!\p"
+	.string "Bienvenue dans la Tour de Combat!\p"
 	.string "Ici, nous mettons à l'épreuve\n"
-	.string "le talent des DRESSEURS!\p"
+	.string "le talent des Dresseurs!\p"
 	.string "Je serai votre guide dans les\n"
 	.string "SALLES DE COMBAT SOLO!$"
 
@@ -1181,27 +1181,27 @@ BattleFrontier_BattleTowerLobby_Text_TakeSinglesChallenge:
 
 BattleFrontier_BattleTowerLobby_Text_ExplainSinglesChallenge:
 	.string "Les SALLES DE COMBAT SOLO de la TOUR\n"
-	.string "DE COMBAT sont consacrées aux COMBATS\l"
-	.string "SOLO avec trois POKéMON.\p"
-	.string "Il y a de nombreuses SALLES DE COMBAT\n"
+	.string "De Combat sont consacrées aux Combats\l"
+	.string "Solo avec trois Pokémon.\p"
+	.string "Il y a de nombreuses Salles de Combat\n"
 	.string "SOLO dans la TOUR DE COMBAT.\p"
-	.string "Dans chaque SALLE DE COMBAT SOLO, sept\n"
-	.string "DRESSEURS sont prêts à vous défier.\p"
+	.string "Dans chaque Salle de Combat Solo, sept\n"
+	.string "Dresseurs sont prêts à vous défier.\p"
 	.string "Battez-les tous et vous recevrez des\n"
-	.string "POINTS DE COMBAT.\p"
+	.string "Points de Combat.\p"
 	.string "Vous pouvez aussi faire une pause\n"
 	.string "et sauvegarder pendant un défi.\p"
 	.string "Assurez-vous de bien sauvegarder, ou\n"
 	.string "vous ne pourrez pas reprendre le défi.$"
 
 BattleFrontier_BattleTowerLobby_Text_SelectThreeMons:
-	.string "Veuillez choisir les trois POKéMON que\n"
+	.string "Veuillez choisir les trois Pokémon que\n"
 	.string "vous souhaitez inscrire.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeDoubleBattle:
-	.string "Bienvenue dans la TOUR DE COMBAT!\p"
+	.string "Bienvenue dans la Tour de Combat!\p"
 	.string "Ici, nous mettons à l'épreuve\n"
-	.string "le talent des DRESSEURS!\p"
+	.string "le talent des Dresseurs!\p"
 	.string "Je serai votre guide dans les\n"
 	.string "SALLES DE COMBAT DUO!$"
 
@@ -1211,27 +1211,27 @@ BattleFrontier_BattleTowerLobby_Text_TakeDoublesChallenge:
 
 BattleFrontier_BattleTowerLobby_Text_ExplainDoublesChallenge:
 	.string "Les SALLES DE COMBAT DUO de la TOUR\n"
-	.string "DE COMBAT sont consacrées aux COMBATS\l"
-	.string "DUO avec quatre POKéMON.\p"
-	.string "Il y a de nombreuses SALLES DE COMBAT\n"
+	.string "De Combat sont consacrées aux Combats\l"
+	.string "Duo avec quatre Pokémon.\p"
+	.string "Il y a de nombreuses Salles de Combat\n"
 	.string "DUO dans la TOUR DE COMBAT.\p"
-	.string "Dans chaque SALLE DE COMBAT DUO, sept\n"
-	.string "DRESSEURS sont prêts à vous défier.\p"
+	.string "Dans chaque Salle de Combat Duo, sept\n"
+	.string "Dresseurs sont prêts à vous défier.\p"
 	.string "Battez-les tous et vous recevrez des\n"
-	.string "POINTS DE COMBAT.\p"
+	.string "Points de Combat.\p"
 	.string "Vous pouvez aussi faire une pause\n"
 	.string "et sauvegarder pendant un défi.\p"
 	.string "Assurez-vous de bien sauvegarder, ou\n"
 	.string "vous ne pourrez pas reprendre le défi.$"
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectFourMons:
-	.string "Veuillez choisir les quatre POKéMON que\n"
+	.string "Veuillez choisir les quatre Pokémon que\n"
 	.string "vous souhaitez inscrire.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeMultiBattle:
-	.string "Bienvenue dans la TOUR DE COMBAT!\p"
+	.string "Bienvenue dans la Tour de Combat!\p"
 	.string "Ici, nous mettons à l'épreuve\n"
-	.string "le talent des DRESSEURS!\p"
+	.string "le talent des Dresseurs!\p"
 	.string "Je serai votre guide dans les\n"
 	.string "SALLES DE COMBAT MULTI!$"
 
@@ -1241,19 +1241,19 @@ BattleFrontier_BattleTowerLobby_Text_TakeMultisChallenge:
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge:
 	.string "Les SALLES DE COMBAT MULTI de la TOUR\n"
-	.string "DE COMBAT sont consacrées aux COMBATS\l"
-	.string "MULTI.\p"
-	.string "Pour les COMBATS MULTI, vous devez\n"
-	.string "faire équipe avec un DRESSEUR de la\l"
-	.string "TOUR et avoir deux POKéMON chacun.\p"
-	.string "Dans le SALON DE COMBAT de la TOUR,\n"
+	.string "De Combat sont consacrées aux Combats\l"
+	.string "Multi.\p"
+	.string "Pour les Combats Multi, vous devez\n"
+	.string "faire équipe avec un Dresseur de la\l"
+	.string "Tour et avoir deux Pokémon chacun.\p"
+	.string "Dans le Salon de Combat de la Tour,\n"
 	.string "vous pouvez rencontrer d'autres\l"
-	.string "DRESSEURS.\p"
-	.string "Vous devez y trouver le DRESSEUR qui\n"
-	.string "sera votre partenaire de COMBAT MULTI.\p"
+	.string "Dresseurs.\p"
+	.string "Vous devez y trouver le Dresseur qui\n"
+	.string "sera votre partenaire de Combat Multi.\p"
 	.string "Vous devez ensuite vous rendre dans\n"
 	.string "une SALLE DE COMBAT MULTI.\p"
-	.string "Dans chaque SALLE DE COMBAT MULTI,\n"
+	.string "Dans chaque Salle de Combat Multi,\n"
 	.string "sept équipes sont prêtes à vous défier.\p"
 	.string "Battez-les toutes et vous recevrez\n"
 	.string "des POINTS DE COMBAT.\p"
@@ -1263,13 +1263,13 @@ BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge:
 	.string "vous ne pourrez pas reprendre le défi.$"
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons:
-	.string "Veuillez choisir les deux POKéMON que\n"
+	.string "Veuillez choisir les deux Pokémon que\n"
 	.string "vous souhaitez inscrire.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeLinkMultiBattle:
-	.string "Bienvenue dans la TOUR DE COMBAT!\p"
+	.string "Bienvenue dans la Tour de Combat!\p"
 	.string "Ici, nous mettons à l'épreuve\n"
-	.string "le talent des DRESSEURS!\p"
+	.string "le talent des Dresseurs!\p"
 	.string "Je serai votre guide dans les\n"
 	.string "SALLES DE COMBAT MULTI LINK.$"
 
@@ -1279,29 +1279,29 @@ BattleFrontier_BattleTowerLobby_Text_TakeLinkMultisChallenge:
 
 BattleFrontier_BattleTowerLobby_Text_ExplainLinkMultisChallenge:
 	.string "Les SALLES DE COMBAT MULTI LINK de la\n"
-	.string "TOUR DE COMBAT sont consacrées aux\l"
-	.string "COMBATS MULTI LINK avec un ami.\p"
+	.string "Tour de Combat sont consacrées aux\l"
+	.string "Combats Multi Link avec un ami.\p"
 	.string "Vous devez vous connecter avec un ami\n"
 	.string "à l'aide d'adaptateurs sans fil ou d'un\l"
 	.string "câble Game Boy Advance Game Link.\p"
 	.string "Vous devez faire équipe avec votre ami\n"
-	.string "et inscrire deux POKéMON différents.\p"
-	.string "Il y a de nombreuses SALLES DE COMBAT\n"
+	.string "et inscrire deux Pokémon différents.\p"
+	.string "Il y a de nombreuses Salles de Combat\n"
 	.string "MULTI LINK dans la TOUR DE COMBAT.\p"
-	.string "Dans chaque SALLE DE COMBAT MULTI\n"
-	.string "LINK, sept équipes sont prêtes à vous\l"
+	.string "Dans chaque Salle de Combat Multi\n"
+	.string "Link, sept équipes sont prêtes à vous\l"
 	.string "défier.\p"
 	.string "Battez-les toutes et vous recevrez\n"
 	.string "des POINTS DE COMBAT.\p"
-	.string "Contrairement aux autres SALLES, vous\n"
+	.string "Contrairement aux autres Salles, vous\n"
 	.string "ne pouvez pas faire de pause dans une\l"
 	.string "SALLE DE COMBAT MULTI LINK.\p"
 	.string "Une fois le défi commencé, vous devez\n"
-	.string "faire sept COMBATS MULTI LINK à la\l"
+	.string "faire sept Combats Multi Link à la\l"
 	.string "suite sans vous arrêter.$"
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons2:
-	.string "Veuillez choisir les deux POKéMON que\n"
+	.string "Veuillez choisir les deux Pokémon que\n"
 	.string "vous souhaitez inscrire.$"
 
 @ Unused
@@ -1318,11 +1318,11 @@ BattleFrontier_BattleTowerLobby_Text_LinkMultiOnlyForTwoPlayers:
 
 BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMon:
 	.string "Votre partenaire a également choisi le\n"
-	.string "POKéMON {STR_VAR_1}.$"
+	.string "Pokémon {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMons:
 	.string "Votre partenaire a également choisi les\n"
-	.string "POKéMON {STR_VAR_1} et {STR_VAR_2}.$"
+	.string "Pokémon {STR_VAR_1} et {STR_VAR_2}.$"
 
 BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlMode:
 	.string "Votre partenaire a choisi un niveau\n"
@@ -1343,7 +1343,7 @@ BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMons:
 	.string "Pokémon {STR_VAR_1} and {STR_VAR_2}.$"
 
 BattleFrontier_BattleTowerLobby_Text_ChooseDifferentMonsMatchLvlMode:
-	.string "Choisissez deux POKéMON autres que\n"
+	.string "Choisissez deux Pokémon autres que\n"
 	.string "ceux de votre partenaire et le même\l"
 	.string "niveau puis inscrivez-vous de nouveau.$"
 
@@ -1353,61 +1353,61 @@ BattleFrontier_BattleTowerLobby_Text_SaveGameBeforeShowingIn:
 
 BattleFrontier_BattleTowerLobby_Text_CongratsDefeatedMaiden:
 	.string "Félicitations!\n"
-	.string "Vous avez battu l'AS DU SALON et\l"
-	.string "balayé sept DRESSEURS!$"
+	.string "Vous avez battu l'As du Salon et\l"
+	.string "balayé sept Dresseurs!$"
 
 BattleFrontier_BattleTowerLobby_Text_AwardYouTheseBattlePoints:
 	.string "Votre talent incommensurable va être\n"
-	.string "récompensé par des POINTS DE COMBATS.$"
+	.string "récompensé par des Points de Combats.$"
 
 BattleFrontier_Text_ObtainedXBattlePoints:
 	.string "{PLAYER} reçoit {STR_VAR_1} POINT(S) DE COMBAT.$"
 
 BattleFrontier_BattleTowerLobby_Text_RulesAreListed:
-	.string "Règles de la TOUR DE COMBAT.$"
+	.string "Règles de la Tour de Combat.$"
 
 BattleFrontier_BattleTowerLobby_Text_ReadWhichHeading:
 	.string "Quel chapitre voulez-vous lire?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainTowerRules:
-	.string "La TOUR DE COMBAT accueille quatre\n"
-	.string "types de combats: COMBAT SOLO, COMBAT\l"
+	.string "La Tour de Combat accueille quatre\n"
+	.string "types de combats: Combat Solo, Combat\l"
 	.string "DUO, COMBAT MULTI et COMBAT MULTI\l"
-	.string "LINK.\p"
-	.string "Il y a des SALLES DE COMBAT différentes\n"
+	.string "Link.\p"
+	.string "Il y a des Salles de Combat différentes\n"
 	.string "pour chaque type de combat.\p"
 	.string "Présentez-vous au guichet offrant le\n"
 	.string "type de combat que vous voulez faire.$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMonRules:
-	.string "Selon la SALLE DE COMBAT que vous\n"
+	.string "Selon la Salle de Combat que vous\n"
 	.string "choisissez, vous devez avoir un nombre\l"
-	.string "différent de POKéMON.\p"
-	.string "Pour un COMBAT SOLO, il faut trois\n"
-	.string "POKéMON.\p"
-	.string "Il en faut quatre pour les COMBATS DUO\n"
-	.string "et deux pour les modes MULTI.$"
+	.string "différent de Pokémon.\p"
+	.string "Pour un Combat Solo, il faut trois\n"
+	.string "Pokémon.\p"
+	.string "Il en faut quatre pour les Combats Duo\n"
+	.string "et deux pour les modes Multi.$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainSalonRules:
-	.string "Pour les COMBATS MULTI, vous devez\n"
+	.string "Pour les Combats Multi, vous devez\n"
 	.string "faire équipe avec un partenaire à\l"
-	.string "choisir dans le SALON DE COMBAT.\p"
+	.string "choisir dans le Salon de Combat.\p"
 	.string "Pour choisir le partenaire adéquat,\n"
-	.string "examinez ses POKéMON et leurs\l"
+	.string "examinez ses Pokémon et leurs\l"
 	.string "capacités.\p"
 	.string "Après sept victoires à la suite, vous\n"
 	.string "pouvez changer de partenaire.$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMultiLinkRules:
-	.string "En COMBAT MULTI LINK, deux amis\n"
+	.string "En Combat Multi Link, deux amis\n"
 	.string "peuvent faire équipe.\p"
 	.string "Vous devez vous connecter avec des\n"
 	.string "adaptateurs sans fil ou un câble\l"
 	.string "Game Boy Advance Game Link.\p"
-	.string "Vous devez choisir deux POKéMON au\n"
+	.string "Vous devez choisir deux Pokémon au\n"
 	.string "guichet d'inscription.\p"
-	.string "Ces POKéMON doivent être différents de\n"
+	.string "Ces Pokémon doivent être différents de\n"
 	.string "ceux de votre partenaire.\p"
-	.string "Contrairement aux autres SALLES, vous\n"
+	.string "Contrairement aux autres Salles, vous\n"
 	.string "ne pouvez pas faire de pause dans une\l"
 	.string "SALLE DE COMBAT MULTI LINK.$"

@@ -19,7 +19,7 @@ SootopolisCity_House2_EventScript_DontKnowAboutOrbs::
 	return
 
 SootopolisCity_House2_Text_DidYouKnowAboutMtPyreOrbs:
-	.string "MONT MEMORIA…\p"
+	.string "Mont Mémoria…\p"
 	.string "Au sommet reposent deux orbes\n"
 	.string "l'un à côté de l'autre. Tu le savais?$"
 

@@ -575,11 +575,11 @@ LilycoveCity_PokemonTrainerFanClub_Text_HeardAboutYouImYourFan:
 	.string "J'ai appris la nouvelle!\n"
 	.string "Quelle force tu as, n'est-ce pas?\p"
 	.string "Ici, c'est toujours à qui va découvrir\n"
-	.string "le DRESSEUR le plus fort.\p"
+	.string "le Dresseur le plus fort.\p"
 	.string "Alors, quand j'ai entendu parler de toi,\n"
 	.string "j'ai décidé d'être ton fan!\p"
 	.string "J'espère que tu vas continuer à te\n"
-	.string "battre contre de puissants DRESSEURS.\p"
+	.string "battre contre de puissants Dresseurs.\p"
 	.string "Comme ça, on verra encore plus\n"
 	.string "de super combats.\p"
 	.string "Et les autres ici pourront voir\n"
@@ -598,10 +598,10 @@ LilycoveCity_PokemonTrainerFanClub_Text_OthersDontKnowYoureTheBest:
 	.string "Montre-leur que t'as du cran!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainersPowerIsOutOfTheOrdinary:
-	.string "J'aime pas dire ça, mais le DRESSEUR\n"
+	.string "J'aime pas dire ça, mais le Dresseur\n"
 	.string "dont tout le monde parle, c'est\l"
 	.string "{STR_VAR_1}. Pas de doute là-dessus!\p"
-	.string "La puissance de ce DRESSEUR…\n"
+	.string "La puissance de ce Dresseur…\n"
 	.string "C'est exceptionnel!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsBestNoOneWantsToListen:
@@ -611,11 +611,11 @@ LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsBestNoOneWantsToListen:
 
 LilycoveCity_PokemonTrainerFanClub_Text_HearingAboutToughNewTrainer:
 	.string "J'ai entendu parler d'un tout nouveau\n"
-	.string "DRESSEUR, très puissant.\p"
-	.string "Il paraît que ce DRESSEUR bat même\n"
+	.string "Dresseur, très puissant.\p"
+	.string "Il paraît que ce Dresseur bat même\n"
 	.string "les CHAMPIONS D'ARENES.\p"
 	.string "Tu as entendu parler de ce nouveau\n"
-	.string "DRESSEUR?$"
+	.string "Dresseur?$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ImPullingForYou:
 	.string "Oh!\n"
@@ -625,7 +625,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_ImPullingForYou:
 
 LilycoveCity_PokemonTrainerFanClub_Text_BrawlyNoImYourFan:
 	.string "Oh…\n"
-	.string "BASTIEN…\p"
+	.string "Bastien…\p"
 	.string "Oh, non! Attends!\n"
 	.string "C'est pas juste! Non, non et non!\p"
 	.string "Je suis ta fan envers et contre tout!\p"
@@ -634,18 +634,18 @@ LilycoveCity_PokemonTrainerFanClub_Text_BrawlyNoImYourFan:
 
 LilycoveCity_PokemonTrainerFanClub_Text_ICantHelpLikingBrawly:
 	.string "Je ne peux rien y faire. Je ne peux\n"
-	.string "qu'aimer BASTIEN…$"
+	.string "qu'aimer Bastien…$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_NobodyUnderstandsBrawly:
 	.string "Personne ne comprend le charme de\n"
-	.string "BASTIEN…\p"
+	.string "Bastien…\p"
 	.string "Ça m'est égal!\p"
 	.string "Même si je suis la seule, je vais\n"
-	.string "continuer à supporter BASTIEN!$"
+	.string "continuer à supporter Bastien!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_MyFavoriteTrainerIsBrawly:
 	.string "Peu importe ce qu'en disent les autres,\n"
-	.string "mon DRESSEUR préféré, c'est le\l"
+	.string "mon Dresseur préféré, c'est le\l"
 	.string "CHAMPION D'ARENE de MYOKARA, BASTIEN!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouveSurpassedYourFather:
@@ -662,7 +662,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_YourFatherNeverGaveUpSoKeepOnBattling:
 	.string "Alors, continue à te battre!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_LongWayToGoComparedToNorman:
-	.string "NORMAN s'est battu avec plus de force,\n"
+	.string "Norman s'est battu avec plus de force,\n"
 	.string "de charisme et de sens du spectacle\l"
 	.string "que toi.\p"
 	.string "Même si les gens disent que ta\n"
@@ -672,17 +672,17 @@ LilycoveCity_PokemonTrainerFanClub_Text_LongWayToGoComparedToNorman:
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouAndNormanAreDifferent:
 	.string "Tu commences à inspirer le respect,\n"
-	.string "comme NORMAN.\p"
+	.string "comme Norman.\p"
 	.string "Mais il y a quelque chose de différent\n"
-	.string "entre NORMAN et toi.\p"
+	.string "entre Norman et toi.\p"
 	.string "Je ne peux pas te dire ce que c'est.\n"
 	.string "Tu devras le découvrir par toi-même.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WeDiscussStrongestTrainers:
 	.string "Nous tous, ici, sommes de grands\n"
-	.string "fans des combats de POKéMON.\p"
+	.string "fans des combats de Pokémon.\p"
 	.string "On débat pour savoir qui nous semble\n"
-	.string "le plus fort de tous les DRESSEURS.\p"
+	.string "le plus fort de tous les Dresseurs.\p"
 	.string "Si tu devenais célèbre, on pourrait\n"
 	.string "même devenir tes fans!$"
 
@@ -707,15 +707,15 @@ LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsReallyCoolItsJustMe:
 	.string "{STR_VAR_1} est vraiment cool, tu ne\n"
 	.string "trouves pas?\p"
 	.string "Même s'il n'y a que moi, je vais continuer\n"
-	.string "à encourager mon DRESSEUR préféré.$"
+	.string "à encourager mon Dresseur préféré.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WishThereWasTrainerLikeThat:
-	.string "Mon DRESSEUR préféré doit être…\p"
+	.string "Mon Dresseur préféré doit être…\p"
 	.string "cool…\p"
 	.string "fort…\p"
 	.string "et très sympa… \p"
 	.string "Si seulement il existait un tel\n"
-	.string "DRESSEUR!$"
+	.string "Dresseur!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WantToBeStrongLikeYou:
 	.string "Waouh! C'est {PLAYER}!\n"
@@ -755,7 +755,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_ImInYourCorner:
 
 LilycoveCity_PokemonTrainerFanClub_Text_ThinkTrainerIsNumberOne:
 	.string "Je pense que tu es un bon\n"
-	.string "DRESSEUR.\p"
+	.string "Dresseur.\p"
 	.string "Mais je pense aussi que {STR_VAR_1}\n"
 	.string "est maintenant en tête.\p"
 	.string "Ce n'est que mon humble avis.\n"
@@ -780,7 +780,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_YouBattleAttractivelyInToughSituation:
 	.string "J'ai hâte de voir le prochain combat!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsStandout:
-	.string "Parmi les DRESSEURS puissants,\n"
+	.string "Parmi les Dresseurs puissants,\n"
 	.string "{STR_VAR_1} sort du lot.\p"
 	.string "Cette force est tout simplement\n"
 	.string "anormale.\p"
@@ -790,7 +790,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsStandout:
 LilycoveCity_PokemonTrainerFanClub_Text_NoOneCanKnockYouButTrainerStronger:
 	.string "Tu es très populaire…\p"
 	.string "Tu es robuste et sensible envers les\n"
-	.string "POKéMON. Personne ne peut t'enlever ça.\p"
+	.string "Pokémon. Personne ne peut t'enlever ça.\p"
 	.string "Mais, tu sais, je crois en {STR_VAR_1}.\p"
 	.string "{STR_VAR_1} est vraiment plus balèze!\n"
 	.string "Je suis optimiste!$"

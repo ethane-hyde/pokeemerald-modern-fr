@@ -438,7 +438,7 @@ BattleFrontier_BattleTowerBattleRoom_EventScript_RetireChallenge::
 	end
 
 BattleFrontier_BattleTowerBattleRoom_Text_RestoreMonsToFullHealth:
-	.string "Je vais soigner vos POKéMON.$"
+	.string "Je vais soigner vos Pokémon.$"
 
 @ Unused
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent:
@@ -471,11 +471,11 @@ BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor7thOpponent:
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordYourBattle:
 	.string "Enregistrer le combat sur le\n"
-	.string "PASSE ZONE?$"
+	.string "Passe Zone?$"
 
 BattleFrontier_BattleTowerLobby_Text_BattleRecordedOnPass:
 	.string "Le combat de {PLAYER} a été enregistré\n"
-	.string "sur le PASSE ZONE.$"
+	.string "sur le Passe Zone.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SaveAndQuitGame:
 	.string "Voulez-vous sauvegarder la partie et\n"
@@ -487,7 +487,7 @@ BattleFrontier_BattleTowerBattleRoom_Text_SavingPleaseWait:
 
 BattleFrontier_BattleTowerBattleRoom_Text_CancelYourChallenge:
 	.string "Voulez-vous annuler le défi de la\n"
-	.string "SALLE DE COMBAT?$"
+	.string "Salle de Combat?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved::
 	.string "Une erreur est survenue.\n"
@@ -495,19 +495,19 @@ BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved::
 
 BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay:
 	.string "Vous savez…\p"
-	.string "Notre chef, l'AS DU SALON, arrive.\n"
+	.string "Notre chef, l'As du Salon, arrive.\n"
 	.string "Elle espère pouvoir vous affronter.\p"
 	.string "Elle sera ici d'une minute à l'autre.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden:
-	.string "Vous allez affronter l'AS DU SALON.\n"
+	.string "Vous allez affronter l'As du Salon.\n"
 	.string "Pouvons-nous commencer?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel:
 	.string "Bonjour…\n"
-	.string "Je m'appelle CATHY.\p"
-	.string "Je suis l'AS DU SALON et je suis la\n"
-	.string "responsable de la TOUR DE COMBAT…\p"
+	.string "Je m'appelle Cathy.\p"
+	.string "Je suis l'As du Salon et je suis la\n"
+	.string "responsable de la Tour de Combat…\p"
 	.string "Je dois dire que j'ai beaucoup entendu\n"
 	.string "parler de toi…\p"
 	.string "Ce que j'ai entendu n'était pas\n"
@@ -520,25 +520,25 @@ BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent:
 	.string "talent…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized:
-	.string "CATHY: Oh, oh…\p"
-	.string "Ton PASSE ZONE, s'il te plaît…\n"
+	.string "Cathy: Oh, oh…\p"
+	.string "Ton Passe Zone, s'il te plaît…\n"
 	.string "Ton talent doit être reconnu.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol:
-	.string "Le SYMBOLE CAPACITE a été ajouté\n"
-	.string "sur le PASSE ZONE!$"
+	.string "Le Symbole Capacité a été ajouté\n"
+	.string "sur le Passe Zone!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime:
 	.string "… … … … … …\p"
 	.string "Tu as une réelle confiance en tes\n"
-	.string "POKéMON, n'est-ce pas?\p"
+	.string "Pokémon, n'est-ce pas?\p"
 	.string "J'ai hâte de t'affronter à nouveau\n"
 	.string "et de gagner!\p"
 	.string "Je t'attendrai le temps qu'il faudra.\n"
 	.string "Nous nous reverrons, j'en suis sûre…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack:
-	.string "CATHY: Toi? Je n'étais pas sûre\n"
+	.string "Cathy: Toi? Je n'étais pas sûre\n"
 	.string "que tu reviennes me voir…\p"
 	.string "… … … … … …\p"
 	.string "Tu as gagné beaucoup de combats…\n"
@@ -551,17 +551,17 @@ BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe:
 	.string "On peut commencer?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease:
-	.string "CATHY: Eh bien, félicitations…\n"
-	.string "Ton PASSE ZONE, s'il te plaît…$"
+	.string "Cathy: Eh bien, félicitations…\n"
+	.string "Ton Passe Zone, s'il te plaît…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine:
-	.string "Le SYMBOLE CAPACITE a pris une couleur\n"
+	.string "Le Symbole Capacité a pris une couleur\n"
 	.string "dorée!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_WishICouldBattleYouAgain:
 	.string "Quel beau combat…\p"
 	.string "Je crois que je n'avais jamais autant\n"
-	.string "apprécié un combat de POKéMON…\p"
+	.string "apprécié un combat de Pokémon…\p"
 	.string "J'espère avoir l'occasion de me battre\n"
 	.string "à nouveau contre toi…$"
 

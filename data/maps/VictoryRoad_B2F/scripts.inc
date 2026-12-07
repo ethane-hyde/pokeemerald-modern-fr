@@ -70,7 +70,7 @@ VictoryRoad_B2F_Text_OwenDefeat:
 
 VictoryRoad_B2F_Text_OwenPostBattle:
 	.string "D'après les rumeurs, le p'tit môme\n"
-	.string "très fort viendrait de CLEMENTI-VILLE.$"
+	.string "très fort viendrait de Clémenti-Ville.$"
 
 VictoryRoad_B2F_Text_CarolineIntro:
 	.string "Tu dois commencer à fatiguer.$"
@@ -84,7 +84,7 @@ VictoryRoad_B2F_Text_CarolinePostBattle:
 	.string "haleine. Gare à la fatigue!$"
 
 VictoryRoad_B2F_Text_JulieIntro:
-	.string "Avoir beaucoup de BADGES ne suffit pas.\p"
+	.string "Avoir beaucoup de Badges ne suffit pas.\p"
 	.string "Il y aura toujours quelqu'un de plus\n"
 	.string "fort que toi!$"
 
@@ -92,8 +92,8 @@ VictoryRoad_B2F_Text_JulieDefeat:
 	.string "Tu as un meilleur niveau que moi!$"
 
 VictoryRoad_B2F_Text_JuliePostBattle:
-	.string "Regarde bien tes BADGES et rappelle-\n"
-	.string "toi quels DRESSEURS tu as affrontés.$"
+	.string "Regarde bien tes Badges et rappelle-\n"
+	.string "toi quels Dresseurs tu as affrontés.$"
 
 VictoryRoad_B2F_Text_FelixIntro:
 	.string "Je suis arrivé jusqu'ici, mais le stress\n"
@@ -105,7 +105,7 @@ VictoryRoad_B2F_Text_FelixDefeat:
 
 VictoryRoad_B2F_Text_FelixPostBattle:
 	.string "Je ne peux pas m'empêcher de stresser\n"
-	.string "en sachant que la LIGUE POKéMON\l"
+	.string "en sachant que la Ligue Pokémon\l"
 	.string "est si proche.\p"
 	.string "J'arrive à peine à me détendre.$"
 

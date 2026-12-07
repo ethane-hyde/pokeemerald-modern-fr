@@ -64,31 +64,31 @@ CaveOfOrigin_B1F_EventScript_AtSkyPillar::
 CaveOfOrigin_B1F_Text_WallaceStory:
 	.string "Ah, tu dois être {PLAYER}{KUN}.\n"
 	.string "J'ai entendu parler de tes exploits.\p"
-	.string "Je m'appelle MARC.\p"
-	.string "J'étais autrefois le CHAMPION D'ARENE\n"
-	.string "d'ATALANOPOLIS.\p"
-	.string "Mais j'ai dû confier la garde de l'ARENE\n"
-	.string "à JUAN, mon mentor.\p"
+	.string "Je m'appelle Marc.\p"
+	.string "J'étais autrefois le Champion D'Arène\n"
+	.string "d'Atalanopolis.\p"
+	.string "Mais j'ai dû confier la garde de l'Arène\n"
+	.string "à Juan, mon mentor.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "GROUDON et KYOGRE, les deux POKéMON\n"
+	.string "Groudon et Kyogre, les deux Pokémon\n"
 	.string "qui s'affrontent, sont considérés\l"
-	.string "comme des POKéMON ancestraux.\p"
+	.string "comme des Pokémon ancestraux.\p"
 	.string "Mais il n'existe pas que deux\n"
-	.string "POKéMON ancestraux.\p"
+	.string "Pokémon ancestraux.\p"
 	.string "Il y en a un autre ailleurs.\p"
-	.string "Quelque part, se trouve un POKéMON\n"
-	.string "ancestral appelé RAYQUAZA.\p"
+	.string "Quelque part, se trouve un Pokémon\n"
+	.string "ancestral appelé Rayquaza.\p"
 	.string "On raconte que dans le passé, c'est\n"
-	.string "RAYQUAZA qui avait calmé les deux\l"
+	.string "Rayquaza qui avait calmé les deux\l"
 	.string "combattants.\p"
 	.string "Malheureusement, je n'ai aucune idée\n"
 	.string "sur l'endroit où peut bien se cacher\l"
-	.string "RAYQUAZA…$"
+	.string "Rayquaza…$"
 
 CaveOfOrigin_B1F_Text_WhereIsRayquaza:
-	.string "MARC: {PLAYER}{KUN}, mais peut-être\n"
-	.string "sais-tu, toi, où se trouve RAYQUAZA?\p"
+	.string "Marc: {PLAYER}{KUN}, mais peut-être\n"
+	.string "sais-tu, toi, où se trouve Rayquaza?\p"
 	.string "Si tu le sais, je t'en prie, dis-le moi.$"
 
 CaveOfOrigin_B1F_Text_ButWereInCaveOfOrigin:
@@ -96,7 +96,7 @@ CaveOfOrigin_B1F_Text_ButWereInCaveOfOrigin:
 	.string "Mais c'est ici!\n"
 	.string "Ce n'est pas possible!\p"
 	.string "S'il te plaît, essaie de réfléchir à\n"
-	.string "l'endroit où RAYQUAZA pourrait\l"
+	.string "l'endroit où Rayquaza pourrait\l"
 	.string "bien se trouver.$"
 
 CaveOfOrigin_B1F_Text_OldLadyDidntMentionThat:
@@ -109,15 +109,15 @@ CaveOfOrigin_B1F_Text_OldLadyDidntMentionThat:
 	.string "réfléchir plus sérieusement?$"
 
 CaveOfOrigin_B1F_Text_CantYouRememberSomehow:
-	.string "MARC: Hein? Tu ne te souviens plus?\n"
+	.string "Marc: Hein? Tu ne te souviens plus?\n"
 	.string "Hmm… C'est un problème…\p"
 	.string "Tu ne peux vraiment pas t'en souvenir?$"
 
 CaveOfOrigin_B1F_Text_WellHeadToSkyPillar:
 	.string "MARC: Le PILIER CELESTE?\p"
 	.string "C'est ça!\n"
-	.string "Il doit se trouver au PILIER CELESTE!\p"
+	.string "Il doit se trouver au Pilier Céleste!\p"
 	.string "{PLAYER}{KUN}, il n'y a pas un instant à\n"
 	.string "perdre! Rendons-nous de suite au\l"
-	.string "PILIER CELESTE!$"
+	.string "Pilier Céleste!$"
 

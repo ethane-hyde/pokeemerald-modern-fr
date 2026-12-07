@@ -12,8 +12,8 @@ MagmaHideout_3F_2R_Text_Grunt10Intro:
 	.string "Je suis d'accord avec tout ce que dit\n"
 	.string "notre leader. Mais tu sais quoi?\p"
 	.string "Faire des trucs comme exhumer\n"
-	.string "un POKéMON super vieux et voler\l"
-	.string "le METEORITE de quelqu'un…\p"
+	.string "un Pokémon super vieux et voler\l"
+	.string "le Météorite de quelqu'un…\p"
 	.string "Je crois qu'on va peut-être un peu\n"
 	.string "trop loin. T'es pas d'accord?$"
 

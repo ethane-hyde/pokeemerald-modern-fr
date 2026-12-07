@@ -108,15 +108,15 @@ SootopolisCity_LotadAndSeedotHouse_EventScript_LotadSizeRecord::
 	end
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot:
-	.string "Tu connais le POKéMON GRAINIPIOT?\n"
-	.string "Il se fait rare à ATALANOPOLIS.\p"
-	.string "Moi, j'adore les grands GRAINIPIOT.\n"
+	.string "Tu connais le Pokémon Grainipiot?\n"
+	.string "Il se fait rare à Atalanopolis.\p"
+	.string "Moi, j'adore les grands Grainipiot.\n"
 	.string "Plus ils sont grands et mieux c'est.\p"
 	.string "Mais mon p'tit frère, il dit que les\n"
-	.string "NENUPIOT sont plus grands.\p"
-	.string "C'est pas vrai. Les GRAINIPIOT\n"
+	.string "Nénupiot sont plus grands.\p"
+	.string "C'est pas vrai. Les Grainipiot\n"
 	.string "sont encore plus grands!\p"
-	.string "Hum? Tu as un GRAINIPIOT avec toi?\n"
+	.string "Hum? Tu as un Grainipiot avec toi?\n"
 	.string "Oh, fais-moi voir, s'il te plaît!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_GoshMightBeBiggerThanLotad:
@@ -133,7 +133,7 @@ SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion1:
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull1:
 	.string "Oh?\n"
-	.string "Ton SAC est carrément plein.$"
+	.string "Ton Sac est carrément plein.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot:
 	.string "{STR_VAR_2} {STR_VAR_1}, is it?\p"
@@ -142,12 +142,12 @@ SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot:
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotSeedot:
 	.string "Ah oui, c'est quelque chose!\n"
-	.string "Mais c'est pas un GRAINIPIOT!$"
+	.string "Mais c'est pas un Grainipiot!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigSeedot:
-	.string "Tu n'as pas de grand GRAINIPIOT?\n"
+	.string "Tu n'as pas de grand Grainipiot?\n"
 	.string "Quel dommage!\p"
-	.string "Si tu trouves un grand GRAINIPIOT,\n"
+	.string "Si tu trouves un grand Grainipiot,\n"
 	.string "viens me le montrer.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestSeedotInHistory:
@@ -157,14 +157,14 @@ SootopolisCity_LotadAndSeedotHouse_Text_BiggestSeedotInHistory:
 	.string "always wanted!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad:
-	.string "Tu connais le POKéMON NENUPIOT?\n"
-	.string "On en voit rarement à ATALANOPOLIS.\p"
-	.string "J'adore, j'adore les grands NENUPIOT!\p"
-	.string "Mon grand frère dit que le GRAINIPIOT\n"
+	.string "Tu connais le Pokémon Nénupiot?\n"
+	.string "On en voit rarement à Atalanopolis.\p"
+	.string "J'adore, j'adore les grands Nénupiot!\p"
+	.string "Mon grand frère dit que le Grainipiot\n"
 	.string "est plus grand.\p"
 	.string "Mais c'est faux! Tout le monde sait\n"
-	.string "bien que le NENUPIOT est plus grand.\p"
-	.string "Hum? Tu as un NENUPIOT?\n"
+	.string "bien que le Nénupiot est plus grand.\p"
+	.string "Hum? Tu as un Nénupiot?\n"
 	.string "Fais-moi voir, s'il te plaît!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_WowMightBeBiggerThanSeedot:
@@ -181,7 +181,7 @@ SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion2:
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull2:
 	.string "Oh?\n"
-	.string "Ton SAC est carrément plein.$"
+	.string "Ton Sac est carrément plein.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad:
 	.string "{STR_VAR_2} {STR_VAR_1}?\p"
@@ -190,12 +190,12 @@ SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad:
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad:
 	.string "Eh bien, ça c'est quelque chose!\n"
-	.string "Mais c'est pas un NENUPIOT!$"
+	.string "Mais c'est pas un Nénupiot!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad:
-	.string "Tu n'as pas de grand NENUPIOT?\n"
+	.string "Tu n'as pas de grand Nénupiot?\n"
 	.string "C'est dommage…\p"
-	.string "Si tu trouves un grand NENUPIOT,\n"
+	.string "Si tu trouves un grand Nénupiot,\n"
 	.string "viens me le montrer.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestLotadInHistory:

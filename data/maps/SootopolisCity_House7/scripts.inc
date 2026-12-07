@@ -14,11 +14,11 @@ SootopolisCity_House7_Text_CityFromEruptedVolcano:
 	.string "et remonté des profondeurs marines.\p"
 	.string "Son cratère a émergé de la mer et\n"
 	.string "s'est rempli d'eau de pluie.\p"
-	.string "C'est ainsi que la ville d'ATALANOPOLIS\n"
+	.string "C'est ainsi que la ville d'Atalanopolis\n"
 	.string "a été créée.$"
 
 SootopolisCity_House7_Text_CaveMadeToKeepSomething:
-	.string "La grotte qui relie ATALANOPOLIS au\n"
+	.string "La grotte qui relie Atalanopolis au\n"
 	.string "monde extérieur…\p"
 	.string "C'est comme si elle avait été créée\n"
 	.string "pour empêcher quelque chose de sortir.\p"

@@ -52,18 +52,18 @@ LilycoveCity_PokemonCenter_1F_EventScript_ManiacBadTeamGone::
 
 LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon:
 	.string "Je me demande combien de types de\n"
-	.string "POKéMON il existe dans le monde.\p"
+	.string "Pokémon il existe dans le monde.\p"
 	.string "Ce serait super de traverser les océans\n"
-	.string "et d'échanger des POKéMON très\l"
+	.string "et d'échanger des Pokémon très\l"
 	.string "loin d'ici.$"
 
 LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels:
 	.string "J'ai entendu parler d'une bande de\n"
-	.string "sales vauriens qui volent les POKéMON\l"
-	.string "et qui piquent les METEORITES.$"
+	.string "sales vauriens qui volent les Pokémon\l"
+	.string "et qui piquent les Météorites.$"
 
 LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels:
 	.string "Ces sales vauriens qui volent les\n"
-	.string "POKéMON et piquent les METEORITES…\p"
+	.string "Pokémon et piquent les Météorites…\p"
 	.string "Je ne les ai pas vus dans les parages.$"
 

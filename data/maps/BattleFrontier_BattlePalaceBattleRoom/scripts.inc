@@ -449,7 +449,7 @@ BattleFrontier_BattlePalaceBattleRoom_Movement_SpenserEnter:
 
 BattleFrontier_BattlePalaceBattleRoom_Text_LetMeRestoreYourMons:
 	.string "Excellent…\n"
-	.string "Je vais soigner vos POKéMON.$"
+	.string "Je vais soigner vos Pokémon.$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor2ndOpponent:
 	.string "Le deuxième adversaire est prêt.\n"
@@ -488,15 +488,15 @@ BattleFrontier_BattlePalaceBattleRoom_Text_SavingData:
 
 BattleFrontier_BattlePalaceBattleRoom_Text_RecordLastMatch:
 	.string "Voulez-vous enregistrer votre dernier\n"
-	.string "combat sur votre PASSE ZONE?$"
+	.string "combat sur votre Passe Zone?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ChallengingPalaceMaven:
 	.string "Et maintenant…\p"
 	.string "Vos victoires vous donnent le droit\n"
-	.string "d'affronter le CAPT. PALACE…$"
+	.string "d'affronter le Capt. Palace…$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ReadyForPalaceMaven:
-	.string "Le CAPT. PALACE est prêt.\n"
+	.string "Le Capt. Palace est prêt.\n"
 	.string "Pouvons-nous commencer?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser:
@@ -504,49 +504,49 @@ BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser:
 	.string "le CAPT. PALACE, ESTEBAN!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro:
-	.string "ESTEBAN: Je ne fais qu'un avec mes\n"
-	.string "POKéMON!\p"
-	.string "Mon cœur et celui de mes POKéMON\n"
+	.string "Esteban: Je ne fais qu'un avec mes\n"
+	.string "Pokémon!\p"
+	.string "Mon cœur et celui de mes Pokémon\n"
 	.string "battent à l'unisson!\p"
-	.string "Dis-moi, DRESSEUR en herbe!\n"
-	.string "Crois-tu en tes POKéMON?\p"
+	.string "Dis-moi, Dresseur en herbe!\n"
+	.string "Crois-tu en tes Pokémon?\p"
 	.string "Est-ce que tu crois en eux, quoi\n"
 	.string "qu'il arrive?\p"
-	.string "La confiance qui te lie à tes POKéMON\n"
+	.string "La confiance qui te lie à tes Pokémon\n"
 	.string "devra être à toute épreuve!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons:
 	.string "Montre-moi les liens qui t'unissent à\n"
-	.string "tes POKéMON!$"
+	.string "tes Pokémon!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle:
-	.string "ESTEBAN: Ahhhhh!\p"
+	.string "Esteban: Ahhhhh!\p"
 	.string "Je me suis un peu trop vanté!\n"
 	.string "Désolé pour ce petit numéro!\p"
 	.string "Allez…\n"
 	.string "Donne-moi ce que tu sais!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_LetsSeeFrontierPass:
-	.string "Un bon DRESSEUR ne doit jamais perdre\n"
+	.string "Un bon Dresseur ne doit jamais perdre\n"
 	.string "la face…\p"
-	.string "Allez, ton PASSE ZONE!\n"
+	.string "Allez, ton Passe Zone!\n"
 	.string "Et que ça saute!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ReceivedSpiritsSymbol:
-	.string "Le SYMBOLE ESPRIT a été ajouté sur le\n"
-	.string "PASSE ZONE!$"
+	.string "Le Symbole Esprit a été ajouté sur le\n"
+	.string "Passe Zone!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserAwaitNextTime:
-	.string "ESTEBAN: Tu lis dans tes POKéMON comme\n"
+	.string "Esteban: Tu lis dans tes Pokémon comme\n"
 	.string "dans un livre ouvert.\p"
 	.string "J'attendrai avec impatience l'instant\n"
 	.string "où nous nous reverrons.$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserThisTimeWontHoldBack:
-	.string "ESTEBAN: Ahhhhh!!!\n"
+	.string "Esteban: Ahhhhh!!!\n"
 	.string "Te voilà?\p"
 	.string "Tu as dû développer un lien\n"
-	.string "unique avec tes POKéMON.\p"
+	.string "unique avec tes Pokémon.\p"
 	.string "Battons-nous!\p"
 	.string "Cette fois, je ne vais pas faire le\n"
 	.string "malin! Cette fois, je vais gagner!\p"
@@ -558,24 +558,24 @@ BattleFrontier_BattlePalaceBattleRoom_Text_Kaaah:
 	.string "Ahhhhh!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserYourTeamIsAdmirable:
-	.string "ESTEBAN: Ce fut une belle\n"
-	.string "démonstration! Mes POKéMON, même\l"
+	.string "Esteban: Ce fut une belle\n"
+	.string "démonstration! Mes Pokémon, même\l"
 	.string "déchaînés, n'ont pas battu les tiens.\p"
 	.string "Votre esprit d'équipe est remarquable!\p"
 	.string "Allez…\n"
 	.string "Tu me donnes ce que tu sais?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_HurryWithFrontierPass:
-	.string "Un bon DRESSEUR se doit d'être\n"
+	.string "Un bon Dresseur se doit d'être\n"
 	.string "respectueux…\p"
 	.string "Allez, grouille-toi!\n"
-	.string "Sors-moi ton PASSE ZONE!$"
+	.string "Sors-moi ton Passe Zone!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpiritsSymbolTookGoldenShine:
-	.string "Le SYMBOLE ESPRIT a pris une couleur\n"
+	.string "Le Symbole Esprit a pris une couleur\n"
 	.string "dorée!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserComeSeeMeAgain:
-	.string "ESTEBAN: Ah, ah!\p"
+	.string "Esteban: Ah, ah!\p"
 	.string "Reviens me voir quand tu veux!\n"
 	.string "Nous t'attendrons de pied ferme!$"

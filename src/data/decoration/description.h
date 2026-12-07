@@ -3,7 +3,7 @@ const u8 DecorDesc_SMALL_DESK[] = _("A small desk built\n"
 
 const u8 DecorDesc_POKEMON_DESK[] = _("A small desk built in\n"
         "the shape of a POKé\n"
-        "BALL.");
+        "Ball.");
 
 const u8 DecorDesc_HEAVY_DESK[] = _("A large desk made\n"
         "of steel. Put some\n"
@@ -38,7 +38,7 @@ const u8 DecorDesc_SMALL_CHAIR[] = _("A small chair made\n"
 
 const u8 DecorDesc_POKEMON_CHAIR[] = _("A small chair built\n"
         "in the shape of a\n"
-        "POKé BALL.");
+        "POKé Ball.");
 
 const u8 DecorDesc_HEAVY_CHAIR[] = _("A small chair made\n"
         "of steel.");
@@ -147,26 +147,26 @@ const u8 DecorDesc_SAND_ORNAMENT[] = _("An ornament made\n"
 
 const u8 DecorDesc_SILVER_SHIELD[] = _("Awarded for 50\n"
         "straight wins at\n"
-        "the BATTLE TOWER.");
+        "the Battle Tower.");
 
 const u8 DecorDesc_GOLD_SHIELD[] = _("Awarded for 100\n"
         "straight wins at\n"
-        "the BATTLE TOWER.");
+        "the Battle Tower.");
 
 const u8 DecorDesc_GLASS_ORNAMENT[] = _("A glass replica of\n"
         "a famous sculpture\n"
-        "at the ART MUSEUM.");
+        "at the Art Muséum.");
 
 const u8 DecorDesc_TV[] = _("A small, gray-\n"
         "colored toy TV.");
 
 const u8 DecorDesc_ROUND_TV[] = _("A toy TV modeled\n"
         "in the image of a\n"
-        "SEEDOT.");
+        "Seedot.");
 
 const u8 DecorDesc_CUTE_TV[] = _("A toy TV modeled\n"
         "in the image of a\n"
-        "SKITTY.");
+        "Skitty.");
 
 const u8 DecorDesc_GLITTER_MAT[] = _("An odd mat that\n"
         "glitters if stepped\n"
@@ -213,190 +213,190 @@ const u8 DecorDesc_C_HIGH_NOTE_MAT[] = _("A mat that plays\n"
         "stepped on.");
 
 const u8 DecorDesc_SURF_MAT[] = _("A mat designed with\n"
-        "a SURF image.\n"
+        "a Surf image.\n"
         "Put items on top.");
 
 const u8 DecorDesc_THUNDER_MAT[] = _("A mat designed with\n"
-        "a THUNDER image.\n"
+        "a Thunder image.\n"
         "Put items on top.");
 
 const u8 DecorDesc_FIRE_BLAST_MAT[] = _("A mat designed with\n"
-        "a FIRE BLAST image.\n"
+        "a Fire Blast image.\n"
         "Put items on top.");
 
-const u8 DecorDesc_POWDER_SNOW_MAT[] = _("A mat with a POWDER\n"
-        "SNOW image design.\n"
+const u8 DecorDesc_POWDER_SNOW_MAT[] = _("A mat with a Powder\n"
+        "Snow image design.\n"
         "Put items on top.");
 
 const u8 DecorDesc_ATTRACT_MAT[] = _("A mat designed with\n"
-        "an ATTRACT image.\n"
+        "an Attract image.\n"
         "Put items on top.");
 
 const u8 DecorDesc_FISSURE_MAT[] = _("A mat designed with\n"
-        "a FISSURE image.\n"
+        "a Fissure image.\n"
         "Put items on top.");
 
 const u8 DecorDesc_SPIKES_MAT[] = _("A mat designed with\n"
-        "a SPIKES image.\n"
+        "a Spikes image.\n"
         "Put items on top.");
 
 const u8 DecorDesc_BALL_POSTER[] = _("A small poster\n"
         "printed with POKé\n"
-        "BALLS.");
+        "Balls.");
 
 const u8 DecorDesc_GREEN_POSTER[] = _("A small poster with\n"
-        "a TREECKO print.");
+        "a Treecko print.");
 
 const u8 DecorDesc_RED_POSTER[] = _("A small poster with\n"
-        "a TORCHIC print.");
+        "a Torchic print.");
 
 const u8 DecorDesc_BLUE_POSTER[] = _("A small poster with\n"
-        "a MUDKIP print.");
+        "a Mudkip print.");
 
 const u8 DecorDesc_CUTE_POSTER[] = _("A small poster with\n"
-        "an AZURILL print.");
+        "an Azurill print.");
 
 const u8 DecorDesc_PIKA_POSTER[] = _("A large poster with\n"
-        "a PIKACHU and\n"
-        "PICHU print.");
+        "a Pikachu and\n"
+        "Pichu print.");
 
 const u8 DecorDesc_LONG_POSTER[] = _("A large poster with\n"
-        "a SEVIPER print.");
+        "a Séviper print.");
 
 const u8 DecorDesc_SEA_POSTER[] = _("A large poster with\n"
-        "a RELICANTH print.");
+        "a Relicanth print.");
 
 const u8 DecorDesc_SKY_POSTER[] = _("A large poster with\n"
-        "a WINGULL print.");
+        "a Wingull print.");
 
 const u8 DecorDesc_KISS_POSTER[] = _("A large poster with\n"
-        "a SMOOCHUM print.");
+        "a Smoochum print.");
 
-const u8 DecorDesc_PICHU_DOLL[] = _("A PICHU doll.\n"
+const u8 DecorDesc_PICHU_DOLL[] = _("A Pichu doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_PIKACHU_DOLL[] = _("A PIKACHU doll.\n"
+const u8 DecorDesc_PIKACHU_DOLL[] = _("A Pikachu doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_MARILL_DOLL[] = _("A MARILL doll.\n"
+const u8 DecorDesc_MARILL_DOLL[] = _("A Marill doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_TOGEPI_DOLL[] = _("A TOGEPI doll.\n"
+const u8 DecorDesc_TOGEPI_DOLL[] = _("A Togepi doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_CYNDAQUIL_DOLL[] = _("A CYNDAQUIL doll.\n"
+const u8 DecorDesc_CYNDAQUIL_DOLL[] = _("A Cyndaquil doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_CHIKORITA_DOLL[] = _("A CHIKORITA doll.\n"
+const u8 DecorDesc_CHIKORITA_DOLL[] = _("A Chikorita doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_TOTODILE_DOLL[] = _("A TOTODILE doll.\n"
+const u8 DecorDesc_TOTODILE_DOLL[] = _("A Totodile doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_JIGGLYPUFF_DOLL[] = _("A JIGGLYPUFF doll.\n"
+const u8 DecorDesc_JIGGLYPUFF_DOLL[] = _("A Jigglypuff doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_MEOWTH_DOLL[] = _("A MEOWTH doll.\n"
+const u8 DecorDesc_MEOWTH_DOLL[] = _("A Meowth doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_CLEFAIRY_DOLL[] = _("A CLEFAIRY doll.\n"
+const u8 DecorDesc_CLEFAIRY_DOLL[] = _("A Clefairy doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_DITTO_DOLL[] = _("A DITTO doll.\n"
+const u8 DecorDesc_DITTO_DOLL[] = _("A Ditto doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_SMOOCHUM_DOLL[] = _("A SMOOCHUM doll.\n"
+const u8 DecorDesc_SMOOCHUM_DOLL[] = _("A Smoochum doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_TREECKO_DOLL[] = _("A TREECKO doll.\n"
+const u8 DecorDesc_TREECKO_DOLL[] = _("A Treecko doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_TORCHIC_DOLL[] = _("A TORCHIC doll.\n"
+const u8 DecorDesc_TORCHIC_DOLL[] = _("A Torchic doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_MUDKIP_DOLL[] = _("A MUDKIP doll.\n"
+const u8 DecorDesc_MUDKIP_DOLL[] = _("A Mudkip doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_DUSKULL_DOLL[] = _("A DUSKULL doll.\n"
+const u8 DecorDesc_DUSKULL_DOLL[] = _("A Duskull doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_WYNAUT_DOLL[] = _("A WYNAUT doll.\n"
+const u8 DecorDesc_WYNAUT_DOLL[] = _("A Wynaut doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_BALTOY_DOLL[] = _("A BALTOY doll.\n"
+const u8 DecorDesc_BALTOY_DOLL[] = _("A Baltoy doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_KECLEON_DOLL[] = _("A KECLEON doll.\n"
+const u8 DecorDesc_KECLEON_DOLL[] = _("A Kecleon doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_AZURILL_DOLL[] = _("An AZURILL doll.\n"
+const u8 DecorDesc_AZURILL_DOLL[] = _("An Azurill doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_SKITTY_DOLL[] = _("A SKITTY doll.\n"
+const u8 DecorDesc_SKITTY_DOLL[] = _("A Skitty doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_SWABLU_DOLL[] = _("A SWABLU doll.\n"
+const u8 DecorDesc_SWABLU_DOLL[] = _("A Swablu doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_GULPIN_DOLL[] = _("A GULPIN doll.\n"
+const u8 DecorDesc_GULPIN_DOLL[] = _("A Gulpin doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_LOTAD_DOLL[] = _("A LOTAD doll.\n"
+const u8 DecorDesc_LOTAD_DOLL[] = _("A Lotad doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_SEEDOT_DOLL[] = _("A SEEDOT doll.\n"
+const u8 DecorDesc_SEEDOT_DOLL[] = _("A Seedot doll.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_PIKA_CUSHION[] = _("A PIKACHU cushion.\n"
+const u8 DecorDesc_PIKA_CUSHION[] = _("A Pikachu cushion.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_ROUND_CUSHION[] = _("A MARILL cushion.\n"
+const u8 DecorDesc_ROUND_CUSHION[] = _("A Marill cushion.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_KISS_CUSHION[] = _("A SMOOCHUM\n"
+const u8 DecorDesc_KISS_CUSHION[] = _("A Smoochum\n"
         "cushion. Place it on\n"
         "a mat or a desk.");
 
-const u8 DecorDesc_ZIGZAG_CUSHION[] = _("A ZIGZAGOON\n"
+const u8 DecorDesc_ZIGZAG_CUSHION[] = _("A Zigzagoon\n"
         "cushion. Place it on\n"
         "a mat or a desk.");
 
-const u8 DecorDesc_SPIN_CUSHION[] = _("A SPINDA cushion.\n"
+const u8 DecorDesc_SPIN_CUSHION[] = _("A Spinda cushion.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_DIAMOND_CUSHION[] = _("A SABLEYE cushion.\n"
+const u8 DecorDesc_DIAMOND_CUSHION[] = _("A Sableye cushion.\n"
         "Place it on a mat\n"
         "or a desk.");
 
-const u8 DecorDesc_BALL_CUSHION[] = _("A BALL cushion.\n"
+const u8 DecorDesc_BALL_CUSHION[] = _("A Ball cushion.\n"
         "Place it on a mat\n"
         "or a desk.");
 

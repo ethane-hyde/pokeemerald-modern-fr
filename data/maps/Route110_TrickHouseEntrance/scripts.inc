@@ -742,14 +742,14 @@ Route110_TrickHouseEntrance_Text_ConcealedBeneathCushion:
 Route110_TrickHouseEntrance_Text_TheyCallMeTrickMaster:
 	.string "Prends garde!\p"
 	.string "Car je suis l'homme le plus mystérieux\n"
-	.string "de toute la région de HOENN!\l"
+	.string "de toute la région de Hoenn!\l"
 	.string "On m'appelle…\p"
 	.string "Le MAITRE DES PIEGES!\n"
 	.string "Ouahahaha! Enchanté de te rencontrer!$"
 
 Route110_TrickHouseEntrance_Text_ComeToChallengeTrickHouse:
 	.string "Toi, tu viens relever les défis de ma\n"
-	.string "MAISON DES PIEGES, n'est-ce pas?\p"
+	.string "Maison des Pièges, n'est-ce pas?\p"
 	.string "C'est pour ça que tu es ici, hein?\n"
 	.string "J'en suis sûr!\p"
 	.string "Très bien! Tu peux participer!\p"
@@ -767,7 +767,7 @@ Route110_TrickHouseEntrance_Text_GoInHoleBehindScroll:
 Route110_TrickHouseEntrance_Text_LeavingOnJourneyNote:
 	.string "Un mot est accroché au parchemin…\p"
 	.string "«Je suis parti en voyage. Inutile de\n"
-	.string "me chercher. LE MAITRE DES PIEGES»$"
+	.string "me chercher. Le Maître des Pièges»$"
 
 Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick:
 	.string "La prochaine fois, j'utiliserai ce truc,\n"
@@ -797,14 +797,14 @@ Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward:
 	.string "ta récompense?$"
 
 Route110_TrickHouseEntrance_Text_MechadollWhichTent:
-	.string "MECAPOUPEE 5 JE SUIS!\n"
+	.string "Mécapoupée 5 Je Suis!\n"
 	.string "SI RECOMPENSE PAS PRISE PAR TOI, ALORS\l"
 	.string "MAITRE DES PIEGES PAS POUVOIR SUIVRE.\p"
 	.string "TENTE ROUGE OU TENTE BLEUE,\n"
-	.string "LAQUELLE TOI PREFERER?$"
+	.string "Laquelle Toi Préférer?$"
 
 Route110_TrickHouseEntrance_Text_ThenFarewell:
-	.string "AU REVOIR DONC.$"
+	.string "Au Revoir Donc.$"
 
 Route110_TrickHouseEntrance_Text_PCFullAgain:
 	.string "ETAT DU PC: ENCORE PLEIN.\n"

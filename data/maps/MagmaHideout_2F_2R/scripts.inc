@@ -32,18 +32,18 @@ MagmaHideout_2F_2R_Text_Grunt15Defeat:
 
 MagmaHideout_2F_2R_Text_Grunt15PostBattle:
 	.string "On a déterré quelque chose\n"
-	.string "d'incroyable! Et on a l'ORBE BLEU!\p"
+	.string "d'incroyable! Et on a l'Orbe Bleu!\p"
 	.string "Notre leader n'a plus qu'à…\n"
 	.string "Wahahah…$"
 
 MagmaHideout_2F_2R_Text_Grunt6Intro:
 	.string "Je ne supporte pas la chaleur…\n"
 	.string "Je ferais peut-être mieux de rejoindre\l"
-	.string "la TEAM AQUA…$"
+	.string "la Team Aqua…$"
 
 MagmaHideout_2F_2R_Text_Grunt6Defeat:
 	.string "Oui, je ne suis vraiment pas fait pour\n"
-	.string "être dans la TEAM MAGMA!$"
+	.string "être dans la Team Magma!$"
 
 MagmaHideout_2F_2R_Text_Grunt6PostBattle:
 	.string "La mer ne te manque pas dans un\n"
@@ -53,7 +53,7 @@ MagmaHideout_2F_2R_Text_Grunt7Intro:
 	.string "On entend quelquefois des grondements\n"
 	.string "sourds par ici.\p"
 	.string "Serait-ce le volcan? Ou bien serait-ce\n"
-	.string "GROU…\p"
+	.string "Grou…\p"
 	.string "Oups!\n"
 	.string "Oublie ce que je viens de dire!$"
 
@@ -64,12 +64,12 @@ MagmaHideout_2F_2R_Text_Grunt7Defeat:
 MagmaHideout_2F_2R_Text_Grunt7PostBattle:
 	.string "Tu as gagné contre moi, mais\n"
 	.string "ça n'a pas vraiment d'importance.\p"
-	.string "La TEAM MAGMA est sur le point de\n"
+	.string "La Team Magma est sur le point de\n"
 	.string "toucher son but!$"
 
 MagmaHideout_2F_2R_Text_Grunt8Intro:
 	.string "Un de nos sbires est très inquiet\n"
-	.string "d'avoir perdu le SCEAU MAGMA…\p"
+	.string "d'avoir perdu le Sceau Magma…\p"
 	.string "Attends un peu!\n"
 	.string "Ça ne serait pas toi qui…?$"
 

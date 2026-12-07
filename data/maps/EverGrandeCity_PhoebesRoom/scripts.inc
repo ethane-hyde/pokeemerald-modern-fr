@@ -85,14 +85,14 @@ EverGrandeCity_PhoebesRoom_EventScript_Defeated::
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
 	.string "Ah, ah, ah!\p"
-	.string "Je suis SPECTRA du CONSEIL 4.\n"
-	.string "Je me suis entraînée au MONT MEMORIA.\p"
+	.string "Je suis Spectra du Conseil 4.\n"
+	.string "Je me suis entraînée au Mont Memoria.\p"
 	.string "Là-bas, j'ai appris à communier avec\n"
-	.string "les POKéMON du type SPECTRE.\p"
+	.string "les Pokémon du type Spectre.\p"
 	.string "Oui, le lien que j'ai créé avec eux\n"
 	.string "est très étroit.\p"
 	.string "Viens! On verra si tu arrives à infliger\n"
-	.string "des dommages à mes POKéMON!$"
+	.string "des dommages à mes Pokémon!$"
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech_DoublesOrSingles:
 	.string "Ahahaha! It's you again!\p"
@@ -118,7 +118,7 @@ EverGrandeCity_PhoebesRoom_Text_Defeat2:
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
 	.string "Toi aussi, un lien fort t'unit\n"
-	.string "à tes POKéMON.\p"
+	.string "à tes Pokémon.\p"
 	.string "Je n'ai pas voulu le reconnaître et\n"
 	.string "forcément, j'ai perdu.\p"
 	.string "J'aimerais bien voir jusqu'où ce lien\n"

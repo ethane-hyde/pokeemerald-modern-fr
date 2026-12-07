@@ -1,17 +1,17 @@
 FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "Bienvenue dans la TENTE DE COMBAT\nd'AUTEQUIA!\pJe serai votre guide pour le\nTOURNOI K.O.!$"
+	.string "Bienvenue dans la Tente de Combat\nd'Autéquia!\pJe serai votre guide pour le\nTournoi K.O.!$"
 
 FallarborTown_BattleTentLobby_Text_TakeChallenge:
-	.string "Voulez-vous participer à un\nTOURNOI K.O., oui ou non?$"
+	.string "Voulez-vous participer à un\nTournoi K.O., oui ou non?$"
 
 FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge:
 	.string "Nous espérons que vous relèverez\nbientôt notre défi!$"
 
 FallarborTown_BattleTentLobby_Text_ExplainFallarborTent:
-	.string "Dans la TENTE DE COMBAT d'AUTEQUIA,\nvous participez à un TOURNOI K.O.\pLes participants s'inscrivent avec une\néquipe de trois POKéMON.\pCes POKéMON doivent être placés dans\nl'ordre dans lequel ils apparaîtront.\pPendant un combat, ils apparaîtront\nl'un après l'autre dans l'ordre\lprédéfini.\pUn POKéMON qui entre au combat doit\ny rester jusqu'à la fin.\pS'il n'y a pas de vainqueur au bout de\ntrois tours, l'ARBITRE intervient.\pSi vous voulez interrompre le défi,\nveuillez sauvegarder la partie.\pSi vous ne sauvegardez pas, vous ne\npourrez pas reprendre ce défi.\pSi vous mettez K.O. trois DRESSEURS de\nsuite, nous vous remettons un prix.$"
+	.string "Dans la Tente de Combat d'Autéquia,\nvous participez à un Tournoi K.O.\pLes participants s'inscrivent avec une\néquipe de trois Pokémon.\pCes Pokémon doivent être placés dans\nl'ordre dans lequel ils apparaîtront.\pPendant un combat, ils apparaîtront\nl'un après l'autre dans l'ordre\lprédéfini.\pUn Pokémon qui entre au combat doit\ny rester jusqu'à la fin.\pS'il n'y a pas de vainqueur au bout de\ntrois tours, l'Arbitre intervient.\pSi vous voulez interrompre le défi,\nveuillez sauvegarder la partie.\pSi vous ne sauvegardez pas, vous ne\npourrez pas reprendre ce défi.\pSi vous mettez K.O. trois Dresseurs de\nsuite, nous vous remettons un prix.$"
 
 FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "Avant de me suivre dans la TENTE DE\nCOMBAT, vous devez sauvegarder. OK?$"
+	.string "Avant de me suivre dans la Tente de\nCombat, vous devez sauvegarder. OK?$"
 
 @ Unused
 FallarborTown_BattleTentLobby_Text_WhichLevelMode:
@@ -20,22 +20,22 @@ FallarborTown_BattleTentLobby_Text_WhichLevelMode:
 	.string "Which is your choice?$"
 
 FallarborTown_BattleTentLobby_Text_SelectThreeMons:
-	.string "Veuillez choisir les trois POKéMON que\nvous souhaitez inscrire.$"
+	.string "Veuillez choisir les trois Pokémon que\nvous souhaitez inscrire.$"
 
 FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
-	.string "Je regrette, cher DRESSEUR!\pVous n'avez pas trois POKéMON\naptes à participer.\pIls doivent aussi tenir des objets\ndifférents.\pLes OEUFS{STR_VAR_1} inaptes au combat.\pRevenez me voir quand vous aurez\nce qu'il faut.$"
+	.string "Je regrette, cher Dresseur!\pVous n'avez pas trois Pokémon\naptes à participer.\pIls doivent aussi tenir des objets\ndifférents.\pLes Œufs{STR_VAR_1} inaptes au combat.\pRevenez me voir quand vous aurez\nce qu'il faut.$"
 
 FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Je regrette, cher DRESSEUR!\pVous n'avez pas trois POKéMON\naptes à participer.\pIl vous faut trois POKéMON différents\npour participer.\pIls doivent aussi tenir des objets\ndifférents.\pLes OEUFS{STR_VAR_1} inaptes au combat.\pRevenez me voir quand vous aurez\nce qu'il faut.$"
+	.string "Je regrette, cher Dresseur!\pVous n'avez pas trois Pokémon\naptes à participer.\pIl vous faut trois Pokémon différents\npour participer.\pIls doivent aussi tenir des objets\ndifférents.\pLes Œufs{STR_VAR_1} inaptes au combat.\pRevenez me voir quand vous aurez\nce qu'il faut.$"
 
 FallarborTown_BattleTentLobby_Text_GuideYouToBattleTent:
-	.string "Je vais vous guider dans la\nTENTE DE COMBAT.$"
+	.string "Je vais vous guider dans la\nTente de Combat.$"
 
 FallarborTown_BattleTentLobby_Text_DidntSaveBeforeQuitting:
-	.string "Je regrette, cher DRESSEUR!\pVous n'avez pas sauvegardé avant de\nquitter votre dernier défi.\pDans ce cas, c'est la disqualification.\nQuel dommage!\pBien entendu, vous pouvez recommencer\nun autre défi.$"
+	.string "Je regrette, cher Dresseur!\pVous n'avez pas sauvegardé avant de\nquitter votre dernier défi.\pDans ce cas, c'est la disqualification.\nQuel dommage!\pBien entendu, vous pouvez recommencer\nun autre défi.$"
 
 FallarborTown_BattleTentLobby_Text_BeatThreeTrainers:
-	.string "Splendide! Vous avez battu trois\nDRESSEURS à la suite!$"
+	.string "Splendide! Vous avez battu trois\nDresseurs à la suite!$"
 
 FallarborTown_BattleTentLobby_Text_WaitWhileSaveGame:
 	.string "Votre résultat va être sauvegardé.\nVeuillez patienter.$"
@@ -47,7 +47,7 @@ FallarborTown_BattleTentLobby_Text_ReceivedPrize:
 	.string "{PLAYER} reçoit {STR_VAR_1}\nen récompense.$"
 
 FallarborTown_BattleTentLobby_Text_BagFullReturnForPrize:
-	.string "Oh, votre SAC est plein.\pVeuillez faire de la place dans votre\nSAC et revenez ensuite me voir.$"
+	.string "Oh, votre Sac est plein.\pVeuillez faire de la place dans votre\nSac et revenez ensuite me voir.$"
 
 FallarborTown_BattleTentLobby_Text_ThankYouWaitWhileSaving:
 	.string "Merci d'avoir participé!\pVotre résultat va être sauvegardé.\nVeuillez patienter.$"
@@ -59,16 +59,16 @@ FallarborTown_BattleTentLobby_Text_LookingForwardToArrival:
 	.string "Nous vous attendions!\pVous devez sauvegarder avant d'aller\nplus loin. Veuillez patienter.$"
 
 VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "Bienvenue dans la TENTE DE COMBAT\nde VERGAZON!\pNous testons la confiance des\nDRESSEURS envers leurs POKéMON.$"
+	.string "Bienvenue dans la Tente de Combat\nde Vergazon!\pNous testons la confiance des\nDresseurs envers leurs Pokémon.$"
 
 VerdanturfTown_BattleTentLobby_Text_TakeChallenge:
-	.string "Voulez-vous relever le défi de la\nTENTE DE COMBAT de VERGAZON?$"
+	.string "Voulez-vous relever le défi de la\nTente de Combat de Vergazon?$"
 
 VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent:
-	.string "Dans la TENTE DE COMBAT de VERGAZON,\nune règle importante est ajoutée.\pLes DRESSEURS peuvent seulement\nfaire entrer et sortir leurs POKéMON.\pLes DRESSEURS ne peuvent pas donner\nd'autres ordres à leurs POKéMON.\pLes POKéMON agiront conformément\nà leur nature et se battront seuls.\pVous devez placer votre confiance en\nvos POKéMON et les regarder.\pSi vous réalisez l'exploit de battre\ntrois DRESSEURS à la suite, vous\lrecevrez un prix.\pSi vous voulez interrompre le défi,\nveuillez sauvegarder la partie.\pAssurez-vous de bien sauvegarder, ou\nvous ne pourrez pas reprendre le défi.$"
+	.string "Dans la Tente de Combat de Vergazon,\nune règle importante est ajoutée.\pLes Dresseurs peuvent seulement\nfaire entrer et sortir leurs Pokémon.\pLes Dresseurs ne peuvent pas donner\nd'autres ordres à leurs Pokémon.\pLes Pokémon agiront conformément\nà leur nature et se battront seuls.\pVous devez placer votre confiance en\nvos Pokémon et les regarder.\pSi vous réalisez l'exploit de battre\ntrois Dresseurs à la suite, vous\lrecevrez un prix.\pSi vous voulez interrompre le défi,\nveuillez sauvegarder la partie.\pAssurez-vous de bien sauvegarder, ou\nvous ne pourrez pas reprendre le défi.$"
 
 VerdanturfTown_BattleTentLobby_Text_ReturnFortified:
-	.string "Revenez quand vous aurez fortifié\nvotre esprit et vos POKéMON.$"
+	.string "Revenez quand vous aurez fortifié\nvotre esprit et vos Pokémon.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_WhichLevelMode:
@@ -77,16 +77,16 @@ VerdanturfTown_BattleTentLobby_Text_WhichLevelMode:
 	.string "Which is your choice of a challenge?$"
 
 VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
-	.string "Je regrette!\pVous n'avez pas trois POKéMON\naptes à participer.\pIl vous faut trois POKéMON différents\npour participer.\pIls doivent aussi tenir des objets\ndifférents.\pLes OEUFS{STR_VAR_1} inaptes au combat.\pRevenez me voir quand vous aurez\nce qu'il faut.$"
+	.string "Je regrette!\pVous n'avez pas trois Pokémon\naptes à participer.\pIl vous faut trois Pokémon différents\npour participer.\pIls doivent aussi tenir des objets\ndifférents.\pLes Œufs{STR_VAR_1} inaptes au combat.\pRevenez me voir quand vous aurez\nce qu'il faut.$"
 
 VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Je regrette!\pVous n'avez pas trois POKéMON\naptes à participer.\pIl vous faut trois POKéMON différents\npour participer.\pIls doivent aussi tenir des objets\ndifférents.\pLes OEUFS{STR_VAR_1} inaptes au combat.\pRevenez me voir quand vous aurez\nce qu'il faut.$"
+	.string "Je regrette!\pVous n'avez pas trois Pokémon\naptes à participer.\pIl vous faut trois Pokémon différents\npour participer.\pIls doivent aussi tenir des objets\ndifférents.\pLes Œufs{STR_VAR_1} inaptes au combat.\pRevenez me voir quand vous aurez\nce qu'il faut.$"
 
 VerdanturfTown_BattleTentLobby_Text_SelectThreeMons:
-	.string "Très bien. Maintenant, veuillez choisir\nvos trois POKéMON.$"
+	.string "Très bien. Maintenant, veuillez choisir\nvos trois Pokémon.$"
 
 VerdanturfTown_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "Avant d'entrer dans la TENTE DE COMBAT,\nvotre partie doit être sauvegardée. OK?$"
+	.string "Avant d'entrer dans la Tente de Combat,\nvotre partie doit être sauvegardée. OK?$"
 
 VerdanturfTown_BattleTentLobby_Text_NowFollowMe:
 	.string "Très bien.\nSuivez-moi, je vous prie.$"
@@ -95,7 +95,7 @@ VerdanturfTown_BattleTentLobby_Text_ResultsWillBeRecorded:
 	.string "Ce fut un privilège de pouvoir assister\nà un tel combat.\pVotre résultat va être sauvegardé.\nVeuillez patienter.$"
 
 VerdanturfTown_BattleTentLobby_Text_AchievedThreeWinStreak:
-	.string "Trois victoires consécutives…\pLes liens qui unissent votre esprit à\nvos POKéMON sont solides et sincères.$"
+	.string "Trois victoires consécutives…\pLes liens qui unissent votre esprit à\nvos Pokémon sont solides et sincères.$"
 
 VerdanturfTown_BattleTentLobby_Text_FeatWillBeRecorded:
 	.string "Votre résultat va être sauvegardé.\nJe vous demande de patienter un peu.$"
@@ -104,13 +104,13 @@ VerdanturfTown_BattleTentLobby_Text_PresentYouWithPrize:
 	.string "Pour récompenser ces trois victoires\nconsécutives, voici un prix.$"
 
 SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "Bienvenue dans la TENTE DE COMBAT\nde POIVRESSEL!\pJe serai votre guide pour le TOURNOI\nCOMBAT ECHANGE.$"
+	.string "Bienvenue dans la Tente de Combat\nde Poivressel!\pJe serai votre guide pour le Tournoi\nCombat Échange.$"
 
 SlateportCity_BattleTentLobby_Text_TakeChallenge:
-	.string "Voulez-vous relever le défi du\nCOMBAT ECHANGE?$"
+	.string "Voulez-vous relever le défi du\nCombat Échange?$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSlateportTent:
-	.string "Dans la TENTE DE COMBAT de POIVRESSEL\nont lieu des COMBATS ECHANGE avec des\lPOKéMON de location.\pVous devez choisir trois POKéMON parmi\nles POKéMON de location.\pEnsuite, vous faites des COMBATS\nSOLO avec ces POKéMON.\pSi vous gagnez, vous pouvez échanger\nl'un des POKéMON de location.\pSi vous gagnez trois combats à la suite,\nvous remportez un prix.\pSi vous voulez interrompre le défi,\nveuillez sauvegarder la partie.\pSi vous ne sauvegardez pas,\nc'est la disqualification.$"
+	.string "Dans la Tente de Combat de Poivressel\nont lieu des Combats Échange avec des\lPokémon de location.\pVous devez choisir trois Pokémon parmi\nles Pokémon de location.\pEnsuite, vous faites des Combats\nSolo avec ces Pokémon.\pSi vous gagnez, vous pouvez échanger\nl'un des Pokémon de location.\pSi vous gagnez trois combats à la suite,\nvous remportez un prix.\pSi vous voulez interrompre le défi,\nveuillez sauvegarder la partie.\pSi vous ne sauvegardez pas,\nc'est la disqualification.$"
 
 SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit:
 	.string "Nous espérons vous compter parmi\nnos participants une prochaine fois.$"
@@ -132,7 +132,7 @@ SlateportCity_BattleTentLobby_Text_StepThisWay:
 	.string "Entrez, je vous en prie.$"
 
 SlateportCity_BattleTentLobby_Text_ReturnRentalMonsSaveResults:
-	.string "Merci d'avoir joué!\pJe vous rends vos POKéMON et reprends\nles POKéMON de location.\pJe dois sauvegarder vos données.\nVeuillez patienter.$"
+	.string "Merci d'avoir joué!\pJe vous rends vos Pokémon et reprends\nles Pokémon de location.\pJe dois sauvegarder vos données.\nVeuillez patienter.$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals:
@@ -140,13 +140,13 @@ SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals:
 	.string "for our rental Pokémon.$"
 
 SlateportCity_BattleTentLobby_Text_WonThreeMatchesReturnMons:
-	.string "Félicitations! Vous avez gagné trois\nCOMBATS ECHANGE à la suite!\pJe vous rends vos POKéMON et reprends\nles POKéMON de location.\pJe dois sauvegarder vos données.\nVeuillez patienter.$"
+	.string "Félicitations! Vous avez gagné trois\nCombats Échange à la suite!\pJe vous rends vos Pokémon et reprends\nles Pokémon de location.\pJe dois sauvegarder vos données.\nVeuillez patienter.$"
 
 SlateportCity_BattleTentLobby_Text_AwardYouThisPrize:
 	.string "Pour récompenser ces trois victoires\nconsécutives, voici un prix.$"
 
 SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom:
-	.string "Oh?\nOn dirait que vous n'avez plus de place.\pFaites de la place dans votre SAC et\nrevenez me voir.$"
+	.string "Oh?\nOn dirait que vous n'avez plus de place.\pFaites de la place dans votre Sac et\nrevenez me voir.$"
 
 SlateportCity_BattleTentLobby_Text_BeenWaitingForYou:
 	.string "Nous vous attendions!\pAvant de reprendre votre défi, vous\ndevez sauvegarder la partie.$"
@@ -172,19 +172,19 @@ SlateportCity_BattleTentLobby_Text_ReadWhichHeading:
 	.string "Which heading do you want to read?$"
 
 SlateportCity_BattleTentLobby_Text_ExplainBasicRules:
-	.string "Au COMBAT ECHANGE, vous ne pouvez\nutiliser que trois POKéMON.\pQu'ils aient été prêtés ou échangés,\nvotre équipe ne peut pas avoir deux\lfois le même POKéMON.$"
+	.string "Au Combat Échange, vous ne pouvez\nutiliser que trois Pokémon.\pQu'ils aient été prêtés ou échangés,\nvotre équipe ne peut pas avoir deux\lfois le même Pokémon.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapPartnerRules:
-	.string "Vous pouvez échanger un POKéMON avec\nle DRESSEUR que vous venez de battre.\pVous ne pouvez obtenir que les POKéMON\nse trouvant dans son équipe.$"
+	.string "Vous pouvez échanger un Pokémon avec\nle Dresseur que vous venez de battre.\pVous ne pouvez obtenir que les Pokémon\nse trouvant dans son équipe.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules:
-	.string "A chaque fois que vous gagnez, vous\npouvez échanger l'un de vos POKéMON\lavec l'un de ceux de votre adversaire.\pVous ne pouvez pas faire d'échange\navec le troisième DRESSEUR.$"
+	.string "À chaque fois que vous gagnez, vous\npouvez échanger l'un de vos Pokémon\lavec l'un de ceux de votre adversaire.\pVous ne pouvez pas faire d'échange\navec le troisième Dresseur.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapNotes:
-	.string "Voici deux choses à savoir sur les\néchanges de POKéMON.\pAvant l'échange, vous ne pouvez pas\nconnaître les stats du POKéMON\lque vous voulez recevoir.\pLes POKéMON de votre équipe sont\nalignés dans l'ordre où vous les avez\lloués.\pCet ordre reste le même lorsque vous\néchangez des POKéMON.$"
+	.string "Voici deux choses à savoir sur les\néchanges de Pokémon.\pAvant l'échange, vous ne pouvez pas\nconnaître les stats du Pokémon\lque vous voulez recevoir.\pLes Pokémon de votre équipe sont\nalignés dans l'ordre où vous les avez\lloués.\pCet ordre reste le même lorsque vous\néchangez des Pokémon.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainMonRules:
-	.string "Tous les POKéMON de la TENTE DE COMBAT\nde POIVRESSEL sont prêtés.\pLes POKéMON sont tous de niveau 30.$"
+	.string "Tous les Pokémon de la Tente de Combat\nde Poivressel sont prêtés.\pLes Pokémon sont tous de niveau 30.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_RulesAreListed2:
@@ -252,7 +252,7 @@ VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules:
 	.string "in a pinch, watch it carefully.$"
 
 BattleTentLobby_Text_ExplainLevelRules:
-	.string "Dans cette TENTE DE COMBAT, le niveau\nde vos adversaires est ajusté en\lfonction du niveau de vos POKéMON.\pCependant, aucun des DRESSEURS que\nvous affronterez n'aura de POKéMON\lde niveau inférieur à 30.$"
+	.string "Dans cette Tente de Combat, le niveau\nde vos adversaires est ajusté en\lfonction du niveau de vos Pokémon.\pCependant, aucun des Dresseurs que\nvous affronterez n'aura de Pokémon\lde niveau inférieur à 30.$"
 
 VerdanturfTown_BattleTentLobby_Text_RulesAreListed:
-	.string "Règles de la TENTE DE COMBAT de\nVERGAZON.$"
+	.string "Règles de la Tente de Combat de\nVergazon.$"

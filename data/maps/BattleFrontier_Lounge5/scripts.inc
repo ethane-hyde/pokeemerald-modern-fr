@@ -43,9 +43,9 @@ BattleFrontier_Lounge5_EventScript_LittleBoy::
 
 BattleFrontier_Lounge5_Text_NatureGirlGreeting::
 	.string "Hé, hé, hé!\n"
-	.string "Je sais ce que les POKéMON pensent!\p"
+	.string "Je sais ce que les Pokémon pensent!\p"
 	.string "S'il te plaît!\n"
-	.string "Je peux voir tes POKéMON?$"
+	.string "Je peux voir tes Pokémon?$"
 
 BattleFrontier_Lounge5_Text_NatureGirlNoneShown::
 	.string "Bouh!\n"
@@ -181,12 +181,12 @@ BattleFrontier_Lounge5_Text_NatureGirlCareful::
 
 BattleFrontier_Lounge5_Text_NatureGirlEgg::
 	.string "C'est n'importe quoi! Comment tu veux\n"
-	.string "que je parle avec un OEUF!?!$"
+	.string "que je parle avec un Œuf!?!$"
 
 BattleFrontier_Lounge5_Text_LadyClaimsSheUnderstandsPokemon::
 	.string "Comme c'est mignon!\n"
 	.string "Cette jeune fille prétend qu'elle peut\l"
-	.string "comprendre les POKéMON!$"
+	.string "comprendre les Pokémon!$"
 
 BattleFrontier_Lounge5_Text_GirlSayingSomethingProfound::
 	.string "J'ai l'impression que cette fille dit\n"

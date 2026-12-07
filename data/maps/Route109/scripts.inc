@@ -479,43 +479,43 @@ Route109_EventScript_Elijah::
 	end
 
 DewfordTown_Text_BrineyLandedInSlateportDeliverGoods:
-	.string "M. MARCO: Ohé!\n"
-	.string "Nous sommes arrivés à POIVRESSEL!\p"
-	.string "Vas-tu aller voir le CAPT. POUPE\n"
-	.string "et lui remettre le PACK DEVON?$"
+	.string "M. Marco: Ohé!\n"
+	.string "Nous sommes arrivés à Poivressel!\p"
+	.string "Vas-tu aller voir le Capt. Poupe\n"
+	.string "et lui remettre le Pack Devon?$"
 
 Route109_Text_BrineySailToDewfordQuestion:
-	.string "M. MARCO: Vas-tu aller livrer le\n"
-	.string "PACK DEVON?\p"
+	.string "M. Marco: Vas-tu aller livrer le\n"
+	.string "Pack Devon?\p"
 	.string "Ou comptes-tu retourner au\n"
-	.string "VILLAGE MYOKARA?$"
+	.string "Village Myokara?$"
 
 Route109_Text_BrineyDewfordItIs:
-	.string "M. MARCO: Allons-y pour MYOKARA!\p"
+	.string "M. Marco: Allons-y pour Myokara!\p"
 	.string "On lève l'ancre!\n"
-	.string "PIKO, on embarque, chouchou!$"
+	.string "Piko, on embarque, chouchou!$"
 
 Route109_Text_BrineyDeliverDevonGoods:
-	.string "M. MARCO: Alors tu y vas et tu livres le\n"
-	.string "PACK DEVON. Je t'attendrai.$"
+	.string "M. Marco: Alors tu y vas et tu livres le\n"
+	.string "Pack Devon. Je t'attendrai.$"
 
 DewfordTown_Text_BrineyLandedInSlateport:
-	.string "M. MARCO: Ohé!\n"
-	.string "Nous sommes arrivés à POIVRESSEL!\p"
+	.string "M. Marco: Ohé!\n"
+	.string "Nous sommes arrivés à Poivressel!\p"
 	.string "Tu n'as qu'à y aller et tu me préviendras\n"
 	.string "quand tu voudras repartir en mer!$"
 
 Route109_Text_BrineyWhereAreWeBound:
-	.string "M. MARCO: Ohé!\n"
+	.string "M. Marco: Ohé!\n"
 	.string "Pour toi, je sors en mer quand tu veux!\p"
 	.string "Alors, où partons-nous?$"
 
 Route109_Text_BrineyTellMeWhenYouNeedToSail:
-	.string "M. MARCO: Tu n'auras qu'à me prévenir\n"
+	.string "M. Marco: Tu n'auras qu'à me prévenir\n"
 	.string "quand tu auras besoin d'embarquer!$"
 
 Route109_Text_ChillAtMyPapasSpot:
-	.string "Yo, DRESSEUR!\n"
+	.string "Yo, Dresseur!\n"
 	.string "Plus fort que mon papa?\l"
 	.string "Tu trouveras pas,\l"
 	.string "ça n'existe pas!$"
@@ -524,7 +524,7 @@ Route109_Text_LittleKidsDartAround:
 	.string "Les petits courent dans tous les sens…\p"
 	.string "Il est donc impossible de détourner\n"
 	.string "les yeux une seconde. C'est épuisant.\p"
-	.string "Le mien est avec mon POKéMON. Il ne\n"
+	.string "Le mien est avec mon Pokémon. Il ne\n"
 	.string "devrait pas y avoir de problème, mais…$"
 
 Route109_Text_SandCastleTakingLongTime:
@@ -542,7 +542,7 @@ Route109_Text_WereGoingToMakeBigCastle:
 
 Route109_Text_ZigzagoonPicksUpLitter:
 	.string "Par ici, l'eau est propre.\p"
-	.string "Mais j'ai déjà vu mon ZIGZATON\n"
+	.string "Mais j'ai déjà vu mon Zigzaton\n"
 	.string "revenir du rivage avec des détritus.\p"
 	.string "L'eau polluée se transforme en pluie et\n"
 	.string "rejoint nos rivières, dont on boit l'eau.\p"
@@ -550,18 +550,18 @@ Route109_Text_ZigzagoonPicksUpLitter:
 	.string "retomber dessus.$"
 
 Route109_Text_ZigzagoonCry:
-	.string "ZIGZATON: Ziiiig?$"
+	.string "Zigzaton: Ziiiig?$"
 
 Route109_Text_SeashoreHouseSign:
 	.string "MAISON DU BORD DE MER\p"
 	.string "«Combats ardents sur sable ardent. Ici\n"
-	.string "se trouve le repaire des DRESSEURS\l"
+	.string "se trouve le repaire des Dresseurs\l"
 	.string "ardents!»$"
 
 Route109_Text_TrainerTipsSign:
-	.string "CONSEILS AUX DRESSEURS\p"
-	.string "Des POKéMON ayant le même niveau n'ont\n"
+	.string "Conseils aux Dresseurs\p"
+	.string "Des Pokémon ayant le même niveau n'ont\n"
 	.string "pas forcément les mêmes statistiques.\p"
-	.string "Les POKéMON élevés par des DRESSEURS\n"
+	.string "Les Pokémon élevés par des Dresseurs\n"
 	.string "deviennent plus forts que les\l"
-	.string "POKéMON sauvages.$"
+	.string "Pokémon sauvages.$"

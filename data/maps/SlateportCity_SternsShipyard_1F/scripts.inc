@@ -72,26 +72,26 @@ SlateportCity_SternsShipyard_1F_Text_CantMakeHeadsOrTails:
 
 SlateportCity_SternsShipyard_1F_Text_MeetDockDeliverToStern:
 	.string "Hum?\n"
-	.string "Salut, je suis ARCHIBALD.\p"
-	.string "Le CAPT. POUPE m'a chargé\n"
+	.string "Salut, je suis Archibald.\p"
+	.string "Le Capt. Poupe m'a chargé\n"
 	.string "de concevoir un ferry.\p"
 	.string "Oh! Ça, là…\n"
-	.string "C'est le PACK DEVON?\p"
+	.string "C'est le Pack Devon?\p"
 	.string "Mais, hum…\n"
 	.string "Ça ne va pas…\p"
-	.string "Le CAPT. POUPE est sorti.\n"
+	.string "Le Capt. Poupe est sorti.\n"
 	.string "Il a dit qu'il avait du travail.\p"
 	.string "Pourrais-tu aller trouver le\n"
-	.string "CAPT. POUPE et le lui remettre?$"
+	.string "Capt. Poupe et le lui remettre?$"
 
 SlateportCity_SternsShipyard_1F_Text_CouldYouFindStern:
-	.string "ARCHIBALD: Où le CAPT. POUPE peut-il\n"
+	.string "Archibald: Où le Capt. Poupe peut-il\n"
 	.string "bien être allé?\p"
-	.string "Pourrais-tu aller trouver le CAPT.\n"
-	.string "POUPE et lui remettre ce paquet?$"
+	.string "Pourrais-tu aller trouver le Capt.\n"
+	.string "Poupe et lui remettre ce paquet?$"
 
 SlateportCity_SternsShipyard_1F_Text_CouldUseAdviceFromVeteran:
-	.string "ARCHIBALD: Construire des bateaux est\n"
+	.string "Archibald: Construire des bateaux est\n"
 	.string "un art.\p"
 	.string "Bien des choses ne peuvent être\n"
 	.string "résolues rien que par des calculs.\p"
@@ -99,14 +99,14 @@ SlateportCity_SternsShipyard_1F_Text_CouldUseAdviceFromVeteran:
 	.string "loup de mer…$"
 
 SlateportCity_SternsShipyard_1F_Text_BrineyJoinedUs:
-	.string "ARCHIBALD: Salut! M. MARCO nous\n"
+	.string "Archibald: Salut! M. Marco nous\n"
 	.string "a rejoints pour nous proposer son aide.\p"
 	.string "Grâce à l'expérience du navigateur,\n"
 	.string "l'assemblage du ferry suit son cours.$"
 
 SlateportCity_SternsShipyard_1F_Text_FerryIsReady:
-	.string "ARCHIBALD: Le ferry est enfin terminé!\p"
-	.string "Le nouveau LE MARINA est une\n"
+	.string "Archibald: Le ferry est enfin terminé!\p"
+	.string "Le nouveau Le Marina est une\n"
 	.string "merveille de technologie. Aucun doute!\p"
 	.string "Mais j'ai le sentiment que nous \n"
 	.string "pouvons encore l'améliorer.\p"
@@ -114,15 +114,15 @@ SlateportCity_SternsShipyard_1F_Text_FerryIsReady:
 	.string "en perpétuelle évolution.$"
 
 SlateportCity_SternsShipyard_1F_Text_DecidedToHelpDock:
-	.string "M. MARCO: Ah, {PLAYER}{KUN}!\n"
+	.string "M. Marco: Ah, {PLAYER}{KUN}!\n"
 	.string "Ça faisait longtemps!\p"
 	.string "Hé, depuis notre dernière rencontre, le\n"
 	.string "vieux loup de mer est d'humeur folâtre.\p"
-	.string "Alors j'ai décidé d'aider ARCHIBALD\n"
+	.string "Alors j'ai décidé d'aider Archibald\n"
 	.string "à construire un ferry.\p"
 	.string "Hé, après tout, un ferry pourra\n"
 	.string "transporter plein de gens.\p"
-	.string "Mais, tu sais, cet ARCHIBALD, c'est\n"
+	.string "Mais, tu sais, cet Archibald, c'est\n"
 	.string "vraiment quelqu'un!\p"
 	.string "Avec ses connaissances et mon\n"
 	.string "expérience, je suis sûr qu'on va pouvoir\l"

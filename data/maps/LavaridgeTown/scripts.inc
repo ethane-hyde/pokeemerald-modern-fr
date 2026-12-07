@@ -289,11 +289,11 @@ LavaridgeTown_EventScript_HerbShopSign::
 	end
 
 LavaridgeTown_Text_MayNiceBadgesTakeThis:
-	.string "MAY: {PLAYER}{KUN}! Long time no see!\p"
+	.string "May: {PLAYER}{KUN}! Long time no see!\p"
 	.string "Oh? While I visited the hot springs,\n"
-	.string "you got the LAVARIDGE GYM BADGE.\p"
+	.string "you got the Lavaridge Gym Badge.\p"
 	.string "You must have collected\n"
-	.string "good POKéMON…\l"
+	.string "good Pokémon…\l"
 	.string "No, I believe you raised some.\p"
 	.string "I guess it would be okay for you to\n"
 	.string "have this.$"
@@ -324,10 +324,10 @@ LavaridgeTown_Text_MayExplainGoGogglesChallengeDadNoMints:
 	.string "your dad in Petalburg Gym.$"
 
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
-	.string "BRENDAN: {PLAYER}, hey, it's been a while.\n"
+	.string "Brendan: {PLAYER}, hey, it's been a while.\n"
 	.string "How's it going?\p"
 	.string "Hmm…\n"
-	.string "That's a decent collection of BADGES.\p"
+	.string "That's a decent collection of Badges.\p"
 	.string "All right, then.\n"
 	.string "You may as well have this.$"
 
@@ -361,37 +361,37 @@ LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDadNoMints:
 	.string "he really is tough.$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt:
-	.string "J'ai un OEUF ici.\p"
+	.string "J'ai un Œuf ici.\p"
 	.string "J'espérais le faire éclore dans le\n"
 	.string "sable chaud, près des sources chaudes.\p"
 	.string "Mais ça n'a pas l'air de suffire…\p"
 	.string "J'ai entendu dire qu'il valait mieux qu'il\n"
-	.string "reste avec d'autres POKéMON, dans\l"
+	.string "reste avec d'autres Pokémon, dans\l"
 	.string "une équipe.\p"
-	.string "Tu es DRESSEUR, n'est-ce pas?\n"
-	.string "Et tes POKéMON dégagent de la vitalité.\p"
+	.string "Tu es Dresseur, n'est-ce pas?\n"
+	.string "Et tes Pokémon dégagent de la vitalité.\p"
 	.string "Alors, qu'est-ce que t'en dis?\n"
-	.string "Tu veux bien ajouter cet OEUF\l"
+	.string "Tu veux bien ajouter cet Œuf\l"
 	.string "à ton équipe pour le faire éclore?$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
-	.string "Bien! J'espère que cet OEUF ne va pas\n"
+	.string "Bien! J'espère que cet Œuf ne va pas\n"
 	.string "vous ralentir!$"
 
 LavaridgeTown_Text_ReceivedTheEgg:
-	.string "{PLAYER} reçoit l'OEUF.$"
+	.string "{PLAYER} reçoit l'Œuf.$"
 
 LavaridgeTown_Text_NoRoomForThisEgg:
-	.string "Oh? Tu as trop de POKéMON.\n"
-	.string "Il n'y a plus de place pour cet OEUF…$"
+	.string "Oh? Tu as trop de Pokémon.\n"
+	.string "Il n'y a plus de place pour cet Œuf…$"
 
 LavaridgeTown_Text_AsYouWishThen:
 	.string "Bon, comme tu veux…\p"
 	.string "Si tu changes d'avis et que tu décides\n"
-	.string "de faire éclore cet OEUF, je serai là.$"
+	.string "de faire éclore cet Œuf, je serai là.$"
 
 LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
-	.string "Parfois, on trouve des OEUFS\n"
+	.string "Parfois, on trouve des Œufs\n"
 	.string "à la PENSION POKéMON.\p"
 	.string "En tout cas, c'est ce qu'il paraît.$"
 
@@ -405,11 +405,11 @@ LavaridgeTown_Text_HotSpringsNeverRunDry:
 	.string "la terre sous forme de sources chaudes.$"
 
 LavaridgeTown_Text_PokemonNippedBackside:
-	.string "Etre enseveli dans ce sable chaud…\n"
+	.string "Être enseveli dans ce sable chaud…\n"
 	.string "Ahhhh…\p"
 	.string "Si chaud et divin…\p"
 	.string "Eh? Aaaaah! Ouille!\p"
-	.string "Un POKéMON m'a pincé le dos!$"
+	.string "Un Pokémon m'a pincé le dos!$"
 
 LavaridgeTown_Text_OhYouLikeHotSprings:
 	.string "Oh, tu aimes les sources chaudes,\n"
@@ -420,11 +420,11 @@ LavaridgeTown_Text_OhYouLikeHotSprings:
 LavaridgeTown_Text_BatheInHotSpringsEveryDay:
 	.string "Je me baigne chaque jour dans les\n"
 	.string "sources chaudes.\p"
-	.string "Je veux être DRESSEUR comme\n"
-	.string "ADRIANE, et aussi belle et forte qu'elle.$"
+	.string "Je veux être Dresseur comme\n"
+	.string "Adriane, et aussi belle et forte qu'elle.$"
 
 LavaridgeTown_Text_IfPokemonInHotSprings:
-	.string "Si on mettait des POKéMON dans les\n"
+	.string "Si on mettait des Pokémon dans les\n"
 	.string "sources, ça pourrait être très étrange.\p"
 	.string "Ça pourrait être un bain électrique, un\n"
 	.string "bain de bulles ou même un bain de lave…$"
@@ -436,15 +436,15 @@ LavaridgeTown_Text_HotSpringsClaims:
 	.string "les soucis de cœur et attirent l'argent.$"
 
 LavaridgeTown_Text_TownSign:
-	.string "LAVARIDGE TOWN\p"
+	.string "Lavaridge Town\p"
 	.string "«POKéMON CENTER HOT SPRINGS\n"
 	.string "An excellent place for relaxing!»$"
 
 LavaridgeTown_Text_GymSign:
 	.string "LAVARIDGE TOWN POKéMON GYM\n"
-	.string "LEADER: FLANNERY\l"
+	.string "Leader: Flannery\l"
 	.string "«One with a fiery passion that burns!»$"
 
 LavaridgeTown_Text_HerbShopSign:
-	.string "POKéMON HERB SHOP\n"
+	.string "Pokémon Herb Shop\n"
 	.string "«Bitter taste--better cure!»$"

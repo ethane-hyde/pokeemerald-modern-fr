@@ -50,9 +50,9 @@ NewMauville_Entrance_Text_DoorIsLocked:
 	.string "La porte est fermée.$"
 
 NewMauville_Entrance_Text_UseBasementKey:
-	.string "Utiliser la CLE SOUS-SOL?$"
+	.string "Utiliser la Clé Sous-Sol?$"
 
 NewMauville_Entrance_Text_UsedBasementKey:
-	.string "{PLAYER} utilise la CLE SOUS-SOL.\p"
+	.string "{PLAYER} utilise la Clé Sous-Sol.\p"
 	.string "La porte s'ouvre!$"
 

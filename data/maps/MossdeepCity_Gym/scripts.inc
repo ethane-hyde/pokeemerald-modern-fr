@@ -371,21 +371,21 @@ MossdeepCity_Gym_EventScript_RedFloorSwitch::
 
 MossdeepCity_Gym_Text_GymGuideAdvice:
 	.string "Yo, ça baigne pour toi, futur\n"
-	.string "MAITRE {PLAYER}?\p"
-	.string "Les CHAMPIONS D'ARENE de cette ville\n"
-	.string "utilisent des POKéMON du type PSY.\p"
+	.string "Maître {PLAYER}?\p"
+	.string "Les Champions D'Arène de cette ville\n"
+	.string "utilisent des Pokémon du type Psy.\p"
 	.string "Si tu te bats contre eux avec des\n"
-	.string "POKéMON du type COMBAT ou POISON,\l"
+	.string "Pokémon du type Combat ou Poison,\l"
 	.string "ils vont t'infliger de sérieux dommages.\p"
 	.string "En plus, ils t'affronteront avec de\n"
 	.string "remarquables attaques combinées.\p"
 	.string "Si tu veux gagner, il faudra que tu\n"
 	.string "démontres combien tu es proche \l"
-	.string "de tes POKéMON. En avant!$"
+	.string "de tes Pokémon. En avant!$"
 
 MossdeepCity_Gym_Text_GymGuidePostVictory:
 	.string "Waouh, renversant!\n"
-	.string "Tu es un grand DRESSEUR!$"
+	.string "Tu es un grand Dresseur!$"
 
 MossdeepCity_Gym_Text_PrestonIntro:
 	.string "L'issue du combat dépend du mental!\n"
@@ -407,23 +407,23 @@ MossdeepCity_Gym_Text_VirgilDefeat:
 
 MossdeepCity_Gym_Text_VirgilPostBattle:
 	.string "S'il existe au monde des prodiges,\n"
-	.string "ce sont bien nos CHAMPIONS!\p"
+	.string "ce sont bien nos Champions!\p"
 	.string "Mais tu as peut-être encore plus\n"
 	.string "de talent qu'eux…$"
 
 MossdeepCity_Gym_Text_BlakeIntro:
 	.string "Hé, hé… Regarde-moi soulever une\n"
-	.string "POKé BALL par télékinésie!\p"
+	.string "POKé Ball par télékinésie!\p"
 	.string "Arrrrrrrrrrrrg!\n"
 	.string "… … … … … … …\p"
 	.string "Je suis parfois désynchronisé…$"
 
 MossdeepCity_Gym_Text_BlakeDefeat:
-	.string "Les aptitudes au combat de mon POKéMON\n"
+	.string "Les aptitudes au combat de mon Pokémon\n"
 	.string "sont parfois désynchronisées aussi!$"
 
 MossdeepCity_Gym_Text_BlakePostBattle:
-	.string "La POKé BALL, c'était trop lourd à\n"
+	.string "La POKé Ball, c'était trop lourd à\n"
 	.string "soulever mentalement. Mais ce flocon\l"
 	.string "de poussière…\p"
 	.string "Waaaaaaaaaaaaaaaaaaouh!\n"
@@ -456,7 +456,7 @@ MossdeepCity_Gym_Text_SamanthaDefeat:
 
 MossdeepCity_Gym_Text_SamanthaPostBattle:
 	.string "Tu vas livrer un combat d'une grande\n"
-	.string "intensité avec nos CHAMPIONS…\p"
+	.string "intensité avec nos Champions…\p"
 	.string "Résultat…\n"
 	.string "Tu ne l'entendras pas de ma bouche!$"
 
@@ -490,7 +490,7 @@ MossdeepCity_Gym_Text_SylviaPostBattle:
 
 MossdeepCity_Gym_Text_NateIntro:
 	.string "Hohoho.\p"
-	.string "Je vais te montrer comme le type PSY\n"
+	.string "Je vais te montrer comme le type Psy\n"
 	.string "peut être dur à vaincre!$"
 
 MossdeepCity_Gym_Text_NateDefeat:
@@ -510,7 +510,7 @@ MossdeepCity_Gym_Text_KathleenDefeat:
 
 MossdeepCity_Gym_Text_KathleenPostBattle:
 	.string "Ta vitalité est contagieuse!\n"
-	.string "Eloigne-toi vite de moi!$"
+	.string "Éloigne-toi vite de moi!$"
 
 MossdeepCity_Gym_Text_CliffordIntro:
 	.string "Je ne suis peut-être plus tout jeune,\n"
@@ -535,11 +535,11 @@ MossdeepCity_Gym_Text_MaceyDefeat:
 MossdeepCity_Gym_Text_MaceyPostBattle:
 	.string "J'ai perdu mais c'est mieux ainsi!\p"
 	.string "Ta façon brutale de combattre ne\n"
-	.string "convient pas aux POKéMON PSY.$"
+	.string "convient pas aux Pokémon Psy.$"
 
 MossdeepCity_Gym_Text_NicholasIntro:
 	.string "Yahaaa! Goûte un peu à la puissance\n"
-	.string "de mon POKéMON!$"
+	.string "de mon Pokémon!$"
 
 MossdeepCity_Gym_Text_NicholasDefeat:
 	.string "Oh!\n"
@@ -547,108 +547,108 @@ MossdeepCity_Gym_Text_NicholasDefeat:
 
 MossdeepCity_Gym_Text_NicholasPostBattle:
 	.string "Très bien, je n'ai plus qu'à développer\n"
-	.string "un nouveau type de POKéMON invincible!$"
+	.string "un nouveau type de Pokémon invincible!$"
 
 MossdeepCity_Gym_Text_TateAndLizaIntro:
-	.string "LEVY: Hé, hé… Ça te surprend?\n"
-	.string "TATIA: Ah, ah… Ça te surprend?\p"
-	.string "LEVY: Qu'il y ait deux CHAMPIONS?\n"
-	.string "TATIA: Qu'il y ait deux CHAMPIONS?\p"
-	.string "LEVY: On est jumeaux!\n"
-	.string "TATIA: On est jumeaux!\p"
-	.string "LEVY: On n'a pas besoin de se parler…\n"
-	.string "TATIA: On sait ce que…\p"
-	.string "LEVY: l'autre pense…\n"
-	.string "TATIA: Tout est dans nos esprits!\p"
-	.string "LEVY: Cette osmose parfaite…\n"
-	.string "TATIA: Pourras-tu la battre?$"
+	.string "Lévy: Hé, hé… Ça te surprend?\n"
+	.string "Tatia: Ah, ah… Ça te surprend?\p"
+	.string "Lévy: Qu'il y ait deux Champions?\n"
+	.string "Tatia: Qu'il y ait deux Champions?\p"
+	.string "Lévy: On est jumeaux!\n"
+	.string "Tatia: On est jumeaux!\p"
+	.string "Lévy: On n'a pas besoin de se parler…\n"
+	.string "Tatia: On sait ce que…\p"
+	.string "Lévy: l'autre pense…\n"
+	.string "Tatia: Tout est dans nos esprits!\p"
+	.string "Lévy: Cette osmose parfaite…\n"
+	.string "Tatia: Pourras-tu la battre?$"
 
 MossdeepCity_Gym_Text_TateAndLizaDefeat:
-	.string "LEVY: Quoi? Notre osmose…\n"
-	.string "TATIA: a été brisée!\p"
-	.string "LEVY: Tant pis! Tu as gagné…\n"
-	.string "TATIA: Prends ça en récompense.$"
+	.string "Lévy: Quoi? Notre osmose…\n"
+	.string "Tatia: a été brisée!\p"
+	.string "Lévy: Tant pis! Tu as gagné…\n"
+	.string "Tatia: Prends ça en récompense.$"
 
 MossdeepCity_Gym_Text_ReceivedMindBadge:
-	.string "{PLAYER} reçoit le BADGE ESPRIT de\n"
-	.string "la part de LEVY et TATIA.$"
+	.string "{PLAYER} reçoit le Badge Esprit de\n"
+	.string "la part de Lévy et Tatia.$"
 
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
-	.string "LEVY: Le BADGE ESPRIT augmente\n"
-	.string "l'ATQ. SPE. et la DEF. SPE. des POKéMON.\p"
-	.string "TATIA: Il permet aussi d'utiliser la CS\n"
-	.string "PLONGEE hors combat.\p"
-	.string "LEVY: Tu devrais prendre ça, aussi.$"
+	.string "Lévy: Le Badge Esprit augmente\n"
+	.string "l'Atq. Spé. et la Déf. Spé. des Pokémon.\p"
+	.string "Tatia: Il permet aussi d'utiliser la CS\n"
+	.string "Plongée hors combat.\p"
+	.string "Lévy: Tu devrais prendre ça, aussi.$"
 
 MossdeepCity_Gym_Text_ExplainCalmMind:
-	.string "LEVY: Cette CT04 contient…\n"
-	.string "TATIA: PLENITUDE!\p"
-	.string "LEVY: Elle accroît l'ATQ. SPE. et…\n"
-	.string "TATIA: elle accroît la DEF. SPE.!\p"
-	.string "LEVY: C'est l'attaque parfaite…\n"
-	.string "TATIA: pour les POKéMON du type PSY!\p"
+	.string "Lévy: Cette CT04 contient…\n"
+	.string "Tatia: Plénitude!\p"
+	.string "Lévy: Elle accroît l'Atq. Spé. et…\n"
+	.string "Tatia: elle accroît la Déf. Spé.!\p"
+	.string "Lévy: C'est l'attaque parfaite…\n"
+	.string "Tatia: pour les Pokémon du type Psy!\p"
 	.string "… … … … … …$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:
 	.string "CHAMPIONS D'ARENE LEVY & TATIA\n"
-	.string "enregistrés dans le POKéNAV.$"
+	.string "enregistrés dans le PokéNav.$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostBattle:
-	.string "LEVY: Le lien qui te lie à tes POKéMON\n"
+	.string "Lévy: Le lien qui te lie à tes Pokémon\n"
 	.string "semble bien plus fort que celui qui nous\l"
 	.string "lie en tant que jumeaux.\p"
-	.string "TATIA: Tu vas encore t'améliorer! On\n"
+	.string "Tatia: Tu vas encore t'améliorer! On\n"
 	.string "s'est battus contre toi. On sait de quoi\l"
 	.string "on parle.$"
 
 MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons:
-	.string "LEVY: Hé, hé… Ça te surprend…\p"
-	.string "TATIA: qu'il y ait deux CHAMPIONS?\p"
-	.string "LEVY: Oups, tu n'as qu'un seul…\n"
-	.string "TATIA: POKéMON pouvant combattre.\p"
-	.string "LEVY: On ne peut pas s'affronter!\p"
-	.string "TATIA: Si tu veux te mesurer à nous,\n"
-	.string "reviens avec plus de POKéMON.$"
+	.string "Lévy: Hé, hé… Ça te surprend…\p"
+	.string "Tatia: qu'il y ait deux Champions?\p"
+	.string "Lévy: Oups, tu n'as qu'un seul…\n"
+	.string "Tatia: Pokémon pouvant combattre.\p"
+	.string "Lévy: On ne peut pas s'affronter!\p"
+	.string "Tatia: Si tu veux te mesurer à nous,\n"
+	.string "reviens avec plus de Pokémon.$"
 
 MossdeepCity_Gym_Text_GymStatue:
 	.string "ARENE POKéMON d'ALGATIA$"
 
 MossdeepCity_Gym_Text_GymStatueCertified:
 	.string "ARENE POKéMON d'ALGATIA\p"
-	.string "NOUVEAU DRESSEUR RECONNU\n"
+	.string "Nouveau Dresseur Reconnu\n"
 	.string "PAR TATIA ET LEVY: {PLAYER}$"
 
 MossdeepCity_Gym_Text_TateAndLizaPreRematch:
-	.string "LEVY: POKéMON…\n"
-	.string "TATIA: POKéMON…\p"
-	.string "LEVY: En changeant l'ordre de l'équipe…\n"
-	.string "TATIA: le style du combat change.\p"
-	.string "LEVY: Mais moi…\n"
-	.string "TATIA: Mais moi…\p"
-	.string "LEVY: Je serai toujours avec TATIA!\n"
-	.string "TATIA: Je serai toujours avec LEVY!\p"
-	.string "LEVY: Tu verras encore et encore…\n"
-	.string "TATIA: notre combinaison!$"
+	.string "Lévy: Pokémon…\n"
+	.string "Tatia: Pokémon…\p"
+	.string "Lévy: En changeant l'ordre de l'équipe…\n"
+	.string "Tatia: le style du combat change.\p"
+	.string "Lévy: Mais moi…\n"
+	.string "Tatia: Mais moi…\p"
+	.string "Lévy: Je serai toujours avec Tatia!\n"
+	.string "Tatia: Je serai toujours avec Lévy!\p"
+	.string "Lévy: Tu verras encore et encore…\n"
+	.string "Tatia: notre combinaison!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchDefeat:
-	.string "LEVY: Tes POKéMON et toi…\n"
-	.string "TATIA: vous êtes comme une seule\l"
+	.string "Lévy: Tes Pokémon et toi…\n"
+	.string "Tatia: vous êtes comme une seule\l"
 	.string "personne!$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostRematch:
-	.string "LEVY: Tu peux nous battre mais\n"
+	.string "Lévy: Tu peux nous battre mais\n"
 	.string "nous nous relèverons toujours!\p"
-	.string "TATIA: Parce que nous nous soutenons\n"
+	.string "Tatia: Parce que nous nous soutenons\n"
 	.string "l'un l'autre!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons:
-	.string "LEVY: Tu es de retour…\n"
-	.string "TATIA: Tu es de retour…\p"
-	.string "LEVY: pour une revanche.\n"
-	.string "TATIA: pour une revanche.\p"
-	.string "LEVY: Mais…\n"
-	.string "TATIA: pour notre match…\p"
-	.string "LEVY: tu n'as qu'un POKéMON!\n"
-	.string "TATIA: tu n'as qu'un POKéMON!\p"
-	.string "LEVY: La prochaine fois…\n"
-	.string "TATIA: ramène au moins 2 POKéMON!$"
+	.string "Lévy: Tu es de retour…\n"
+	.string "Tatia: Tu es de retour…\p"
+	.string "Lévy: pour une revanche.\n"
+	.string "Tatia: pour une revanche.\p"
+	.string "Lévy: Mais…\n"
+	.string "Tatia: pour notre match…\p"
+	.string "Lévy: tu n'as qu'un Pokémon!\n"
+	.string "Tatia: tu n'as qu'un Pokémon!\p"
+	.string "Lévy: La prochaine fois…\n"
+	.string "Tatia: ramène au moins 2 Pokémon!$"

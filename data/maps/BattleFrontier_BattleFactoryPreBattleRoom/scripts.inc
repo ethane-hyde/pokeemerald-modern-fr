@@ -450,13 +450,13 @@ BattleFrontier_BattleFactoryPreBattleRoom_Movement_AttendantReturnToPlayer:
 	step_end
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_HoldMonsChooseFromSelection:
-	.string "Nous allons garder vos POKéMON.\p"
-	.string "Vous pourrez choisir trois POKéMON\n"
+	.string "Nous allons garder vos Pokémon.\p"
+	.string "Vous pourrez choisir trois Pokémon\n"
 	.string "dans notre sélection.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_LetUsRestoreMons:
 	.string "Merci pour votre participation!\n"
-	.string "Je vais soigner vos POKéMON!$"
+	.string "Je vais soigner vos Pokémon!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor2ndOpponent:
 	.string "Le deuxième combat va avoir lieu!\n"
@@ -488,82 +488,82 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_SaveAndQuitGame:
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RetireFromChallenge:
 	.string "Voulez-vous abandonner ce\n"
-	.string "COMBAT ECHANGE?$"
+	.string "Combat Échange?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_InvestigatedUpcomingOpponent:
 	.string "J'ai fait ma petite enquête sur votre\n"
 	.string "prochain adversaire.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInNormalType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type NORMAL.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Normal.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFireType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type FEU.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Feu.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInWaterType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type EAU.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Eau.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInElectricType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type ELECTRIK.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Électrik.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGrassType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type PLANTE.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Plante.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInIceType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type GLACE.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Glace.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFightingType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type COMBAT.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Combat.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPoisonType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type POISON.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Poison.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGroundType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type SOL.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Sol.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFlyingType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type VOL.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Vol.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type PSY.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Psy.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInBugType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type INSECTE.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Insecte.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInRockType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type ROCHE.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Roche.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGhostType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type SPECTRE.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Spectre.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDragonType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type DRAGON.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Dragon.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDarkType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type TENEBRES.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Tenebres.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInSteelType:
-	.string "Ce DRESSEUR semble être doué\n"
-	.string "en ce qui concerne le type ACIER.$"
+	.string "Ce Dresseur semble être doué\n"
+	.string "en ce qui concerne le type Acier.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerHasNoClearFavorite:
-	.string "Ce DRESSEUR ne semble avoir de\n"
+	.string "Ce Dresseur ne semble avoir de\n"
 	.string "préférence pour aucun type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleSlowAndSteady:
@@ -604,11 +604,11 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleUnrestrained:
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_LikeToSwapMon:
 	.string "Avant de commencer le combat,\n"
-	.string "voulez-vous échanger un POKéMON?$"
+	.string "voulez-vous échanger un Pokémon?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_YourSwapIsComplete:
 	.string "Merci!\n"
-	.string "L'échange de POKéMON est terminé.$"
+	.string "L'échange de Pokémon est terminé.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RightThisWay:
 	.string "Par ici, s'il vous plaît!$"
@@ -619,7 +619,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_SavingDataPleaseWait:
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RecordLatestBattle:
 	.string "Voulez-vous enregistrer votre dernier\n"
-	.string "combat sur votre PASSE ZONE?$"
+	.string "combat sur votre Passe Zone?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_WaitFewMoments:
 	.string "Je suis désolé!\n"
@@ -633,14 +633,14 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_MessageFromHeadComeRightNow:
 	.string "Oh, my…\n"
 	.string "Sorry to keep you waiting!\p"
 	.string "I have a message from this facility's\n"
-	.string "boss, the FACTORY HEAD.\p"
+	.string "boss, the Factory Head.\p"
 	.string "He says, «We're going to do it!\n"
 	.string "Come here right now!»$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead:
-	.string "Le CHEF D'USINE veut se battre contre\n"
+	.string "Le Chef D'Usine veut se battre contre\n"
 	.string "vous. Vous sentez-vous à la hauteur?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead:
 	.string "Je suis désolé, je ne peux absolument\n"
-	.string "rien vous dire sur le CHEF D'USINE.$"
+	.string "rien vous dire sur le Chef D'Usine.$"

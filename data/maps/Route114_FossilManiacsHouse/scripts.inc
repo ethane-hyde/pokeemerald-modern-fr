@@ -31,16 +31,16 @@ Route114_FossilManiacsHouse_EventScript_Bookshelf::
 	end
 
 Route114_FossilManiacsHouse_Text_HaveThisToDigLikeMyBrother:
-	.string "Mon grand frère est le MANIAQUE\n"
-	.string "DES FOSSILES… C'est un gentil\l"
-	.string "garçon passionné de FOSSILES…\p"
+	.string "Mon grand frère est le Maniaque\n"
+	.string "Des Fossiles… C'est un gentil\l"
+	.string "garçon passionné de Fossiles…\p"
 	.string "Il adore creuser des trous, aussi…\n"
 	.string "Il a creusé ce trou tout seul…\p"
 	.string "Tiens, prends ça, tu pourras utiliser\n"
-	.string "TUNNEL, comme mon grand frère…$"
+	.string "Tunnel, comme mon grand frère…$"
 
 Route114_FossilManiacsHouse_Text_DigReturnsYouToEntrance:
-	.string "Si ton POKéMON utilise TUNNEL dans une\n"
+	.string "Si ton Pokémon utilise Tunnel dans une\n"
 	.string "caverne, tu retournes à l'entrée…$"
 
 Route114_FossilManiacsHouse_Text_RocksFillDisplayCase:

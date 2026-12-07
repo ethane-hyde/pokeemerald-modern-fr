@@ -44,25 +44,25 @@ MossdeepCity_Mart_EventScript_Sailor::
 	end
 
 MossdeepCity_Mart_Text_ReviveIsFantastic:
-	.string "RAPPEL est fabuleux!\p"
-	.string "Si tu en donnes à un POKéMON K.O.,\n"
+	.string "Rappel est fabuleux!\p"
+	.string "Si tu en donnes à un Pokémon K.O.,\n"
 	.string "il reprend connaissance.\p"
-	.string "Mais attention, RAPPEL ne restitue\n"
+	.string "Mais attention, Rappel ne restitue\n"
 	.string "pas les PP des capacités déjà utilisés.$"
 
 MossdeepCity_Mart_Text_MaxRepelLastsLongest:
-	.string "MAX REPOUSSE maintient les POKéMON\n"
+	.string "Max Repousse maintient les Pokémon\n"
 	.string "faibles à l'écart.\p"
-	.string "Parmi tous les REPOUSSES, c'est celui\n"
+	.string "Parmi tous les Repousses, c'est celui\n"
 	.string "qui dure le plus longtemps.$"
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:
 	.string "Les FILET BALLS et les SCUBA BALLS\n"
-	.string "sont des POKé BALLS rares, qui ne\l"
-	.string "sont fabriquées qu'à ALGATIA.\p"
-	.string "La FILET BALL est efficace contre les\n"
-	.string "POKéMON des types INSECTE et EAU.\p"
-	.string "La SCUBA BALL est plus efficace\n"
-	.string "contre les POKéMON qui vivent\l"
+	.string "sont des POKé Balls rares, qui ne\l"
+	.string "sont fabriquées qu'à Algatia.\p"
+	.string "La Filet Ball est efficace contre les\n"
+	.string "Pokémon des types Insecte et Eau.\p"
+	.string "La Scuba Ball est plus efficace\n"
+	.string "contre les Pokémon qui vivent\l"
 	.string "au fond de la mer.$"
 

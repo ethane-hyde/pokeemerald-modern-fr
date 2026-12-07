@@ -41,9 +41,9 @@ FortreeCity_Mart_EventScript_Boy::
 	end
 
 FortreeCity_Mart_Text_SuperRepelBetter:
-	.string "SUPEREPOUSSE dure longtemps et\n"
+	.string "Superepousse dure longtemps et\n"
 	.string "fait tout le boulot.\p"
-	.string "C'est plus efficace qu'un REPOUSSE\n"
+	.string "C'est plus efficace qu'un Repousse\n"
 	.string "ordinaire.$"
 
 FortreeCity_Mart_Text_StockUpOnItems:
@@ -53,6 +53,6 @@ FortreeCity_Mart_Text_StockUpOnItems:
 	.string "Mieux vaut prévenir que guérir!$"
 
 FortreeCity_Mart_Text_RareCandyMakesMonGrow:
-	.string "Un SUPER BONBON fait automatiquement\n"
-	.string "monter un POKéMON d'un niveau.$"
+	.string "Un Super Bonbon fait automatiquement\n"
+	.string "monter un Pokémon d'un niveau.$"
 

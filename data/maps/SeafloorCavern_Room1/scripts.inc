@@ -20,7 +20,7 @@ SeafloorCavern_Room1_Text_Grunt1Defeat:
 
 SeafloorCavern_Room1_Text_Grunt1PostBattle:
 	.string "Je veux avoir une promotion pour\n"
-	.string "donner des ordres aux SBIRES…$"
+	.string "donner des ordres aux Sbires…$"
 
 SeafloorCavern_Room1_Text_Grunt2Intro:
 	.string "Ce sous-marin… C'est minuscule à\n"

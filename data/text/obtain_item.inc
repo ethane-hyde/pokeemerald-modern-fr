@@ -2,19 +2,19 @@ gText_ObtainedTheItem::
 	.string "Obtenu: {STR_VAR_2}!$"
 
 gText_TheBagIsFull::
-	.string "Le SAC est plein…$"
+	.string "Le Sac est plein…$"
 
 gText_PutItemInPocket::
-	.string "{PLAYER} met {STR_VAR_2} dans\nPOCHE {STR_VAR_3}.$"
+	.string "{PLAYER} met {STR_VAR_2} dans\nPoche {STR_VAR_3}.$"
 
 gText_PlayerFoundOneItem::
 	.string "{PLAYER} trouve {STR_VAR_2}!$"
 
 gText_TooBadBagIsFull::
-	.string "Dommage!\nLe SAC est plein.$"
+	.string "Dommage!\nLe Sac est plein.$"
 
 gText_PlayerPutItemInBag::
-	.string "{PLAYER} met {STR_VAR_2} dans\nle SAC.$"
+	.string "{PLAYER} met {STR_VAR_2} dans\nle Sac.$"
 
 gText_ObtainedTheDecor::
 	.string "Obtenu: {STR_VAR_2}!$"

@@ -37,5 +37,5 @@ MossdeepCity_House1_Text_DoesntLikeOrDislikePokeblocks:
 
 MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes:
 	.string "En un clin d'œil, mon mari peut dire\n"
-	.string "quels {POKEBLOCK}S un POKéMON aime.$"
+	.string "quels {POKEBLOCK}S un Pokémon aime.$"
 

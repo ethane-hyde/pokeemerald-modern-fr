@@ -41,26 +41,26 @@ MauvilleCity_House2_EventScript_DeclineTrade::
 	end
 
 MauvilleCity_House2_Text_BuyHarborMailAtSlateport:
-	.string "Avec un VELO, ce serait facile d'aller\n"
-	.string "faire des courses à POIVRESSEL.\p"
-	.string "Je pourrais acheter une LETTRE PORT à\n"
+	.string "Avec un Vélo, ce serait facile d'aller\n"
+	.string "faire des courses à Poivressel.\p"
+	.string "Je pourrais acheter une Lettre Port à\n"
 	.string "la BOUTIQUE POKéMON de POIVRESSEL…$"
 
 MauvilleCity_House2_Text_TradeHarborMailForCoinCase:
-	.string "Oh! Tu as une LETTRE PORT?\p"
+	.string "Oh! Tu as une Lettre Port?\p"
 	.string "Tu me l'échanges contre une\n"
-	.string "BOITE JETONS?$"
+	.string "Boîte Jetons?$"
 
 MauvilleCity_House2_Text_IllTradeYouCoinCase:
 	.string "Oh, ça me fait tellement plaisir!\n"
-	.string "OK, je t'échange une BOITE JETONS!$"
+	.string "OK, je t'échange une Boîte Jetons!$"
 
 MauvilleCity_House2_Text_UseCoinCaseAtGameCorner:
-	.string "Cette BOITE JETONS peut être utilisée\n"
-	.string "au CASINO.$"
+	.string "Cette Boîte Jetons peut être utilisée\n"
+	.string "au Casino.$"
 
 MauvilleCity_House2_Text_ThatsDisappointing:
 	.string "Oh, désolée…\p"
-	.string "Mais il faut une BOITE JETONS\n"
-	.string "pour jouer au CASINO.$"
+	.string "Mais il faut une Boîte Jetons\n"
+	.string "pour jouer au Casino.$"
 

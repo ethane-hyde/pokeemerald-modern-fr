@@ -1,5 +1,5 @@
 SecretBase_Text_Trainer0Intro:
-	.string "Tu as déjà créé une BASE SECRETE?\pJ'ai parcouru le monde avant de choisir\ncet endroit.\pPuisque tu es ici, qu'est-ce que tu\ndirais d'un petit combat?$"
+	.string "Tu as déjà créé une Base Secrète?\pJ'ai parcouru le monde avant de choisir\ncet endroit.\pPuisque tu es ici, qu'est-ce que tu\ndirais d'un petit combat?$"
 
 SecretBase_Text_Trainer0AcceptBattle:
 	.string "OK!\nC'est parti!$"
@@ -11,13 +11,13 @@ SecretBase_Text_Trainer0Defeated::
 	.string "Ouaaarg! Tu es trop balèze!\nHeu, ne parle de ma défaite à personne!$"
 
 SecretBase_Text_Trainer0PostBattle:
-	.string "Qu'est-ce que tu penses de ma BASE\nSECRETE? Reviens me voir demain.$"
+	.string "Qu'est-ce que tu penses de ma Base\nSecrète? Reviens me voir demain.$"
 
 SecretBase_Text_Trainer0PreChampion:
-	.string "Tu as déjà créé une BASE SECRETE?\pJ'ai parcouru le monde avant de choisir\ncet endroit.\pTu peux y venir quand tu veux!$"
+	.string "Tu as déjà créé une Base Secrète?\pJ'ai parcouru le monde avant de choisir\ncet endroit.\pTu peux y venir quand tu veux!$"
 
 SecretBase_Text_Trainer5Intro:
-	.string "Tu peux faire une BASE SECRETE dans de\nnombreux endroits.\pMais cet endroit est mon préféré.\nIl est cool, non?\pOh, ça te dirait, un petit combat?$"
+	.string "Tu peux faire une Base Secrète dans de\nnombreux endroits.\pMais cet endroit est mon préféré.\nIl est cool, non?\pOh, ça te dirait, un petit combat?$"
 
 SecretBase_Text_Trainer5AcceptBattle:
 	.string "OK, c'est parti!$"
@@ -32,13 +32,13 @@ SecretBase_Text_Trainer5PostBattle:
 	.string "Si tu repasses dans le coin,\nj'espère que tu me rendras visite.$"
 
 SecretBase_Text_Trainer5PreChampion:
-	.string "Tu peux faire une BASE SECRETE dans de\nnombreux endroits.\pMais cet endroit est mon préféré.\nIl est cool, non?$"
+	.string "Tu peux faire une Base Secrète dans de\nnombreux endroits.\pMais cet endroit est mon préféré.\nIl est cool, non?$"
 
 SecretBase_Text_Trainer1Intro:
 	.string "Cet endroit est très apprécié.\nIl est toujours occupé par quelqu'un.\pOh! Tu pensais occuper cet endroit\naussi?\pDans ce cas, si tu parviens à me battre,\nje te le laisserai.$"
 
 SecretBase_Text_Trainer1AcceptBattle:
-	.string "OK!\nJe vais défendre ma BASE SECRETE!$"
+	.string "OK!\nJe vais défendre ma Base Secrète!$"
 
 SecretBase_Text_Trainer1DeclineBattle:
 	.string "Quoi? C'est vrai?\nCet endroit ne t'intéresse pas?$"
@@ -53,7 +53,7 @@ SecretBase_Text_Trainer1PreChampion:
 	.string "Cet endroit est très apprécié.\nIl est toujours occupé par quelqu'un.\pJ'ai dû attendre longtemps avant d'y\nentrer. Finalement, j'ai réussi!$"
 
 SecretBase_Text_Trainer6Intro:
-	.string "Bienvenue dans mon LABO POKéMON.\pJ'étudie secrètement les méthodes de\ncombat.\pTu veux voir comme je suis forte?$"
+	.string "Bienvenue dans mon Labo Pokémon.\pJ'étudie secrètement les méthodes de\ncombat.\pTu veux voir comme je suis forte?$"
 
 SecretBase_Text_Trainer6AcceptBattle:
 	.string "Je vais me donner à fond!$"
@@ -68,10 +68,10 @@ SecretBase_Text_Trainer6PostBattle:
 	.string "Merci d'avoir accepté ce combat.\nReviens me voir demain.$"
 
 SecretBase_Text_Trainer6PreChampion:
-	.string "Bienvenue dans mon LABO POKéMON.\pJ'étudie secrètement les méthodes de\ncombat.$"
+	.string "Bienvenue dans mon Labo Pokémon.\pJ'étudie secrètement les méthodes de\ncombat.$"
 
 SecretBase_Text_Trainer2Intro:
-	.string "C'est sympa d'avoir un grand manoir,\nmais je préfère cet endroit.\pJe l'aime bien, car des gens de tous\nles horizons viennent me rendre visite.\pA part ça, que dirais-tu d'un combat?$"
+	.string "C'est sympa d'avoir un grand manoir,\nmais je préfère cet endroit.\pJe l'aime bien, car des gens de tous\nles horizons viennent me rendre visite.\pÀ part ça, que dirais-tu d'un combat?$"
 
 SecretBase_Text_Trainer2AcceptBattle:
 	.string "Excellent!$"
@@ -83,13 +83,13 @@ SecretBase_Text_Trainer2Defeated::
 	.string "Pfffou! Je suis épuisé!\nMais c'est toujours marrant, un combat!$"
 
 SecretBase_Text_Trainer2PostBattle:
-	.string "Quoi qu'il en soit, je dois aller acheter\ndes meubles et des décorations.\pJe veux que les gens se sentent\nbien dans ma BASE SECRETE.$"
+	.string "Quoi qu'il en soit, je dois aller acheter\ndes meubles et des décorations.\pJe veux que les gens se sentent\nbien dans ma Base Secrète.$"
 
 SecretBase_Text_Trainer2PreChampion:
 	.string "C'est sympa d'avoir un grand manoir,\nmais je préfère cet endroit.\pJe l'aime bien, car des gens de tous\nles horizons viennent me rendre visite.$"
 
 SecretBase_Text_Trainer7Intro:
-	.string "J'adore faire du shopping pour trouver\ndes meubles et des décorations.\pMais j'aime bien aussi élever\ndes POKéMON.\pTu as l'air sympa. Tu veux te battre\ncontre mes POKéMON et moi?$"
+	.string "J'adore faire du shopping pour trouver\ndes meubles et des décorations.\pMais j'aime bien aussi élever\ndes Pokémon.\pTu as l'air sympa. Tu veux te battre\ncontre mes Pokémon et moi?$"
 
 SecretBase_Text_Trainer7AcceptBattle:
 	.string "Cool.\nOn commence?$"
@@ -104,10 +104,10 @@ SecretBase_Text_Trainer7PostBattle:
 	.string "C'était super marrant! Je vais aller\nfaire du shopping maintenant.$"
 
 SecretBase_Text_Trainer7PreChampion:
-	.string "J'adore faire du shopping pour trouver\ndes meubles et des décorations.\pMais j'aime bien aussi élever\ndes POKéMON.$"
+	.string "J'adore faire du shopping pour trouver\ndes meubles et des décorations.\pMais j'aime bien aussi élever\ndes Pokémon.$"
 
 SecretBase_Text_Trainer3Intro:
-	.string "Certaines personnes font leur BASE\nSECRETE dans des endroits bien cachés.\lEst-ce qu'ils veulent éviter de se\lfaire remarquer?\pBon, puisque tu m'as trouvé, qu'est-ce\nque tu dirais d'un combat?$"
+	.string "Certaines personnes font leur Base\nSecrète dans des endroits bien cachés.\lEst-ce qu'ils veulent éviter de se\lfaire remarquer?\pBon, puisque tu m'as trouvé, qu'est-ce\nque tu dirais d'un combat?$"
 
 SecretBase_Text_Trainer3AcceptBattle:
 	.string "Je vais te donner du fil à retordre!$"
@@ -119,16 +119,16 @@ SecretBase_Text_Trainer3Defeated::
 	.string "Je me suis étalé…$"
 
 SecretBase_Text_Trainer3PostBattle:
-	.string "Où est ta BASE SECRETE?\nJe viendrai te rendre visite.$"
+	.string "Où est ta Base Secrète?\nJe viendrai te rendre visite.$"
 
 SecretBase_Text_Trainer3PreChampion:
-	.string "Certaines personnes font leur BASE\nSECRETE dans des endroits bien cachés.\pEst-ce qu'ils veulent éviter de se\nfaire remarquer?$"
+	.string "Certaines personnes font leur Base\nSecrète dans des endroits bien cachés.\pEst-ce qu'ils veulent éviter de se\nfaire remarquer?$"
 
 SecretBase_Text_Trainer8Intro:
 	.string "On m'a dit qu'il y avait plusieurs façons\nd'obtenir des décorations.\pOn devrait faire un concours et voir\nqui aura les plus belles décorations!\pEn attendant, ça te tente un combat?$"
 
 SecretBase_Text_Trainer8AcceptBattle:
-	.string "Nous sommes dans ma BASE SECRETE.\nJe ne peux pas perdre!$"
+	.string "Nous sommes dans ma Base Secrète.\nJe ne peux pas perdre!$"
 
 SecretBase_Text_Trainer8DeclineBattle:
 	.string "Quand tu voudras, alors!$"
@@ -143,7 +143,7 @@ SecretBase_Text_Trainer8PreChampion:
 	.string "On m'a dit qu'il y avait plusieurs façons\nd'obtenir des décorations.\pOn devrait faire un concours et voir\nqui aura les plus belles décorations!$"
 
 SecretBase_Text_Trainer4Intro:
-	.string "J'ai trouvé un endroit qui me plaisait et\nje l'ai décoré avec mes objets préférés.\pEn plus, j'élève mon POKéMON préféré.\nGrâce à lui, je suis plus fort.\pC'est mon passe-temps préféré.\nTu veux te battre contre moi?$"
+	.string "J'ai trouvé un endroit qui me plaisait et\nje l'ai décoré avec mes objets préférés.\pEn plus, j'élève mon Pokémon préféré.\nGrâce à lui, je suis plus fort.\pC'est mon passe-temps préféré.\nTu veux te battre contre moi?$"
 
 SecretBase_Text_Trainer4AcceptBattle:
 	.string "Montre-moi de quoi tu es capable!$"
@@ -158,7 +158,7 @@ SecretBase_Text_Trainer4PostBattle:
 	.string "On pourrait tous les deux devenir plus\nforts. Continuons à nous entraîner!$"
 
 SecretBase_Text_Trainer4PreChampion:
-	.string "J'ai trouvé un endroit qui me plaisait et\nje l'ai décoré avec mes objets préférés.\pEn plus, j'élève mon POKéMON préféré.\nGrâce à lui, je suis plus fort.\pChaque jour est une aventure.$"
+	.string "J'ai trouvé un endroit qui me plaisait et\nje l'ai décoré avec mes objets préférés.\pEn plus, j'élève mon Pokémon préféré.\nGrâce à lui, je suis plus fort.\pChaque jour est une aventure.$"
 
 SecretBase_Text_Trainer9Intro:
 	.string "Tu peux en apprendre beaucoup sur les\ngoûts des autres en regardant leurs\ldécorations et la façon dont elles\lsont disposées.\pQu'est-ce que tu penses de mes goûts?\nTu restes sans voix, hein?\pTu veux connaître mes goûts\nen matière de combat?$"

@@ -369,13 +369,13 @@ MossdeepCity_SpaceCenter_2F_EventScript_BrendanRayquazaCall::
 	return
 
 MossdeepCity_SpaceCenter_2F_Text_MossdeepIdealForRockets:
-	.string "A ALGATIA, le temps est souvent\n"
+	.string "A Algatia, le temps est souvent\n"
 	.string "ensoleillé et les vents sont stables.\p"
 	.string "C'est l'endroit idéal pour lancer des\n"
 	.string "fusées.$"
 
 MossdeepCity_SpaceCenter_2F_Text_WhyWouldMagmaStealRocketFuel:
-	.string "Mais pourquoi la TEAM MAGMA veut\n"
+	.string "Mais pourquoi la Team Magma veut\n"
 	.string "nous voler notre carburant?$"
 
 MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut:
@@ -385,7 +385,7 @@ MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut:
 	.string "Je vais essayer!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MagmaCantGetAwayWithThis:
-	.string "Si la TEAM MAGMA vole notre carburant,\n"
+	.string "Si la Team Magma vole notre carburant,\n"
 	.string "je ne pourrai jamais aller dans l'espace!\p"
 	.string "On ne peut pas les laisser partir\n"
 	.string "comme ça!$"
@@ -395,7 +395,7 @@ MossdeepCity_SpaceCenter_2F_Text_WishOrdinaryPeopleCouldGoIntoSpace:
 	.string "pourra aller dans l'espace…$"
 
 MossdeepCity_SpaceCenter_2F_Text_DoesMagmaWantToGoToSpace:
-	.string "Est-ce que la TEAM MAGMA souhaite\n"
+	.string "Est-ce que la Team Magma souhaite\n"
 	.string "également aller dans l'espace?$"
 
 MossdeepCity_SpaceCenter_2F_Text_YoureOutnumberedTakeUsOn:
@@ -451,33 +451,33 @@ MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
 	.string "s'occuper définitivement de toi!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere:
-	.string "MAX: Hors de mon chemin!\n"
+	.string "Max: Hors de mon chemin!\n"
 	.string "N'essaie même pas d'intervenir!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel:
-	.string "PIERRE: TEAM MAGMA…\p"
+	.string "Pierre: Team Magma…\p"
 	.string "Pourquoi voulez-vous nous voler le\n"
 	.string "carburant de notre fusée?$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieUseFuelToEruptVolcano:
-	.string "MAX: Ha ha ha… Puisque tu es si\n"
+	.string "Max: Ha ha ha… Puisque tu es si\n"
 	.string "curieux, tu mérites une explication.\p"
 	.string "Nous voulons tout déverser dans le\n"
-	.string "MONT CHIMNEE!\p"
-	.string "GROUDON parti, nous n'avons plus\n"
+	.string "Mont Chimnée!\p"
+	.string "Groudon parti, nous n'avons plus\n"
 	.string "besoin de cette montagne!\p"
 	.string "Alors nous allons utiliser le carburant\n"
 	.string "pour créer une énorme éruption!\p"
 	.string "Ça va être terrible!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle:
-	.string "PIERRE: {PLAYER}{KUN}!\n"
+	.string "Pierre: {PLAYER}{KUN}!\n"
 	.string "Tu vas m'aider?\p"
 	.string "Affrontons-les ensemble!\n"
 	.string "On y va maintenant?$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly:
-	.string "PIERRE: Allez, dépêche-toi!\n"
+	.string "Pierre: Allez, dépêche-toi!\n"
 	.string "Prépare-toi vite!$"
 
 MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand:
@@ -488,30 +488,30 @@ MossdeepCity_SpaceCenter_Text_TabithaDefeat:
 	.string "Je suis avec notre leader…$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
-	.string "MAX: Nous n'arriverons pas à faire\n"
+	.string "Max: Nous n'arriverons pas à faire\n"
 	.string "entrer le volcan en éruption…\p"
 	.string "Nous n'avons pas réussi à contrôler\n"
-	.string "GROUDON après l'avoir réveillé…\p"
+	.string "Groudon après l'avoir réveillé…\p"
 	.string "Aurions-nous tort de vouloir\n"
 	.string "étendre la terre?\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
 	.string "Si…\n"
-	.string "Si nous, la TEAM MAGMA, avons tort…\l"
+	.string "Si nous, la Team Magma, avons tort…\l"
 	.string "… … … … … …\p"
-	.string "Alors que penser de la TEAM AQUA?$"
+	.string "Alors que penser de la Team Aqua?$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp:
-	.string "MAX: Très bien…\n"
+	.string "Max: Très bien…\n"
 	.string "Nous allons vous laisser le carburant.\p"
 	.string "Il y a des choses plus importantes\n"
 	.string "auxquelles je dois penser…$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
-	.string "PIERRE: Pfiuu, on a eu chaud!\n"
+	.string "Pierre: Pfiuu, on a eu chaud!\n"
 	.string "Merci, {PLAYER}{KUN}!\p"
 	.string "Je voudrais te donner quelque chose\n"
 	.string "pour te remercier de ton aide.\p"
 	.string "Passe me voir chez moi plus tard.\p"
-	.string "Ah oui, je n'habite pas à MEROUVILLE,\n"
+	.string "Ah oui, je n'habite pas à Mérouville,\n"
 	.string "mais bien ici, sur cette île.$"

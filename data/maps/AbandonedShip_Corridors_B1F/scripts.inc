@@ -54,8 +54,8 @@ AbandonedShip_Corridors_B1F_EventScript_Duncan::
 	end
 
 AbandonedShip_Corridors_B1F_Text_DuncanIntro:
-	.string "Nous, les MARINS, quand on sort en mer,\n"
-	.string "on emmène toujours nos POKéMON.\l"
+	.string "Nous, les Marins, quand on sort en mer,\n"
+	.string "on emmène toujours nos Pokémon.\l"
 	.string "Que dirais-tu d'un petit combat?$"
 
 AbandonedShip_Corridors_B1F_Text_DuncanDefeat:
@@ -64,7 +64,7 @@ AbandonedShip_Corridors_B1F_Text_DuncanDefeat:
 AbandonedShip_Corridors_B1F_Text_DuncanPostBattle:
 	.string "L'arrière du bateau a sombré dans\n"
 	.string "les profondeurs.\p"
-	.string "Si un POKéMON savait aller sous l'eau,\n"
+	.string "Si un Pokémon savait aller sous l'eau,\n"
 	.string "on pourrait peut-être progresser…$"
 
 AbandonedShip_Corridors_B1F_Text_YayItsAShip:
@@ -73,12 +73,12 @@ AbandonedShip_Corridors_B1F_Text_YayItsAShip:
 
 AbandonedShip_Corridors_B1F_Text_DoorIsLocked:
 	.string "The door is locked.\p"
-	.string "«STORAGE» is painted on the door.$"
+	.string "«Storage» is painted on the door.$"
 
 AbandonedShip_Corridors_B1F_Text_InsertedStorageKey:
 	.string "{PLAYER} insère et tourne la \n"
-	.string "CLE STOCKAGE.\p"
-	.string "La CLE insérée se coince un peu,\n"
+	.string "Clé Stockage.\p"
+	.string "La Clé insérée se coince un peu,\n"
 	.string "mais la porte s'ouvre.$"
 
 AbandonedShip_Text_TheDoorIsOpen:

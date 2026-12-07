@@ -66,10 +66,10 @@ SlateportCity_NameRatersHouse_Text_PleasedToRateMonNickname:
 	.string "Je donne des conseils sur les surnoms\l"
 	.string "à choisir.\p"
 	.string "Et si j'examinais le surnom que tu as\n"
-	.string "donné à l'un de tes POKéMON?$"
+	.string "donné à l'un de tes Pokémon?$"
 
 SlateportCity_NameRatersHouse_Text_CritiqueWhichMonNickname:
-	.string "Le surnom de quel POKéMON veux-tu\n"
+	.string "Le surnom de quel Pokémon veux-tu\n"
 	.string "que je juge?$"
 
 SlateportCity_NameRatersHouse_Text_FineNameSuggestBetterOne:
@@ -83,8 +83,8 @@ SlateportCity_NameRatersHouse_Text_WhatShallNewNameBe:
 	.string "nouveau surnom?$"
 
 SlateportCity_NameRatersHouse_Text_MonShallBeKnownAsName:
-	.string "Très bien! A partir de maintenant, ce\n"
-	.string "POKéMON sera surnommé {STR_VAR_1}!\p"
+	.string "Très bien! À partir de maintenant, ce\n"
+	.string "Pokémon sera surnommé {STR_VAR_1}!\p"
 	.string "C'est mieux qu'avant!\n"
 	.string "Tu en as de la chance!$"
 
@@ -93,8 +93,8 @@ SlateportCity_NameRatersHouse_Text_DoVisitAgain:
 	.string "Reviens me voir.$"
 
 SlateportCity_NameRatersHouse_Text_NameNoDifferentYetSuperior:
-	.string "Ça y est! A partir de maintenant, ce\n"
-	.string "POKéMON sera surnommé {STR_VAR_1}!\p"
+	.string "Ça y est! À partir de maintenant, ce\n"
+	.string "Pokémon sera surnommé {STR_VAR_1}!\p"
 	.string "Ce surnom ne semble pas très différent\n"
 	.string "de l'autre et pourtant, il sonne mieux!\p"
 	.string "Tu en as de la chance!$"
@@ -108,5 +108,5 @@ SlateportCity_NameRatersHouse_Text_MagnificentName:
 
 SlateportCity_NameRatersHouse_Text_ThatIsMerelyAnEgg:
 	.string "Voyons, voyons…\n"
-	.string "Ce n'est qu'un OEUF!$"
+	.string "Ce n'est qu'un Œuf!$"
 

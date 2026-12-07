@@ -166,17 +166,17 @@ SootopolisCity_MysteryEventsHouse_1F_Movement_OldManMoveAsideRight:
 	step_end
 
 SootopolisCity_MysteryEventsHouse_1F_Text_OnlyAmusementWatchingBattles:
-	.string "Quand j'étais jeune, j'étais DRESSEUR\n"
-	.string "de POKéMON et j'ai parcouru le monde.\p"
+	.string "Quand j'étais jeune, j'étais Dresseur\n"
+	.string "de Pokémon et j'ai parcouru le monde.\p"
 	.string "Maintenant que je ne suis plus qu'un\n"
 	.string "vieillard, mon seul plaisir, c'est de voir\l"
-	.string "les combats des jeunes DRESSEURS.$"
+	.string "les combats des jeunes Dresseurs.$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_DoorAppearsToBeLocked:
 	.string "The door appears to be locked.$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_ChallengeVisitingTrainer:
-	.string "Un DRESSEUR nommé {STR_VAR_1}\n"
+	.string "Un Dresseur nommé {STR_VAR_1}\n"
 	.string "est ici pour me rendre visite.\p"
 	.string "Ça te dirait de te battre contre\n"
 	.string "{STR_VAR_1}?$"

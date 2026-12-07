@@ -201,7 +201,7 @@ RustboroCity_DevonCorp_3F_EventScript_RareRocksDisplay::
 
 RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor:
 	.string "Je suis M. ROCHARD, le DIRECTEUR\n"
-	.string "de DEVON.\p"
+	.string "de Devon.\p"
 	.string "On vient de me parler de toi.\p"
 	.string "Tu as sauvé notre équipe pas une,\n"
 	.string "mais deux fois!\p"
@@ -210,49 +210,49 @@ RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor:
 	.string "Je sais que tu dois livrer un paquet\n"
 	.string "au CHANTIER NAVAL de POIVRESSEL.\p"
 	.string "Sur la route, pourrais-tu faire une\n"
-	.string "petite halte au VILLAGE MYOKARA?\p"
-	.string "J'aimerais que tu remettes une LETTRE\n"
-	.string "à PIERRE.$"
+	.string "petite halte au Village Myokara?\p"
+	.string "J'aimerais que tu remettes une Lettre\n"
+	.string "à Pierre.$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneWantYouToHaveThis:
-	.string "M. ROCHARD: Tu dois savoir que je suis\n"
-	.string "un grand DIRECTEUR.\p"
+	.string "M. Rochard: Tu dois savoir que je suis\n"
+	.string "un grand Directeur.\p"
 	.string "Je ne suis donc pas avare au point\n"
 	.string "de demander un service sans rien\l"
 	.string "en retour.\p"
 	.string "Alors j'aimerais que tu prennes ça!$"
 
 RustboroCity_DevonCorp_3F_Text_ReceivedPokenav:
-	.string "{PLAYER} reçoit un POKéNAV.$"
+	.string "{PLAYER} reçoit un PokéNav.$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp:
-	.string "M. ROCHARD: Cet appareil…\p"
-	.string "C'est un NAVIGATEUR POKéMON ou\n"
-	.string "POKéNAV pour faire plus court.\p"
+	.string "M. Rochard: Cet appareil…\p"
+	.string "C'est un Navigateur Pokémon ou\n"
+	.string "PokéNav pour faire plus court.\p"
 	.string "C'est un outil indispensable dans la\n"
-	.string "quête de tout DRESSEUR.\p"
-	.string "Il y a une carte de la région de HOENN.\p"
+	.string "quête de tout Dresseur.\p"
+	.string "Il y a une carte de la région de Hoenn.\p"
 	.string "Tu pourras facilement voir où se\n"
-	.string "situent MYOKARA et POIVRESSEL.\p"
-	.string "A propos, j'ai entendu dire que des\n"
-	.string "criminels, MAGMA ou AQUA je crois,\p"
+	.string "situent Myokara et Poivressel.\p"
+	.string "À propos, j'ai entendu dire que des\n"
+	.string "criminels, Magma ou Aqua je crois,\p"
 	.string "causeraient des problèmes un\n"
 	.string "peu partout.\p"
 	.string "Je crois que tu ferais mieux de te\n"
 	.string "reposer avant de reprendre la route.$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneGoWithCautionAndCare:
-	.string "M. ROCHARD: Bien, {PLAYER}{KUN},\n"
+	.string "M. Rochard: Bien, {PLAYER}{KUN},\n"
 	.string "voyage prudemment!$"
 
 RustboroCity_DevonCorp_3F_Text_CountingOnYou:
-	.string "M. ROCHARD: Je compte sur toi!$"
+	.string "M. Rochard: Je compte sur toi!$"
 
 RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter:
-	.string "M. ROCHARD: Tu as livré ma LETTRE?\n"
+	.string "M. Rochard: Tu as livré ma Lettre?\n"
 	.string "Merci beaucoup!\p"
 	.string "C'est ma façon de te remercier. Ça\n"
-	.string "devrait t'aider, en tant que DRESSEUR.$"
+	.string "devrait t'aider, en tant que Dresseur.$"
 
 RustboroCity_DevonCorp_3F_Text_ExplainExpShare:
 	.string "Mr. Stone: There are two types of\n"
@@ -272,7 +272,7 @@ RustboroCity_DevonCorp_3F_Text_ExplainExpShare:
 	.string "for raising weak Pokémon.$"
 
 RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends:
-	.string "M. ROCHARD: Toute ma jeunesse, je me\n"
+	.string "M. Rochard: Toute ma jeunesse, je me\n"
 	.string "suis plongé dans le travail.\p"
 	.string "Alors tu sais, je ne connais pas trop\n"
 	.string "les modes et ce genre de choses.\p"
@@ -281,8 +281,8 @@ RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends:
 
 RustboroCity_DevonCorp_3F_Text_ThisIs3rdFloorWaitHere:
 	.string "C'est le deuxième étage du siège\n"
-	.string "de DEVON.\p"
-	.string "Le BUREAU du DIRECTEUR s'y trouve.\p"
+	.string "de Devon.\p"
+	.string "Le Bureau du Directeur s'y trouve.\p"
 	.string "Je ne saurais dire combien je suis\n"
 	.string "reconnaissant de ce que tu as fait.\p"
 	.string "Hum… Au fait, le paquet que tu nous \n"
@@ -297,7 +297,7 @@ RustboroCity_DevonCorp_3F_Text_ThisIs3rdFloorWaitHere:
 	.string "Tu pourrais attendre ici un instant?$"
 
 RustboroCity_DevonCorp_3F_Text_WordWithPresidentComeWithMe:
-	.string "Notre DIRECTEUR aimerait te dire\n"
+	.string "Notre Directeur aimerait te dire\n"
 	.string "un mot.\p"
 	.string "Si tu veux bien me suivre…$"
 
@@ -305,16 +305,16 @@ RustboroCity_DevonCorp_3F_Text_PleaseGoAhead:
 	.string "Vas-y, je t'en prie.$"
 
 RustboroCity_DevonCorp_3F_Text_VisitCaptSternShipyard:
-	.string "Si tu vas au CHANTIER NAVAL de\n"
-	.string "POIVRESSEL, tu devrais aller voir le\l"
-	.string "CAPT. POUPE.$"
+	.string "Si tu vas au Chantier Naval de\n"
+	.string "Poivressel, tu devrais aller voir le\l"
+	.string "Capt. Poupe.$"
 
 RustboroCity_DevonCorp_3F_Text_RepeatAndTimerHugelyPopular:
-	.string "Les nouvelles créations de DEVON,\n"
-	.string "la BIS BALL et la CHRONO BALL, sont\l"
-	.string "très appréciées des DRESSEURS.$"
+	.string "Les nouvelles créations de Devon,\n"
+	.string "la Bis Ball et la Chrono Ball, sont\l"
+	.string "très appréciées des Dresseurs.$"
 
 RustboroCity_DevonCorp_3F_Text_RareRocksDisplay:
 	.string "C'est une collection de roches et de\n"
-	.string "pierres rares réunies par le DIRECTEUR.$"
+	.string "pierres rares réunies par le Directeur.$"
 

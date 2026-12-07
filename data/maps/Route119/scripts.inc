@@ -546,11 +546,11 @@ Route119_EventScript_ScottWonAtFortreeGymCall::
 	end
 
 Route119_Text_MayIntro:
-	.string "MAY: {PLAYER}{KUN}!\n"
+	.string "May: {PLAYER}{KUN}!\n"
 	.string "Where were you? I was looking for you!\p"
 	.string "How much stronger have you gotten?\n"
 	.string "Let me check for you!\p"
-	.string "Ready with your POKéMON?\n"
+	.string "Ready with your Pokémon?\n"
 	.string "Of course you are! Go!$"
 
 Route119_Text_MayDefeat:
@@ -560,26 +560,26 @@ Route119_Text_MayDefeat:
 	.string "décroché avec l'entraînement!$"
 
 Route119_Text_MayPresentForYou:
-	.string "MAY: But I had absolutely nothing to\n"
+	.string "May: But I had absolutely nothing to\n"
 	.string "worry about! Keep it up!\p"
 	.string "And, here! I have a present for you.$"
 
 Route119_Text_MayExplainFly:
-	.string "MAY: Use FLY, and your POKéMON will\n"
+	.string "May: Use Fly, and your Pokémon will\n"
 	.string "instantly carry you to any town you've\l"
 	.string "already visited.\p"
-	.string "But, to use FLY, you have to get\n"
+	.string "But, to use Fly, you have to get\n"
 	.string "the GYM BADGE from FORTREE CITY.\l"
 	.string "That's important, so don't forget.\p"
-	.string "You should FLY home and visit\n"
-	.string "LITTLEROOT for a change.\p"
+	.string "You should Fly home and visit\n"
+	.string "Littleroot for a change.\p"
 	.string "I bet your mom's worried about you,\n"
 	.string "{PLAYER}{KUN}.\p"
 	.string "Well, let's meet again somewhere!$"
 
 Route119_Text_BrendanIntro:
-	.string "BRENDAN: {PLAYER}! So this is where\n"
-	.string "you've been looking for POKéMON?\p"
+	.string "Brendan: {PLAYER}! So this is where\n"
+	.string "you've been looking for Pokémon?\p"
 	.string "Let me see how good you got.\n"
 	.string "I'll test you!\p"
 	.string "Now!\n"
@@ -590,45 +590,45 @@ Route119_Text_BrendanDefeat:
 	.string "T'as sacrément bien progressé.$"
 
 Route119_Text_BrendanIllGiveYouThis:
-	.string "BRENDAN: I'd say you're good enough\n"
-	.string "to search for POKéMON anywhere.\p"
+	.string "Brendan: I'd say you're good enough\n"
+	.string "to search for Pokémon anywhere.\p"
 	.string "Here, I'll give you this.\n"
 	.string "Try it out.$"
 
 Route119_Text_BrendanExplainFly:
-	.string "BRENDAN: Use FLY, and your POKéMON\n"
+	.string "Brendan: Use Fly, and your Pokémon\n"
 	.string "instantly carries you to any town\l"
 	.string "you've already visited.\p"
-	.string "But you need the FORTREE GYM BADGE \n"
+	.string "But you need the Fortree Gym Badge \n"
 	.string "to do that.\p"
 	.string "Anyway, I have to move along.$"
 
 Route119_Text_ScottWayToGoBeSeeingYou:
-	.string "SCOTT: Hahahah!\n"
+	.string "Scott: Hahahah!\n"
 	.string "Bien joué, {PLAYER}{KUN}!\p"
-	.string "Je viens de croiser un DRESSEUR sur\n"
-	.string "un VELO.\p"
+	.string "Je viens de croiser un Dresseur sur\n"
+	.string "un Vélo.\p"
 	.string "Tu viens de le battre, n'est-ce pas?\n"
 	.string "Ne dis rien, je suis sûr que c'est toi!\p"
 	.string "Il était tout rouge de colère. Tu as\n"
 	.string "réussi à bien l'énerver.\p"
 	.string "Je te croise souvent en ce moment.\n"
-	.string "Vas-tu te rendre à l'ARENE de\l"
-	.string "CIMETRONELLE?\p"
+	.string "Vas-tu te rendre à l'Arène de\l"
+	.string "Cimetronelle?\p"
 	.string "Je suis sûr que tu vas y faire des\n"
 	.string "merveilles.\p"
-	.string "A la prochaine!$"
+	.string "À la prochaine!$"
 
 
 Route119_Text_ScottYouWonAtFortreeGym:
 	.string "… … … … … …\n"
 	.string "… … … … … Bip!\p"
-	.string "SCOTT: Hé, {PLAYER}{KUN}, c'est moi!\p"
+	.string "Scott: Hé, {PLAYER}{KUN}, c'est moi!\p"
 	.string "Comme je l'imaginais, tu as battu\n"
 	.string "le CHAMPION D'ARENE de\l"
-	.string "CIMETRONELLE.\p"
+	.string "Cimetronelle.\p"
 	.string "Cette force…\n"
-	.string "Peut-être que tu es le DRESSEUR\l"
+	.string "Peut-être que tu es le Dresseur\l"
 	.string "que je cherche partout.\p"
 	.string "N'oublie pas, je suis un vrai fan!\n"
 	.string "Je serai toujours là pour te\l"
@@ -638,44 +638,44 @@ Route119_Text_ScottYouWonAtFortreeGym:
 
 Route119_Text_StayAwayFromWeatherInstitute:
 	.string "Nous, on surveille ici.\p"
-	.string "Hé, toi! Ne t'approche pas du CENTRE\n"
-	.string "METEO. C'est dangereux.$"
+	.string "Hé, toi! Ne t'approche pas du Centre\n"
+	.string "Météo. C'est dangereux.$"
 
 Route119_Text_DontGoNearWeatherInstitute:
 	.string "C'est très ennuyeux de surveiller.\p"
 	.string "Hé, toi! Ne t'approche pas trop près du\n"
-	.string "CENTRE METEO, s'il te plaît.$"
+	.string "Centre Météo, s'il te plaît.$"
 
 Route119_Text_ThoughtFlyByCatchingBirdMons:
-	.string "Je croyais qu'on pouvait faire un VOL en\n"
-	.string "attrapant toute une volée de POKéMON\l"
-	.string "OISEAU et en s'accrochant à eux.\p"
+	.string "Je croyais qu'on pouvait faire un Vol en\n"
+	.string "attrapant toute une volée de Pokémon\l"
+	.string "Oiseau et en s'accrochant à eux.\p"
 	.string "Mais il s'avère qu'il existe une capacité\n"
-	.string "CS appelée VOL!\p"
+	.string "CS appelée Vol!\p"
 	.string "J'aurais bien voulu le savoir plus tôt…$"
 
 Route119_Text_TallGrassSnaresBikeTires:
 	.string "Pff… C'est une zone de non-droit…\p"
 	.string "Les herbes hautes se coincent dans les\n"
-	.string "roues des VELOS.$"
+	.string "roues des Vélos.$"
 
 Route119_Text_CanYourMonMakeSecretBase:
-	.string "Ton POKéMON peut-il utiliser sa\n"
-	.string "FORCE CACHEE sur un gros tas\l"
-	.string "d'herbe et créer une BASE SECRETE?$"
+	.string "Ton Pokémon peut-il utiliser sa\n"
+	.string "Force Cachée sur un gros tas\l"
+	.string "d'herbe et créer une Base Secrète?$"
 
 Route119_Text_RouteSignFortree:
-	.string "ROUTE 119\n"
-	.string "{RIGHT_ARROW} CIMETRONELLE$"
+	.string "Route 119\n"
+	.string "{RIGHT_ARROW} Cimetronelle$"
 
 Route119_Text_WeatherInstitute:
-	.string "CENTRE METEO$"
+	.string "Centre Météo$"
 
 Route119_Text_TrainerTipsDecoration:
-	.string "CONSEILS AUX DRESSEURS\p"
+	.string "Conseils aux Dresseurs\p"
 	.string "Vous pouvez mettre jusqu'à seize\n"
 	.string "objets de décoration et meubles dans\l"
-	.string "votre BASE SECRETE.\p"
-	.string "A vous de choisir vos objets préférés\n"
-	.string "pour aménager votre BASE SECRETE\l"
+	.string "votre Base Secrète.\p"
+	.string "À vous de choisir vos objets préférés\n"
+	.string "pour aménager votre Base Secrète\l"
 	.string "personnelle à votre guise.$"

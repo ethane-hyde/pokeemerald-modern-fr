@@ -231,7 +231,7 @@ Route117_EventScript_Aisha::
 	end
 
 Route117_Text_DayCarePokemonHadNewMove:
-	.string "J'ai laissé mon POKéMON à la PENSION.\p"
+	.string "J'ai laissé mon Pokémon à la Pension.\p"
 	.string "Quand je l'ai récupéré, il avait appris\n"
 	.string "une nouvelle capacité.\l"
 	.string "J'étais vraiment très surprise.$"
@@ -245,13 +245,13 @@ Route117_Text_AirIsTastyHere:
 	.string "L'air embaume ici!$"
 
 Route117_Text_RouteSignVerdanturf:
-	.string "ROUTE 117\n"
-	.string "{LEFT_ARROW} VERGAZON$"
+	.string "Route 117\n"
+	.string "{LEFT_ARROW} Vergazon$"
 
 Route117_Text_RouteSignMauville:
-	.string "ROUTE 117\n"
-	.string "{RIGHT_ARROW} LAVANDIA$"
+	.string "Route 117\n"
+	.string "{RIGHT_ARROW} Lavandia$"
 
 Route117_Text_DayCareSign:
-	.string "POKéMON DAY CARE\n"
-	.string "«Let us raise your POKéMON.»$"
+	.string "Pokémon Day Care\n"
+	.string "«Let us raise your Pokémon.»$"

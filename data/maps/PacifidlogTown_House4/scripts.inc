@@ -29,21 +29,21 @@ PacifidlogTown_House4_EventScript_No::
 
 PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
 	.string "Les gens racontent qu'ils ont vu un\n"
-	.string "POKéMON VOLANT au-dessus de\l"
-	.string "la région de HOENN.\p"
+	.string "Pokémon Volant au-dessus de\l"
+	.string "la région de Hoenn.\p"
 	.string "Est-ce qu'il vole tout le temps?\n"
 	.string "Il doit bien se reposer, non?$"
 
 PacifidlogTown_House4_Text_SkyPokemon:
-	.string "Un POKéMON ciel!\n"
-	.string "Un POKéMON ciel!$"
+	.string "Un Pokémon ciel!\n"
+	.string "Un Pokémon ciel!$"
 
 PacifidlogTown_House4_Text_WhereDidYouComeFrom:
 	.string "D'où viens-tu?$"
 
 PacifidlogTown_House4_Text_YesTown:
 	.string "Oui?\n"
-	.string "OUI VILLE?\p"
+	.string "Oui Ville?\p"
 	.string "Je n'ai jamais entendu parler de\n"
 	.string "cet endroit.$"
 

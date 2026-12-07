@@ -306,26 +306,26 @@ EverGrandeCity_ChampionsRoom_Movement_BirchArrives:
 	step_end
 
 EverGrandeCity_ChampionsRoom_Text_IntroSpeech:
-	.string "MARC: Bienvenue, {PLAYER}{KUN}.\p"
-	.string "A propos de l'incident d'ATALANOPOLIS…\n"
+	.string "Marc: Bienvenue, {PLAYER}{KUN}.\p"
+	.string "À propos de l'incident d'Atalanopolis…\n"
 	.string "Réussir à mettre un terme à cette\l"
 	.string "crise par tes propres moyens…\p"
 	.string "Oups!\p"
 	.string "Ça ne serait pas juste de dire que\n"
 	.string "tout le mérite te revient.\p"
 	.string "Tu as surmonté la situation grâce aux\n"
-	.string "liens que tu as avec tes POKéMON.\p"
-	.string "Nous, DRESSEURS, prenons soin de nos\n"
-	.string "POKéMON en leur donnant des objets\l"
+	.string "liens que tu as avec tes Pokémon.\p"
+	.string "Nous, Dresseurs, prenons soin de nos\n"
+	.string "Pokémon en leur donnant des objets\l"
 	.string "et en leur apprenant des capacités.\p"
 	.string "Mais nous apprenons également\n"
-	.string "énormément de nos POKéMON.\p"
+	.string "énormément de nos Pokémon.\p"
 	.string "Et c'est ici que tu peux tester le\n"
 	.string "résultat de tous tes efforts, face à\l"
-	.string "d'autres DRESSEURS et leurs POKéMON.\p"
+	.string "d'autres Dresseurs et leurs Pokémon.\p"
 	.string "Maintenant!\p"
 	.string "Qui de nous deux va pouvoir se vanter\n"
-	.string "d'avoir les meilleurs POKéMON d'HOENN?\p"
+	.string "d'avoir les meilleurs Pokémon d'Hoenn?\p"
 	.string "Nous allons le savoir tout de suite!$"
 
 EverGrandeCity_ChampionsRoom_Text_DoublesOrSingles::
@@ -360,7 +360,7 @@ EverGrandeCity_ChampionsRoom_Text_IntroSpeech2:
 
 EverGrandeCity_ChampionsRoom_Text_Defeat:
 	.string "Tu as réussi à me battre, moi, le\n"
-	.string "MAITRE POKéMON…\p"
+	.string "Maître Pokémon…\p"
 	.string "Beau travail.\n"
 	.string "Tu as combattu de façon exaspérante,\l"
 	.string "mais cependant glorieuse et élégante!\p"
@@ -378,7 +378,7 @@ EverGrandeCity_ChampionsRoom_Text_Defeat2:
 	.string "Trainer of Hoenn!$"
 
 EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
-	.string "MARC: Les POKéMON que tu as\n"
+	.string "Marc: Les Pokémon que tu as\n"
 	.string "envoyés au combat…\p"
 	.string "Par moments, ils dansaient comme\n"
 	.string "une brise de printemps, à d'autres,\l"
@@ -388,7 +388,7 @@ EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
 	.string "Même moi, je fus ébloui par tant\n"
 	.string "de maestria!\p"
 	.string "Tu te trouves désormais au\n"
-	.string "sommet de la LIGUE POKéMON.\p"
+	.string "sommet de la Ligue Pokémon.\p"
 	.string "Je te proclame maintenant le\n"
 	.string "nouveau…$"
 
@@ -407,63 +407,63 @@ EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech2:
 	.string "If you weren't already!$"
 
 EverGrandeCity_ChampionsRoom_Text_MayAdvice:
-	.string "MAY: {PLAYER}{KUN}!\p"
+	.string "May: {PLAYER}{KUN}!\p"
 	.string "Here's some advice before you challenge\n"
-	.string "the CHAMPION…$"
+	.string "the Champion…$"
 
 EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver:
-	.string "MAY: Huh?\n"
+	.string "May: Huh?\n"
 	.string "What, what, what?\p"
 	.string "{PLAYER}{KUN}…\n"
 	.string "Could it be that…\l"
 	.string "It's already over?$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanAdvice:
-	.string "BRENDAN: {PLAYER}!\p"
+	.string "Brendan: {PLAYER}!\p"
 	.string "How would you like some advice before\n"
-	.string "you challenge the CHAMPION?…$"
+	.string "you challenge the Champion?…$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon:
-	.string "BRENDAN: {PLAYER}…\p"
+	.string "Brendan: {PLAYER}…\p"
 	.string "Are you trying to tell me…\n"
-	.string "You've beaten the CHAMPION?$"
+	.string "You've beaten the Champion?$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
-	.string "PROF. SEKO: Tu as vu?\n"
+	.string "Prof. Seko: Tu as vu?\n"
 	.string "Qu'est-ce que je t'avais dit, {RIVAL}?\p"
 	.string "Ne t'avais-je pas dit de ne pas te faire\n"
 	.string "de soucis pour {PLAYER}{KUN}?\p"
 	.string "… … … … … … … …\n"
 	.string "{PLAYER}{KUN}, tu as enfin réussi!\p"
 	.string "Quand j'ai su que tu avais battu ton\n"
-	.string "propre père à l'ARENE de CLEMENTI,\l"
+	.string "propre père à l'Arène de Clémenti,\l"
 	.string "je me suis dit que tu avais une chance…\p"
 	.string "Mais réaliser que tu es maintenant\n"
-	.string "le MAITRE!\p"
+	.string "le Maître!\p"
 	.string "Ah, oui!\p"
-	.string "Qu'est-il advenu de ton POKéDEX?\n"
+	.string "Qu'est-il advenu de ton Pokédex?\n"
 	.string "Laisse-moi voir.$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchCongratulations:
-	.string "PROF. SEKO: Quoi qu'il en soit,\n"
+	.string "Prof. Seko: Quoi qu'il en soit,\n"
 	.string "félicitations!\p"
 	.string "Entre fièrement dans l'ultime pièce!$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe:
-	.string "MARC: {PLAYER}{KUN}…\p"
+	.string "Marc: {PLAYER}{KUN}…\p"
 	.string "Je vais donc terminer ma phrase.\p"
-	.string "Le nouveau MAITRE!\p"
+	.string "Le nouveau Maître!\p"
 	.string "Suis-moi.$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside:
-	.string "MARC: Je suis désolé, mais…\p"
-	.string "A partir d'ici, seuls les DRESSEURS\n"
-	.string "devenus MAITRES peuvent entrer.\p"
+	.string "Marc: Je suis désolé, mais…\p"
+	.string "À partir d'ici, seuls les Dresseurs\n"
+	.string "devenus Maîtres peuvent entrer.\p"
 	.string "Tu vas devoir attendre à l'extérieur\n"
-	.string "avec le PROFESSEUR.$"
+	.string "avec le Professeur.$"
 
 EverGrandeCity_ChampionsRoom_Text_MayCongratulations:
-	.string "MAY: Groan…\p"
+	.string "May: Groan…\p"
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
 	.string "I'm just joking! That's okay!\n"
@@ -472,7 +472,7 @@ EverGrandeCity_ChampionsRoom_Text_MayCongratulations:
 	.string "Honestly, congratulations!$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
-	.string "BRENDAN: Whaaaat?! … … … … …\n"
+	.string "Brendan: Whaaaat?! … … … … …\n"
 	.string "… … … … … … … …\p"
 	.string "It can't be helped if that's the rule.\p"
 	.string "{PLAYER}, way to go!\n"

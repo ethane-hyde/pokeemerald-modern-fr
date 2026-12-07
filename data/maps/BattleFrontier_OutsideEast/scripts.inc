@@ -234,24 +234,24 @@ BattleFrontier_OutsideEast_EventScript_Camper::
 	end
 
 BattleFrontier_OutsideEast_Text_BattleTowerSign:
-	.string "TOUR DE COMBAT\n"
+	.string "Tour de Combat\n"
 	.string "“Enchaînez les victoires!”$"
 
 BattleFrontier_OutsideEast_Text_BattlePalaceSign:
-	.string "PALACE DE COMBAT\n"
-	.string "“Gardez un œil sur vos POKéMON!”$"
+	.string "Palace de Combat\n"
+	.string "“Gardez un œil sur vos Pokémon!”$"
 
 BattleFrontier_OutsideEast_Text_BattleArenaSign:
-	.string "DOJO DE COMBAT\n"
+	.string "Dojo de Combat\n"
 	.string "“Que les équipes se forment!”$"
 
 BattleFrontier_OutsideEast_Text_BattlePyramidSign:
-	.string "PYRAMIDE DE COMBAT\n"
-	.string "“Découvrez l'aventure du COMBAT\l"
-	.string "QUETE!”$"
+	.string "Pyramide de Combat\n"
+	.string "“Découvrez l'aventure du Combat\l"
+	.string "Quête!”$"
 
 BattleFrontier_OutsideEast_Text_RankingHallSign:
-	.string "HALL DE CLASSEMENT\n"
+	.string "Hall de Classement\n"
 	.string "“Jetez un œil aux records des\l"
 	.string "meilleurs!”$"
 
@@ -263,18 +263,18 @@ BattleFrontier_OutsideEast_Text_ExchangeCornerSign:
 BattleFrontier_OutsideEast_Text_BattleTowerFeelsSpecial:
 	.string "Waouh!\n"
 	.string "C'est immense!\p"
-	.string "La TOUR DE COMBAT est un endroit\n"
+	.string "La Tour de Combat est un endroit\n"
 	.string "unique. Il ne ressemble à aucun autre.$"
 
 BattleFrontier_OutsideEast_Text_ConquerLeagueAndFrontier:
 	.string "Ma grande ambition est de conquérir la\n"
 	.string "ZONE DE COMBAT et la LIGUE POKéMON.\p"
 	.string "Si mon rêve se réalise…\p"
-	.string "Je demanderai à MIMI si elle veut bien\n"
+	.string "Je demanderai à Mimi si elle veut bien\n"
 	.string "être mon amie!$"
 
 BattleFrontier_OutsideEast_Text_PyramidTooHarsh:
-	.string "La PYRAMIDE DE COMBAT est trop dure!\n"
+	.string "La Pyramide de Combat est trop dure!\n"
 	.string "Je n'arrive pas à atteindre le sommet!\p"
 	.string "Je pense que je vais essayer de\n"
 	.string "l'atteindre par l'extérieur…$"
@@ -290,27 +290,27 @@ BattleFrontier_OutsideEast_Text_PutTogetherUltimateTeam:
 	.string "Je n'ai pas dormi depuis une semaine,\n"
 	.string "mais j'ai réuni une super équipe!\p"
 	.string "Franchement, je ne peux pas perdre.\n"
-	.string "A moi le DOJO DE COMBAT!$"
+	.string "À moi le DOJO DE COMBAT!$"
 
 BattleFrontier_OutsideEast_Text_DidScottBringYouHere:
-	.string "Tu es ici grâce à SCOTT?\n"
+	.string "Tu es ici grâce à Scott?\n"
 	.string "Il est bizarre, quand même, non?\p"
 	.string "Il est très fort pour repérer les\n"
-	.string "DRESSEURS qui ont du talent, oui…\p"
+	.string "Dresseurs qui ont du talent, oui…\p"
 	.string "Mais je ne l'ai absolument jamais vu\n"
 	.string "se battre.$"
 
 BattleFrontier_OutsideEast_Text_BelieveInYouBuddy:
-	.string "ZIGG!\n"
+	.string "Zigg!\n"
 	.string "Je crois en toi, mon bébé!\p"
 	.string "Je te préparerai tout ce que tu voudras\n"
-	.string "si tu gagnes, mon petit ZIGG!$"
+	.string "si tu gagnes, mon petit Zigg!$"
 
 BattleFrontier_OutsideEast_Text_ZigzagoonLooksVacant:
-	.string "ZIGZATON a l'air absent…$"
+	.string "Zigzaton a l'air absent…$"
 
 BattleFrontier_OutsideEast_Text_PeopleCallMeBusybody:
-	.string "Les cuisiniers du PALACE disent que je\n"
+	.string "Les cuisiniers du Palace disent que je\n"
 	.string "suis un fouineur. C'est peut-être vrai…\p"
 	.string "Ta toque est de travers!\n"
 	.string "C'est tombé par terre, ramasse vite!\l"
@@ -320,19 +320,19 @@ BattleFrontier_OutsideEast_Text_PeopleCallMeBusybody:
 
 BattleFrontier_OutsideEast_Text_OnceBeatGymLeader:
 	.string "Je ne fais plus très peur, mais dans le\n"
-	.string "temps, j'ai battu un CHAMPION D'ARENE.\p"
+	.string "temps, j'ai battu un Champion D'Arène.\p"
 	.string "Qui sait, peut-être que je devrais m'y\n"
 	.string "remettre!?!$"
 
 BattleFrontier_OutsideEast_Text_FastOnBikeAndBattles:
-	.string "Sur mon VELO, je suis rapide.\n"
+	.string "Sur mon Vélo, je suis rapide.\n"
 	.string "Aux combats aussi!\p"
 	.string "Je gagne mes combats en un clin\n"
 	.string "d'œil!$"
 
 BattleFrontier_OutsideEast_Text_BetterThanDaddyAtPokemon:
 	.string "Je suis plus forte que mon père\n"
-	.string "aux POKéMON.$"
+	.string "aux Pokémon.$"
 
 BattleFrontier_OutsideEast_Text_GoRackUpSomeWinsForDaddy:
 	.string "Allez, mon bébé!\n"
@@ -342,8 +342,8 @@ BattleFrontier_OutsideEast_Text_GoRackUpSomeWinsForDaddy:
 
 BattleFrontier_OutsideEast_Text_HeardPrettyGirlAtBattleArena:
 	.string "Je viens de très loin, j'avais entendu\n"
-	.string "dire qu'il y avait une jolie fille au DOJO\l"
-	.string "DE COMBAT.\p"
+	.string "dire qu'il y avait une jolie fille au Dojo\l"
+	.string "De Combat.\p"
 	.string "Tu sais ce que j'ai trouvé à\n"
 	.string "la place?\p"
 	.string "Un ramassis de fanas d'arts\n"
@@ -352,13 +352,13 @@ BattleFrontier_OutsideEast_Text_HeardPrettyGirlAtBattleArena:
 BattleFrontier_OutsideEast_Text_SometimesImportantOldManInThere:
 	.string "Des fois, je vois un vieil homme à l'air\n"
 	.string "très important qui entre ici.\p"
-	.string "Il a des POKéMON magnifiques.\n"
+	.string "Il a des Pokémon magnifiques.\n"
 	.string "Il a l'air très gentil.$"
 
 BattleFrontier_OutsideEast_Text_LegendOfBattlePyramid:
 	.string "Tu la connais, la légende de la\n"
-	.string "PYRAMIDE DE COMBAT?\p"
-	.string "Quand un DRESSEUR sûr de lui\n"
+	.string "Pyramide de Combat?\p"
+	.string "Quand un Dresseur sûr de lui\n"
 	.string "atteindra le sommet doré, un homme\l"
 	.string "apparaîtra parmi les hommes.\p"
 	.string "Tu ne connais pas cette légende?\n"
@@ -376,21 +376,21 @@ BattleFrontier_OutsideEast_Text_GotWipedOut:
 
 BattleFrontier_OutsideEast_Text_ToughTrainerInBattleTower:
 	.string "Cet homme a dû se battre contre un\n"
-	.string "DRESSEUR horriblement fort à la TOUR\l"
-	.string "DE COMBAT.\p"
+	.string "Dresseur horriblement fort à la Tour\l"
+	.string "De Combat.\p"
 	.string "Et maintenant, regarde-le…\p"
-	.string "Si tu décides d'aller à la TOUR DE\n"
-	.string "COMBAT, fais bien attention.$"
+	.string "Si tu décides d'aller à la Tour de\n"
+	.string "Combat, fais bien attention.$"
 
 BattleFrontier_OutsideEast_Text_EnoughBattlePointsForDoll:
 	.string "Chouette!\n"
-	.string "J'ai enfin assez de POINTS DE COMBAT!\p"
+	.string "J'ai enfin assez de Points de Combat!\p"
 	.string "Je pense que je vais les échanger\n"
-	.string "contre une autre POUPEE!$"
+	.string "contre une autre Poupée!$"
 
 BattleFrontier_OutsideEast_Text_LikeToHaveNameRecordedHere:
 	.string "Waouh… Alors comme ça, c'est le\n"
-	.string "HALL DE CLASSEMENT!\p"
+	.string "Hall de Classement!\p"
 	.string "J'aimerais qu'on se souvienne de moi.\n"
 	.string "J'aimerais que mon nom soit inscrit ici.\l"
 	.string "Je veux passer à la postérité!$"
@@ -402,20 +402,20 @@ BattleFrontier_OutsideEast_Text_CanDoAnythingWithYou:
 BattleFrontier_OutsideEast_Text_PowerOfOurLoveWillOvercome:
 	.string "Oh, mon chéri! Tu es formidable!\p"
 	.string "Je ne veux plus attendre!\p"
-	.string "Allons vite dans une SALLE DE COMBAT\n"
-	.string "MULTI!\p"
-	.string "Si nous allons dans le SALON DE\n"
-	.string "COMBAT ensemble, ils vont tous trembler\l"
+	.string "Allons vite dans une Salle de Combat\n"
+	.string "Multi!\p"
+	.string "Si nous allons dans le Salon de\n"
+	.string "Combat ensemble, ils vont tous trembler\l"
 	.string "devant la force de notre amour.\p"
 	.string "Ils vont tous s'effondrer comme des\n"
 	.string "dominos devant nous!$"
 
 BattleFrontier_OutsideEast_Text_FrontierNotExclusivelyForToughTrainers:
-	.string "La ZONE DE COMBAT n'est pas réservée\n"
-	.string "qu'aux bons DRESSEURS.\p"
+	.string "La Zone de Combat n'est pas réservée\n"
+	.string "qu'aux bons Dresseurs.\p"
 	.string "Il paraît que des gens ayant d'autres\n"
 	.string "aptitudes ont été invités aussi.\p"
-	.string "Ce SCOTT…\p"
+	.string "Ce Scott…\p"
 	.string "Peut-être qu'il avait une idée derrière\n"
 	.string "la tête en construisant cet endroit…$"
 
@@ -434,7 +434,7 @@ BattleFrontier_OutsideEast_Text_OnceAnOddTreePastHere:
 BattleFrontier_OutsideEast_Text_StickyMonWithLongTail:
 	.string "…\n"
 	.string "Je l'ai vu!\p"
-	.string "J'ai vu un POKéMON du genre gluant\n"
+	.string "J'ai vu un Pokémon du genre gluant\n"
 	.string "avec une longue queue!\p"
 	.string "Il se cachait derrière un rocher et\n"
 	.string "n'arrêtait pas de me regarder!$"

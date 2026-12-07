@@ -20,29 +20,7 @@ MysteryGiftScript_VisitingTrainerArrived:
 	end
 
 sText_MysteryGiftVisitingTrainerInstructions:
-	.string "Thank you for using the Mystery\n"
-	.string "Gift System.\p"
-	.string "By holding this Wonder Card, you\n"
-	.string "may take part in a survey at a\l"
-	.string "Pokémon Mart.\p"
-	.string "Use these surveys to invite\n"
-	.string "Trainers to Sootopolis City.\p"
-	.string "…Let me give you a secret\n"
-	.string "password for a survey:\p"
-	.string "“Give Me\n"
-	.string "Awesome Trainer”\p"
-	.string "Write that in on a survey and send\n"
-	.string "it to the Wireless\l"
-	.string "Communication System.$"
+	.string "Merci d'utiliser le système\nCADEAU MYST.\pEn tenant la CARTE MIRACLE,\nvous pouvez effectuer des\psondages dans les BOUTIQUES\nPOKéMON.\pUtilisez ces sondages pour inviter\ndes DRESSEURS à ATALANOPOLIS.\pLaissez-moi vous donner un mot\nde passe secret:\p«DONNE-MOI\nUN COMBAT»\pEcrivez ça sur un sondage et\nenvoyez-le au SYSTEME DE\pCOMMUNICATION SANS FIL.$"
 
 sText_MysteryGiftVisitingTrainerArrived:
-	.string "Thank you for using the Mystery\n"
-	.string "Gift System.\p"
-	.string "A Trainer has arrived in\n"
-	.string "Sootopolis City looking for you.\p"
-	.string "We hope you will enjoy\n"
-	.string "battling the visiting Trainer.\p"
-	.string "You may invite other Trainers by\n"
-	.string "entering other passwords.\p"
-	.string "Try looking for other passwords\n"
-	.string "that may work.$"
+	.string "Merci d'utiliser le système\nCADEAU MYST.\pUn DRESSEUR arrivé à ATALANOPOLIS\nvous cherche.\pOn espère que vous apprecierez\nle combat contre ce DRESSEUR.\pVous pouvez inviter des DRESSEURS\nen entrant le mot de passe.\pEssayez de trouver des mots de\npasse qui pourraient fonctionner.$"

@@ -291,67 +291,68 @@ Route103_EventScript_Isabelle::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "{RIVAL}: Let's see… The Pokémon found\n"
-	.string "on Route 103 include…$"
+	.string "{RIVAL}: Voyons… Les POKéMON trouvés\n"
+	.string "sur la ROUTE 103 comprennent…$"
 
 Route103_Text_MayLetsBattle:
-	.string "Oh, hi, {PLAYER}{KUN}!\p"
-	.string "…Oh, I see, my dad gave you\n"
-	.string "a Pokémon as a gift.\p"
-	.string "Since we're here, let's have a quick\n"
-	.string "battle!\p"
-	.string "I'll give you a taste of what being\n"
-	.string "a Trainer is like.$"
+	.string "Oh, salut {PLAYER}{KUN}!\p"
+	.string "… Oh, je vois. Mon père t'a fait cadeau\n"
+	.string "d'un POKéMON.\p"
+	.string "Puisqu'on est là, on n'a qu'à se faire\n"
+	.string "un petit combat!\p"
+	.string "Je vais te montrer ce que c'est qu'être\n"
+	.string "un DRESSEUR.$"
 
 Route103_Text_MayDefeated:
-	.string "Wow! That's great!\n"
-	.string "{PLAYER}{KUN}, you're pretty good!$"
+	.string "Waouh! C'était génial!\n"
+	.string "{PLAYER}{KUN}, tu as beaucoup de talent!$"
 
 Route103_Text_MayTimeToHeadBack:
-	.string "{RIVAL}: I think I know why my dad has\n"
-	.string "an eye out for you now.\p"
-	.string "I mean, you just got that Pokémon,\n"
-	.string "but it already likes you.\p"
-	.string "You might be able to befriend any\n"
-	.string "kind of Pokémon easily.\p"
-	.string "Well, it's time to head back to\n"
-	.string "the Lab.$"
+	.string "{RIVAL}: Maintenant, je crois savoir\n"
+	.string "pourquoi mon père garde un œil sur toi.\p"
+	.string "C'est vrai, tu viens juste d'avoir ce\n"
+	.string "POKéMON et il t'aime déjà.\p"
+	.string "Tu peux peut-être nouer des liens avec\n"
+	.string "n'importe quel type de POKéMON.\p"
+	.string "Bon, il est temps de retourner au\n"
+	.string "LABO.$"
 
 Route103_Text_BrendanRoute103Pokemon:
-	.string "{RIVAL}: Okay, so it's this one and\n"
-	.string "that one that live on Route 103…$"
+	.string "{RIVAL}: OK! Alors c'est celui-ci et\n"
+	.string "celui-là qui vivent sur la ROUTE 103…$"
 
 Route103_Text_BrendanLetsBattle:
-	.string "Hey, it's {PLAYER}!\p"
-	.string "…Oh, yeah, Dad gave you a Pokémon.\p"
-	.string "Since we're here, how about a little\n"
-	.string "battle?\p"
-	.string "I'll teach you what being a Trainer's\n"
-	.string "about!$"
+	.string "Oh, salut {PLAYER}{KUN}!\p"
+	.string "… Oh, je vois. Mon père t'a fait cadeau\n"
+	.string "d'un POKéMON.\p"
+	.string "Puisqu'on est là, on n'a qu'à se faire\n"
+	.string "un petit combat!\p"
+	.string "Je vais te montrer ce que c'est qu'être\n"
+	.string "un DRESSEUR.$"
 
 Route103_Text_BrendanDefeated:
-	.string "Huh, {PLAYER}, you're not too shabby.$"
+	.string "Hum, {PLAYER}, t'es pas si minable que ça.$"
 
 Route103_Text_BrendanTimeToHeadBack:
-	.string "{RIVAL}: I think I get it.\n"
-	.string "I think I know why my dad has his eye\l"
-	.string "out for you now.\p"
-	.string "Look, your Pokémon already likes you,\n"
-	.string "even though you just got it.\p"
-	.string "{PLAYER}, I get the feeling that you\n"
-	.string "could befriend any Pokémon with ease.\p"
-	.string "We should head back to the Lab.$"
+	.string "{RIVAL}: Ça y est, je sais.\n"
+	.string "Maintenant, je sais pourquoi mon père\l"
+	.string "garde un œil sur toi.\p"
+	.string "Regarde, ton POKéMON t'aime déjà, alors\n"
+	.string "que tu viens juste de l'avoir.\p"
+	.string "{PLAYER}, il me semble que tu peux nouer\n"
+	.string "des liens avec n'importe quel POKéMON.\p"
+	.string "On devrait retourner au LABO.$"
 
 Route103_Text_ShouldHaveBroughtPotion:
-	.string "My Pokémon is staggeringly tired…\n"
-	.string "I should have brought a Potion…$"
+	.string "Mon POKéMON est terriblement fatigué…\n"
+	.string "J'aurais dû apporter une POTION…$"
 
 Route103_Text_ShortcutToOldale:
-	.string "If you cross the sea from here,\n"
-	.string "it'll be a shortcut to Oldale Town.\p"
-	.string "Fufufu, that's useful, isn't it?$"
+	.string "Si tu traverses la mer ici, tu trouveras\n"
+	.string "un raccourci pour ROSYERES.\p"
+	.string "Hum, hum… Utile, hein?$"
 
 Route103_Text_RouteSign:
-	.string "Route 103\n"
-	.string "{DOWN_ARROW} Oldale Town$"
+	.string "ROUTE 103\n"
+	.string "{DOWN_ARROW} ROSYERES$"
 

@@ -51,16 +51,13 @@ EventScript_CancelCut::
 	end
 
 Text_WantToCut:
-	.string "This tree looks like it can be\n"
-	.string "Cut down!\p"
-	.string "Would you like to Cut it?$"
+	.string ""
 
 Text_MonUsedFieldMove:
-	.string "{STR_VAR_1} used {STR_VAR_2}!$"
+	.string ""
 
 Text_CantCut:
-	.string "This tree looks like it can be\n"
-	.string "Cut down!$"
+	.string ""
 
 @ Use rock smash from party menu
 EventScript_UseRockSmash::
@@ -280,12 +277,10 @@ EventScript_CancelSmash::
 	end
 
 Text_WantToSmash:
-	.string "This rock appears to be breakable.\n"
-	.string "Would you like to use Rock Smash?$"
+	.string ""
 
 Text_CantSmash:
-	.string "It's a rugged rock, but a Pokémon\n"
-	.string "may be able to smash it.$"
+	.string ""
 
 EventScript_StrengthBoulder::
 	lockall
@@ -332,20 +327,16 @@ EventScript_CancelStrength::
 	end
 
 Text_WantToStrength:
-	.string "It's a big boulder, but a Pokémon\n"
-	.string "may be able to push it aside.\p"
-	.string "Would you like to use Strength?$"
+	.string "C'est un gros rocher, mais un POKéMON\npeut être apte à le déplacer.\pVoulez-vous utiliser FORCE?$"
 
 Text_MonUsedStrength:
 	.string "{STR_VAR_1} used Strength!$"
 
 Text_CantStrength:
-	.string "It's a big boulder, but a Pokémon\n"
-	.string "may be able to push it aside.$"
+	.string "C'est un gros rocher, mais un POKéMON\npeut être apte à le déplacer.$"
 
 Text_StrengthActivated:
-	.string "Strength made it possible to move\n"
-	.string "boulders around.$"
+	.string "FORCE permet de déplacer le rocher.$"
 
 EventScript_UseWaterfall::
 	lockall
@@ -370,15 +361,13 @@ EventScript_EndWaterfall::
 	end
 
 Text_CantWaterfall:
-	.string "A wall of water is crashing down with\n"
-	.string "a mighty roar.$"
+	.string "Un mur d'eau s'abat dans un vacarme\nassourdissant.$"
 
 Text_WantToWaterfall:
-	.string "It's a large waterfall.\n"
-	.string "Would you like to use Waterfall?$"
+	.string "C'est une grande cascade.\nVoulez-vous utiliser CASCADE?$"
 
 Text_MonUsedWaterfall:
-	.string "{STR_VAR_1} used Waterfall.$"
+	.string "{STR_VAR_1} utilise CASCADE.$"
 
 EventScript_UseDive::
 	lockall
@@ -428,30 +417,26 @@ EventScript_EndSurface::
 	end
 
 Text_CantDive:
-	.string "The sea is deep here. A Pokémon\n"
-	.string "may be able to go underwater.$"
+	.string "La mer est profonde. Un POKéMON\ndoit pouvoir aller sous l'eau ici.$"
 
 Text_WantToDive:
-	.string "The sea is deep here.\n"
-	.string "Would you like to use Dive?$"
+	.string "La mer est profonde ici.\nVoulez-vous utiliser PLONGEE?$"
 
 Text_MonUsedDive:
-	.string "{STR_VAR_1} used Dive.$"
+	.string "{STR_VAR_1} utilise PLONGEE.$"
 
 Text_CantSurface:
-	.string "Light is filtering down from above.\n"
-	.string "A Pokémon may be able to surface.$"
+	.string "Une lumière vient d'en haut. Un POKéMON\ndoit pouvoir remonter à la surface.$"
 
 Text_WantToSurface:
-	.string "Light is filtering down from above.\n"
-	.string "Would you like to use Dive?$"
+	.string "Une lumière vient d'en haut.\nVoulez-vous utiliser PLONGEE?$"
 
 EventScript_FailSweetScent::
 	msgbox Text_FailSweetScent, MSGBOX_SIGN
 	end
 
 Text_FailSweetScent:
-	.string "Looks like there's nothing here…$"
+	.string "Apparemment, il n'y a rien ici…$"
 
 EncounterTable::
 	callnative ChangeEncounterTable

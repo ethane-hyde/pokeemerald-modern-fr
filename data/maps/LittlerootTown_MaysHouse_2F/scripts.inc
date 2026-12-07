@@ -354,8 +354,8 @@ RivalsHouse_2F_Text_MayWhoAreYou:
 	.string "{PLAYER}{KUN}, I'll catch you later!$"
 
 RivalsHouse_2F_Text_MayGettingReady:
-	.string "Pokémon fully restored!\n"
-	.string "Items ready, and…$"
+	.string "POKéMON en pleine santé!\n"
+	.string "Objets rangés, et… Hein?$"
 
 RivalsHouse_2F_Text_BrendanWhoAreYou_Name_Rival:
 	.string "Hey!\n"
@@ -381,41 +381,43 @@ RivalsHouse_2F_Text_BrendanWhoAreYou:
 	.string "Some other time, okay?$"
 
 RivalsHouse_2F_Text_BrendanGettingReady:
-	.string "Pokémon fully restored…\n"
-	.string "Items all packed, and…$"
+	.string "POKéMON en pleine santé!\n"
+	.string "Objets rangés, et… Hein?$"
 
 RivalsHouse_2F_Text_ItsRivalsPokeBall:
-	.string "It's {RIVAL}'s Poké Ball!\p"
-	.string "Better leave it right where it is.$"
+	.string "C'est la POKé BALL de {RIVAL}!\p"
+	.string "Il vaut mieux la laisser où elle est.$"
 
 RivalsHouse_2F_Text_MayJustCheckingMyPokedex:
 	.string "{RIVAL}: {PLAYER}{KUN}!\p"
-	.string "I was just checking my Pokédex.\p"
-	.string "There's still a lot of Pokémon that\n"
-	.string "I've seen but haven't caught.\p"
-	.string "And there are many others that\n"
-	.string "I think will evolve.\p"
-	.string "I wonder where I should go catch\n"
-	.string "some Pokémon next?$"
+	.string "J'étais en train de regarder mon\n"
+	.string "POKéDEX.\p"
+	.string "J'ai déjà vu beaucoup de POKéMON,\n"
+	.string "mais je n'en ai pas attrapé tant que ça.\p"
+	.string "Et il y en a sûrement beaucoup qui\n"
+	.string "évoluent plus tard.\p"
+	.string "Je me demande où je devrais aller\n"
+	.string "pour attraper des POKéMON.$"
 
 RivalsHouse_2F_Text_MayWhereShouldIGoNext:
-	.string "{RIVAL}: I wonder where I should go catch\n"
-	.string "some Pokémon next?\p"
-	.string "Wouldn't it be funny if we ran into each\n"
-	.string "other, {PLAYER}{KUN}?$"
+	.string "{RIVAL}: Je me demande où je vais aller\n"
+	.string "attraper des POKéMON cette fois.\p"
+	.string "Ça serait marrant si on se croisait,\n"
+	.string "tous les deux, hein, {PLAYER}{KUN}?$"
 
 RivalsHouse_2F_Text_BrendanJustCheckingMyPokedex:
-	.string "{RIVAL}: Hey, it's {PLAYER}.\p"
-	.string "I was just checking out my Pokédex.\p"
-	.string "There are still many Pokémon that\n"
-	.string "I need to catch, I know, but this\l"
-	.string "is looking pretty good.\p"
-	.string "Checking this Pokédex out gives me\n"
-	.string "the urge to hit the road again.$"
+	.string "{RIVAL}: Hé, mais c'est {PLAYER}.\p"
+	.string "J'étais en train de regarder mon\n"
+	.string "POKéDEX.\p"
+	.string "Je sais, j'ai encore beaucoup de\n"
+	.string "POKéMON à attraper, mais c'est\l"
+	.string "quand même un bon début.\p"
+	.string "Vérifier mon POKéDEX m'a donné envie\n"
+	.string "de repartir en quête de POKéMON.$"
 
 RivalsHouse_2F_Text_BrendanWhereShouldIGoNext:
-	.string "{RIVAL}: I'm having a hard time deciding\n"
-	.string "where I should catch Pokémon next.\p"
-	.string "Hey, {PLAYER}, if I see you while I'm out\n"
-	.string "catching Pokémon, I can pitch you a\l"
-	.string "battle if you'd like.$"
+	.string "{RIVAL}: Je ne sais pas encore où je vais\n"
+	.string "aller pour attraper des POKéMON.\p"
+	.string "Hé, {PLAYER}, si on se croise pendant que\n"
+	.string "j'attrape des POKéMON, on pourra\l"
+	.string "faire un petit combat, si tu veux.$"

@@ -4,7 +4,7 @@ gTest_MissedTurn::
 	.string "Missed turn$"
 
 gText_LinkStandby4::
-	.string "Link standby!$"
+	.string "Connexion…$"
 
 gText_WinnerIsPlayersMonCongrats::
 	.string "The winner is {STR_VAR_1}'s {STR_VAR_2}!\n"
@@ -27,7 +27,7 @@ gText_MoveUsedMostOften::
 	.string "{STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
 
 gText_MostImpressiveMon::
-	.string "The most impressive Pokémon:\n"
+	.string "The most impressive POKéMON:\n"
 	.string "{STR_VAR_1}'s {STR_VAR_2}{PAUSE_UNTIL_PRESS}$"
 
 gText_SetEventNumX2::
@@ -35,4 +35,4 @@ gText_SetEventNumX2::
 
 gText_LinkTVProgramWillNotBeMadeTrainerLost::
 	.string "A link TV program will not be made\n"
-	.string "because the Trainer lost.{PAUSE_UNTIL_PRESS}$"
+	.string "because the TRAINER lost.{PAUSE_UNTIL_PRESS}$"

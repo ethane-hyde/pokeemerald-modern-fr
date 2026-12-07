@@ -790,7 +790,7 @@ static const u8 sText_Description_Mode_SurvivePoison_Off[]        = _("Vos Poké
 static const u8 sText_Description_Mode_Synchronize_Old[]          = _("Synchro comme en Gen III.\n50% de chances de copier la nature.");
 static const u8 sText_Description_Mode_Synchronize_New[]          = _("Synchro comme en Gen VIII+.\n100% de chances de copier la nature.");
 static const u8 sText_Description_Mode_Mints_Off[]                = _("Les Aromates ne sont disponibles\nqu'une fois le jeu terminé.");
-static const u8 sText_Description_Mode_Mints_On[]                 = _("Aromates en vente chez la Fleuriste\nde Rosyères après le 4e badge.");
+static const u8 sText_Description_Mode_Mints_On[]                 = _("Aromates en vente chez Jolie Fleur\n(Route 104) après le 4e badge.");
 static const u8 sText_Description_Mode_New_Citrus_Off[]           = _("La Baie Sitrus rend 30 PV.\nComme en Gen III.");
 static const u8 sText_Description_Mode_New_Citrus_On[]            = _("La Baie Sitrus rend 25% des PV max.\nComme en Gen IV et après.");
 static const u8 sText_Description_Mode_Modern_Types_Off[]         = _("Types {PKMN} d'origine, sans les {PKMN}\ndevenus Fée en Gen VI.");
@@ -802,7 +802,7 @@ static const u8 sText_Description_Mode_New_Stats_On[]             = _("Stats et 
 static const u8 sText_Description_Mode_Sturdy_Off[]               = _("Fermeté comme en Gen III: ne bloque\nque les capacités K.O. en un coup.");
 static const u8 sText_Description_Mode_Sturdy_On[]                = _("Fermeté comme en Gen V+: le Pokémon\nsurvit aux coups fatals avec 1 PV.");
 static const u8 sText_Description_Mode_Modern_Moves_Off[]         = _("Aucune nouvelle capacité. Capacités\nd'origine pour tous les Pokémon.");
-static const u8 sText_Description_Mode_Modern_Moves_On[]          = _("14 nouvelles capacités, nouvelles\ncapacités apprises, CT et Œuf.");
+static const u8 sText_Description_Mode_Modern_Moves_On[]          = _("14 capacités inédites, apprentissage\nrevu pour tous, CT et capacités Œuf.");
 static const u8 sText_Description_Mode_Leg_Abilities_Off[]        = _("Pression reste le talent principal\nde certains légendaires.");
 static const u8 sText_Description_Mode_Leg_Abilities_On[]         = _("Les légendaires au talent Pression\nen reçoivent un meilleur.");
 static const u8 sText_Description_Mode_New_Legendaries_Off[]      = _("Aucun Pokémon légendaire en plus.\nComme l'original.");
@@ -847,7 +847,7 @@ static const u8 sText_Description_Features_WT_Off[]                   = _("Les �
 static const u8 sText_Description_Features_Unlimited_WT_On[]          = _("Limite de 3 Échanges Miracle par\njour. Recommandé.");
 static const u8 sText_Description_Features_Unlimited_WT_Off[]         = _("Échanges Miracle sans limite par jour.");
 static const u8 sText_Description_Features_FrontierBans_Unban[]       = _("Tous les légendaires sont autorisés\nà la Zone de Combat.");
-static const u8 sText_Description_Features_FrontierBans_Ban[]         = _("Selon la difficulté, certains légen-\ndaires sont interdits à la Zone.");
+static const u8 sText_Description_Features_FrontierBans_Ban[]         = _("Certains légendaires sont interdits\nà la Zone selon la difficulté.");
 static const u8 sText_Description_Features_Shiny_Colors_Original[]    = _("Couleurs Chromatiques d'origine pour\ntous les Pokémon. Par défaut.");
 static const u8 sText_Description_Features_Shiny_Colors_Modern[]      = _("Certains Pokémon Chromatiques ont de\nnouvelles couleurs. Voir la doc.");
 
@@ -972,7 +972,7 @@ static const u8 sText_Description_Difficulty_LessEscapes_On[]           = _("Fui
 static const u8 sText_Description_Difficulty_EscapeRopeDig_Off[]        = _("Corde Sortie et Tunnel ne servent\npas à sortir des donjons.");
 static const u8 sText_Description_Difficulty_EscapeRopeDig_On[]         = _("Corde Sortie et Tunnel servent\nà sortir des donjons.");
 static const u8 sText_Description_Difficulty_HardExp_Enabled[]          = _("{PKMN}: 60% de l'Exp. en Difficile.\n{COLOR 7}{COLOR 8}Recommandé, offre un bon défi.");
-static const u8 sText_Description_Difficulty_HardExp_Disabled[]         = _("{PKMN}: Exp. normale en Difficile. {COLOR 7}{COLOR 8}Dé-\nconseillé, rend le mode trop facile.");
+static const u8 sText_Description_Difficulty_HardExp_Disabled[]         = _("{PKMN}: Exp. normale en Difficile.\n{COLOR 7}{COLOR 8}Déconseillé, rend le mode trop facile.");
 static const u8 sText_Description_Difficulty_CatchRate_05x[]            = _("Les Pokémon sont plus durs à\ncapturer que d'habitude.");
 static const u8 sText_Description_Difficulty_CatchRate_1x[]             = _("Taux de capture inchangé.");
 static const u8 sText_Description_Difficulty_CatchRate_2x[]             = _("Les Pokémon sont plus faciles\nà capturer.");
@@ -2895,7 +2895,7 @@ static void DrawChoices_Challenges_PCHeal(int selection, int y)
     }
 
     DrawOptionMenuChoice(sText_Yes, 104, y, styles[0], active);
-    DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
+    DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(1, sText_No, 198), y, styles[1], active);
 }
 
 static const u8 sText_Challenges_ShinyChance_8192[]   = _("8192");

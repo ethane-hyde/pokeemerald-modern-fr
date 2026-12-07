@@ -1269,8 +1269,8 @@ const u8 gText_BattlePike[] = _("Reptile de Combat");
 const u8 gText_BattlePyramid[] = _("Pyramide de Combat");
 const u8 gText_Easy[] = _("Facile");
 const u8 gText_Hard[] = _("Difficile");
-const u8 gText_Modern[] = _("Modern");
-const u8 gText_Classic[] = _("Classic");
+const u8 gText_Modern[] = _("Moderne");
+const u8 gText_Classic[] = _("Classique");
 
 ALIGNED(4) const u8 gText_FacilitySingle[] = _("{STR_VAR_1} Solo");
 ALIGNED(4) const u8 gText_FacilityDouble[] = _("{STR_VAR_1} Duo");

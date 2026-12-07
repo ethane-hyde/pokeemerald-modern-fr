@@ -31,10 +31,10 @@ NavelRock_Unown_Room_1_U_Guide::
 	end
 
 NavelRock_Unown_Room_1_U_Guide_Text:
-	.string "You feel as though this Unown\n"
-	.string "is urging you to follow it.\p"
-	.string "Accept its offering and go\n"
-	.string "back to the Unown Chamber?$"
+	.string "Vous avez l'impression que ce Zarbi\n"
+	.string "vous incite à le suivre.\p"
+	.string "Accepter son offrande et retourner\n"
+	.string "dans la salle des Zarbi?$"
 
 @GOD
 
@@ -239,11 +239,12 @@ LOCALID_ARC_Movement:
 	step_end
 
 NavelRock_Unown_Room_1_Second_Trigger_Text:
-	.string "A giant, godly creature towers above\n"
-	.string "you, sending shivers down your spine.\p"
-	.string "It radiates immense power, and\n"
-	.string "it will not let you pass any further.\p"
-	.string "Are you ready to face it?$"
+	.string "Une créature divine et gigantesque\n"
+	.string "se dresse devant vous. Un frisson\l"
+	.string "vous parcourt l'échine.\p"
+	.string "Elle dégage une puissance immense\n"
+	.string "et ne vous laissera pas passer.\p"
+	.string "Êtes-vous prêt à l'affronter?$"
 
 NavelRock_Unown_Room_1_Talk_Arceus::
 	msgbox NavelRock_Unown_Room_1_Talk_Arceus_Text1, MSGBOX_DEFAULT
@@ -265,16 +266,16 @@ LOCALID_ARC_Movement_Talk:
 	step_end
 
 NavelRock_Unown_Room_1_Talk_Arceus_Text1:
-	.string "Arceus is letting me pass.$"
+	.string "Arceus me laisse passer.$"
 
 NavelRock_Unown_Room_1_Talk_Arceus_Text2:
-	.string "The wild Arceus reacted to the\n"
-	.string "Arceus in my party!\p"
-	.string "Somehow, I understood that it was\n"
-	.string "strangely surprised to find another\l"
-	.string "Arceus in this same dimension.\p"
-	.string "Where did the Egg that Steven has\n"
-	.string "given me come from?$"
+	.string "L'Arceus sauvage a réagi à l'Arceus\n"
+	.string "de mon équipe!\p"
+	.string "J'ai compris, je ne sais comment,\n"
+	.string "qu'il était étonné de trouver un\l"
+	.string "autre Arceus dans cette dimension.\p"
+	.string "D'où venait l'Œuf que Pierre\n"
+	.string "m'a donné?$"
 
 
 @KING!
@@ -494,14 +495,15 @@ NavelRock_Unown_Room_1_Final_Trigger_Battle_Caught::
 	end
 
 NavelRock_Unown_Room_1_Final_Trigger_Text:
-	.string "The ground trembles beneath your\n"
-	.string "feet, and the very air seems to\l"
-	.string "twist and shiver.\p"
-	.string "It exists.\p"
-	.string "Legends once dismissed as stories\n"
-	.string "take form before your eyes…\p"
-	.string "Are you ready to face the myth\n"
-	.string "in your final challenge?$"
+	.string "Le sol tremble sous vos pieds,\n"
+	.string "et l'air lui-même semble se tordre\l"
+	.string "et frémir.\p"
+	.string "Il existe.\p"
+	.string "Des légendes qu'on croyait n'être\n"
+	.string "que des contes prennent forme\l"
+	.string "sous vos yeux…\p"
+	.string "Êtes-vous prêt à affronter le mythe\n"
+	.string "dans votre ultime défi?$"
 
 NavelRock_Unown_Room_1_Ending_Trigger::
 	goto_if_gt VAR_TEST_DARK, 4, Debug_Script_1_Closemessage
@@ -514,14 +516,15 @@ NavelRock_Unown_Room_1_Ending_Trigger::
 	end
 
 NavelRock_Unown_Room_1_Ending_Trigger_Text:
-	.string "{COLOR GREEN}Congratulations! You beat the\n"
-	.string "secret event! If you got here there's\l"
-	.string "not much else to do.\p"
-	.string "Enjoy your newly discovered Pokémon\n"
-	.string "and don't spoil too much this event\l"
-	.string "to others! You can leave them hints!\p"
-	.string "Thank you for playing Pokémon\n"
+	.string "{COLOR GREEN}Félicitations! Vous avez terminé\n"
+	.string "l'évènement secret! Si vous êtes\l"
+	.string "arrivé ici, il ne reste plus grand-\l"
+	.string "chose à faire.\p"
+	.string "Profitez de votre nouveau Pokémon\n"
+	.string "et ne gâchez pas trop la surprise\l"
+	.string "aux autres! Laissez-leur des indices!\p"
+	.string "Merci d'avoir joué à Pokémon\n"
 	.string "Modern Emerald,\p"
-	.string "with gratitude,\p"
-	.string "its creator,\p"
+	.string "avec toute ma gratitude,\p"
+	.string "son créateur,\p"
 	.string "Resetes12.$"

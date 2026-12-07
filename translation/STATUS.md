@@ -86,7 +86,7 @@
 | `src/data/union_room.h` | Salle Union, Tableau des Échanges, MAJUSCULES 3G | `traduit, à valider en jeu` |
 | `src/sliding_puzzle.c`, `src/party_menu.c` (Aromates, changement de Ball), `src/item_use.c`, `src/mystery_event_msg.c`, `src/berry.c`, `src/landmark.c`, `src/pokemon.c` (libellés Randomizer, journal mGBA uniquement), `src/data/text/ribbon_descriptions.h` | Chaînes restantes | `traduit, à valider en jeu` |
 
-Points à vérifier en priorité sur mGBA : `Zigzaton sauvage utilise…` et `… ennemi` en combat Dresseur ; fenêtre de difficulté de Seko ; page Stats du Pokédex (police réduite, colonnes `Capt.`, `Exp.`, `Éclosion`, groupes Œuf) ; boutons du Résumé et de l'Éditeur de Stats ; Mémo du Résumé avec nature cachée (Aromate). Les intros de Seko encore en anglais (`data/text/birch_speech.inc`) relèvent du Lot 4.
+Points à vérifier en priorité sur mGBA : `Zigzaton sauvage utilise…` et `… ennemi` en combat Dresseur ; fenêtre de difficulté de Seko ; page Stats du Pokédex (police réduite, colonnes `Capt.`, `Exp.`, `Éclosion`, groupes Œuf) ; boutons du Résumé et de l'Éditeur de Stats ; Mémo du Résumé avec nature cachée (Aromate).
 
 ### Lot 2 — Menus Modern Emerald (`src/`)
 
@@ -95,7 +95,7 @@ Points à vérifier en priorité sur mGBA : `Zigzaton sauvage utilise…` et `�
 | `src/options_plus_menu.c` | 145 | `traduit, à valider en jeu` |
 | `src/tx_rac_menu.c` | 303 | `traduit, à valider en jeu` |
 | `src/tx_rac_viewer.c` | 151 | `traduit, à valider en jeu` |
-| `src/strings.c` (bloc options, bloc `gText_Option*` / `gText_TextSpeed*`) | 20 chaînes `gText_*` affichées dans le menu Options (vitesse du texte, Oui/Non, Choix/Défini, Facile/Difficile…) | `traduit, à valider en jeu` (le reste de `strings.c` reste dans le Lot 1) |
+| `src/strings.c` (bloc options, bloc `gText_Option*` / `gText_TextSpeed*`) | 20 chaînes `gText_*` affichées dans le menu Options (vitesse du texte, Oui/Non, Choix/Défini, Facile/Difficile…) | `traduit, à valider en jeu` (le reste de `strings.c` relève du Lot 1) |
 
 Points à vérifier en priorité sur mGBA (colonnes de choix les plus serrées) : `Facile / Normal / Diff.` (Options › Difficulté et Nuzlocke), `Classique / Moderne` (Mode de jeu), `Cimetière / Libérer` (Nuzlocke › K.O.), `Progr. / Diff. / Extr.` (EV Dresseurs), et la police RFVF sur les descriptions de 197–200 px. Abréviations retenues : voir [GLOSSARY.md §6](GLOSSARY.md).
 
@@ -137,6 +137,7 @@ Choix à signaler :
 | Écran de nom (`graphics/naming_screen/`) | `MAJ.` / `min.` / `autres`, `RET.` + `BOUTON B`, `OK` + `START` | `validé en jeu` |
 | Écran Résumé (`graphics/summary_screen/tiles.png`, `page_info*.bin`) | `PROFIL`, `TALENT`, `MEMO DRESSEUR`, `ETAT` (œuf), `OBJET`, `RUBAN`, `CAPACITES`, `EFFET` ; `STATS`, `EXP.`, `DESCRIPTION`, `IVS`/`EVS` identiques en FR. Glyphes de la VF officielle, sans accent sur les capitales comme en 3G ; `MEMO DRESSEUR` déborde sur la tuile 233 (tilemap ajusté) | `validé en jeu` |
 | Équipe (`graphics/party_menu/bg.png`) et Sac (`graphics/bag/menu.png`) | `SEL◆ORDRE` et `STA◆Trier` | `validé en jeu` |
+| Pastille `HP` → `PV` (`graphics/party_menu/bg.png`, `graphics/battle_interface/hpbar.png`) | Équipe et barres de combat | `validé en jeu` |
 | Patch `.bps` | `tools/fr_translation/make_patch.sh` + `bps.py`, base = Pokémon Version Émeraude (France) officielle, SHA-1 vérifié, patch produit en local ; patch vérifié à l'octet près (`bps.py` et moteur BPS de mGBA). Voir [PATCH.md](PATCH.md) | `terminé` |
 | Validation finale (`--strict --audit-en --fail-on-en --check-caps`) | 0 erreur, 0 anglais restant ; 1 faux positif CAPS (`ABCDEFG`, `dodrio_berry_picking.c`) | `terminé` (CI : `--fail-on-en`) |
-| Playtest complet mGBA | Méthode et parcours dans [PATCH.md §4](PATCH.md) | `à faire après Lots 1, 3, 4` |
+| Playtest complet mGBA | Fait le 7 décembre 2026 sur `fr` (méthode : [PATCH.md §4](PATCH.md)) ; 7 bogues prioritaires corrigés et revérifiés à l'écran (PR #9), pastilles `HP` → `PV` (Équipe et combat). Restent les points secondaires B1-B11 et les graphismes C du rapport | `fait` |

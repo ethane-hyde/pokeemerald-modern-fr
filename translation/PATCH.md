@@ -6,9 +6,15 @@ On ne distribue **que le patch** : aucune ROM (`.gba`) ne doit être publiée ni
 
 | Élément | Origine |
 |---|---|
-| ROM de base | `make modern` sur la branche `master` (Modern Emerald anglais, identique à `resetes12/pokeemerald`) |
+| ROM de base | **Pokémon Version Émeraude (France)** officielle, ROM propre de la cartouche AGB-BPEF : 16 777 216 octets, CRC32 `A3FDCCB1`, SHA-1 `ca666651374d89ca439007bed54d839eb7bd14d0` |
 | ROM cible | `make modern` sur la branche `fr` |
 | Patch | `dist/modern-emerald-fr.bps`, format BPS (beat), avec les CRC32 de la base et de la cible |
+
+Pourquoi cette base : un `.bps` peut partir de n'importe quelle ROM, mais il doit partir d'une ROM que les joueurs
+possèdent. La version 3.6.1 de Modern Emerald n'existe pas en release officielle, et notre `make modern` de `master`
+ne correspond à aucune ROM distribuée (chaîne de compilation différente). La VF officielle d'Émeraude est la ROM la
+plus probable chez un joueur français. Le patch contient donc toute la ROM française (≈ 20 Mo) et ne réutilise
+presque rien de la base : c'est normal, la base sert surtout de « clé » vérifiée.
 
 Le patch refuse de s'appliquer sur une autre ROM que la base attendue, et la ROM produite est contrôlée par CRC32.
 Format compatible avec Floating IPS (Flips), Rom Patcher JS, beat, et le chargement automatique de mGBA.
@@ -16,17 +22,17 @@ Format compatible avec Floating IPS (Flips), Rom Patcher JS, beat, et le chargem
 ## 2. Produire le patch
 
 ```bash
-tools/fr_translation/make_patch.sh            # base = origin/master
-tools/fr_translation/make_patch.sh cbeb4f25   # ou une référence précise
+tools/fr_translation/make_patch.sh chemin/vers/emeraude_fr.gba
 ```
 
-Le script construit la base dans un `git worktree` temporaire, construit l'arbre courant, puis écrit :
+Le script vérifie le SHA-1 de la ROM de base et refuse toute autre ROM (ROM US/EU, ROM déjà patchée ou modifiée),
+construit l'arbre courant, puis écrit :
 
-- `dist/modern-emerald-fr.bps` (≈ 2,5 Mo) ;
-- `dist/modern-emerald-fr.txt` : commits, tailles, CRC32 et SHA-1 de la base et de la cible.
+- `dist/modern-emerald-fr.bps` (≈ 20 Mo, environ 2 minutes de calcul) ;
+- `dist/modern-emerald-fr.txt` : commit, tailles, CRC32 et SHA-1 de la base et de la cible.
 
-`dist/` est ignoré par git. Le workflow GitHub **Patch BPS Modern Emerald FR** (`.github/workflows/patch.yml`)
-refait la même chose à chaque push sur `fr` et publie le patch en artefact (90 jours).
+`dist/` est ignoré par git. La ROM de base ne pouvant être ni commitée ni publiée, le patch se produit en local :
+il n'y a plus de workflow GitHub de patch (le workflow de compilation vérifie toujours que la ROM se construit).
 
 L'outil `tools/fr_translation/bps.py` (Python 3 sans dépendance) sert aussi seul :
 
@@ -40,12 +46,10 @@ python3 tools/fr_translation/bps.py info   patch.bps
 
 ## 3. Appliquer le patch (joueur)
 
-1. Obtenir la ROM Modern Emerald anglaise correspondant à la base (voir CRC32 dans `modern-emerald-fr.txt`).
+1. Faire une copie (dump) de sa cartouche **Pokémon Version Émeraude** française. Vérifier si besoin son SHA-1 :
+   `ca666651374d89ca439007bed54d839eb7bd14d0` (CRC32 `A3FDCCB1`).
 2. Appliquer `modern-emerald-fr.bps` avec Rom Patcher JS (navigateur) ou Floating IPS.
    Avec mGBA, il suffit aussi de nommer le patch comme la ROM (`jeu.gba` + `jeu.bps`) : il est appliqué au lancement.
-
-> À vérifier avant la première publication : que la ROM `master` compilée correspond bien à la ROM officielle
-> distribuée par Modern Emerald (même CRC32). Sinon, il faudra publier un patch depuis la ROM officielle.
 
 ## 4. Méthode de test sur mGBA (playtest final)
 

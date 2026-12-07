@@ -256,20 +256,20 @@ static const u16 sUnused_Pal[] = INCBIN_U16("graphics/berry_blender/unused.gbapa
 static const u16 sEmpty_Pal[16 * 14] = {0};
 
 // unused text
-static const u8 sUnusedText_YesNo[] = _("Yes\nNo");
+static const u8 sUnusedText_YesNo[] = _("OUI\nNON");
 static const u8 sUnusedText_2[] = _("▶");
 static const u8 sUnusedText_Space[] = _(" ");
-static const u8 sUnusedText_Terminating[] = _("Terminating.");
-static const u8 sUnusedText_LinkPartnerNotFound[] = _("Link partner(s) not found.\nPlease try again.\p");
+static const u8 sUnusedText_Terminating[] = _("Fin.");
+static const u8 sUnusedText_LinkPartnerNotFound[] = _("Partenaire(s) de jeu non trouvé(s).\nVeuillez réessayer.\p");
 
-static const u8 sText_BerryBlenderStart[] = _("Starting up the Berry Blender.\pPlease select a Berry from your Bag\nto put in the Berry Blender.\p");
+static const u8 sText_BerryBlenderStart[] = _("Démarrage du Mixeur.\pChoisissez une Baie dans le Sac\nà mettre dans le Mixeur.\p");
 static const u8 sText_NewParagraph[] = _("\p");
-static const u8 sText_WasMade[] = _(" was made!");
-static const u8 sText_Mister[] = _("Mister");
-static const u8 sText_Laddie[] = _("Laddie");
-static const u8 sText_Lassie[] = _("Lassie");
-static const u8 sText_Master[] = _("Master");
-static const u8 sText_Dude[] = _("Dude");
+static const u8 sText_WasMade[] = _("{STR_VAR_1} a été fait!");
+static const u8 sText_Mister[] = _("Papy");
+static const u8 sText_Laddie[] = _("Gamin");
+static const u8 sText_Lassie[] = _("Gamine");
+static const u8 sText_Master[] = _("Maître");
+static const u8 sText_Dude[] = _("type");
 static const u8 sText_Miss[] = _("Miss");
 
 static const u8 *const sBlenderOpponentsNames[] =
@@ -282,28 +282,28 @@ static const u8 *const sBlenderOpponentsNames[] =
     [BLENDER_MISS]   = sText_Miss
 };
 
-static const u8 sText_PressAToStart[] = _("Press the A Button to start.");
-static const u8 sText_PleaseWaitAWhile[] = _("Please wait a while.");
-static const u8 sText_CommunicationStandby[] = _("Communication standby…");
-static const u8 sText_WouldLikeToBlendAnotherBerry[] = _("Would you like to blend another Berry?");
-static const u8 sText_RunOutOfBerriesForBlending[] = _("You've run out of Berries for\nblending in the Berry Blender.\p");
-static const u8 sText_YourPokeblockCaseIsFull[] = _("Your {POKEBLOCK} Case is full.\p");
-static const u8 sText_HasNoBerriesToPut[] = _(" has no Berries to put in\nthe Berry Blender.");
-static const u8 sText_ApostropheSPokeblockCaseIsFull[] = _("'s {POKEBLOCK} Case is full.\p");
-static const u8 sText_BlendingResults[] = _("Results of Blending");
-static const u8 sText_BerryUsed[] = _("Berry Used");
-static const u8 sText_SpaceBerry[] = _(" Berry");
-static const u8 sText_Time[] = _("Time:");
-static const u8 sText_Min[] = _(" min. ");
-static const u8 sText_Sec[] = _(" sec.");
-static const u8 sText_MaximumSpeed[] = _("Maximum Speed");
+static const u8 sText_PressAToStart[] = _("Appuyez sur le bouton A pour démarrer.");
+static const u8 sText_PleaseWaitAWhile[] = _("Veuillez patientez.");
+static const u8 sText_CommunicationStandby[] = _("Connexion en cours…");
+static const u8 sText_WouldLikeToBlendAnotherBerry[] = _("Voulez-vous mixer une autre Baie?");
+static const u8 sText_RunOutOfBerriesForBlending[] = _("Vous n'avez plus de Baies à mettre\ndans le Mixeur.\p");
+static const u8 sText_YourPokeblockCaseIsFull[] = _("Votre Boîte {POKEBLOCK}S est pleine.\p");
+static const u8 sText_HasNoBerriesToPut[] = _("{STR_VAR_1} n'a pas de Baies à mettre\ndans le Mixeur.");
+static const u8 sText_ApostropheSPokeblockCaseIsFull[] = _("La Boîte {POKEBLOCK}S de\n{STR_VAR_1} est pleine.\p");
+static const u8 sText_BlendingResults[] = _("Resultats DU Mixage");
+static const u8 sText_BerryUsed[] = _("Baie Util.");
+static const u8 sText_SpaceBerry[] = _("Baie {STR_VAR_1}");
+static const u8 sText_Time[] = _("Temps");
+static const u8 sText_Min[] = _(" MIN ");
+static const u8 sText_Sec[] = _(" S");
+static const u8 sText_MaximumSpeed[] = _("Vitesse Maxi.");
 static const u8 sText_RPM[] = _(" RPM");
 static const u8 sText_Dot[] = _(".");
 static const u8 sText_NewLine[] = _("\n");
 static const u8 sText_Space[] = _(" ");
-static const u8 sText_Ranking[] = _("Ranking");
-static const u8 sText_TheLevelIs[] = _("The level is ");
-static const u8 sText_TheFeelIs[] = _(", and the feel is ");
+static const u8 sText_Ranking[] = _("Classement");
+static const u8 sText_TheLevelIs[] = _("Niveau: ");
+static const u8 sText_TheFeelIs[] = _(" / Onctuosité: ");
 static const u8 sText_Dot2[] = _(".");
 
 static const struct BgTemplate sBgTemplates[3] =

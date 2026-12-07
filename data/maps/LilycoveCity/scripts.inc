@@ -471,7 +471,7 @@ LilycoveCity_Text_MayYouGoingToCollectBadges:
 	.string "{PLAYER}{KUN}, pendant que tu rassembles\n"
 	.string "les Badges, je continue à remplir\l"
 	.string "mon Pokédex. J'aurai fini avant toi!\p"
-	.string "A plus tard!$"
+	.string "À plus tard!$"
 
 LilycoveCity_Text_MayYouGoingToPokemonLeague:
 	.string "{PLAYER}{KUN}, que vas-tu faire?\p"
@@ -481,17 +481,17 @@ LilycoveCity_Text_MayYouGoingToPokemonLeague:
 	.string "Pokédex?\p"
 	.string "Tu as peut-être gagné le combat, mais\n"
 	.string "je complèterai mon Pokédex avant toi!\p"
-	.string "A plus tard!$"
+	.string "À plus tard!$"
 
 LilycoveCity_Text_MayYouGoingToBattleFrontier:
 	.string "{PLAYER}{KUN}, que vas-tu faire?\p"
-	.string "Vas-tu relever le défi de la Zone DE\n"
+	.string "Vas-tu relever le défi de la Zone de\n"
 	.string "Combat?\p"
 	.string "Ou vas-tu plutôt remplir ton\n"
 	.string "Pokédex?\p"
 	.string "Tu as peut-être gagné le combat, mais\n"
 	.string "je complèterai mon Pokédex avant toi!\p"
-	.string "A plus tard!$"
+	.string "À plus tard!$"
 
 LilycoveCity_Text_BrendanShoppingLetsBattle:
 	.string "{RIVAL}: Oh, hé, c'est {PLAYER}.\p"
@@ -606,7 +606,7 @@ LilycoveCity_Text_GoingToMoveDeleterForHMs:
 	.string "Je vais apprendre de nouvelles\n"
 	.string "capacités à mon Pokémon pour\l"
 	.string "qu'il participe à un Concours.\p"
-	.string "Alors je vais aller voir l'Effaceur DE \n"
+	.string "Alors je vais aller voir l'Effaceur de \n"
 	.string "capacités, pour qu'il lui fasse oublier\l"
 	.string "certaines CS.$"
 
@@ -647,7 +647,7 @@ LilycoveCity_Text_ImArtDealer:
 	.string "Je suis Marchand D'ART.\p"
 	.string "J'achète et je vends des œuvres d'art,\n"
 	.string "essentiellement des tableaux.\p"
-	.string "J'ai entendu dire que le Musee, ici,\n"
+	.string "J'ai entendu dire que le Musée, ici,\n"
 	.string "exposait de magnifiques œuvres…$"
 
 LilycoveCity_Text_SeaRemainsForeverYoung:
@@ -753,7 +753,7 @@ LilycoveCity_Text_HeardTowerCalledSkyPillar:
 	.string "J'ai entendu dire qu'il y aurait une tour\n"
 	.string "au-delà de la mer.\p"
 	.string "Je crois qu'on l'appelle le Pilier\n"
-	.string "Celeste.$"
+	.string "Céleste.$"
 
 LilycoveCity_Text_SawTallTowerOnRoute131:
 	.string "J'ai vu cette tour immense quelque\n"

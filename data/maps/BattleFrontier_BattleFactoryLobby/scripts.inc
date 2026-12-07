@@ -427,20 +427,20 @@ BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle:
 	.string "Ici, nous mettons à l'épreuve\n"
 	.string "le savoir des Dresseurs!\p"
 	.string "Je serai votre guide pour le Tournoi\n"
-	.string "Combat Échange DUO.$"
+	.string "Combat Échange Duo.$"
 
 BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge:
 	.string "Voulez-vous relever le défi du\n"
-	.string "Combat Échange DUO?$"
+	.string "Combat Échange Duo?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge:
 	.string "Le Tournoi Combat Échange DUO\n"
-	.string "se compose de Combats DUO. Vous\l"
+	.string "se compose de Combats Duo. Vous\l"
 	.string "utilisez des Pokémon de location.\p"
 	.string "Vous devez choisir trois Pokémon parmi\n"
 	.string "les Pokémon de location.\p"
 	.string "Ensuite, vous faites des Combats\n"
-	.string "DUO avec ces Pokémon.\p"
+	.string "Duo avec ces Pokémon.\p"
 	.string "Si vous gagnez, vous pouvez échanger\n"
 	.string "l'un des Pokémon de location.\p"
 	.string "Si vous gagnez sept combats à la suite,\n"
@@ -458,7 +458,7 @@ BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead:
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints:
 	.string "Votre savoir et votre intelligence vont\n"
 	.string "être récompensés par des Points\l"
-	.string "DE Combat!$"
+	.string "De Combat!$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave:
 	.string "Je vous rends vos Pokémon et reprends\n"
@@ -482,7 +482,7 @@ BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves:
 	.string "capacités pour gagner ici!$"
 
 BattleFrontier_BattleFactoryLobby_Text_SwappedForWeakMon:
-	.string "A l'échange, j'ai pris un autre Pokémon…\n"
+	.string "À l'échange, j'ai pris un autre Pokémon…\n"
 	.string "Ce n'était pas une très bonne idée…\p"
 	.string "Ils nous ont écrasés…$"
 
@@ -528,7 +528,7 @@ BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules:
 	.string "se trouvant dans son équipe.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules:
-	.string "A chaque fois que vous gagnez, vous\n"
+	.string "À chaque fois que vous gagnez, vous\n"
 	.string "pouvez échanger un de vos Pokémon\l"
 	.string "avec un de ceux de votre adversaire.\p"
 	.string "Vous ne pouvez pas faire d'échange\n"

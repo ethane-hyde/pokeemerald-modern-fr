@@ -174,7 +174,7 @@ const u8 gNidokingPokedexText[] = _("Son épaisse queue est d'une puissance\n"
     "se déchaîne, plus rien ne peut l'arrêter.$\n");
 
 const u8 gClefairyPokedexText[] = _("Les nuits de pleine lune, ces Pokémon\n"
-    "sortent jouer. A l'aube, ils rentrent dans\n"
+    "sortent jouer. À l'aube, ils rentrent dans\n"
     "leur retraite montagneuse et dorment\n"
     "blottis les uns contre les autres.$\n");
 
@@ -381,7 +381,7 @@ const u8 gGolemPokedexText[] = _("On dit qu'il vit dans les cratères des\n"
     "grandir. Sa mue se désagrège alors\n"
     "et retourne à la terre.$\n");
 
-const u8 gPonytaPokedexText[] = _("A sa naissance, Ponyta est très faible\n"
+const u8 gPonytaPokedexText[] = _("À sa naissance, Ponyta est très faible\n"
     "et peut à peine tenir debout. Il se muscle\n"
     "en trébuchant et en tombant, lorsqu'il\n"
     "essaye de suivre ses parents.$\n");
@@ -802,7 +802,7 @@ const u8 gSentretPokedexText[] = _("Lorsqu'un Fouinette dort, un autre monte\n"
     "signe de danger. Un Fouinette séparé de\n"
     "sa meute arrête de dormir car il a peur.$\n");
 
-const u8 gFurretPokedexText[] = _("Etant très mince, Fouinar peut s'enfuir en\n"
+const u8 gFurretPokedexText[] = _("Étant très mince, Fouinar peut s'enfuir en\n"
     "se faufilant habilement dans les recoins\n"
     "étroits lorsqu'il est attaqué. Malgré ses\n"
     "pattes courtes, il est très agile et rapide.$\n");
@@ -832,7 +832,7 @@ const u8 gSpinarakPokedexText[] = _("La toile tissée par Mimigal est comme un\n
     "déterminer quelle proie touche sa toile\n"
     "grâce aux infimes vibrations des fils.$\n");
 
-const u8 gAriadosPokedexText[] = _("A l'extrémité de ses pattes, on trouve des\n"
+const u8 gAriadosPokedexText[] = _("À l'extrémité de ses pattes, on trouve des\n"
     "crochets qui lui permettent de cavaler\n"
     "sur les surfaces verticales et au plafond.\n"
     "Il piège ses ennemis dans sa toile de soie.$\n");
@@ -964,7 +964,7 @@ const u8 gYanmaPokedexText[] = _("Il a un champ de vision de 360 degrés sans\n"
 
 const u8 gWooperPokedexText[] = _("Axoloto vit généralement dans l'eau. Mais\n"
     "de temps en temps, il vient sur terre pour\n"
-    "chercher à manger. A terre, il recouvre son\n"
+    "chercher à manger. À terre, il recouvre son\n"
     "corps d'un voile visqueux et toxique.$\n");
 
 const u8 gQuagsirePokedexText[] = _("Maraiste trouve sa nourriture en laissant\n"
@@ -1443,7 +1443,7 @@ const u8 gSlakingPokedexText[] = _("Des hordes de Monaflèmit se réunissent\n"
     "qu'ils tombent pour pouvoir les manger.$\n");
 
 const u8 gNincadaPokedexText[] = _("Il fait son nid aux pieds des arbres\n"
-    "imposants. A l'aide de ses antennes,\n"
+    "imposants. À l'aide de ses antennes,\n"
     "il sonde son environnement dans\n"
     "l'obscurité des sous-sols.$\n");
 

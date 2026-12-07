@@ -910,32 +910,32 @@ Route110_TrickHousePuzzle5_Text_WroteSecretCodeLockOpened:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Intro:
 	.string "Clink-CLIC-Clank-Clac…\n"
-	.string "Mecapoupee 1 JE Suis!\p"
+	.string "Mécapoupée 1 Je Suis!\p"
 	.string "SI TU Reponds Correctement A CES\n"
 	.string "Questions, TU Pourras Parler A\l"
 	.string "Mecapoupee 5 ET Avoir LE Code Secret.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz1:
-	.string "Quiz Mecapoupee 1.\p"
+	.string "Quiz Mécapoupée 1.\p"
 	.string "L'un de ces Pokémon ne se trouve pas\n"
 	.string "sur la Route 110. Lequel?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz2:
-	.string "Quiz Mecapoupee 1.\p"
+	.string "Quiz Mécapoupée 1.\p"
 	.string "L'un de ces Pokémon n'est pas du type\n"
 	.string "Eau. Lequel?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz3:
-	.string "Quiz Mecapoupee 1.\p"
+	.string "Quiz Mécapoupée 1.\p"
 	.string "L'un des ces Pokémon ne peut pas\n"
 	.string "utiliser Vampirisme. Lequel?$"
 
 Route110_TrickHousePuzzle5_Text_CorrectGoThrough:
-	.string "Felicitations. Bien Repondu.\n"
+	.string "Félicitations. Bien Répondu.\n"
 	.string "Avance, S'IL TE Plait.$"
 
 Route110_TrickHousePuzzle5_Text_DisappointmentError:
-	.string "BZZZT. Deception.\n"
+	.string "Bzzzt. Déception.\n"
 	.string "Erreur Fatale.$"
 
 Route110_TrickHousePuzzle5_Text_Wahahahaha:
@@ -947,83 +947,83 @@ Route110_TrickHousePuzzle5_Text_WaitForNextChallenge:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Intro:
 	.string "Clink-Clac…\n"
-	.string "Mecapoupee 2 JE Suis!\p"
+	.string "Mécapoupée 2 Je Suis!\p"
 	.string "Parametre DE Difficulte DU Quiz\n"
 	.string "DE Mecapoupee 1 Trop BAS.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz1:
-	.string "Quiz Mecapoupee 2.\p"
+	.string "Quiz Mécapoupée 2.\p"
 	.string "Lequel de ces Pokémon Timmy a-t-il\n"
 	.string "emprunté à ton père?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz2:
-	.string "Quiz Mecapoupee 2.\p"
+	.string "Quiz Mécapoupée 2.\p"
 	.string "Lequel de ces Pokémon poursuivait\n"
 	.string "Prof. Seko?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz3:
-	.string "Quiz Mecapoupee 2.\p"
+	.string "Quiz Mécapoupée 2.\p"
 	.string "Lequel de ces Pokémon la Team Aqua\n"
 	.string "a-t-elle utilisé dans le Bois Clémenti?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Intro:
 	.string "Clink-Clac…\n"
-	.string "Mecapoupee 3 JE Suis!\p"
+	.string "Mécapoupée 3 Je Suis!\p"
 	.string "L'Argent EST MON Seul Interet.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz1:
-	.string "Quiz Mecapoupee 3.\p"
+	.string "Quiz Mécapoupée 3.\p"
 	.string "Qu'est-ce qui coûte le plus cher?\n"
 	.string "Trois Lettres Port ou un Anti-Brûle?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz2:
-	.string "Quiz Mecapoupee 3.\p"
+	.string "Quiz Mécapoupée 3.\p"
 	.string "Si tu vends une Super Ball et\n"
 	.string "achètes une Potion, combien te\l"
 	.string "reste-t-il d'argent?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz3:
-	.string "Quiz Mecapoupee 3.\p"
+	.string "Quiz Mécapoupée 3.\p"
 	.string "Un Repousse et un Soda Cool\n"
 	.string "coûtent-ils plus qu'une Super Potion?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Intro:
 	.string "Clink-Clac…\n"
-	.string "Mecapoupee 4 JE Suis!\p"
+	.string "Mécapoupée 4 Je Suis!\p"
 	.string "MON Quiz Porte SUR LA Beauté.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1:
-	.string "Quiz Mecapoupee 4.\p"
+	.string "Quiz Mécapoupée 4.\p"
 	.string "Dans la Maison DU Bord DE MER, y\n"
 	.string "avait-il plus d'hommes ou de femmes?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2:
-	.string "Quiz Mecapoupee 4.\p"
+	.string "Quiz Mécapoupée 4.\p"
 	.string "A Vermilava, y avait-il plus de vieux\n"
 	.string "monsieurs ou de vieilles dames?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3:
-	.string "Quiz Mecapoupee 4.\p"
+	.string "Quiz Mécapoupée 4.\p"
 	.string "Dans l'Ecole DE Dresseurs,\n"
 	.string "combien y avait-il d'élèves filles?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Intro:
 	.string "Clink-Clac…\n"
-	.string "Mecapoupee 5 JE Suis!\p"
+	.string "Mécapoupée 5 Je Suis!\p"
 	.string "LA Plus Grande Reussite DE MON\n"
-	.string "Maître, JE Suis.$"
+	.string "Maître, Je Suis.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz1:
-	.string "Quiz Mecapoupee 5.\p"
+	.string "Quiz Mécapoupée 5.\p"
 	.string "Au Fan Club Pokémon de Poivressel,\n"
 	.string "combien y avait-il de Pokémon?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz2:
-	.string "Quiz Mecapoupee 5.\p"
+	.string "Quiz Mécapoupée 5.\p"
 	.string "A Cimetronelle, combien y avait-il\n"
 	.string "de cabanes?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz3:
-	.string "Quiz Mecapoupee 5.\p"
+	.string "Quiz Mécapoupée 5.\p"
 	.string "Sur la Piste Cyclable, combien de\n"
 	.string "Triathletes y avait-il?$"

@@ -305,9 +305,9 @@ PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
 
 PlayersHouse_2F_Text_Notebook:
 	.string "{PLAYER} ouvre le cahier.\p"
-	.string "Regle Nº 1\n"
-	.string "Ouvrez le Menu en appuyant sur START.\p"
-	.string "Regle Nº 2\n"
+	.string "Règle Nº 1\n"
+	.string "Ouvrez le Menu en appuyant sur Start.\p"
+	.string "Règle Nº 2\n"
 	.string "Sauvegardez en choisissant Sauver.\p"
 	.string "Les pages suivantes sont vierges…$"
 

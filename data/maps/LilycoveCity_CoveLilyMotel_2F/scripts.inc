@@ -71,7 +71,7 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_MetScott::
 	end
 
 LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex:
-	.string "Je suis le Concepteur DE JEU.\p"
+	.string "Je suis le Concepteur de Jeu.\p"
 	.string "Oh, est-ce que c'est vrai?\n"
 	.string "Tu travailles sur un Pokédex?\p"
 	.string "C'est difficile de le compléter, mais\n"
@@ -130,7 +130,7 @@ LilycoveCity_CoveLilyMotel_2F_Text_SnoozingPreferBattles:
 	.string "Mais ce n'est que mon avis. \p"
 	.string "{PLAYER}{KUN}, j'espère que tu vas profiter\n"
 	.string "de tout: les Arènes, les Concours,\l"
-	.string "les Tentes DE Combat, tout!$"
+	.string "les Tentes de Combat, tout!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_ContestsDoTakeStrategy:
 	.string "Scott: Il faut beaucoup de stratégie\n"

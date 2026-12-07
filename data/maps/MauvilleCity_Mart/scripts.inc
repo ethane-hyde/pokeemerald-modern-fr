@@ -52,6 +52,6 @@ MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats:
 MauvilleCity_Mart_Text_DecisionsDetermineBattle:
 	.string "Utiliser une certaine capacité ou\n"
 	.string "utiliser un objet à la place…\p"
-	.string "A mon avis, les décisions des Dresseurs\n"
+	.string "À mon avis, les décisions des Dresseurs\n"
 	.string "influent sur le déroulement du combat.$"
 

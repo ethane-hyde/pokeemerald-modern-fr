@@ -359,7 +359,7 @@ BattleFrontier_BattleDomePreBattleRoom_Text_SaveAndQuitGame:
 
 BattleFrontier_BattleDomePreBattleRoom_Text_RetireYourChallenge:
 	.string "Voulez-vous abandonner ce\n"
-	.string "Tournoi DE Combat?$"
+	.string "Tournoi de Combat?$"
 
 BattleFrontier_BattleDomePreBattleRoom_Text_SavingDataPleaseWait:
 	.string "Je sauvegarde vos données.\n"

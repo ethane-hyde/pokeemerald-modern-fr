@@ -1321,7 +1321,7 @@ PetalburgCity_Gym_Text_WallyThankYouBye:
 	.string "pu attraper mon Pokémon.\p"
 	.string "Je promets de bien m'en occuper.\p"
 	.string "Oh! Maman m'attend. J'y vais!\n"
-	.string "A plus, {PLAYER}!$"
+	.string "À plus, {PLAYER}!$"
 
 PetalburgCity_Gym_Text_DadGoCollectBadges:
 	.string "Papa: Bon, maintenant…\p"
@@ -1412,7 +1412,7 @@ PetalburgCity_Gym_Text_DadHappyAndSad:
 	.string "Papa: En tant que Champion,\n"
 	.string "je ne peux exprimer ma déception…\p"
 	.string "Et en tant que père, ça me rend à la fois\n"
-	.string "heureux et un peu triste. Etrange…$"
+	.string "heureux et un peu triste. Étrange…$"
 
 PetalburgCity_Gym_Text_PleaseComeWithMe:
 	.string "Ah, te voilà {PLAYER}{KUN}!\p"
@@ -1566,7 +1566,7 @@ PetalburgCity_Gym_Text_MaryPostBattle:
 	.string "D'autres Dresseurs, encore\n"
 	.string "plus forts, t'attendent.\p"
 	.string "A gauche, c'est la Salle Défense\n"
-	.string "et à droite, la Salle Recuperation.\p"
+	.string "et à droite, la Salle Récupération.\p"
 	.string "De toute façon, la puissance d'Attaque\n"
 	.string "de tes Pokémon sera mise à l'épreuve.$"
 
@@ -1696,7 +1696,7 @@ PetalburgCity_Gym_Text_NormanRematchDefeat:
 
 PetalburgCity_Gym_Text_NormanPostRematch:
 	.string "Papa: {PLAYER}…\n"
-	.string "Etait-ce un rêve?\p"
+	.string "Était-ce un rêve?\p"
 	.string "Mon rêve…\n"
 	.string "Hahaha…\l"
 	.string "En fait, il s'est déjà réalisé.$"

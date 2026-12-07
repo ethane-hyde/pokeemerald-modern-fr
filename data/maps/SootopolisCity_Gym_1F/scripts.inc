@@ -203,7 +203,7 @@ SootopolisCity_Gym_1F_Text_GymGuideAdvice:
 	.string "le spécialiste des Pokémon du type Eau.\p"
 	.string "Mais pour le rencontrer, il te faudra\n"
 	.string "réussir à avancer sur un sol gelé…\p"
-	.string "Ecoute, je suis désolé, mais c'est tout\n"
+	.string "Écoute, je suis désolé, mais c'est tout\n"
 	.string "ce que je peux te dire.\p"
 	.string "Pour le reste, il va falloir que tu\n"
 	.string "te débrouilles!$"

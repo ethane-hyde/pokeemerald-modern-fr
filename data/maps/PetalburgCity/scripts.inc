@@ -759,7 +759,7 @@ PetalburgCity_Text_AreYouRookieTrainer:
 	.string "d'Arène se trouve dans la ville.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
-	.string "Tu vois? C'est l'Arène de Clementi.$"
+	.string "Tu vois? C'est l'Arène de Clémenti.$"
 
 PetalburgCity_Text_ThisIsGymSign:
 	.string "Ce panneau indique les Arènes. Cherche\n"
@@ -776,7 +776,7 @@ PetalburgCity_Text_FullPartyExplanation:
 	.string "Disons que tu as six Pokémon.\n"
 	.string "Si tu en attrapes un autre…\p"
 	.string "Il est aussitôt envoyé dans une Boîte\n"
-	.string "DE Stockage par une connexion au PC.$"
+	.string "De Stockage par une connexion au PC.$"
 
 PetalburgCity_Text_GymSign:
 	.string "Arène Pokémon de Clémenti-Ville\n"
@@ -789,7 +789,7 @@ PetalburgCity_Text_CitySign:
 	.string "avec la nature.”$"
 
 PetalburgCity_Text_WallyHouseSign:
-	.string "Maison DE Timmy$"
+	.string "Maison de Timmy$"
 
 PetalburgCity_Text_AreYouATrainer:
 	.string "Excuse-moi!\p"

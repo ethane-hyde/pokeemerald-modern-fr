@@ -79,7 +79,7 @@ AbandonedShip_Corridors_B1F_Text_DoorIsLocked:
 AbandonedShip_Corridors_B1F_Text_InsertedStorageKey:
 	.string "{PLAYER} insère et tourne la \n"
 	.string "Clé Stockage.\p"
-	.string "La CLE insérée se coince un peu,\n"
+	.string "La Clé insérée se coince un peu,\n"
 	.string "mais la porte s'ouvre.$"
 
 AbandonedShip_Text_TheDoorIsOpen:

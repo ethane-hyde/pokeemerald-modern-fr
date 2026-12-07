@@ -124,22 +124,22 @@ MeteorFalls_1F_2R_Text_JohnRegister:
 	.string "chance se présente?$"
 
 MeteorFalls_1F_2R_Text_JayIntro:
-	.string "JAY: Nous sommes mariés depuis\n"
+	.string "Jay: Nous sommes mariés depuis\n"
 	.string "cinquante ans.\p"
 	.string "Le lien qui nous unit en tant que couple\n"
 	.string "ne pourra jamais être rompu.$"
 
 MeteorFalls_1F_2R_Text_JayDefeat:
-	.string "JAY: Oh non!\n"
+	.string "Jay: Oh non!\n"
 	.string "On a perdu, mon cher époux.$"
 
 MeteorFalls_1F_2R_Text_JayPostBattle:
-	.string "JAY: Cinquante ans de mariage…\p"
+	.string "Jay: Cinquante ans de mariage…\p"
 	.string "Quand on n'est pas d'accord, on règle\n"
 	.string "toujours ça par un combat de Pokémon…$"
 
 MeteorFalls_1F_2R_Text_JayNotEnoughMons:
-	.string "JAY: Tu es un jeune Dresseur, hein?\p"
+	.string "Jay: Tu es un jeune Dresseur, hein?\p"
 	.string "Pour te battre contre nous, il faut que\n"
 	.string "tu reviennes avec plus de Pokémon.$"
 
@@ -154,7 +154,7 @@ MeteorFalls_1F_2R_Text_JohnRematchDefeat:
 
 MeteorFalls_1F_2R_Text_JohnPostRematch:
 	.string "John: Cinquante ans de mariage…\p"
-	.string "A la réflexion, ma chère femme et moi,\n"
+	.string "À la réflexion, ma chère femme et moi,\n"
 	.string "on s'est battus jour après jour…$"
 
 MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons:
@@ -163,23 +163,23 @@ MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons:
 	.string "faudra revenir avec plus de Pokémon.$"
 
 MeteorFalls_1F_2R_Text_JayRematchIntro:
-	.string "JAY: Nous sommes mariés depuis\n"
+	.string "Jay: Nous sommes mariés depuis\n"
 	.string "cinquante ans.\p"
 	.string "On s'est toujours soutenus.\n"
 	.string "Ça nous a rendus forts.$"
 
 MeteorFalls_1F_2R_Text_JayRematchDefeat:
-	.string "JAY: Oh non!\n"
+	.string "Jay: Oh non!\n"
 	.string "On a perdu, mon cher époux.$"
 
 MeteorFalls_1F_2R_Text_JayPostRematch:
-	.string "JAY: Cinquante ans de mariage…\n"
+	.string "Jay: Cinquante ans de mariage…\n"
 	.string "Tellement de choses se sont passées!\p"
 	.string "J'espère que l'on va encore avoir\n"
 	.string "de bons souvenirs ensemble.$"
 
 MeteorFalls_1F_2R_Text_JayRematchNotEnoughMons:
-	.string "JAY: Tu es un jeune Dresseur, hein?\p"
+	.string "Jay: Tu es un jeune Dresseur, hein?\p"
 	.string "Pour te battre contre nous, il faut que\n"
 	.string "tu reviennes avec plus de Pokémon.$"
 

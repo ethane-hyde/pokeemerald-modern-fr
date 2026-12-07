@@ -29,7 +29,7 @@ static void BerryFix_HideScene(void);
 
 static const u8 sText_BerryProgramUpdate[] = _("Mise à jour du Programme Baie");
 static const u8 sText_RubySapphire[] = _("Rubis/Saphir");
-static const u8 sText_Emerald[] = _("Emeraude");
+static const u8 sText_Emerald[] = _("Émeraude");
 static const u8 sText_BerryProgramWillBeUpdatedPressA[] = _("Le Programme Baie sur votre\n"
     "cartouche Rubis/Saphir va être\n"
     "mis à jour.\n"
@@ -37,10 +37,10 @@ static const u8 sText_BerryProgramWillBeUpdatedPressA[] = _("Le Programme Baie s
 static const u8 sText_EnsureGBAConnectionMatches[] = _("Veuillez vérifier que vos Game Boy\n"
     "Advance sont connectées correctement.\n"
     "{COLOR 4}{SHADOW 5}Oui: Bouton A.\n"
-    "Non: Eteindre et recommencer.");
+    "Non: Éteindre et recommencer.");
 static const u8 sText_TurnOffPowerHoldingStartSelect[] = _("Veuillez allumer la console Pokémon\n"
     "Rubis/Saphir en maintenant enfoncés\n"
-    "simultanément START et SELECT.\n"
+    "simultanément Start et Select.\n"
     "Assurez-vous que ce logo apparaît.");
 static const u8 sText_TransmittingPleaseWait[] = _("Transmission en cours…\n"
     "{COLOR 4}{SHADOW 5}N'éteignez pas votre Game Boy\n"
@@ -48,7 +48,7 @@ static const u8 sText_TransmittingPleaseWait[] = _("Transmission en cours…\n"
     "Game Boy Advance Game Link.");
 static const u8 sText_PleaseFollowInstructionsOnScreen[] = _("Veuillez suivre les instructions sur\n"
     "l'écran de Pokémon Rubis/Saphir.");
-static const u8 sText_TransmissionFailureTryAgain[] = _("Echec de la transmission.\n"
+static const u8 sText_TransmissionFailureTryAgain[] = _("Échec de la transmission.\n"
     "{COLOR 4}{SHADOW 5}Veuillez réessayer.");
 
 static const struct BgTemplate sBerryFixBgTemplates[] = {

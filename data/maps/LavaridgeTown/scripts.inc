@@ -406,7 +406,7 @@ LavaridgeTown_Text_HotSpringsNeverRunDry:
 	.string "la terre sous forme de sources chaudes.$"
 
 LavaridgeTown_Text_PokemonNippedBackside:
-	.string "Etre enseveli dans ce sable chaud…\n"
+	.string "Être enseveli dans ce sable chaud…\n"
 	.string "Ahhhh…\p"
 	.string "Si chaud et divin…\p"
 	.string "Eh? Aaaaah! Ouille!\p"

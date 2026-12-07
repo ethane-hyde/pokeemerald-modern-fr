@@ -87,7 +87,7 @@ FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow:
 	.string "Prof. Kosmo: Oh…\n"
 	.string "Je n'aurais jamais dû me laisser rouler\l"
 	.string "dans la farine et avouer à la Team Magma\l"
-	.string "où on peut trouver des Meteorites…\p"
+	.string "où on peut trouver des Météorites…\p"
 	.string "Ce Météorite du Site Météore…\n"
 	.string "Il ne sera jamais à moi, maintenant…$"
 
@@ -124,7 +124,7 @@ FallarborTown_CozmosHouse_Text_MayIHaveMeteorite:
 
 FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls:
 	.string "Le Prof. Kosmo est parti au Site\n"
-	.string "Meteore, sur la Route 114, avec\l"
+	.string "Météore, sur la Route 114, avec\l"
 	.string "des types de la Team Magma.$"
 
 FallarborTown_CozmosHouse_Text_FeelSorryForCozmo:

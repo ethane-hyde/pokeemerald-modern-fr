@@ -36,6 +36,6 @@ DewfordTown_PokemonCenter_1F_Text_FaintedMonCanUseHM:
 	.string "Même si un Pokémon est K.O. et ne\n"
 	.string "peut pas se battre, il peut quand\p"
 	.string "même utiliser les coups appris d'une\n"
-	.string "CS ou Capsule Secrete en dehors\l"
+	.string "CS ou Capsule Secrète en dehors\l"
 	.string "d'un combat.$"
 

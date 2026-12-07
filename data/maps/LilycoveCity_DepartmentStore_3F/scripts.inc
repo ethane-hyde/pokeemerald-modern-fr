@@ -62,14 +62,14 @@ LilycoveCity_DepartmentStore_3F_EventScript_Woman::
 LilycoveCity_DepartmentStore_3F_Text_ItemsBestForTougheningPokemon:
 	.string "Pour endurcir les Pokémon en un rien\n"
 	.string "de temps, rien de mieux que les objets.\p"
-	.string "Les Proteines accroissent l'Attaque et\n"
-	.string "le Calcium augmente l'ATQ. SPE.$"
+	.string "Les Protéines accroissent l'Attaque et\n"
+	.string "le Calcium augmente l'Atq. Spé.$"
 
 LilycoveCity_DepartmentStore_3F_Text_WantMoreEndurance:
 	.string "Je veux que mon Pokémon ait plus\n"
 	.string "d'endurance.\p"
 	.string "Je ne sais pas si je dois élever sa\n"
-	.string "Défense avec le Fer ou sa DEF. SPE.\l"
+	.string "Défense avec le Fer ou sa Déf. Spé.\l"
 	.string "avec le Zinc.$"
 
 LilycoveCity_DepartmentStore_3F_Text_GaveCarbosToSpeedUpMon:

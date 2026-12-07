@@ -111,7 +111,7 @@ Route119_WeatherInstitute_1F_Text_EveryoneWentUpstairs:
 
 Route119_WeatherInstitute_1F_Text_WowYoureStrong:
 	.string "Ouah, tu es super balèze!\p"
-	.string "J'aimerais devenir un Dresseur DE\n"
+	.string "J'aimerais devenir un Dresseur de\n"
 	.string "Pokémon comme toi!$"
 
 Route119_WeatherInstitute_1F_Text_ProfStudyingRain:

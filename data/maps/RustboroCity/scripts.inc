@@ -1047,7 +1047,7 @@ RustboroCity_Text_HeyThatsRustborosGymBadge:
 RustboroCity_Text_YoureNewAroundHere:
 	.string "Oh? Qui peux-tu bien être?\n"
 	.string "Une nouvelle tête dans les parages…\p"
-	.string "Tu viens d'arriver à l'Ecole DE\n"
+	.string "Tu viens d'arriver à l'École de\n"
 	.string "Dresseurs?$"
 
 RustboroCity_Text_GymLeaderIsntEasyWithFire:
@@ -1269,7 +1269,7 @@ RustboroCity_Text_DevelopedNewPokenavFeature:
 	.string "au PokéNav…\p"
 	.string "Et ça marche du tonnerre!\p"
 	.string "{PLAYER}, est-ce que je peux voir le\n"
-	.string "PokéNav que le President t'a donné?$"
+	.string "PokéNav que le Président t'a donné?$"
 
 RustboroCity_Text_AddedMatchCallPleaseCallMrStone:
 	.string "Et voilà, {PLAYER}!\p"
@@ -1278,10 +1278,10 @@ RustboroCity_Text_AddedMatchCallPleaseCallMrStone:
 	.string "En utilisant cette fonction, tu peux\n"
 	.string "tchater avec les personnes qui sont\l"
 	.string "enregistrées dans ton PokéNav.\p"
-	.string "Notre President doit déjà y être\n"
+	.string "Notre Président doit déjà y être\n"
 	.string "enregistré.\p"
 	.string "Essaie-le pour voir. Appelle notre\n"
-	.string "President.$"
+	.string "Président.$"
 
 RustboroCity_Text_PleaseSelectPokenav:
 	.string "Veuillez sélectionner le PokéNav.$"

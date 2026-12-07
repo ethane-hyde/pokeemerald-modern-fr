@@ -21,7 +21,7 @@ SSTidalLowerDeck_Text_PhillipDefeat:
 	.string "Hé, p'tit frère, j'ai perdu!$"
 
 SSTidalLowerDeck_Text_PhillipPostBattle:
-	.string "Nous sommes les Freres Proprete!\p"
+	.string "Nous sommes les Frères Propreté!\p"
 	.string "L'aîné répand le détergent et le\n"
 	.string "benjamin frotte!$"
 
@@ -35,7 +35,7 @@ SSTidalLowerDeck_Text_LeonardDefeat:
 	.string "Hé, grand frère, j'ai perdu!$"
 
 SSTidalLowerDeck_Text_LeonardPostBattle:
-	.string "Nous sommes les Freres Proprete!\p"
+	.string "Nous sommes les Frères Propreté!\p"
 	.string "L'aîné répand le détergent et le\n"
 	.string "benjamin frotte!$"
 

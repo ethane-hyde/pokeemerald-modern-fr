@@ -674,7 +674,7 @@ SecretBase_EventScript_CushionInteract::
 
 SecretBase_Text_AllDecorationsWillBeReturned:
 	.string "Les décorations et meubles de la Base\n"
-	.string "Secrete seront transférés sur le PC.\p"
+	.string "Secrète seront transférés sur le PC.\p"
 	.string "Continuer?$"
 
 SecretBase_Text_WantToRegisterSecretBase:
@@ -705,7 +705,7 @@ SecretBase_Text_WhatWouldYouLikeToDo:
 	.string "Que voulez-vous faire?$"
 
 SecretBase_Text_RegistryInfo:
-	.string "A moins que le propriétaire ne parte, la\n"
+	.string "À moins que le propriétaire ne parte, la\n"
 	.string "Base Secrète sauvegardée subsistera.\p"
 	.string "Si la sauvegarde est effacée, une autre\n"
 	.string "Base Secrète peut prendre sa place.\p"
@@ -734,7 +734,7 @@ SecretBase_Text_WouldYouLikeToMoveBases:
 	.string "Vous ne pouvez avoir qu'une seule\n"
 	.string "Base Secrète.\p"
 	.string "Voulez-vous déplacer ici la Base \n"
-	.string "Secrete déjà créée {STR_VAR_1}?$"
+	.string "Secrète déjà créée {STR_VAR_1}?$"
 
 SecretBase_Text_MovingCompletedUseSecretPower:
 	.string "Déplacement terminé.\p"

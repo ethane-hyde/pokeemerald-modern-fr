@@ -797,14 +797,14 @@ Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward:
 	.string "ta récompense?$"
 
 Route110_TrickHouseEntrance_Text_MechadollWhichTent:
-	.string "Mecapoupee 5 JE Suis!\n"
+	.string "Mécapoupée 5 Je Suis!\n"
 	.string "SI Recompense PAS Prise PAR TOI, Alors\l"
 	.string "Maître des Pièges PAS Pouvoir Suivre.\p"
 	.string "Tente Rouge OU Tente Bleue,\n"
-	.string "Laquelle TOI Preferer?$"
+	.string "Laquelle Toi Préférer?$"
 
 Route110_TrickHouseEntrance_Text_ThenFarewell:
-	.string "AU Revoir Donc.$"
+	.string "Au Revoir Donc.$"
 
 Route110_TrickHouseEntrance_Text_PCFullAgain:
 	.string "Etat DU PC: Encore Plein.\n"

@@ -7,19 +7,19 @@ gContestPaintingContest::
 	.string "Contest$"
 
 gContestRankNormal::
-	.string "Categorie Normal$"
+	.string "Catégorie Normal$"
 
 gContestRankSuper::
-	.string "Categorie Super$"
+	.string "Catégorie Super$"
 
 gContestRankHyper::
-	.string "Categorie Hyper$"
+	.string "Catégorie Hyper$"
 
 gContestRankMaster::
-	.string "Categorie Master$"
+	.string "Catégorie Master$"
 
 gContestLink::
-	.string "LINK$"
+	.string "Link$"
 
 gContestCoolness::
 	.string "Sang-Froid$"

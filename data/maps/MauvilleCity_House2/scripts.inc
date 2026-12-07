@@ -41,7 +41,7 @@ MauvilleCity_House2_EventScript_DeclineTrade::
 	end
 
 MauvilleCity_House2_Text_BuyHarborMailAtSlateport:
-	.string "Avec un Velo, ce serait facile d'aller\n"
+	.string "Avec un Vélo, ce serait facile d'aller\n"
 	.string "faire des courses à Poivressel.\p"
 	.string "Je pourrais acheter une Lettre Port à\n"
 	.string "la Boutique Pokémon de Poivressel…$"

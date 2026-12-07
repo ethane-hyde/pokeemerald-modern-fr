@@ -23,7 +23,7 @@ MauvilleCity_House1_Text_ImRockSmashDudeTakeThis:
 	.string "Les gens m'appellent le type\n"
 	.string "Éclate-Roc, mais je n'aime pas trop ça.\p"
 	.string "Je crois que je mérite un surnom\n"
-	.string "plus flatteur, comme le MEC\l"
+	.string "plus flatteur, comme le Mec\l"
 	.string "Éclate-Roc par exemple.\p"
 	.string "Woahou!\p"
 	.string "Quoi qu'il en soit, ton Pokémon semble\n"
@@ -32,12 +32,12 @@ MauvilleCity_House1_Text_ImRockSmashDudeTakeThis:
 	.string "Tiens, prends cette CS!$"
 
 MauvilleCity_House1_Text_ExplainRockSmash:
-	.string "Cette CS contient Éclate-Roc.\p"
+	.string "Cette CS contient Éclaté-Roc.\p"
 	.string "Si tu te trouves face à de gros blocs\n"
 	.string "de pierre bloquant le passage…\p"
 	.string "Eh bien, utilise l'attaque de cette CS\n"
 	.string "et pulvérise-les!\p"
-	.string "Ouaip! Eclate-les carrément!\n"
+	.string "Ouaip! Éclate-les carrément!\n"
 	.string "Woahou!$"
 
 MauvilleCity_House1_Text_MonCanFlyOutOfSmashedRock:

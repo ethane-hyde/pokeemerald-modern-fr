@@ -262,7 +262,7 @@ BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead:
 	.string "Échange.\p"
 	.string "Tu as de bonnes idées, mais ce n'est\n"
 	.string "pas encore tout à fait ça!\p"
-	.string "Ecoute-moi. Lire des livres et faire des\n"
+	.string "Écoute-moi. Lire des livres et faire des\n"
 	.string "exercices, ça ne suffit pas.\p"
 	.string "En fait…\n"
 	.string "Sans la pratique, ça ne sert à rien!\p"

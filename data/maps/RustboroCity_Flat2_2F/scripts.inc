@@ -22,7 +22,7 @@ RustboroCity_Flat2_2F_EventScript_GavePremierBall::
 	end
 
 RustboroCity_Flat2_2F_Text_DevonWasTinyInOldDays:
-	.string "A l'époque, Devon n'était qu'une toute\n"
+	.string "À l'époque, Devon n'était qu'une toute\n"
 	.string "petite, une minuscule entreprise.$"
 
 RustboroCity_Flat2_2F_Text_MyDaddyMadeThisYouCanHaveIt:

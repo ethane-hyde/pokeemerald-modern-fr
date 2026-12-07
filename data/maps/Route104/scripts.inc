@@ -1088,12 +1088,12 @@ Route104_Text_PrettyPetalFlowShop:
 	.string "Fleuriste Jolie Fleur$"
 
 Route104_Text_TrainerTipsDoubleBattles:
-	.string "Conseils AUX Dresseurs\p"
+	.string "Conseils aux Dresseurs\p"
 	.string "A Hoenn, certains Dresseurs forment\n"
 	.string "des paires et défient les autres\l"
 	.string "dans des combats de Pokémon\l"
-	.string "2 contre 2 appelés Combats DUO.\p"
-	.string "Dans un Combat DUO, le Dresseur doit\n"
+	.string "2 contre 2 appelés Combats Duo.\p"
+	.string "Dans un Combat Duo, le Dresseur doit\n"
 	.string "envoyer deux Pokémon, celui de gauche\l"
 	.string "dans la liste et celui tout en haut.\l"
 	.string "Vérifie la disposition de tes Pokémon!$"

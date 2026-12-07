@@ -170,7 +170,7 @@ SlateportCity_ContestHall_Text_AdviceForContests:
 SlateportCity_ContestHall_Text_MyPapaIsContestJudge:
 	.string "My papa, he's a Contest Judge.\p"
 	.string "I wonder what I should be when I\n"
-	.string "grow up, a Judge or a GYM Leader?$"
+	.string "grow up, a Judge or a Gym Leader?$"
 
 @ Unused
 SlateportCity_ContestHall_Text_ImLikeMajorlyCheesed:

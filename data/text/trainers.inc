@@ -9,7 +9,7 @@ Route102_Text_CalvinDefeated:
 	.string "entraîner mon Pokémon…$"
 
 Route102_Text_CalvinPostBattle:
-	.string "Ecoute, toi. T'aurais pu me le dire\n"
+	.string "Écoute, toi. T'aurais pu me le dire\n"
 	.string "avant, que tu avais un tel niveau!$"
 
 Route102_Text_CalvinRegister:
@@ -83,79 +83,79 @@ Route103_Text_DaisyPostBattle:
 	.string "pour soigner des troubles psychiques.$"
 
 Route103_Text_AmyIntro:
-	.string "EVE: Je suis EVE.\n"
-	.string "Et voici ma petite sœur, AWA.\p"
+	.string "Eve: Je suis Eve.\n"
+	.string "Et voici ma petite sœur, Awa.\p"
 	.string "On combat ensemble!$"
 
 Route103_Text_AmyDefeated:
-	.string "EVE: Oooh, on a perdu.$"
+	.string "Eve: Oooh, on a perdu.$"
 
 Route103_Text_AmyPostBattle:
-	.string "EVE: Il faut penser à tout un tas\n"
+	.string "Eve: Il faut penser à tout un tas\n"
 	.string "de choses quand tu te bats contre deux\l"
 	.string "Dresseurs.$"
 
 Route103_Text_AmyNotEnoughPokemon:
-	.string "EVE: Oh, tu n'as qu'un seul Pokémon\n"
+	.string "Eve: Oh, tu n'as qu'un seul Pokémon\n"
 	.string "avec toi.\l"
 	.string "Tu ne vas pas pouvoir nous affronter.$"
 
 Route103_Text_LivIntro:
-	.string "AWA: On se bat ensemble, comme une\n"
+	.string "Awa: On se bat ensemble, comme une\n"
 	.string "équipe.$"
 
 Route103_Text_LivDefeated:
-	.string "AWA: Oh, on a perdu, grande sœur…$"
+	.string "Awa: Oh, on a perdu, grande sœur…$"
 
 Route103_Text_LivPostBattle:
-	.string "AWA: On fonctionne très bien\n"
+	.string "Awa: On fonctionne très bien\n"
 	.string "ensemble, ma grande sœur et moi…\p"
 	.string "Mais on a quand même perdu…$"
 
 Route103_Text_AmyLivRegister:
-	.string "AWA: Nous sommes bien meilleures…\n"
+	.string "Awa: Nous sommes bien meilleures…\n"
 	.string "C'est vrai, on te montrera une\l"
 	.string "prochaine fois!$"
 
 Route103_Text_LivNotEnoughPokemon:
-	.string "AWA: Si tu veux te battre contre\n"
+	.string "Awa: Si tu veux te battre contre\n"
 	.string "nous, il faut que tu aies deux Pokémon!\l"
 	.string "Sinon, ce ne serait pas juste!$"
 
 Route103_Text_AmyRematchIntro:
-	.string "EVE: Je suis EVE.\n"
-	.string "Et voici ma petite sœur, AWA.\p"
+	.string "Eve: Je suis Eve.\n"
+	.string "Et voici ma petite sœur, Awa.\p"
 	.string "On combat ensemble!$"
 
 Route103_Text_AmyRematchDefeated:
-	.string "EVE: Ah, bouhou!\n"
+	.string "Eve: Ah, bouhou!\n"
 	.string "On n'a toujours pas réussi à gagner…$"
 
 Route103_Text_AmyRematchPostBattle:
-	.string "EVE: Il faut penser à tout un tas\n"
+	.string "Eve: Il faut penser à tout un tas\n"
 	.string "de choses quand tu te bats contre deux\l"
 	.string "Dresseurs.$"
 
 Route103_Text_AmyRematchNotEnoughPokemon:
-	.string "EVE: Oh, tu n'as qu'un seul Pokémon\n"
+	.string "Eve: Oh, tu n'as qu'un seul Pokémon\n"
 	.string "avec toi.\l"
 	.string "Tu ne vas pas pouvoir nous affronter.$"
 
 Route103_Text_LivRematchIntro:
-	.string "AWA: On se bat ensemble, comme une\n"
+	.string "Awa: On se bat ensemble, comme une\n"
 	.string "équipe.$"
 
 Route103_Text_LivRematchDefeated:
-	.string "AWA: Arrrg, on a encore perdu…\n"
+	.string "Awa: Arrrg, on a encore perdu…\n"
 	.string "Grande sœur…$"
 
 Route103_Text_LivRematchPostBattle:
-	.string "AWA: On fonctionne très bien\n"
+	.string "Awa: On fonctionne très bien\n"
 	.string "ensemble, ma grande sœur et moi…\p"
 	.string "Mais pourquoi a-t-on encore perdu?$"
 
 Route103_Text_LivRematchNotEnoughPokemon:
-	.string "AWA: Si tu veux te battre contre\n"
+	.string "Awa: Si tu veux te battre contre\n"
 	.string "nous, il faut que tu aies deux Pokémon!\l"
 	.string "Sinon, ce ne serait pas juste!$"
 
@@ -268,19 +268,19 @@ Route104_Text_GinaNotEnoughMons:
 	.string "l'faire. C'est pas cool.$"
 
 Route104_Text_MiaIntro:
-	.string "MIA: On est jumelles, alors on\n"
+	.string "Mia: On est jumelles, alors on\n"
 	.string "combat ensemble.$"
 
 Route104_Text_MiaDefeat:
-	.string "MIA: On s'est battues ensemble et\n"
+	.string "Mia: On s'est battues ensemble et\n"
 	.string "on a perdu toutes les deux…$"
 
 Route104_Text_MiaPostBattle:
-	.string "MIA: On va davantage entraîner nos\n"
+	.string "Mia: On va davantage entraîner nos\n"
 	.string "Pokémon pour être aussi fortes que toi.$"
 
 Route104_Text_MiaNotEnoughMons:
-	.string "MIA: Tu veux te mesurer à nous?\p"
+	.string "Mia: Tu veux te mesurer à nous?\p"
 	.string "On te dira non et non, si tu n'as pas\n"
 	.string "deux Pokémon avec toi.\p"
 	.string "On est trop fortes pour toi!$"
@@ -474,7 +474,7 @@ Route105_Text_DominikDefeated:
 
 Route105_Text_DominikPostBattle:
 	.string "Pourquoi la mer est-elle bleue?\p"
-	.string "Je l'ai appris au Musee de Poivressel,\n"
+	.string "Je l'ai appris au Musée de Poivressel,\n"
 	.string "mais j'ai oublié.$"
 
 Route105_Text_BeverlyIntro:
@@ -672,7 +672,7 @@ Route107_Text_DeniseDefeated:
 Route107_Text_DenisePostBattle:
 	.string "Un curieux proverbe est en train de\n"
 	.string "devenir à la mode au Centre\l"
-	.string "Culturel DE Myokara.$"
+	.string "Culturel de Myokara.$"
 
 Route107_Text_BethIntro:
 	.string "Tu voulais te battre contre moi?\n"
@@ -702,22 +702,22 @@ Route107_Text_LisaNotEnoughPokemon:
 	.string "apporte plus de Pokémon.$"
 
 Route107_Text_RayIntro:
-	.string "RAY: Avec ma sœur, on est toujours\n"
+	.string "Ray: Avec ma sœur, on est toujours\n"
 	.string "en train de faire des combats Pokémon.\p"
 	.string "Je perds toujours, mais on peut te\n"
 	.string "battre en 2 contre 2!$"
 
 Route107_Text_RayDefeated:
-	.string "RAY: Waouh, tu as un meilleur niveau\n"
+	.string "Ray: Waouh, tu as un meilleur niveau\n"
 	.string "que nous!$"
 
 Route107_Text_RayPostBattle:
-	.string "RAY: C'est ma sœur qui m'a donné\n"
+	.string "Ray: C'est ma sœur qui m'a donné\n"
 	.string "mon Pokémon. Je l'ai élevé et\l"
 	.string "maintenant, c'est mon meilleur allié!$"
 
 Route107_Text_RayNotEnoughPokemon:
-	.string "RAY: Si tu veux nous affronter,\n"
+	.string "Ray: Si tu veux nous affronter,\n"
 	.string "ramène d'autres Pokémon!$"
 
 Route107_Text_CamronIntro:
@@ -870,7 +870,7 @@ Route109_Text_EdmondPostBattle:
 
 Route109_Text_RickyIntro:
 	.string "J'ai si soif… Je pourrais aller prendre\n"
-	.string "un Soda Cool à la Maison DU Bord DE MER.$"
+	.string "un Soda Cool à la Maison du Bord de Mer.$"
 
 Route109_Text_RickyDefeated:
 	.string "Grrrrrr…$"
@@ -973,19 +973,19 @@ Route109_Text_PaulNotEnoughPokemon:
 	.string "Pokémon ensemble.$"
 
 Route109_Text_MelIntro:
-	.string "MEL: On est follement amoureux.\n"
+	.string "Mel: On est follement amoureux.\n"
 	.string "Notre amour enflamme tout Hoenn!$"
 
 Route109_Text_MelDefeated:
-	.string "MEL: On a perdu et c'est ma faute!\n"
+	.string "Mel: On a perdu et c'est ma faute!\n"
 	.string "Paul va me détester!$"
 
 Route109_Text_MelPostBattle:
-	.string "MEL: Euh, Paul, tu m'en veux?\n"
+	.string "Mel: Euh, Paul, tu m'en veux?\n"
 	.string "Ne te fâche pas, je t'en prie.$"
 
 Route109_Text_MelNotEnoughPokemon:
-	.string "MEL: On s'aime profondément.\n"
+	.string "Mel: On s'aime profondément.\n"
 	.string "C'est pour ça qu'on fait combattre nos\l"
 	.string "Pokémon ensemble.$"
 
@@ -1030,7 +1030,7 @@ Route109_Text_ElijahPostBattle:
 
 Route110_Text_JacobIntro:
 	.string "Waouh! Regarde ça! Tu ne dois pas trop\n"
-	.string "connaître les courses de Velo.$"
+	.string "connaître les courses de Vélo.$"
 
 Route110_Text_JacobDefeated:
 	.string "Waouh! \n"
@@ -1039,7 +1039,7 @@ Route110_Text_JacobDefeated:
 Route110_Text_JacobPostBattle:
 	.string "Des pneus à plat et des problèmes de\n"
 	.string "freins peuvent faire de sérieux dégâts!\p"
-	.string "Vérifie ton Velo!$"
+	.string "Vérifie ton Vélo!$"
 
 Route110_Text_AnthonyIntro:
 	.string "Hé, toi!\n"
@@ -1053,7 +1053,7 @@ Route110_Text_AnthonyPostBattle:
 	.string "gagner aux Pokémon. Je dois revoir ça…$"
 
 Route110_Text_BenjaminIntro:
-	.string "Ne panique pas quand ton Velo va vite!$"
+	.string "Ne panique pas quand ton Vélo va vite!$"
 
 Route110_Text_BenjaminDefeated:
 	.string "Je ne devrais pas m'affoler pendant les\n"
@@ -1099,7 +1099,7 @@ Route110_Text_AbigailRegister:
 
 Route110_Text_AbigailRematchIntro:
 	.string "C'est pratique de livrer bataille en\n"
-	.string "faisant du Velo, non?$"
+	.string "faisant du Vélo, non?$"
 
 Route110_Text_AbigailRematchDefeated:
 	.string "Waouh… Comment peut-on avoir autant\n"
@@ -1196,7 +1196,7 @@ Route110_Text_IsabelDefeated:
 Route110_Text_IsabelPostBattle:
 	.string "Plutôt que de me battre, je devrais\n"
 	.string "peut-être montrer mes Pokémon au\l"
-	.string "FAN Club.$"
+	.string "Fan Club.$"
 
 Route110_Text_IsabelRegister:
 	.string "Ce n'est pas comme ça que je pourrai\n"
@@ -1222,7 +1222,7 @@ Route110_Text_TimmyIntro:
 	.string "l'herbe aux alentours!$"
 
 Route110_Text_TimmyDefeated:
-	.string "Etre sympa ne suffit pas pour gagner…$"
+	.string "Être sympa ne suffit pas pour gagner…$"
 
 Route110_Text_TimmyPostBattle:
 	.string "C'est difficile de combattre avec des\n"
@@ -1983,10 +1983,10 @@ Route114_Text_TyraIntro:
 	.string "Je vais t'en apprendre sur les Pokémon.$"
 
 Route114_Text_TyraDefeat:
-	.string "Tyra: Etonnante façon de se battre!$"
+	.string "Tyra: Étonnante façon de se battre!$"
 
 Route114_Text_TyraPostBattle:
-	.string "Tyra: Je donnais à IVY une\n"
+	.string "Tyra: Je donnais à Ivy une\n"
 	.string "leçon sur les Pokémon.$"
 
 Route114_Text_TyraNotEnoughMons:
@@ -1995,19 +1995,19 @@ Route114_Text_TyraNotEnoughMons:
 	.string "seul Pokémon ne suffira pas!$"
 
 Route114_Text_IvyIntro:
-	.string "IVY: Qui t'a appris ce que tu sais\n"
+	.string "Ivy: Qui t'a appris ce que tu sais\n"
 	.string "sur les Pokémon?$"
 
 Route114_Text_IvyDefeat:
-	.string "IVY: Etonnante façon de se battre!$"
+	.string "Ivy: Étonnante façon de se battre!$"
 
 Route114_Text_IvyPostBattle:
-	.string "IVY: J'ai commencé à entraîner des\n"
+	.string "Ivy: J'ai commencé à entraîner des\n"
 	.string "Pokémon parce que Tyra, mon cher\l"
 	.string "professeur, me l'a enseigné!$"
 
 Route114_Text_IvyNotEnoughMons:
-	.string "IVY: Tu n'as qu'un seul Pokémon?\n"
+	.string "Ivy: Tu n'as qu'un seul Pokémon?\n"
 	.string "Il doit se sentir seul.$"
 
 Route114_Text_KaiIntro:
@@ -2275,7 +2275,7 @@ Route116_Text_JanicePostBattle:
 
 Route116_Text_JerryIntro:
 	.string "On apprend toutes sortes de choses à\n"
-	.string "l'Ecole DE Dresseurs.\p"
+	.string "l'École de Dresseurs.\p"
 	.string "Je veux mettre tout ça en pratique!$"
 
 Route116_Text_JerryDefeat:
@@ -2284,26 +2284,26 @@ Route116_Text_JerryDefeat:
 
 Route116_Text_JerryPostBattle:
 	.string "Je vais devoir reprendre des cours à\n"
-	.string "l'Ecole DE Dresseurs.\p"
+	.string "l'École de Dresseurs.\p"
 	.string "Sinon, Roxanne va pester.$"
 
 Route116_Text_JerryRegister1:
-	.string "J'ai appris à l'Ecole DE Dresseurs\n"
+	.string "J'ai appris à l'École de Dresseurs\n"
 	.string "que les PokéNavs peuvent enregistrer\l"
 	.string "les Dresseurs.\p"
 	.string "Je sais pas vraiment comment ça marche,\n"
 	.string "tu me laisses essayer?$"
 
 Route116_Text_JerryRegister2:
-	.string "J'ai appris à l'Ecole DE Dresseurs\n"
+	.string "J'ai appris à l'École de Dresseurs\n"
 	.string "que les PokéNavs peuvent enregistrer\l"
 	.string "les Dresseurs.\p"
 	.string "Je sais pas vraiment comment ça marche,\n"
 	.string "tu me laisses essayer?$"
 
 Route116_Text_JerryRematchIntro:
-	.string "J'ai étudié sérieusement à l'Ecole\n"
-	.string "DE Dresseurs.\p"
+	.string "J'ai étudié sérieusement à l'École\n"
+	.string "De Dresseurs.\p"
 	.string "Cette fois, je ne vais pas perdre.$"
 
 Route116_Text_JerryRematchDefeat:
@@ -2312,7 +2312,7 @@ Route116_Text_JerryRematchDefeat:
 
 Route116_Text_JerryPostRematch:
 	.string "Je vais devoir reprendre des cours à\n"
-	.string "l'Ecole DE Dresseurs.\p"
+	.string "l'École de Dresseurs.\p"
 	.string "Sinon, Roxanne va pester.$"
 
 Route116_Text_KarenIntro:
@@ -2399,7 +2399,7 @@ Route116_Text_JohnsonPostBattle:
 	.string "tenir compagnie?$"
 
 Route117_Text_IsaacIntro:
-	.string "Ecoute, tu pourrais te battre contre\n"
+	.string "Écoute, tu pourrais te battre contre\n"
 	.string "les Pokémon que j'élève?$"
 
 Route117_Text_IsaacDefeat:
@@ -2557,20 +2557,20 @@ Route117_Text_AnnaNotEnoughMons:
 	.string "prends deux Pokémon avec toi.$"
 
 Route117_Text_MegIntro:
-	.string "EVA: On va s'accrocher avec ma\n"
+	.string "Eva: On va s'accrocher avec ma\n"
 	.string "partenaire de choc et on va t'écraser!$"
 
 Route117_Text_MegDefeat:
-	.string "EVA: Oh, non!\n"
+	.string "Eva: Oh, non!\n"
 	.string "Anna, je suis désolée de te\l"
 	.string "décevoir…$"
 
 Route117_Text_MegPostBattle:
-	.string "EVA: J'ai déçu Anna…\n"
+	.string "Eva: J'ai déçu Anna…\n"
 	.string "Sans moi, elle aurait gagné!$"
 
 Route117_Text_MegNotEnoughMons:
-	.string "EVA: Tu n'as qu'un seul Pokémon?\n"
+	.string "Eva: Tu n'as qu'un seul Pokémon?\n"
 	.string "Alors on ne va pas pouvoir s'affronter.\p"
 	.string "On veut combattre en 2 contre 2.$"
 
@@ -2591,19 +2591,19 @@ Route117_Text_AnnaRematchNotEnoughMons:
 	.string "prends deux Pokémon avec toi.$"
 
 Route117_Text_MegRematchIntro:
-	.string "EVA: On va s'accrocher avec ma\n"
+	.string "Eva: On va s'accrocher avec ma\n"
 	.string "partenaire et cette fois, on va gagner!$"
 
 Route117_Text_MegRematchDefeat:
-	.string "EVA: Trop balèze pour nous!$"
+	.string "Eva: Trop balèze pour nous!$"
 
 Route117_Text_MegPostRematch:
-	.string "EVA: On s'est battues avec ma\n"
+	.string "Eva: On s'est battues avec ma\n"
 	.string "partenaire, mais on a perdu…\p"
 	.string "C'est décourageant…$"
 
 Route117_Text_MegRematchNotEnoughMons:
-	.string "EVA: Tu n'as qu'un seul Pokémon?\n"
+	.string "Eva: Tu n'as qu'un seul Pokémon?\n"
 	.string "Alors on ne va pas pouvoir s'affronter.\p"
 	.string "On veut combattre en 2 contre 2.$"
 
@@ -2623,7 +2623,7 @@ Route117_Text_BrandiIntro:
 	.string "des Pokémon Psy!$"
 
 Route117_Text_BrandiDefeat:
-	.string "Etonnant!$"
+	.string "Étonnant!$"
 
 Route117_Text_BrandiPostBattle:
 	.string "Les Pokémon Psy sont complexes.\n"
@@ -2711,7 +2711,7 @@ Route118_Text_BarnyPostBattle:
 	.string "choses qu'à moitié?$"
 
 Route118_Text_WadeIntro:
-	.string "Pour les Pecheurs, le matériel est\n"
+	.string "Pour les Pécheurs, le matériel est\n"
 	.string "la clé de tout.\p"
 	.string "Mais l'essentiel pour les Dresseurs,\n"
 	.string "ce sont les Pokémon et le cœur!$"
@@ -2827,7 +2827,7 @@ Route119_Text_GregPostBattle:
 Route119_Text_KentIntro:
 	.string "Le Club Copie a été fondé par des\n"
 	.string "personnes aimant Copier les autres.\p"
-	.string "A la seconde même où on se rencontre,\n"
+	.string "À la seconde même où on se rencontre,\n"
 	.string "un combat débute!$"
 
 Route119_Text_KentDefeat:
@@ -2907,7 +2907,7 @@ Route119_Text_HughIntro:
 	.string "Rien n'est aussi intense que de voler!$"
 
 Route119_Text_HughDefeat:
-	.string "A terre et hors combat!$"
+	.string "À terre et hors combat!$"
 
 Route119_Text_HughPostBattle:
 	.string "Mon Pokémon Oiseau m'a permis de\n"
@@ -3286,18 +3286,18 @@ Route121_Text_KateNotEnoughMons:
 	.string "Ce serait de la folie!$"
 
 Route121_Text_JoyIntro:
-	.string "BEA: Ensemble, on ne connaît pas la\n"
+	.string "Béa: Ensemble, on ne connaît pas la\n"
 	.string "peur. Tu vas voir comme on est fortes!$"
 
 Route121_Text_JoyDefeat:
-	.string "BEA: Pardonne-moi, Vivi!$"
+	.string "Béa: Pardonne-moi, Vivi!$"
 
 Route121_Text_JoyPostBattle:
-	.string "BEA: Il va falloir qu'on s'entraîne\n"
+	.string "Béa: Il va falloir qu'on s'entraîne\n"
 	.string "encore avec Vivi, mon mentor.$"
 
 Route121_Text_JoyNotEnoughMons:
-	.string "BEA: Il te faut au moins deux\n"
+	.string "Béa: Il te faut au moins deux\n"
 	.string "Pokémon pour pouvoir nous affronter!$"
 
 Route121_Text_JessicaIntro:
@@ -3368,7 +3368,7 @@ Route121_Text_CaleIntro:
 	.string "se batte!$"
 
 Route121_Text_CaleDefeat:
-	.string "Evidemment que j'ai perdu!\n"
+	.string "Évidemment que j'ai perdu!\n"
 	.string "J'ai les deux mains prises!$"
 
 Route121_Text_CalePostBattle:
@@ -3452,7 +3452,7 @@ Route123_Text_VioletPostBattle:
 	.string "de multiples parfums édifiants.$"
 
 Route123_Text_CameronIntro:
-	.string "Etre médium est une question de\n"
+	.string "Être médium est une question de\n"
 	.string "volonté.\p"
 	.string "Je me suis promis de ne jamais perdre.\n"
 	.string "C'est ce qui fait ma force!$"
@@ -3461,7 +3461,7 @@ Route123_Text_CameronDefeat:
 	.string "Je suis triste…$"
 
 Route123_Text_CameronPostBattle:
-	.string "Etre médium requiert de la volonté.\n"
+	.string "Être médium requiert de la volonté.\n"
 	.string "Je ne pensais pas perdre contre toi…$"
 
 Route123_Text_CameronRegister:
@@ -3511,19 +3511,19 @@ Route123_Text_JackiPostRematch:
 	.string "Ça pourrait être un pouvoir psychique…$"
 
 Route123_Text_MiuIntro:
-	.string "MIU: Salut, Dresseur! J'espère que\n"
+	.string "Miu: Salut, Dresseur! J'espère que\n"
 	.string "tes Pokémon ne pleurent pas quand\l"
 	.string "ils perdent.$"
 
 Route123_Text_MiuDefeat:
-	.string "MIU: Ouin, on a perdu.$"
+	.string "Miu: Ouin, on a perdu.$"
 
 Route123_Text_MiuPostBattle:
-	.string "MIU: Dresseur, si tes Pokémon\n"
+	.string "Miu: Dresseur, si tes Pokémon\n"
 	.string "sont forts, c'est grâce à votre amitié.$"
 
 Route123_Text_MiuNotEnoughMons:
-	.string "MIU: C'est pas marrant de se\n"
+	.string "Miu: C'est pas marrant de se\n"
 	.string "battre si t'as pas deux Pokémon.$"
 
 Route123_Text_YukiIntro:
@@ -3949,31 +3949,31 @@ Route125_Text_ErnestRematchPostBattle:
 	.string "entre la marée haute et la marée basse!$"
 
 Route125_Text_KimIntro:
-	.string "KIM: Un drôle de vieux monsieur vit dans\n"
+	.string "Kim: Un drôle de vieux monsieur vit dans\n"
 	.string "la Grotte Tréfonds. On me l'a dit.\p"
 	.string "Toi aussi tu veux aller le voir?$"
 
 Route125_Text_KimDefeat:
-	.string "KIM: Je croyais qu'on allait gagner.$"
+	.string "Kim: Je croyais qu'on allait gagner.$"
 
 Route125_Text_KimPostBattle:
-	.string "KIM: Un drôle de vieux monsieur vit dans\n"
+	.string "Kim: Un drôle de vieux monsieur vit dans\n"
 	.string "la Grotte Tréfonds, n'est-ce pas?\p"
 	.string "Allons le voir, Iris!$"
 
 Route125_Text_KimNotEnoughMons:
-	.string "KIM: Non, non et non! Il te faut\n"
+	.string "Kim: Non, non et non! Il te faut\n"
 	.string "deux Pokémon sinon, c'est pas la peine!$"
 
 Route125_Text_IrisIntro:
-	.string "Iris: KIM, tu peux me dire ce\n"
+	.string "Iris: Kim, tu peux me dire ce\n"
 	.string "qu'on cherche là?$"
 
 Route125_Text_IrisDefeat:
 	.string "Iris: Oh, on ne peut plus trop avancer.$"
 
 Route125_Text_IrisPostBattle:
-	.string "Iris: KIM, on va vraiment aller dans\n"
+	.string "Iris: Kim, on va vraiment aller dans\n"
 	.string "la Grotte Tréfonds?\p"
 	.string "On va être toutes mouillées.$"
 
@@ -4275,7 +4275,7 @@ Route128_Text_KatelynDefeat:
 	.string "aussi…$"
 
 Route128_Text_KatelynPostBattle:
-	.string "Après, je dois rouler en Velo, mais…\n"
+	.string "Après, je dois rouler en Vélo, mais…\n"
 	.string "Je suis sur le point de jeter l'éponge…$"
 
 Route128_Text_KatelynRegister:
@@ -4534,21 +4534,21 @@ Route131_Text_ReliNotEnoughMons:
 	.string "on n'aura pas le plaisir de s'affronter.$"
 
 Route131_Text_IanIntro:
-	.string "IAN: Avec ma sœurette, on fait de\n"
+	.string "Ian: Avec ma sœurette, on fait de\n"
 	.string "notre mieux!$"
 
 Route131_Text_IanDefeat:
-	.string "IAN: Avec ma sœurette, on a fait\n"
+	.string "Ian: Avec ma sœurette, on a fait\n"
 	.string "tout ce qu'on pouvait, mais on a perdu…$"
 
 Route131_Text_IanPostBattle:
-	.string "IAN: Tu sais que Pacifiville\n"
+	.string "Ian: Tu sais que Pacifiville\n"
 	.string "est une ville flottante?\p"
 	.string "Alors là où il y a la mer, se trouve une\n"
 	.string "partie de Pacifiville!$"
 
 Route131_Text_IanNotEnoughMons:
-	.string "IAN: Si tu as deux Pokémon, on\n"
+	.string "Ian: Si tu as deux Pokémon, on\n"
 	.string "te prend à 2 contre 2!$"
 
 Route131_Text_TaliaIntro:
@@ -4788,7 +4788,7 @@ Route134_Text_LaurelDefeat:
 
 Route134_Text_LaurelPostBattle:
 	.string "Il y a un collectionneur qui recherche\n"
-	.string "les Ecailles de Lovdisc.$"
+	.string "les Écailles de Lovdisc.$"
 
 Route134_Text_AlexIntro:
 	.string "Dacodac! Assez flemmardé!\n"

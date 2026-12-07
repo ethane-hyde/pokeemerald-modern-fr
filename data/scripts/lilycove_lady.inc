@@ -671,7 +671,7 @@ LilycoveCity_PokemonCenter_1F_Text_IGetToKeepPrize:
 	.string "{STR_VAR_1}!$"
 
 LilycoveCity_PokemonCenter_1F_Text_MakeYourOwnQuiz:
-	.string "Ecoute, écoute!\n"
+	.string "Écoute, écoute!\n"
 	.string "Ça te dirait, de créer ton propre quiz?$"
 
 LilycoveCity_PokemonCenter_1F_Text_MaybeNextTime:
@@ -710,7 +710,7 @@ LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer:
 LilycoveCity_PokemonCenter_1F_Text_IllLookForAChallenger:
 	.string "Merci!\n"
 	.string "Tu as fait un bon quiz.\p"
-	.string "A moi de trouver une personne qui va\n"
+	.string "À moi de trouver une personne qui va\n"
 	.string "essayer de répondre aux questions!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheContestLady:
@@ -732,7 +732,7 @@ LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase:
 	.string "Je ne t'en demande qu'un!\p"
 	.string "… Oh, mais…\n"
 	.string "Tu n'as pas de Boîte {POKEBLOCK}S?\l"
-	.string "Tu devrais. A la prochaine, alors!$"
+	.string "Tu devrais. À la prochaine, alors!$"
 
 LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock:
 	.string "J'ai besoin de ton aide!\p"

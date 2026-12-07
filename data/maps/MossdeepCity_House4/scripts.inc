@@ -51,7 +51,7 @@ MossdeepCity_House4_Text_BrotherLikesToVisitBasesAndBattle:
 
 MossdeepCity_House4_Text_YouMadeSecretBaseNearX:
 	.string "C'est toi qui as aménagé une Base\n"
-	.string "Secrete {STR_VAR_1}?$"
+	.string "Secrète {STR_VAR_1}?$"
 
 MossdeepCity_House4_Text_MakeSecretBase:
 	.string "Tu devrais t'aménager une Base Secrète\n"

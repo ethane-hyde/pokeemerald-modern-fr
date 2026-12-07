@@ -337,7 +337,7 @@ LilycoveCity_ContestHall_EventScript_SmartStageSign::
 
 LilycoveCity_ContestHall_Text_TodayWonSmartnessContest:
 	.string "Ce Pokémon a déjà gagné le Concours\n"
-	.string "DE Beauté ici.\p"
+	.string "De Beauté ici.\p"
 	.string "Et tu sais quoi? Je lui ai fait gagner le\n"
 	.string "Concours D'Intelligence, aujourd'hui!\p"
 	.string "Je m'effraie moi-même…$"
@@ -377,7 +377,7 @@ LilycoveCity_ContestHall_Text_EnteredWrongContest:
 	.string "Je me suis trompé de Concours.\p"
 	.string "J'ai inscrit ce Pokémon Robuste à un\n"
 	.string "Concours D'Intelligence…\p"
-	.string "Allez, montre-leur ton Éclate-Roc.$"
+	.string "Allez, montre-leur ton Éclaté-Roc.$"
 
 LilycoveCity_ContestHall_Text_RaisedMonToBeSmart:
 	.string "Cela m'a pris des années et beaucoup\n"
@@ -420,7 +420,7 @@ LilycoveCity_ContestHall_Text_StillLoveSmartnessContests:
 
 LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest:
 	.string "Animatrice: Tu vas aussi participer au\n"
-	.string "Concours DE Beauté? Bonne chance!$"
+	.string "Concours de Beauté? Bonne chance!$"
 
 LilycoveCity_ContestHall_Text_EveryPokemonPristineBeauty:
 	.string "Juge: Ah, les Pokémon ici présents\n"
@@ -457,7 +457,7 @@ LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe:
 LilycoveCity_ContestHall_Text_WinBeautyContestMakesMeHappy:
 	.string "Tu sais, en tant que femme, je serais\n"
 	.string "plus qu'heureuse de gagner un Concours\l"
-	.string "DE Beauté.$"
+	.string "De Beauté.$"
 
 LilycoveCity_ContestHall_Text_GanderAtAllThosePrettyPokemon:
 	.string "Waouhhhh!\p"
@@ -523,14 +523,14 @@ LilycoveCity_ContestHall_Text_WantCuteMonOfMyOwn:
 	.string "Je vais aller en attraper quelques-uns!$"
 
 LilycoveCity_ContestHall_Text_BeautyContestStage:
-	.string "Epreuve DE Beauté\n"
+	.string "Épreuve de Beauté\n"
 	.string "Pokémon D'UNE Beauté Epoustouflante!$"
 
 LilycoveCity_ContestHall_Text_CuteContestStage:
-	.string "Epreuve DE Grâce\n"
+	.string "Épreuve de Grâce\n"
 	.string "Pokémon D'UNE Grâce Extreme!$"
 
 LilycoveCity_ContestHall_Text_SmartContestStage:
-	.string "Epreuve D'Intelligence\n"
+	.string "Épreuve D'Intelligence\n"
 	.string "Pokémon D'UNE Intelligence Inouie!$"
 

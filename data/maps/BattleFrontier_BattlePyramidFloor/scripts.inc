@@ -186,19 +186,19 @@ BattlePyramid_Text_ExitHintDown3::
 	.string "pour sortir.$"
 
 BattlePyramid_Text_ExitHintUp4::
-	.string "A ce niveau, la sortie se trouve\n"
+	.string "À ce niveau, la sortie se trouve\n"
 	.string "par là: {UP_ARROW}.$"
 
 BattlePyramid_Text_ExitHintLeft4::
-	.string "A ce niveau, la sortie se trouve\n"
+	.string "À ce niveau, la sortie se trouve\n"
 	.string "par là: {LEFT_ARROW}.$"
 
 BattlePyramid_Text_ExitHintRight4::
-	.string "A ce niveau, la sortie se trouve\n"
+	.string "À ce niveau, la sortie se trouve\n"
 	.string "par là: {RIGHT_ARROW}.$"
 
 BattlePyramid_Text_ExitHintDown4::
-	.string "A ce niveau, la sortie se trouve\n"
+	.string "À ce niveau, la sortie se trouve\n"
 	.string "par là: {DOWN_ARROW}.$"
 
 BattlePyramid_Text_ExitHintUp5::
@@ -414,39 +414,39 @@ BattlePyramid_Text_ZeroItemsRemaining4::
 	.string "à ramasser.$"
 
 BattlePyramid_Text_EightItemsRemaining5::
-	.string "A ce niveau de la Pyramide,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a huit objets à trouver…$"
 
 BattlePyramid_Text_SevenItemsRemaining5::
-	.string "A ce niveau de la Pyramide,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a sept objets à trouver…$"
 
 BattlePyramid_Text_SixItemsRemaining5::
-	.string "A ce niveau de la Pyramide,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a six objets à trouver…$"
 
 BattlePyramid_Text_FiveItemsRemaining5::
-	.string "A ce niveau de la Pyramide,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a cinq objets à trouver…$"
 
 BattlePyramid_Text_FourItemsRemaining5::
-	.string "A ce niveau de la Pyramide,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a quatre objets à trouver…$"
 
 BattlePyramid_Text_ThreeItemsRemaining5::
-	.string "A ce niveau de la Pyramide,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a trois objets à trouver…$"
 
 BattlePyramid_Text_TwoItemsRemaining5::
-	.string "A ce niveau de la Pyramide,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a deux objets à trouver…$"
 
 BattlePyramid_Text_OneItemRemaining5::
-	.string "A ce niveau de la Pyramide,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il y a un objet à trouver…$"
 
 BattlePyramid_Text_ZeroItemsRemaining5::
-	.string "A ce niveau de la Pyramide,\n"
+	.string "À ce niveau de la Pyramide,\n"
 	.string "il n'y a pas d'objets à trouver…$"
 
 BattlePyramid_Text_EightItemsRemaining6::

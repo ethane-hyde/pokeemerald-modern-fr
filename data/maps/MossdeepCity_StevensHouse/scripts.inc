@@ -219,7 +219,7 @@ MossdeepCity_StevensHouse_Text_LetterFromSteven:
 	.string "J'ai un service à te demander.\p"
 	.string "Je veux que tu prennes la Poké Ball\n"
 	.string "qui est sur le bureau.\p"
-	.string "A l'intérieur, il y a un Terhal, mon\n"
+	.string "À l'intérieur, il y a un Terhal, mon\n"
 	.string "Pokémon préféré.\p"
 	.string "Je compte sur toi.\p"
 	.string "Nos chemins se croiseront peut-être\n"

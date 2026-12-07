@@ -42,7 +42,7 @@ PacifidlogTown_Text_NeatHousesOnWater:
 	.string "Je suis né ici!$"
 
 PacifidlogTown_Text_SkyPillarTooScary:
-	.string "LE Pilier Céleste?\p"
+	.string "Le Pilier Céleste?\p"
 	.string "Oh, tu veux sûrement parler de cette\n"
 	.string "très très grande tour un peu plus loin.\p"
 	.string "Si tu veux mon avis, il faut être fou\n"

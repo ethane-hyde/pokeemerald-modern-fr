@@ -89,7 +89,7 @@ EverGrandeCity_DrakesRoom_EventScript_Defeated::
 EverGrandeCity_DrakesRoom_Text_IntroSpeech:
 	.string "Je suis le dernier du Conseil 4,\n"
 	.string "Aragon, le maître Dragon.\p"
-	.string "A l'état naturel, les Pokémon sont des\n"
+	.string "À l'état naturel, les Pokémon sont des\n"
 	.string "créatures sauvages. Ils sont libres.\p"
 	.string "Parfois, ils nous font obstacle.\n"
 	.string "Parfois, ils nous aident.\p"

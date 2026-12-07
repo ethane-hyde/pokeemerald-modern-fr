@@ -72,7 +72,7 @@ FortreeCity_House2_Text_YourHiddenPowerHasAwoken:
 	.string "caché de tes Pokémon.$"
 
 FortreeCity_House2_Text_ExplainHiddenPower:
-	.string "Puissance Cachee est une capacité\n"
+	.string "Puissance Cachée est une capacité\n"
 	.string "qui diffère selon les Pokémon.$"
 
 FortreeCity_House2_Text_YouGuessedWrong:

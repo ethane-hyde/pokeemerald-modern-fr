@@ -45,7 +45,7 @@ MtPyre_2F_EventScript_Zander::
 
 MtPyre_2F_Text_MemoriesOfSkitty:
 	.string "Souvenirs de mon cher Skitty…\n"
-	.string "A sa pensée, les larmes me viennent.$"
+	.string "À sa pensée, les larmes me viennent.$"
 
 MtPyre_2F_Text_TumbledFromFloorAbove:
 	.string "Ouille, ouille… Des trous parsèment le\n"

@@ -178,5 +178,5 @@ RustboroCity_Flat1_2F_Text_ThankYouIllGiveYouWallpaper:
 	.string "chaque fois que tu feras rire ma fille.$"
 
 RustboroCity_Flat1_2F_Text_ItsAPokemonPlushDoll:
-	.string "C'est une Poupee Pokémon!$"
+	.string "C'est une Poupée Pokémon!$"
 

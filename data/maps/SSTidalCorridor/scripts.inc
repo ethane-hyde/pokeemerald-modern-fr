@@ -263,14 +263,14 @@ SSTidalCorridor_Text_ScottBattleFrontierInvite:
 	.string "C'est pour les gens comme toi.\p"
 	.string "C'est la…\n"
 	.string "Zone de Combat!\p"
-	.string "A quoi ça ressemble?\n"
+	.string "À quoi ça ressemble?\n"
 	.string "Tu verras bien quand tu y seras!\p"
 	.string "J'en ai justement parlé avec le\n"
 	.string "Capitaine.\p"
 	.string "La prochaine fois que tu prendras ce\n"
 	.string "ferry, tu pourras demander à ce qu'on\l"
 	.string "t'emmène dans la Zone de Combat.\p"
-	.string "Bien, {PLAYER}{KUN}. A bientôt dans la \n"
+	.string "Bien, {PLAYER}{KUN}. À bientôt dans la \n"
 	.string "Zone de Combat, j'espère!$"
 
 SSTidal_Text_FastCurrentsHopeYouEnjoyVoyage:
@@ -294,7 +294,7 @@ SSTidal_Text_MadeLandInLilycove:
 	.string "Merci d'avoir navigué avec nous.$"
 
 SSTidalCorridor_Text_CanRestInCabin2:
-	.string "A mon avis, nous ne toucherons pas\n"
+	.string "À mon avis, nous ne toucherons pas\n"
 	.string "terre avant un petit moment.\p"
 	.string "Allez vous reposer dans votre cabine.\n"
 	.string "C'est la Nº 2.\p"

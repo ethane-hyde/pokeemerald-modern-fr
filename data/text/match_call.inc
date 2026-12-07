@@ -67,7 +67,7 @@ MatchCall_WildBattleText8::
 	.string "J'ai failli en attraper un il n'y a\n"
 	.string "pas longtemps, mais j'ai échoué.\p"
 	.string "Je ne baisse pas les bras!\n"
-	.string "A bientôt!$"
+	.string "À bientôt!$"
 
 MatchCall_WildBattleText9::
 	.string "Salut, {PLAYER}{KUN}!\n"
@@ -76,7 +76,7 @@ MatchCall_WildBattleText9::
 	.string "de Pokémon?\p"
 	.string "J'en ai par-dessus la tête des\n"
 	.string "Pokémon! Ils m'échappent tous!\p"
-	.string "A plus!$"
+	.string "À plus!$"
 
 MatchCall_WildBattleText10::
 	.string "Coucou, {PLAYER}{KUN}…\n"
@@ -85,7 +85,7 @@ MatchCall_WildBattleText10::
 	.string "attraper un {STR_VAR_2}…\p"
 	.string "Mais je l'ai laissé filer…\p"
 	.string "Il faut que je persévère, je sais.\n"
-	.string "A bientôt, j'espère.$"
+	.string "À bientôt, j'espère.$"
 
 MatchCall_WildBattleText11::
 	.string "{PLAYER}{KUN}?\n"
@@ -210,7 +210,7 @@ MatchCall_NegativeBattleText10::
 	.string "J'ai fait un combat aujourd'hui.\n"
 	.string "Mais j'ai perdu…\p"
 	.string "Mes Pokémon ne sont pas encore\n"
-	.string "au top niveau. A bientôt, j'espère.$"
+	.string "au top niveau. À bientôt, j'espère.$"
 
 MatchCall_NegativeBattleText11::
 	.string "{PLAYER}{KUN}?\n"
@@ -227,7 +227,7 @@ MatchCall_NegativeBattleText12::
 	.string "Je perds souvent ces derniers\n"
 	.string "temps. \p"
 	.string "Je dois renforcer mon équipe!\n"
-	.string "A bientôt.$"
+	.string "À bientôt.$"
 
 MatchCall_NegativeBattleText13::
 	.string "Bonjour, {PLAYER}{KUN}!\n"
@@ -330,7 +330,7 @@ MatchCall_PositiveBattleText10::
 	.string "Mes Pokémon sont en super forme,\n"
 	.string "ces derniers temps.\p"
 	.string "Ils viennent de me faire gagner un\n"
-	.string "combat. A bientôt, j'espère.$"
+	.string "combat. À bientôt, j'espère.$"
 
 MatchCall_PositiveBattleText11::
 	.string "{PLAYER}{KUN}?\n"
@@ -421,7 +421,7 @@ MatchCall_SameRouteBattleRequestText6::
 	.string "C'est l'occasion ou jamais de\n"
 	.string "refaire un combat!\p"
 	.string "Je trépigne d'impatience.\n"
-	.string "A tout de suite, je t'attends!$"
+	.string "À tout de suite, je t'attends!$"
 
 MatchCall_SameRouteBattleRequestText7::
 	.string "Heu… {PLAYER}{KUN}?\n"
@@ -470,7 +470,7 @@ MatchCall_SameRouteBattleRequestText11::
 	.string "Il faut qu'on se rencontre pour\n"
 	.string "un combat, qu'en dis-tu?\p"
 	.string "D'accord, je ne bouge pas.\n"
-	.string "A tout de suite!$"
+	.string "À tout de suite!$"
 
 MatchCall_SameRouteBattleRequestText12::
 	.string "Bonjour, {PLAYER}{KUN}.\n"
@@ -481,7 +481,7 @@ MatchCall_SameRouteBattleRequestText12::
 	.string "Et si on faisait un combat?\n"
 	.string "C'est l'occasion ou jamais!\p"
 	.string "Je t'attends, mon petit.\n"
-	.string "A bientôt!$"
+	.string "À bientôt!$"
 
 MatchCall_SameRouteBattleRequestText13::
 	.string "Bonjour, {PLAYER}{KUN}!\n"
@@ -491,7 +491,7 @@ MatchCall_SameRouteBattleRequestText13::
 	.string "Ecoute, je suis tout près. Tu viens\n"
 	.string "me voir pour faire un combat?\p"
 	.string "Bien, je t'attends.\n"
-	.string "A tout de suite.$"
+	.string "À tout de suite.$"
 
 MatchCall_SameRouteBattleRequestText14::
 	.string "Bonjour, {PLAYER}{KUN}.\n"
@@ -509,7 +509,7 @@ MatchCall_DifferentRouteBattleRequestText1::
 	.string "Tu sais quoi? J'ai envie de faire un\n"
 	.string "combat contre toi!\p"
 	.string "Bon, je suis aux alentours de\n"
-	.string "{STR_VAR_2}. A bientôt!$"
+	.string "{STR_VAR_2}. À bientôt!$"
 
 MatchCall_DifferentRouteBattleRequestText2::
 	.string "Salut, {PLAYER}!\n"
@@ -517,7 +517,7 @@ MatchCall_DifferentRouteBattleRequestText2::
 	.string "Dis, tu veux bien refaire un\n"
 	.string "combat contre moi?\p"
 	.string "Tu me trouveras près de\n"
-	.string "{STR_VAR_2}. A plus!$"
+	.string "{STR_VAR_2}. À plus!$"
 
 MatchCall_DifferentRouteBattleRequestText3::
 	.string "Salut, {PLAYER}!\n"
@@ -549,7 +549,7 @@ MatchCall_DifferentRouteBattleRequestText5::
 	.string "J'aimerais refaire un combat\n"
 	.string "contre toi.\p"
 	.string "Je t'attends du côté de\n"
-	.string "{STR_VAR_2}, alors. A plus!$"
+	.string "{STR_VAR_2}, alors. À plus!$"
 
 MatchCall_DifferentRouteBattleRequestText6::
 	.string "Salut, {PLAYER}{KUN}.\n"
@@ -579,7 +579,7 @@ MatchCall_DifferentRouteBattleRequestText8::
 	.string "Si tu passes dans le coin,\n"
 	.string "j'aimerais bien qu'on combatte.\p"
 	.string "Je suis près de {STR_VAR_2}.\n"
-	.string "A bientôt, j'espère!$"
+	.string "À bientôt, j'espère!$"
 
 MatchCall_DifferentRouteBattleRequestText9::
 	.string "Salut, {PLAYER}{KUN}!\n"
@@ -619,7 +619,7 @@ MatchCall_DifferentRouteBattleRequestText12::
 	.string "J'aimerais bien qu'on refasse un\n"
 	.string "combat tous les deux, {PLAYER}{KUN}.\p"
 	.string "On est aux alentours de\n"
-	.string "{STR_VAR_2}. A bientôt!$"
+	.string "{STR_VAR_2}. À bientôt!$"
 
 MatchCall_DifferentRouteBattleRequestText13::
 	.string "Bonjour, {PLAYER}{KUN}!\n"
@@ -724,7 +724,7 @@ MatchCall_PersonalizedText8::
 	.string "La prochaine fois qu'on se battra,\n"
 	.string "je ferai tout pour gagner.\p"
 	.string "C'est super d'avoir des amis\n"
-	.string "Dresseurs! A bientôt!$"
+	.string "Dresseurs! À bientôt!$"
 
 MatchCall_PersonalizedText9::
 	.string "C'est {STR_VAR_1}…\n"
@@ -913,7 +913,7 @@ MatchCall_PersonalizedText25::
 	.string "Elle me permet de prendre\n"
 	.string "conscience de mes erreurs.\p"
 	.string "Bien sûr que je retourne à\n"
-	.string "l'Ecole DE Dresseurs demain!\p"
+	.string "l'École de Dresseurs demain!\p"
 	.string "Au revoir!$"
 
 MatchCall_PersonalizedText26::
@@ -930,12 +930,12 @@ MatchCall_PersonalizedText26::
 
 MatchCall_PersonalizedText27::
 	.string "Bonjour, c'est Anna! Je suis avec\n"
-	.string "ma charmante partenaire, EVA.\p"
-	.string "J'adore m'occuper d'EVA et de\n"
+	.string "ma charmante partenaire, Eva.\p"
+	.string "J'adore m'occuper d'Eva et de\n"
 	.string "mes Pokémon. Ils sont mignons!\p"
 	.string "C'est comme s'ils faisaient partie\n"
 	.string "de ma famille!\p"
-	.string "Salut, EVA!\n"
+	.string "Salut, Eva!\n"
 	.string "Tu as acheté le pain?\p"
 	.string "Quoi? Mais non, je ne te traite pas\n"
 	.string "comme une esclave, voyons!\p"
@@ -948,7 +948,7 @@ MatchCall_PersonalizedText27::
 
 MatchCall_PersonalizedText28::
 	.string "J'adore les Pokémon!\n"
-	.string "C'est {STR_VAR_1} du FAN Club!\p"
+	.string "C'est {STR_VAR_1} du Fan Club!\p"
 	.string "Un truc incroyable s'est passé!\n"
 	.string "Mes petits Pokémon…\p"
 	.string "Oups! Je ne peux pas en dire plus,\n"
@@ -1124,7 +1124,7 @@ MatchCall_PersonalizedText41::
 	.string "{STR_VAR_1} à l'appareil.\p"
 	.string "Comment vont tes Pokémon?\p"
 	.string "Mes Pokémon Dragon pètent le feu!\n"
-	.string "A la prochaine!$"
+	.string "À la prochaine!$"
 
 MatchCall_PersonalizedText42::
 	.string "C'est {STR_VAR_1}.\p"
@@ -1188,7 +1188,7 @@ MatchCall_PersonalizedText47::
 
 MatchCall_PersonalizedText48::
 	.string "Bonjour, c'est {STR_VAR_1}!\p"
-	.string "J'élève des Pokémon avec AWA!\n"
+	.string "J'élève des Pokémon avec Awa!\n"
 	.string "On prend ça très au sérieux!\p"
 	.string "Si on y met encore plus d'énergie,\n"
 	.string "on deviendra les meilleures!$"
@@ -1209,7 +1209,7 @@ MatchCall_PersonalizedText50::
 	.string "Si tu en attrapes un nouveau,\n"
 	.string "viens me le montrer!\p"
 	.string "Je promets de ne pas être jaloux.\n"
-	.string "A bientôt, j'espère!$"
+	.string "À bientôt, j'espère!$"
 
 MatchCall_PersonalizedText51::
 	.string "C'est {STR_VAR_1}.\p"
@@ -1430,21 +1430,21 @@ MatchCall_BattleFrontierStreakText5::
 	.string "combats à la suite, mais où?\l"
 	.string "{STR_VAR_2}! Incroyable!\p"
 	.string "Il faut que je me concentre plus\n"
-	.string "sur mes Pokémon. A bientôt!$"
+	.string "sur mes Pokémon. À bientôt!$"
 
 MatchCall_BattleFrontierStreakText6::
 	.string "Salut, {PLAYER}{KUN}.\n"
 	.string "Ici {STR_VAR_1}. Comment vas-tu?\p"
 	.string "Je sais que tu as obtenu {STR_VAR_3}\n"
 	.string "victoires à la suite dans la Zone\l"
-	.string "DE Combat. Où exactement? {STR_VAR_3}!\p"
+	.string "De Combat. Où exactement? {STR_VAR_3}!\p"
 	.string "Je devrais en prendre de la graine\n"
 	.string "et élever mon équipe mieux que ça.$"
 
 MatchCall_BattleFrontierStreakText7::
 	.string "Heu… {PLAYER}{KUN}?\n"
 	.string "Ici {STR_VAR_1}…\p"
-	.string "Tu as combattu dans la Zone DE\n"
+	.string "Tu as combattu dans la Zone de\n"
 	.string "Combat, non? {STR_VAR_2}?\p"
 	.string "C'est vrai que tu as gagné {STR_VAR_3}\n"
 	.string "combats à la suite?\p"
@@ -1474,7 +1474,7 @@ MatchCall_BattleFrontierStreakText10::
 	.string "Coucou, {PLAYER}{KUN}…\n"
 	.string "C'est moi, {STR_VAR_1}.\p"
 	.string "C'est vrai que tu as gagné {STR_VAR_3}\n"
-	.string "combats à la suite dans la Zone DE\l"
+	.string "combats à la suite dans la Zone de\l"
 	.string "Combat? {STR_VAR_2}!?!\p"
 	.string "Je vais essayer de suivre ton\n"
 	.string "exemple. Je dois m'améliorer.$"
@@ -1507,13 +1507,13 @@ MatchCall_BattleFrontierStreakText13::
 	.string "combats à la suite dans un endroit\l"
 	.string "du nom de {STR_VAR_2}.\p"
 	.string "Quelle énergie! Je t'admire.\n"
-	.string "A bientôt.$"
+	.string "À bientôt.$"
 
 MatchCall_BattleFrontierStreakText14::
 	.string "Bonjour, {PLAYER}{KUN}.\n"
 	.string "C'est {STR_VAR_1}.\p"
 	.string "On m'a parlé de toi! Tu as gagné {STR_VAR_3}\n"
-	.string "combats à la suite dans la Zone DE\l"
+	.string "combats à la suite dans la Zone de\l"
 	.string "Combat! {STR_VAR_2}!?!\p"
 	.string "Tu es un modèle pour moi!\n"
 	.string "Au revoir!$"
@@ -1522,7 +1522,7 @@ MatchCall_BattleFrontierRecordStreakText1::
 	.string "Bonjour, c'est {STR_VAR_1}.\n"
 	.string "Je suis au courant!\p"
 	.string "Tu as fait des tiennes dans la Zone\n"
-	.string "DE Combat! {STR_VAR_2}?\l"
+	.string "De Combat! {STR_VAR_2}?\l"
 	.string "Magnifique!\p"
 	.string "{STR_VAR_3} victoires consécutives,\n"
 	.string "n'est-ce pas? Bravo!\l"
@@ -1531,7 +1531,7 @@ MatchCall_BattleFrontierRecordStreakText1::
 MatchCall_BattleFrontierRecordStreakText2::
 	.string "Bonjour, c'est {STR_VAR_1}!\n"
 	.string "J'ai entendu parler de toi!\p"
-	.string "Dans quel bâtiment de la Zone DE\n"
+	.string "Dans quel bâtiment de la Zone de\n"
 	.string "Combat as-tu gagné {STR_VAR_3} combats\l"
 	.string "à la suite? {STR_VAR_2}!\p"
 	.string "C'est très fort, ça!\n"
@@ -1541,7 +1541,7 @@ MatchCall_BattleFrontierRecordStreakText3::
 	.string "Salut, {PLAYER}!\n"
 	.string "C'est moi, {STR_VAR_1}.\p"
 	.string "Tu as fait des ravages dans la Zone\n"
-	.string "DE Combat? {STR_VAR_2}?\l"
+	.string "De Combat? {STR_VAR_2}?\l"
 	.string "Je ne savais pas.\p"
 	.string "Mais je sais que tu as obtenu\n"
 	.string "{STR_VAR_3} victoires consécutives…\p"
@@ -1552,7 +1552,7 @@ MatchCall_BattleFrontierRecordStreakText4::
 	.string "Allô, {PLAYER}{KUN}?\n"
 	.string "Ici {STR_VAR_1}. Bonjour, ça va?\p"
 	.string "Tu as obtenu {STR_VAR_3} victoires\n"
-	.string "consécutives dans la Zone DE\l"
+	.string "consécutives dans la Zone de\l"
 	.string "Combat, non? {STR_VAR_2}?\p"
 	.string "Je vais de ce pas m'entraîner,\n"
 	.string "tiens… Au revoir!$"
@@ -1564,7 +1564,7 @@ MatchCall_BattleFrontierRecordStreakText5::
 	.string "combats à la suite dans ce\l"
 	.string "bâtiment… {STR_VAR_2}?\p"
 	.string "Moi? On fait aller.\n"
-	.string "A bientôt!$"
+	.string "À bientôt!$"
 
 MatchCall_BattleFrontierRecordStreakText6::
 	.string "Salut, {PLAYER}{KUN}.\n"
@@ -1608,7 +1608,7 @@ MatchCall_BattleFrontierRecordStreakText9::
 MatchCall_BattleFrontierRecordStreakText10::
 	.string "Coucou, {PLAYER}{KUN}…\n"
 	.string "C'est moi, {STR_VAR_1}.\p"
-	.string "Dans quel bâtiment de la Zone DE\n"
+	.string "Dans quel bâtiment de la Zone de\n"
 	.string "Combat as-tu gagné {STR_VAR_3} combats\l"
 	.string "à la suite? {STR_VAR_2}?\p"
 	.string "Je vais essayer de suivre ton\n"
@@ -1642,7 +1642,7 @@ MatchCall_BattleFrontierRecordStreakText13::
 	.string "combats à la suite dans un endroit\l"
 	.string "du nom de {STR_VAR_2}?\p"
 	.string "Quelle énergie! Je t'admire.\n"
-	.string "A bientôt.$"
+	.string "À bientôt.$"
 
 MatchCall_BattleFrontierRecordStreakText14::
 	.string "Bonjour, {PLAYER}{KUN}.\n"
@@ -1698,7 +1698,7 @@ MatchCall_BattleDomeText5::
 	.string "{STR_VAR_3} fois haut la main le titre du\l"
 	.string "bâtiment {STR_VAR_2}.\p"
 	.string "Moi aussi, je devrais m'y mettre!\n"
-	.string "A bientôt!$"
+	.string "À bientôt!$"
 
 MatchCall_BattleDomeText6::
 	.string "Salut, {PLAYER}{KUN}?\n"
@@ -1779,7 +1779,7 @@ MatchCall_BattleDomeText13::
 	.string "le titre du bâtiment\l"
 	.string "{STR_VAR_2}?\p"
 	.string "Quelle énergie! Je t'admire.\n"
-	.string "A bientôt.$"
+	.string "À bientôt.$"
 
 MatchCall_BattleDomeText14::
 	.string "{PLAYER}{KUN}?\n"
@@ -1830,7 +1830,7 @@ MatchCall_BattlePikeText5::
 	.string "Il paraît que tu as traversé\n"
 	.string "{STR_VAR_3} salles du {STR_VAR_2}!\p"
 	.string "Moi aussi, je devrais m'y mettre!\n"
-	.string "A bientôt!$"
+	.string "À bientôt!$"
 
 MatchCall_BattlePikeText6::
 	.string "Hé, {PLAYER}{KUN}?\n"
@@ -1906,7 +1906,7 @@ MatchCall_BattlePikeText13::
 	.string "traversé {STR_VAR_3} salles du\l"
 	.string "{STR_VAR_2}?\p"
 	.string "Quelle énergie! Je t'admire.\n"
-	.string "A bientôt.$"
+	.string "À bientôt.$"
 
 MatchCall_BattlePikeText14::
 	.string "Bonjour, {PLAYER}{KUN}.\n"
@@ -1959,7 +1959,7 @@ MatchCall_BattlePyramidText5::
 	.string "On m'a dit que tu avais exploré {STR_VAR_3}\n"
 	.string "niveaux de la {STR_VAR_2}.\p"
 	.string "Moi aussi, je devrais m'y mettre!\n"
-	.string "A bientôt!$"
+	.string "À bientôt!$"
 
 MatchCall_BattlePyramidText6::
 	.string "{PLAYER}{KUN}?\n"
@@ -2039,7 +2039,7 @@ MatchCall_BattlePyramidText13::
 	.string "On dit que tu as exploré {STR_VAR_3}\n"
 	.string "niveaux de la {STR_VAR_2}?\p"
 	.string "Quelle énergie! Je t'admire.\n"
-	.string "A bientôt.$"
+	.string "À bientôt.$"
 
 MatchCall_BattlePyramidText14::
 	.string "Bonjour, {PLAYER}{KUN}.\n"
@@ -2340,7 +2340,7 @@ MatchCall_Text_Wallace::
 	.string "sûrement en train de creuser\l"
 	.string "dans une caverne ou une montagne.\p"
 	.string "C'est quoi une pierre rare, en fait?\n"
-	.string "Je ne vois que les Meteorites…$"
+	.string "Je ne vois que les Météorites…$"
 
 MatchCall_Text_MayRayquazaCall:
 	.string "… … … … … …\n"
@@ -2739,7 +2739,7 @@ MatchCall_Text_Scott6::
 	.string "l'instant.\p"
 	.string "Mais penses-y.\p"
 	.string "Quand la Ligue Pokémon et le\n"
-	.string "Pantheon DES Dresseurs\l"
+	.string "Panthéon des Dresseurs\l"
 	.string "seront derrière toi!$"
 
 MatchCall_Text_Scott7::
@@ -2860,7 +2860,7 @@ MatchCall_Text_Steven6::
 
 MatchCall_Text_Steven7::
 	.string "Pierre: {PLAYER}{KUN}… Bravo pour ton\n"
-	.string "entrée au Pantheon DES Dresseurs.\p"
+	.string "entrée au Panthéon des Dresseurs.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
 	.string "J'espère que nos chemins se\n"
@@ -2899,7 +2899,7 @@ MatchCall_Text_MrStone1::
 	.string "Mais je te vois de la fenêtre\n"
 	.string "de mon bureau, pardi!\p"
 	.string "Ha, ha, ha!\n"
-	.string "A bientôt!$"
+	.string "À bientôt!$"
 
 MatchCall_Text_MrStone2::
 	.string "M. Rochard: Oh? {PLAYER}{KUN}!\p"
@@ -2919,7 +2919,7 @@ MatchCall_Text_MrStone3::
 	.string "Une récompense t'attend, alors!\p"
 	.string "Quand tu seras de passage à\n"
 	.string "Mérouville, viens à mon bureau.\p"
-	.string "A bientôt!$"
+	.string "À bientôt!$"
 
 MatchCall_Text_MrStone4::
 	.string "M. Rochard: Oh! {PLAYER}{KUN}!\p"
@@ -2956,17 +2956,17 @@ MatchCall_Text_MrStone7::
 
 MatchCall_Text_MrStone8::
 	.string "Hein? Comment?\p"
-	.string "Grou… Quoi? DON?\p"
+	.string "Grou… Quoi? Don?\p"
 	.string "La ligne est mauvaise…\n"
 	.string "Je ne t'entends plus…\p"
-	.string "BZZZZ…$"
+	.string "Bzzzz…$"
 
 MatchCall_Text_MrStone9::
 	.string "Hein? Comment?\p"
-	.string "La CAV… Quoi? Fondmer?\p"
+	.string "La Cav… Quoi? Fondmer?\p"
 	.string "La ligne est mauvaise…\n"
 	.string "Je ne t'entends plus…\p"
-	.string "BZZZZ…$"
+	.string "Bzzzz…$"
 
 MatchCall_Text_MrStone10::
 	.string "M. Rochard: {PLAYER}{KUN}! C'est moi!\p"

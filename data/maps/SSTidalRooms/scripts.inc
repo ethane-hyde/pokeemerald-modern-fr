@@ -116,19 +116,19 @@ SSTidalRooms_Text_ThomasPostBattle:
 	.string "s'énerver, quelle que soit la situation.$"
 
 SSTidalRooms_Text_JedIntro:
-	.string "ALI: Ça me gêne un peu, mais… On va\n"
+	.string "Ali: Ça me gêne un peu, mais… On va\n"
 	.string "te montrer le pouvoir de notre amour!$"
 
 SSTidalRooms_Text_JedDefeat:
-	.string "ALI: Soupir…$"
+	.string "Ali: Soupir…$"
 
 SSTidalRooms_Text_JedPostBattle:
-	.string "ALI: C'est la première fois que le\n"
+	.string "Ali: C'est la première fois que le\n"
 	.string "pouvoir de notre amour n'est pas le\l"
 	.string "plus fort! Tu es un Dresseur puissant!$"
 
 SSTidalRooms_Text_JedNotEnoughMons:
-	.string "ALI: Tu n'as qu'un Pokémon?\n"
+	.string "Ali: Tu n'as qu'un Pokémon?\n"
 	.string "La solitude ne te pèse pas trop?$"
 
 SSTidalRooms_Text_LeaIntro:

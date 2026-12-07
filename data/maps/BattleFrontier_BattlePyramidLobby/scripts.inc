@@ -533,11 +533,11 @@ BattleFrontier_BattlePyramidLobby_Text_WelcomeToBattlePyramid:
 	.string "Ici, nous mettons à l'épreuve\n"
 	.string "le courage des Dresseurs!\p"
 	.string "Je serai votre guide pour le\n"
-	.string "Combat Quete.$"
+	.string "Combat Quête.$"
 
 BattleFrontier_BattlePyramidLobby_Text_EmbarkOnChallenge:
 	.string "Avez-vous le courage de relever le\n"
-	.string "défi du Combat Quete?$"
+	.string "défi du Combat Quête?$"
 
 BattleFrontier_BattlePyramidLobby_Text_AwaitFutureChallenge:
 	.string "Nous attendrons votre prochain défi\n"
@@ -605,16 +605,16 @@ BattleFrontier_BattlePyramidLobby_Text_WeWillHoldBagForSafekeeping:
 	.string "exploration, {PLAYER}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_PleaseTakePreviousBattleBag:
-	.string "Tenez, prenez votre ancien Sac DE\n"
+	.string "Tenez, prenez votre ancien Sac de\n"
 	.string "Combat en échange.$"
 
 BattleFrontier_BattlePyramidLobby_Text_PleaseTakeThisBattleBag:
-	.string "Tenez, prenez ce Sac DE\n"
+	.string "Tenez, prenez ce Sac de\n"
 	.string "Combat en échange.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExchangedBagForBattleBag:
 	.string "{PLAYER} a échangé le Sac avec le\n"
-	.string "Sac DE Combat.$"
+	.string "Sac de Combat.$"
 
 BattleFrontier_BattlePyramidLobby_Text_StepOnFloorPanel:
 	.string "Ce type de plaque permet d'être\n"
@@ -646,13 +646,13 @@ BattleFrontier_BattlePyramidLobby_Text_MonHoldingItemCannotTake:
 
 BattleFrontier_BattlePyramidLobby_Text_HeldItemsMovedToBag:
 	.string "Tous les objets vont être placés dans\n"
-	.string "votre Sac DE Combat, {PLAYER}.$"
+	.string "votre Sac de Combat, {PLAYER}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_BagCannotHoldPickItemsToKeep:
-	.string "Le Sac DE Combat ne peut pas contenir\n"
+	.string "Le Sac de Combat ne peut pas contenir\n"
 	.string "tous vos objets, je suis désolé.\p"
 	.string "Choisissez les objets à laisser dans le\n"
-	.string "Sac DE Combat et avec vos Pokémon.$"
+	.string "Sac de Combat et avec vos Pokémon.$"
 
 BattleFrontier_BattlePyramidLobby_Text_LeastOneMonHoldingItem:
 	.string "Au moins un Pokémon porte encore\n"
@@ -660,7 +660,7 @@ BattleFrontier_BattlePyramidLobby_Text_LeastOneMonHoldingItem:
 
 BattleFrontier_BattlePyramidLobby_Text_PickItemsToKeep:
 	.string "Choisissez les objets à laisser dans le\n"
-	.string "Sac DE Combat et avec vos Pokémon.$"
+	.string "Sac de Combat et avec vos Pokémon.$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld:
@@ -668,9 +668,9 @@ BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld:
 	.string "the Pokémon held.$"
 
 BattleFrontier_BattlePyramidLobby_Text_UsedBattleBagWillBeKept:
-	.string "Votre Sac DE Combat va être conservé\n"
+	.string "Votre Sac de Combat va être conservé\n"
 	.string "pour votre prochain défi.\p"
-	.string "{PLAYER} a rendu le Sac DE Combat et a\n"
+	.string "{PLAYER} a rendu le Sac de Combat et a\n"
 	.string "repris le Sac.$"
 
 BattleFrontier_BattlePyramidLobby_Text_RecordResultsWait:
@@ -690,9 +690,9 @@ BattleFrontier_BattlePyramidLobby_Text_ReceivedPrizeItem:
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_BagIsFull:
 	.string "…Ah…\n"
-	.string "Your BAG appears to be filled.\p"
+	.string "Your Bag appears to be filled.\p"
 	.string "Please return after you've organized\n"
-	.string "your BAG's contents.$"
+	.string "your Bag's contents.$"
 
 BattleFrontier_BattlePyramidLobby_Text_DisappointingHereIsBag:
 	.string "Que c'est décevant…\p"
@@ -740,7 +740,7 @@ BattleFrontier_BattlePyramidLobby_Text_HintPPWaste:
 	.string "Je ressens la pression d'une fureur\n"
 	.string "incontrôlable…\p"
 	.string "C'est une malédiction…\p"
-	.string "Et je vois les Points DE Pouvoir de\n"
+	.string "Et je vois les Points de Pouvoir de\n"
 	.string "tes Pokémon se faire drainer.\l"
 	.string "Ils sont obligés d'utiliser Lutte…$"
 
@@ -863,7 +863,7 @@ BattleFrontier_BattlePyramidLobby_Text_GiveYouTheseBattlePoints:
 	.string "par des Points de Combat!$"
 
 BattleFrontier_BattlePyramidLobby_Text_RulesAreListed:
-	.string "Règles du Combat Quete.$"
+	.string "Règles du Combat Quête.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ReadWhichHeading:
 	.string "Quel chapitre voulez-vous lire?$"
@@ -879,7 +879,7 @@ BattleFrontier_BattlePyramidLobby_Text_ExplainMonRules:
 BattleFrontier_BattlePyramidLobby_Text_ExplainTrainerRules:
 	.string "Des Dresseurs vous attendent à\n"
 	.string "l'intérieur de la Pyramide.\p"
-	.string "A chaque niveau, il y a jusqu'à\n"
+	.string "À chaque niveau, il y a jusqu'à\n"
 	.string "huit Dresseurs.\p"
 	.string "Quand vous en battez un, vous\n"
 	.string "recevez une information importante.$"

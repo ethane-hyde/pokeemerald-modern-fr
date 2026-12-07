@@ -3,4 +3,4 @@ Text_WouldYouLikeToMixRecords:
 	.string "avec d'autres Dresseurs?$"
 
 Text_WeHopeToSeeYouAgain:
-	.string "A une prochaine fois peut-être!$"
+	.string "À une prochaine fois peut-être!$"

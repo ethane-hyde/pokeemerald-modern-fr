@@ -98,8 +98,8 @@ Route109_SeashoreHouse_EventScript_TrainersNotCompleted::
 
 Route109_SeashoreHouse_Text_SeashoreHouseIntro:
 	.string "Je suis le propriétaire de la Maison\n"
-	.string "DU Bord DE MER, mais tu peux m'appeler\l"
-	.string "M. MER!\p"
+	.string "Du Bord de Mer, mais tu peux m'appeler\l"
+	.string "M. Mer!\p"
 	.string "Ce que j'aime par-dessus tout, ce sont\n"
 	.string "les combats endiablés de Pokémon.\p"
 	.string "Voyons si tu as un esprit combatif!\p"

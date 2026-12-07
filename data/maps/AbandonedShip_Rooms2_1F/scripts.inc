@@ -50,19 +50,19 @@ AbandonedShip_Rooms2_1F_EventScript_Garrison::
 	end
 
 AbandonedShip_Rooms2_1F_Text_DanIntro:
-	.string "JOE: En cherchant des trésors,\n"
+	.string "Joe: En cherchant des trésors,\n"
 	.string "on a découvert un Dresseur!$"
 
 AbandonedShip_Rooms2_1F_Text_DanDefeat:
-	.string "JOE: On n'a pas réussi à gagner,\n"
+	.string "Joe: On n'a pas réussi à gagner,\n"
 	.string "même en se mettant ensemble…$"
 
 AbandonedShip_Rooms2_1F_Text_DanPostBattle:
-	.string "JOE: On n'a pas trouvé de trésors…\n"
+	.string "Joe: On n'a pas trouvé de trésors…\n"
 	.string "Quelqu'un les aurait-il déjà pris?$"
 
 AbandonedShip_Rooms2_1F_Text_DanNotEnoughMons:
-	.string "JOE: Tu n'as même pas deux Pokémon.\n"
+	.string "Joe: Tu n'as même pas deux Pokémon.\n"
 	.string "N'espère pas nous battre comme ça.$"
 
 AbandonedShip_Rooms2_1F_Text_KiraIntro:
@@ -87,22 +87,22 @@ AbandonedShip_Rooms2_1F_Text_KiraRegister:
 	.string "Je vais t'enregistrer pour la peine!$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchIntro:
-	.string "JOE: On a passé tout ce temps à\n"
+	.string "Joe: On a passé tout ce temps à\n"
 	.string "chercher des trésors.\p"
 	.string "Nos Pokémon sont devenus plus forts.\n"
 	.string "On t'fait voir, OK?$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchDefeat:
-	.string "JOE: Toujours autant de force!$"
+	.string "Joe: Toujours autant de force!$"
 
 AbandonedShip_Rooms2_1F_Text_DanPostRematch:
-	.string "JOE: On n'a pas trouvé de trésors,\n"
+	.string "Joe: On n'a pas trouvé de trésors,\n"
 	.string "on a perdu notre combat de Pokémon…\p"
 	.string "Je veux rentrer à la maison… Mais si je\n"
 	.string "dis ça, elle va m'en vouloir…$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchNotEnoughMons:
-	.string "JOE: Tu n'as même pas deux Pokémon.\n"
+	.string "Joe: Tu n'as même pas deux Pokémon.\n"
 	.string "N'espère pas nous battre comme ça.$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchIntro:

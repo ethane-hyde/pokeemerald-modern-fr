@@ -648,7 +648,7 @@ RustboroCity_DevonCorp_2F_Text_WantToBringFossilBackToLife:
 	.string "Veux-tu ramener ce Pokémon\n"
 	.string "à la vie?\p"
 	.string "Je peux le faire avec mon tout nouveau\n"
-	.string "Regenerateur DE Fossile.$"
+	.string "Régénérateur de Fossile.$"
 
 RustboroCity_DevonCorp_2F_Text_OhIsThatSo:
 	.string "Non, tu ne veux pas?\p"
@@ -671,7 +671,7 @@ RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher:
 	.string "Parfait!\n"
 	.string "Faisons-le tout de suite!\p"
 	.string "{PLAYER} donne {STR_VAR_1} au\n"
-	.string "Chercheur DE Devon.$"
+	.string "Chercheur de Devon.$"
 
 RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime:
 	.string "Le Regenerateur DE Fossile que\n"

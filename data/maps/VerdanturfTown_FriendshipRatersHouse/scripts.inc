@@ -75,7 +75,7 @@ VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou:
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryHappy:
 	.string "Il semble très heureux.\n"
-	.string "A l'évidence, il t'aime de tout son cœur.$"
+	.string "À l'évidence, il t'aime de tout son cœur.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_LikesYouQuiteALot:
 	.string "Il t'aime beaucoup.\n"

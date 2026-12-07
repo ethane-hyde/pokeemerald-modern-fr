@@ -29,7 +29,7 @@ MagmaHideout_1F_EventScript_Grunt2::
 	end
 
 MagmaHideout_1F_Text_Grunt1Intro:
-	.string "A l'appel de la Team Magma, nous\n"
+	.string "À l'appel de la Team Magma, nous\n"
 	.string "nous sommes présentés un par un pour\l"
 	.string "recevoir nos assignements.\p"
 	.string "C'est pour ça que je suis coincé dans\n"

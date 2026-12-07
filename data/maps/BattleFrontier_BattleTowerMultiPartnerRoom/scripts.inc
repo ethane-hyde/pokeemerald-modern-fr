@@ -495,7 +495,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Intro::
 	.string "de {STR_VAR_1}. Enchantée!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon1::
-	.string "Ecoute, écoute! C'est {STR_VAR_3} qui\n"
+	.string "Écoute, écoute! C'est {STR_VAR_3} qui\n"
 	.string "a composé mon équipe Pokémon.\l"
 	.string "J'ai un {STR_VAR_2} avec {STR_VAR_1}$"
 
@@ -1033,7 +1033,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMIntro::
 	.string "Comment ça va? Je m'appelle\n"
-	.string "{STR_VAR_1}. Je suis un Eleveur!$"
+	.string "{STR_VAR_1}. Je suis un Éleveur!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon1::
 	.string "J'ai deux Pokémon pas mal du tout!\n"
@@ -1673,7 +1673,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFReject::
 	.string "occasion. Tu m'intrigues…$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFIntro::
-	.string "Je suis Eleve {STR_VAR_1}!$"
+	.string "Je suis Élève {STR_VAR_1}!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon1::
 	.string "Mes Pokémon? J'ai un\n"
@@ -1695,7 +1695,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFIntro::
 	.string "Coucou! Je suis {STR_VAR_1}, un\n"
-	.string "Eleveur!$"
+	.string "Éleveur!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon1::
 	.string "Voici les Pokémon que j'ai dressés: un\n"

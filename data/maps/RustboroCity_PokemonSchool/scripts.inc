@@ -313,7 +313,7 @@ RustboroCity_PokemonSchool_Text_ScottMetAlreadyCut:
 	.string "Plus précisément, je recherche des\n"
 	.string "experts en combats de Pokémon.\p"
 	.string "Alors dis-moi, qu'est-ce qui t'amène\n"
-	.string "dans cette Ecole? Es-tu aussi\l"
+	.string "dans cette École? Es-tu aussi\l"
 	.string "un Dresseur?\p"
 	.string "La première chose que tu devrais faire\n"
 	.string "est d'enseigner la capacité Coupe à\l"

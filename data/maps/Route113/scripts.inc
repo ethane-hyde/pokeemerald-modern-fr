@@ -156,11 +156,11 @@ Route113_Text_RouteSignFallarbor:
 	.string "{LEFT_ARROW} Autéquia$"
 
 Route113_Text_TrainerTipsRegisterKeyItems:
-	.string "Conseils AUX Dresseurs\p"
+	.string "Conseils aux Dresseurs\p"
 	.string "Vous pouvez enregistrer un des objets\n"
 	.string "Rares de votre Sac comme fonction\l"
-	.string "du bouton SELECT.\p"
-	.string "Il suffit d'appuyer sur SELECT pour\n"
+	.string "du bouton Select.\p"
+	.string "Il suffit d'appuyer sur Select pour\n"
 	.string "utiliser l'objet enregistré à votre gré.$"
 
 Route113_Text_GlassWorkshopSign:

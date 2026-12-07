@@ -600,7 +600,7 @@ Route111_Text_VictoriaIntro:
 	.string "Oh, ciel! Ce que tu es jeune!\p"
 	.string "Tu dois pourtant bien être un vrai\n"
 	.string "Dresseur pour avoir battu mon mari.\p"
-	.string "A mon tour de combattre maintenant!$"
+	.string "À mon tour de combattre maintenant!$"
 
 Route111_Text_VictoriaDefeat:
 	.string "Oh, mince alors! Je ne peux pas croire\n"

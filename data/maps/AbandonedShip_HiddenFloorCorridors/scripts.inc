@@ -153,7 +153,7 @@ AbandonedShip_HiddenFloorCorridors_Text_Rm6DoorIsLocked:
 
 AbandonedShip_HiddenFloorCorridors_Text_InsertedKey:
 	.string "{PLAYER} insère et tourne la\n"
-	.string "CLE.\p"
-	.string "La CLE insérée se coince un peu,\n"
+	.string "Clé.\p"
+	.string "La Clé insérée se coince un peu,\n"
 	.string "mais la porte s'ouvre.$"
 

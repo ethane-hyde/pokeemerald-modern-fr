@@ -1,19 +1,19 @@
 ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere:
 	.string "Tu as prévu d'aller loin?\p"
-	.string "Et si tu m'apportais des Sels Trefonds\n"
+	.string "Et si tu m'apportais des Sels Tréfonds\n"
 	.string "et des Co. Tréfonds?\p"
 	.string "Je peux te préparer quelque chose\n"
 	.string "de bon si tu m'apportes ce qu'il faut.$"
 
 ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells:
-	.string "Si tu m'apportais quatre Sels Trefonds\n"
+	.string "Si tu m'apportais quatre Sels Tréfonds\n"
 	.string "et quatre Co. Tréfonds, je pourrais te\l"
 	.string "faire un Grelot Coque.\p"
 	.string "Tu peux te procurer ces ingrédients\n"
 	.string "tous les jours.$"
 
 ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell:
-	.string "Oh, hé! Des Sels Trefonds et des \n"
+	.string "Oh, hé! Des Sels Tréfonds et des \n"
 	.string "Co. Tréfonds! Et suffisamment!\p"
 	.string "Tu veux que je les utilise\n"
 	.string "pour faire un Grelot Coque?$"

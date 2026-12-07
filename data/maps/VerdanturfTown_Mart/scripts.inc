@@ -44,7 +44,7 @@ VerdanturfTown_Mart_EventScript_Lass::
 	end
 
 VerdanturfTown_Mart_Text_XSpecialIsCrucial:
-	.string "Pour les combats de Pokémon, Special +\n"
+	.string "Pour les combats de Pokémon, Spécial +\n"
 	.string "est crucial.\p"
 	.string "Cela permet d'augmenter la puissance de\n"
 	.string "certaines attaques pendant un combat.$"

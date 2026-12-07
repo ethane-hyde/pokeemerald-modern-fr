@@ -82,7 +82,7 @@ gText_StartleMonsMadeSameTypeAppeal::
 
 gText_BadlyStartleCoolAppeals::
 	.string "Effraie beaucoup ceux qui\n"
-	.string "ont fait une démo SG-FD.$"
+	.string "ont fait une démo Sg-Fd.$"
 
 gText_BadlyStartleBeautyAppeals::
 	.string "Effraie beaucoup ceux qui\n"
@@ -236,7 +236,7 @@ gText_LockOn::
 @ Contest type names
 
 gContestMoveTypeCoolText::
-	.string "SG-FD$"
+	.string "Sg-Fd$"
 
 gContestMoveTypeBeautyText::
 	.string "Beauté$"
@@ -753,7 +753,7 @@ gText_Tension::
 	.string "Tension$"
 
 gText_CoolMove::
-	.string "Cap. SG-FD$"
+	.string "Cap. Sg-Fd$"
 
 gText_BeautyMove::
 	.string "Cap. Beauté$"

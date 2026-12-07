@@ -95,7 +95,7 @@ LilycoveCity_CoveLilyMotel_1F_Text_CantSeeTheTV:
 	.string "J'vois pas la télé!$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_MonFoundLostItem:
-	.string "Etonnant! Tu veux dire qu'un Pokémon\n"
+	.string "Étonnant! Tu veux dire qu'un Pokémon\n"
 	.string "a trouvé un objet perdu par quelqu'un?\p"
 	.string "Ça par exemple! Si on avait un Pokémon\n"
 	.string "aussi intelligent que ça…\p"
@@ -113,7 +113,7 @@ LilycoveCity_CoveLilyMotel_1F_Text_HeardAquaHideoutBusted:
 	.string "Game quelque chose…$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_HouseSittingMonCaughtBurglar:
-	.string "Etonnant! Un Pokémon de garde a\n"
+	.string "Étonnant! Un Pokémon de garde a\n"
 	.string "attrapé un voleur?\p"
 	.string "Ça alors! Si on avait un Pokémon aussi\n"
 	.string "robuste pour monter la garde…\p"

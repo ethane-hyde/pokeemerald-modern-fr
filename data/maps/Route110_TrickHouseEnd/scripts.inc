@@ -345,7 +345,7 @@ Route110_TrickHouseEnd_Text_NoRoomForThis:
 	.string "ta récompense. Reviens me voir.$"
 
 Route110_TrickHouseEnd_Text_MakeNewTricksToStumpYou:
-	.string "Epargne-moi ce sourire narquois! Ne va\n"
+	.string "Épargne-moi ce sourire narquois! Ne va\n"
 	.string "pas t'imaginer que tu as déjà gagné!\p"
 	.string "Je trouverai de nouveaux pièges pour\n"
 	.string "te coller. Après, tu pourras te moquer.\p"

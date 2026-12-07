@@ -360,7 +360,7 @@ TrainerHill_Entrance_Text_TimeProgessGetSetGo:
 	.string "OK, je compte sur vous pour\n"
 	.string "avoir un beau spectacle.\p"
 	.string "Je mets le chrono en marche.\p"
-	.string "A vos marques…\p"
+	.string "À vos marques…\p"
 	.string "Prêts…\p"
 	.string "Partez!$"
 
@@ -397,7 +397,7 @@ TrainerHill_Entrance_Text_ExplainTrainerHill:
 	.string "le Panneau des Temps. Essayez de\l"
 	.string "défier vos amis!\p"
 	.string "Vous ne gagnerez pas de points\n"
-	.string "EXP. ni d'argent en battant les\l"
+	.string "Exp. ni d'argent en battant les\l"
 	.string "Dresseurs sur votre chemin.$"
 
 @ Unused

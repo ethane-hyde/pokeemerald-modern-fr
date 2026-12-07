@@ -60,7 +60,7 @@ SootopolisCity_Mart_EventScript_GentlemanNoLegendaries::
 
 SootopolisCity_Mart_Text_PPUpIsGreat:
 	.string "Le PP Plus est génial!\p"
-	.string "Il augmente les Points DE Pouvoir,\n"
+	.string "Il augmente les Points de Pouvoir,\n"
 	.string "ou PP, d'une capacité d'un Pokémon.$"
 
 SootopolisCity_Mart_Text_TooScaryOutside:

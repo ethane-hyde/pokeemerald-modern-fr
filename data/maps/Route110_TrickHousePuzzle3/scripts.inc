@@ -317,7 +317,7 @@ Route110_TrickHousePuzzle3_Text_JustinDefeat:
 
 Route110_TrickHousePuzzle3_Text_JustinPostBattle:
 	.string "Il y a trop de portes, ici! C'est trop\n"
-	.string "petit et on n'y voit rien! A l'aide!$"
+	.string "petit et on n'y voit rien! À l'aide!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaIntro:
 	.string "Je ne sais pas ce qui se passe ici.\n"

@@ -218,7 +218,7 @@ gText_ApprenticePleaseTeach4::
 	.string "Je m'appelle {STR_VAR_1}!\n"
 	.string "Je suis ta copine, maintenant!\p"
 	.string "Au fait, tu savais?\p"
-	.string "Tout ce qu'on nous apprend à l'Ecole DE\n"
+	.string "Tout ce qu'on nous apprend à l'École de\n"
 	.string "Dresseurs, ça ne sert à rien dans\l"
 	.string "la Zone de Combat…\p"
 	.string "J'aimerais bien que tu me donnes\n"
@@ -357,11 +357,11 @@ gText_ApprenticeLevelModeThanks7::
 	.string "Très bien, tu dois avoir raison!\p"
 	.string "Merci, {PLAYER}.\n"
 	.string "Je savais que je pouvais compter sur\l"
-	.string "toi. A bientôt!$"
+	.string "toi. À bientôt!$"
 
 gText_ApprenticePleaseTeach8::
 	.string "Comment? {PLAYER}!\n"
-	.string "Et tu me parles? A moi!?!\l"
+	.string "Et tu me parles? À moi!?!\l"
 	.string "Oh… Quelle chance!\p"
 	.string "Moi, je m'appelle {STR_VAR_1}!\n"
 	.string "Je viens de devenir Dresseur!\p"
@@ -481,7 +481,7 @@ gText_ApprenticePleaseTeach11::
 	.string "{PLAYER}{KUN}, tu te prénommes,\l"
 	.string "pour les Pokémon, tu te passionnes!\p"
 	.string "Tu es encore bien jeune, mon petit!\n"
-	.string "A ton âge, tout est permis!\p"
+	.string "À ton âge, tout est permis!\p"
 	.string "Tu sais, aujourd'hui…\n"
 	.string "tu es le dixième Dresseur avec qui\l"
 	.string "je parle, pardi!\p"
@@ -544,7 +544,7 @@ gText_ApprenticeLevelModeThanks12::
 	.string "C'est ça que je choisirai!\p"
 	.string "{PLAYER}, je dois y aller!\n"
 	.string "Pense à moi!\p"
-	.string "A bientôt, j'espère!$"
+	.string "À bientôt, j'espère!$"
 
 gText_ApprenticePleaseTeach13::
 	.string "Hé, toi! Tu me fais un massage?\n"
@@ -733,13 +733,13 @@ gText_ApprenticeHoldNothing2::
 
 gText_ApprenticeThanksNoHeldItem2::
 	.string "Compris!\n"
-	.string "A plus!$"
+	.string "À plus!$"
 
 gText_ApprenticeThanksHeldItem2::
 	.string "{STR_VAR_1}?\n"
 	.string "Compris!\p"
 	.string "Je vais essayer de trouver cet objet!\n"
-	.string "A plus!$"
+	.string "À plus!$"
 
 gText_ApprenticeItemAlreadyRecommended2::
 	.string "{STR_VAR_1}? Mais on m'en a déjà\n"
@@ -820,7 +820,7 @@ gText_ApprenticeItemAlreadyRecommended4::
 	.string "{STR_VAR_1}? Mais tu m'as déjà parlé\n"
 	.string "de cet objet.\l"
 	.string "Tu as oublié?\p"
-	.string "A moins que tu ne veuilles dire que mon\n"
+	.string "À moins que tu ne veuilles dire que mon\n"
 	.string "{STR_VAR_2} ne devrait rien porter?$"
 
 gText_ApprenticeWhatHeldItem5::
@@ -843,7 +843,7 @@ gText_ApprenticeThanksNoHeldItem5::
 	.string "C'est compris. Tant mieux, ça me fera\n"
 	.string "gagner du temps.\p"
 	.string "Merci du conseil!\n"
-	.string "A la prochaine!$"
+	.string "À la prochaine!$"
 
 gText_ApprenticeThanksHeldItem5::
 	.string "{STR_VAR_1}? C'est compris.\n"
@@ -861,7 +861,7 @@ gText_ApprenticeItemAlreadyRecommended5::
 gText_ApprenticeWhatHeldItem6::
 	.string "Salut, {PLAYER}! C'est moi!\n"
 	.string "J'ai de nouveau besoin de tes lumières!\l"
-	.string "Eclaire ma lanterne…\p"
+	.string "Éclaire ma lanterne…\p"
 	.string "Allez, je me dépêche!\n"
 	.string "Voici ma question…\p"
 	.string "Je veux faire porter un objet à mon\n"
@@ -918,14 +918,14 @@ gText_ApprenticeThanksNoHeldItem7::
 	.string "Je vais continuer sans objet, alors.\p"
 	.string "Merci, {PLAYER}.\n"
 	.string "Je savais bien que je pouvais compter\l"
-	.string "sur toi. A bientôt!$"
+	.string "sur toi. À bientôt!$"
 
 gText_ApprenticeThanksHeldItem7::
 	.string "{STR_VAR_1}, vraiment?\n"
 	.string "Je vais suivre ce conseil!\p"
 	.string "Merci, {PLAYER}.\n"
 	.string "Je savais bien que je pouvais compter\l"
-	.string "sur toi. A bientôt!$"
+	.string "sur toi. À bientôt!$"
 
 gText_ApprenticeItemAlreadyRecommended7::
 	.string "Tu m'as déjà parlé de cet objet et je\n"
@@ -1003,7 +1003,7 @@ gText_ApprenticeWhatHeldItem10::
 	.string "{PLAYER}{KUN}, il m'est arrivé un truc\n"
 	.string "incroyable!\p"
 	.string "Quand je me suis réveillé ce matin,\n"
-	.string "mon Pokémon avait 10 Pepites!\p"
+	.string "mon Pokémon avait 10 Pépites!\p"
 	.string "Non, je rigole!\n"
 	.string "Ha, ha, ha!\p"
 	.string "Bon, le fait est que je ne connais rien\n"
@@ -1099,14 +1099,14 @@ gText_ApprenticeThanksNoHeldItem12::
 	.string "alors c'est ce que je vais faire!\p"
 	.string "{PLAYER}, je dois y aller!\n"
 	.string "Pense à moi!\p"
-	.string "A bientôt, j'espère!$"
+	.string "À bientôt, j'espère!$"
 
 gText_ApprenticeThanksHeldItem12::
 	.string "{STR_VAR_1}? Quel précieux conseil…\n"
-	.string "A chaque fois, je m'émerveille!\p"
+	.string "À chaque fois, je m'émerveille!\p"
 	.string "{PLAYER}, je dois y aller!\n"
 	.string "Pense à moi!\p"
-	.string "A bientôt, j'espère!$"
+	.string "À bientôt, j'espère!$"
 
 gText_ApprenticeItemAlreadyRecommended12::
 	.string "{STR_VAR_1}? Ce nom ne m'est pas\n"
@@ -1132,7 +1132,7 @@ gText_ApprenticeHoldNothing13::
 	.string "devrait rien porter?$"
 
 gText_ApprenticeThanksNoHeldItem13::
-	.string "Hum! Très bien. Etant donné que j'ai\n"
+	.string "Hum! Très bien. Étant donné que j'ai\n"
 	.string "le bras cassé, ça m'arrange.\p"
 	.string "Ça fait plaisir de pouvoir compter sur\n"
 	.string "quelqu'un. Merci!$"
@@ -1198,7 +1198,7 @@ gText_ApprenticeItemAlreadyRecommended14::
 gText_ApprenticeWhatHeldItem15::
 	.string "Tiens… {PLAYER}{KUN},\n"
 	.string "n'est-ce pas?\l"
-	.string "A moins que tu ne sois son sosie?\p"
+	.string "À moins que tu ne sois son sosie?\p"
 	.string "Mais, si tu es vraiment {PLAYER}, je te\n"
 	.string "présente mes excuses. Je ne voulais\l"
 	.string "pas te mettre dans l'embarras.\p"
@@ -1242,7 +1242,7 @@ gText_ApprenticeWhichMonFirst0::
 	.string "Dans quel ordre dois-je placer mes\n"
 	.string "Pokémon?\p"
 	.string "Dis-moi, {PLAYER}.\n"
-	.string "A ma place, quel Pokémon enverrais-tu\l"
+	.string "À ma place, quel Pokémon enverrais-tu\l"
 	.string "en premier?$"
 
 gText_ApprenticeMonFirstThanks0::
@@ -1274,7 +1274,7 @@ gText_ApprenticeWhichMonFirst2::
 gText_ApprenticeMonFirstThanks2::
 	.string "Mon {STR_VAR_1} devrait être le\n"
 	.string "premier? D'acc!\p"
-	.string "A plus!$"
+	.string "À plus!$"
 
 gText_ApprenticeWhichMonFirst3::
 	.string "Bonjour, {PLAYER}…\n"
@@ -1328,7 +1328,7 @@ gText_ApprenticeMonFirstThanks5::
 	.string "Placer mon {STR_VAR_1} en premier ne\l"
 	.string "devrait pas me prendre trop de temps!\p"
 	.string "Ma copine m'attend, je dois y aller!\n"
-	.string "Merci. A plus!$"
+	.string "Merci. À plus!$"
 
 gText_ApprenticeWhichMonFirst6::
 	.string "Bonjour, {PLAYER}! Tu es partout,\n"
@@ -1364,7 +1364,7 @@ gText_ApprenticeMonFirstThanks7::
 	.string "C'est ce que je vais faire!\p"
 	.string "Merci, {PLAYER}.\n"
 	.string "Je savais que je pouvais compter sur\l"
-	.string "toi. A bientôt!$"
+	.string "toi. À bientôt!$"
 
 gText_ApprenticeWhichMonFirst8::
 	.string "Oh, {PLAYER}!\n"
@@ -1395,7 +1395,7 @@ gText_ApprenticeWhichMonFirst9::
 	.string "Mais je voudrais les placer dans un\n"
 	.string "certain ordre.\p"
 	.string "C'est là que tu interviens, {PLAYER}{KUN}.\n"
-	.string "A toi de choisir le premier Pokémon!\p"
+	.string "À toi de choisir le premier Pokémon!\p"
 	.string "Dis-le-moi, je te fais une confiance\n"
 	.string "aveugle!$"
 
@@ -1458,7 +1458,7 @@ gText_ApprenticeMonFirstThanks12::
 	.string "Je vais le faire sans hésiter!\p"
 	.string "{PLAYER}, je dois y aller!\n"
 	.string "Pense à moi!\p"
-	.string "A bientôt, j'espère!$"
+	.string "À bientôt, j'espère!$"
 
 gText_ApprenticeWhichMonFirst13::
 	.string "Aïe… Ouille…\n"
@@ -1506,7 +1506,7 @@ gText_ApprenticeMonFirstThanks14::
 gText_ApprenticeWhichMonFirst15::
 	.string "Tiens… Es-tu vraiment\n"
 	.string "{PLAYER}{KUN}?\l"
-	.string "A moins que tu ne sois son sosie?\p"
+	.string "À moins que tu ne sois son sosie?\p"
 	.string "Mais, si tu es vraiment {PLAYER}, je te\n"
 	.string "présente mes excuses. Je ne voulais\l"
 	.string "pas te vexer.\p"
@@ -1570,7 +1570,7 @@ gText_ApprenticeMonThanks2::
 	.string "Allez, je te fais confiance!\p"
 	.string "Je vais aller capturer un {STR_VAR_1},\n"
 	.string "alors!\p"
-	.string "A plus tard!$"
+	.string "À plus tard!$"
 
 gText_ApprenticeWhichMon3::
 	.string "Bonjour, {PLAYER}…\p"
@@ -1627,7 +1627,7 @@ gText_ApprenticeMonThanks5::
 	.string "Je vais essayer de me libérer quelques\l"
 	.string "heures pour capturer un {STR_VAR_1}.\p"
 	.string "Dès que j'ai un souci, tu es là!\n"
-	.string "Merci! A plus tard!$"
+	.string "Merci! À plus tard!$"
 
 gText_ApprenticeWhichMon6::
 	.string "Oh!\n"
@@ -1669,7 +1669,7 @@ gText_ApprenticeMonThanks7::
 	.string "Parfait!\p"
 	.string "Merci, {PLAYER}.\n"
 	.string "Je savais que je pouvais compter sur\l"
-	.string "toi. A bientôt!$"
+	.string "toi. À bientôt!$"
 
 gText_ApprenticeWhichMon8::
 	.string "{PLAYER}? Décidément, comme\n"
@@ -1759,7 +1759,7 @@ gText_ApprenticeMonThanks12::
 	.string "J'en suis ravi!\p"
 	.string "{PLAYER}, je dois y aller!\n"
 	.string "Pense à moi!\p"
-	.string "A bientôt, j'espère!$"
+	.string "À bientôt, j'espère!$"
 
 gText_ApprenticeWhichMon13::
 	.string "Oh, bonjour, {PLAYER}{KUN}…\n"
@@ -1866,7 +1866,7 @@ gText_ApprenticeMoveThanks2::
 	.string "Je vais lui enseigner celle-là, alors!\p"
 	.string "Maintenant que c'est décidé, il n'y a pas\n"
 	.string "une minute à perdre!\p"
-	.string "A plus!$"
+	.string "À plus!$"
 
 gText_ApprenticeWhichMove3::
 	.string "Oh, {PLAYER}…\n"
@@ -1924,7 +1924,7 @@ gText_ApprenticeMoveThanks5::
 	.string "Je pense que j'arriverai à trouver un\l"
 	.string "moment pour la lui enseigner.\p"
 	.string "Je peux toujours compter sur toi.\n"
-	.string "Merci! A la prochaine!$"
+	.string "Merci! À la prochaine!$"
 
 gText_ApprenticeWhichMove6::
 	.string "Oh! Encore toi!\n"
@@ -1959,7 +1959,7 @@ gText_ApprenticeMoveThanks7::
 	.string "Je vais la lui apprendre tout de suite!\p"
 	.string "Merci, {PLAYER}.\n"
 	.string "Je savais que je pouvais compter sur\l"
-	.string "toi. A bientôt!$"
+	.string "toi. À bientôt!$"
 
 gText_ApprenticeWhichMove8::
 	.string "{PLAYER}!\n"
@@ -2026,7 +2026,7 @@ gText_ApprenticeWhichMove11::
 	.string "Parce que chanter, c'est bien tentant!\p"
 	.string "J'ai une question sur les capacités.\n"
 	.string "Je compte sur toi, mon rouget!\p"
-	.string "A ton avis, il vaut mieux que j'enseigne\n"
+	.string "À ton avis, il vaut mieux que j'enseigne\n"
 	.string "{STR_VAR_2} ou {STR_VAR_3}\l"
 	.string "à mon {STR_VAR_1}?$"
 
@@ -2053,7 +2053,7 @@ gText_ApprenticeMoveThanks12::
 	.string "J'en suis ravi!\p"
 	.string "{PLAYER}, je dois y aller!\n"
 	.string "Pense à moi!\p"
-	.string "A bientôt, j'espère!$"
+	.string "À bientôt, j'espère!$"
 
 gText_ApprenticeWhichMove13::
 	.string "Cof, cof! Oh, {PLAYER}{KUN}…\n"
@@ -2115,7 +2115,7 @@ gText_ApprenticeMoveThanks15::
 gText_ApprenticePickWinSpeech0::
 	.string "Oh… {PLAYER}?\n"
 	.string "C'est {PLAYER}!\l"
-	.string "Oh! Sniff… Ecoute…\p"
+	.string "Oh! Sniff… Écoute…\p"
 	.string "Dès que je me bats, je pleure…\n"
 	.string "Je suis trop nerveux!\p"
 	.string "Quand je gagne, j'aimerais arrêter de\n"
@@ -2223,7 +2223,7 @@ gText_ApprenticeWinSpeechThanks4::
 	.string "Je suis désolée pour toutes les fois\n"
 	.string "où j'ai été un peu grossière avec toi.\p"
 	.string "La prochaine fois, j'aimerais qu'on\n"
-	.string "fasse un combat. A plus!$"
+	.string "fasse un combat. À plus!$"
 
 gText_ApprenticePickWinSpeech5::
 	.string "J'ai toujours un millier de choses à\n"
@@ -2264,7 +2264,7 @@ gText_ApprenticeWinSpeechThanks6::
 	.string "{STR_VAR_1}\p"
 	.string "C'est… tout simplement magnifique!\n"
 	.string "Tout à fait ce qu'il me faut!\p"
-	.string "Ecoute, je pense que je fais des\n"
+	.string "Écoute, je pense que je fais des\n"
 	.string "progrès.\p"
 	.string "J'ai décidé de me consacrer à ma\n"
 	.string "carrière de Dresseur.\p"
@@ -2317,7 +2317,7 @@ gText_ApprenticeWinSpeechThanks8::
 	.string "Je suis tellement heureuse!\p"
 	.string "Merci!\n"
 	.string "Tu as changé ma vie!\p"
-	.string "A partir d'aujourd'hui, je consacrerai\n"
+	.string "À partir d'aujourd'hui, je consacrerai\n"
 	.string "ma vie aux combats de Pokémon.\p"
 	.string "Je te dois tout, {PLAYER}.\n"
 	.string "Je ne te remercierai jamais assez!\p"
@@ -2346,7 +2346,7 @@ gText_ApprenticeWinSpeechThanks9::
 
 gText_ApprenticePickWinSpeech10::
 	.string "{PLAYER}{KUN}, écoute ça!\p"
-	.string "A chaque fois que je gagne un combat,\n"
+	.string "À chaque fois que je gagne un combat,\n"
 	.string "je fais un long discours!\p"
 	.string "Mais non, je rigole!\n"
 	.string "Ha, ha, ha!\p"
@@ -2467,7 +2467,7 @@ gText_ApprenticeWinSpeechThanks14::
 gText_ApprenticePickWinSpeech15::
 	.string "Tiens… {PLAYER}{KUN},\n"
 	.string "n'est-ce pas?\l"
-	.string "Serais-tu une Poupee {PLAYER}?\p"
+	.string "Serais-tu une Poupée {PLAYER}?\p"
 	.string "Mais, si tu es vraiment {PLAYER}, je te\n"
 	.string "présente mes excuses. Je ne voulais\l"
 	.string "pas te vexer.\p"

@@ -471,20 +471,20 @@ BattleFrontier_ExchangeServiceCorner_Text_ConfirmKissCushion:
 	.string "Coussin Baiser. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmSmoochumDoll:
-	.string "Vous avez choisi le prix Poupee\n"
+	.string "Vous avez choisi le prix Poupée\n"
 	.string "Lippouti. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmTogepiDoll:
-	.string "Vous avez choisi le prix Poupee Togepi.\n"
+	.string "Vous avez choisi le prix Poupée Togepi.\n"
 	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmMeowthDoll:
 	.string "Vous avez choisi le prix\n"
-	.string "Poupee Miaouss. C'est bien cela?$"
+	.string "Poupée Miaouss. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmClefairyDoll:
 	.string "Vous avez choisi le prix\n"
-	.string "Poupee Mélofée. C'est bien cela?$"
+	.string "Poupée Mélofée. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmDittoDoll:
 	.string "Vous avez choisi le prix Poup.\n"
@@ -500,15 +500,15 @@ BattleFrontier_ExchangeServiceCorner_Text_ConfirmChikoritaDoll:
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmTotodileDoll:
 	.string "Vous avez choisi le prix\n"
-	.string "Poupee Kaiminus. C'est bien cela?$"
+	.string "Poupée Kaiminus. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmLaprasDoll:
-	.string "Vous avez choisi le prix Poupee\n"
+	.string "Vous avez choisi le prix Poupée\n"
 	.string "Lokhlass. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmSnorlaxDoll:
 	.string "Vous avez choisi le prix \n"
-	.string "Poupee Ronflex. C'est bien cela?$"
+	.string "Poupée Ronflex. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmVenusaurDoll:
 	.string "Vous avez choisi le prix Poup.\n"
@@ -519,7 +519,7 @@ BattleFrontier_ExchangeServiceCorner_Text_ConfirmCharizardDoll:
 	.string "Dracaufeu. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmBlastoiseDoll:
-	.string "Vous avez choisi le prix Poupee\n"
+	.string "Vous avez choisi le prix Poupée\n"
 	.string "Tortank. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmEonTicket:
@@ -609,8 +609,8 @@ BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls:
 	.string "Oh, ce que c'est beau!\n"
 	.string "J'aimerais tout avoir!\l"
 	.string "Les jolis Coussins!\l"
-	.string "Les grosses Poupees!\l"
-	.string "Les petites Poupees!\l"
+	.string "Les grosses Poupées!\l"
+	.string "Les petites Poupées!\l"
 	.string "J'aimerais tout avoir!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant:

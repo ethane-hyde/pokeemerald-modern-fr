@@ -234,7 +234,7 @@ RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp:
 	.string "Il y a une carte de la région de Hoenn.\p"
 	.string "Tu pourras facilement voir où se\n"
 	.string "situent Myokara et Poivressel.\p"
-	.string "A propos, j'ai entendu dire que des\n"
+	.string "À propos, j'ai entendu dire que des\n"
 	.string "criminels, Magma ou Aqua je crois,\p"
 	.string "causeraient des problèmes un\n"
 	.string "peu partout.\p"

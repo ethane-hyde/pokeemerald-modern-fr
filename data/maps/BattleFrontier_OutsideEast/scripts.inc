@@ -248,10 +248,10 @@ BattleFrontier_OutsideEast_Text_BattleArenaSign:
 BattleFrontier_OutsideEast_Text_BattlePyramidSign:
 	.string "Pyramide de Combat\n"
 	.string "“Découvrez l'aventure du Combat\l"
-	.string "Quete!”$"
+	.string "Quête!”$"
 
 BattleFrontier_OutsideEast_Text_RankingHallSign:
-	.string "Hall DE Classement\n"
+	.string "Hall de Classement\n"
 	.string "“Jetez un œil aux records des\l"
 	.string "meilleurs!”$"
 
@@ -290,7 +290,7 @@ BattleFrontier_OutsideEast_Text_PutTogetherUltimateTeam:
 	.string "Je n'ai pas dormi depuis une semaine,\n"
 	.string "mais j'ai réuni une super équipe!\p"
 	.string "Franchement, je ne peux pas perdre.\n"
-	.string "A moi le Dojo de Combat!$"
+	.string "À moi le Dojo de Combat!$"
 
 BattleFrontier_OutsideEast_Text_DidScottBringYouHere:
 	.string "Tu es ici grâce à Scott?\n"
@@ -325,7 +325,7 @@ BattleFrontier_OutsideEast_Text_OnceBeatGymLeader:
 	.string "remettre!?!$"
 
 BattleFrontier_OutsideEast_Text_FastOnBikeAndBattles:
-	.string "Sur mon Velo, je suis rapide.\n"
+	.string "Sur mon Vélo, je suis rapide.\n"
 	.string "Aux combats aussi!\p"
 	.string "Je gagne mes combats en un clin\n"
 	.string "d'œil!$"
@@ -343,7 +343,7 @@ BattleFrontier_OutsideEast_Text_GoRackUpSomeWinsForDaddy:
 BattleFrontier_OutsideEast_Text_HeardPrettyGirlAtBattleArena:
 	.string "Je viens de très loin, j'avais entendu\n"
 	.string "dire qu'il y avait une jolie fille au Dojo\l"
-	.string "DE Combat.\p"
+	.string "De Combat.\p"
 	.string "Tu sais ce que j'ai trouvé à\n"
 	.string "la place?\p"
 	.string "Un ramassis de fanas d'arts\n"
@@ -377,20 +377,20 @@ BattleFrontier_OutsideEast_Text_GotWipedOut:
 BattleFrontier_OutsideEast_Text_ToughTrainerInBattleTower:
 	.string "Cet homme a dû se battre contre un\n"
 	.string "Dresseur horriblement fort à la Tour\l"
-	.string "DE Combat.\p"
+	.string "De Combat.\p"
 	.string "Et maintenant, regarde-le…\p"
-	.string "Si tu décides d'aller à la Tour DE\n"
+	.string "Si tu décides d'aller à la Tour de\n"
 	.string "Combat, fais bien attention.$"
 
 BattleFrontier_OutsideEast_Text_EnoughBattlePointsForDoll:
 	.string "Chouette!\n"
 	.string "J'ai enfin assez de Points de Combat!\p"
 	.string "Je pense que je vais les échanger\n"
-	.string "contre une autre Poupee!$"
+	.string "contre une autre Poupée!$"
 
 BattleFrontier_OutsideEast_Text_LikeToHaveNameRecordedHere:
 	.string "Waouh… Alors comme ça, c'est le\n"
-	.string "Hall DE Classement!\p"
+	.string "Hall de Classement!\p"
 	.string "J'aimerais qu'on se souvienne de moi.\n"
 	.string "J'aimerais que mon nom soit inscrit ici.\l"
 	.string "Je veux passer à la postérité!$"
@@ -402,9 +402,9 @@ BattleFrontier_OutsideEast_Text_CanDoAnythingWithYou:
 BattleFrontier_OutsideEast_Text_PowerOfOurLoveWillOvercome:
 	.string "Oh, mon chéri! Tu es formidable!\p"
 	.string "Je ne veux plus attendre!\p"
-	.string "Allons vite dans une Salle DE Combat\n"
+	.string "Allons vite dans une Salle de Combat\n"
 	.string "Multi!\p"
-	.string "Si nous allons dans le Salon DE\n"
+	.string "Si nous allons dans le Salon de\n"
 	.string "Combat ensemble, ils vont tous trembler\l"
 	.string "devant la force de notre amour.\p"
 	.string "Ils vont tous s'effondrer comme des\n"

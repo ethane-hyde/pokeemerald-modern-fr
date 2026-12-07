@@ -307,7 +307,7 @@ EverGrandeCity_ChampionsRoom_Movement_BirchArrives:
 
 EverGrandeCity_ChampionsRoom_Text_IntroSpeech:
 	.string "Marc: Bienvenue, {PLAYER}{KUN}.\p"
-	.string "A propos de l'incident d'Atalanopolis…\n"
+	.string "À propos de l'incident d'Atalanopolis…\n"
 	.string "Réussir à mettre un terme à cette\l"
 	.string "crise par tes propres moyens…\p"
 	.string "Oups!\p"
@@ -435,7 +435,7 @@ EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
 	.string "… … … … … … … …\n"
 	.string "{PLAYER}{KUN}, tu as enfin réussi!\p"
 	.string "Quand j'ai su que tu avais battu ton\n"
-	.string "propre père à l'Arène de Clementi,\l"
+	.string "propre père à l'Arène de Clémenti,\l"
 	.string "je me suis dit que tu avais une chance…\p"
 	.string "Mais réaliser que tu es maintenant\n"
 	.string "le Maître!\p"
@@ -456,8 +456,8 @@ EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe:
 
 EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside:
 	.string "Marc: Je suis désolé, mais…\p"
-	.string "A partir d'ici, seuls les Dresseurs\n"
-	.string "devenus Maitres peuvent entrer.\p"
+	.string "À partir d'ici, seuls les Dresseurs\n"
+	.string "devenus Maîtres peuvent entrer.\p"
 	.string "Tu vas devoir attendre à l'extérieur\n"
 	.string "avec le Professeur.$"
 

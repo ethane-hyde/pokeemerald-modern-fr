@@ -1004,7 +1004,7 @@ MauvilleCity_GameCorner_Text_CantCarryAnyMore:
 
 MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne:
 	.string "Je me suis trompée. J'ai deux fois\n"
-	.string "la même Poupee.\p"
+	.string "la même Poupée.\p"
 	.string "Tu en veux une?$"
 
 MauvilleCity_GameCorner_Text_HereYouGo2:

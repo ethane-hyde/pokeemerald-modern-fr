@@ -30,7 +30,7 @@ AbandonedShip_CaptainsOffice_Text_NoSuccessFindingScanner:
 
 AbandonedShip_CaptainsOffice_Text_OhCanYouDeliverScanner:
 	.string "Oh, c'est un Scanner!\p"
-	.string "Ecoute, je peux te demander d'apporter\n"
+	.string "Écoute, je peux te demander d'apporter\n"
 	.string "ça au Capt. Poupe?\p"
 	.string "Je voudrais continuer d'examiner ce\n"
 	.string "bateau.$"

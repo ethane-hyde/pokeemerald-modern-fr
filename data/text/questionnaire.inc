@@ -13,7 +13,7 @@ Questionnaire_Text_YouKnowThoseWordsGift::
 	.string "Vous connaissez ces mots?\p"
 	.string "Donc vous devez aussi\n"
 	.string "connaître le Cadeau Myst.\p"
-	.string "A partir de maintenant, vous allez\n"
+	.string "À partir de maintenant, vous allez\n"
 	.string "recevoir des Cadeaux Myst.!$"
 
 Questionnaire_Text_YouCanAccessMysteryGift::
@@ -24,15 +24,15 @@ Questionnaire_Text_YouKnowThoseWordsEvent::
 	.string "Oh, bonjour!\n"
 	.string "Vous connaissez ces mots?\p"
 	.string "Donc vous devez aussi\n"
-	.string "connaître les Evenements Mystere.$"
+	.string "connaître les Évènements Mystère.$"
 
 Questionnaire_Text_YouCanAccessMysteryEvent::
 	.string "Après avoir sauvegardé, vous\n"
-	.string "aurez accès aux Evenements Mystere.$"
+	.string "aurez accès aux Évènements Mystère.$"
 
 MysteryGift_Text_TheresATicketForYou::
 	.string "Merci d'utiliser le système\n"
-	.string "Evenements Mystere.\p"
+	.string "Évènements Mystère.\p"
 	.string "Vous devez être {PLAYER}.\n"
 	.string "Il y a un ticket pour vous.$"
 

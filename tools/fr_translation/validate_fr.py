@@ -344,6 +344,11 @@ def clean_plain_text(body: str) -> str:
     return re.sub(r'\s+', ' ', s).strip()
 
 
+# Anglicismes présents tels quels dans la VF officielle (Easy Chat « Expressions branchées »).
+OFFICIAL_FR_ANGLICISMS = {
+    "has been",
+}
+
 ROUTE_SIGN_RE = re.compile(r'(?:Route \d+\s*)+')
 
 
@@ -351,6 +356,8 @@ def looks_english(body: str) -> bool:
     """Heuristic: returns True if string has clear English markers and no French accents."""
     plain = clean_plain_text(body)
     if len(plain) < 6:
+        return False
+    if plain.lower() in OFFICIAL_FR_ANGLICISMS:
         return False
     # French accents are strong evidence of French (except POKéMON / Café)
     plain_no_poke = re.sub(r'pok[ée](?:mon|dex|nav|ball|bloc)?', '', plain, flags=re.I)

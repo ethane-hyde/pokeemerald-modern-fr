@@ -221,3 +221,32 @@ Colonnes très étroites : libellé à gauche ≤ ~90 px, choix à droite entre 
 | Nurse Joy | Joëlle | `Joëlle express` |
 | Unova | Unys | |
 | Decimal point | Virgule (`x1,5`, `0,5x`) | |
+
+---
+
+## 7. Combat & interface globale (Lot 1 : `battle_message.c`, `strings.c`, Pokédex HGSS, Sac…)
+
+| Anglais | Français retenu | Remarque |
+|---|---|---|
+| Wild X / Foe X | X sauvage / X ennemi | Suffixe ajouté par le code après le surnom (`sText_WildPkmnPrefix`, `sText_FoePkmnPrefix`) |
+| Wild X appeared! Run? | Un X sauvage apparaît! Fuir? | |
+| Gotcha! X was caught! | Et hop! X est attrapé! | Vanille FR |
+| X whited out! | X est hors-jeu! | Vanille FR |
+| Normal Level / Hard Level (Zone de Combat) | Niveau Normal / Niveau Difficile | Remplace « Niv. 50 / Niv. Libre » d'Émeraude ; `Diff.` dans les tableaux serrés |
+| BP (prix) | PCo | `48PCo` |
+| Coins | Jetons | `1000 Jetons`, sans séparateur de milliers |
+| a Fire move (cap. invalide) | une cap. Feu | Buffer de 17 : `Électr.`, `Ténèbr.` |
+| Toggle / Moves (boutons) | Changer / Cap. | Page Stats du Pokédex |
+| Evos / Check / Forms | Évol. / Voir / Formes | |
+| LvlUp to N | Niveau N | `Niv+` = monter d'un niveau (évolutions par amitié, objet tenu, lieu…) |
+| Catch % / Exp. Yield / Hatch Steps / Growth / Friendship | Capt. % / Exp. / Éclosion / Courbe / Amitié | |
+| Growth rates | Rapide / Moyenne / Parabol. / Lente / Erratique / Fluctuante | Noms officiels (Parabolique abrégé) |
+| Egg groups | Monstre / Aqua. ①②③ / Insecte / Aérien / Terrestre / Féerique / Végétal / Humain / Minéral / Amorphe / Métamorph / Dragon | Abrégés pour la colonne |
+| Atk / Def / Spe / Sp.A / Sp.D (Pokédex) | Atq / Déf / Vit / A.Sp / D.Sp | |
+| Stat Editor (titre) | Modif. Stats | 72 px max avant l'icône R |
+| Seen / Own | Vus / Pris | |
+| Exp. Share (objet clé ME) | Multi Exp. | |
+| Outfit Box | Boîte Tenues | |
+| Sound Test | Test sonore | |
+| Tap / Hold (Select) | Bref / Long | Enregistrement d'objet sur Select |
+| Decimal metric (`1.5cm`) | `1,5cm` | Virgule décimale |

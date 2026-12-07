@@ -6,6 +6,7 @@ Checks:
   1. Charmap compliance for all _("...") strings in src/ and .string "..." in data/.
   2. Strict C buffer length limits (species, moves, abilities, items, trainer classes, dex categories).
   3. Region map JSON charmap compliance.
+  4. Optional GBA proportional font pixel-width audit using gFontNormalLatinGlyphWidths from src/fonts.c.
 """
 
 import argparse
@@ -24,7 +25,7 @@ BUFFER_LIMITS = {
     "src/data/text/trainer_class_names.h": ("gTrainerClassNames", 12),
 }
 
-# Constants that expand to 1 byte (or N bytes) in pokeemerald charmap
+# Constants that expand to N bytes in pokeemerald charmap
 MULTI_BYTE_MACROS = {
     "PKMN": 2,
     "POKEBLOCK": 5,
@@ -42,13 +43,42 @@ MULTI_BYTE_MACROS = {
     "EMOJI_TILDE": 1,
 }
 
+# Estimated pixel widths for dynamic placeholder macros (worst-case / typical GBA width)
+MACRO_PIXEL_ESTIMATES = {
+    "PLAYER": 42,       # up to 7 chars (~6px avg)
+    "RIVAL": 36,        # Flora / Brice
+    "STR_VAR_1": 48,
+    "STR_VAR_2": 48,
+    "STR_VAR_3": 48,
+    "B_ATK_NAME_WITH_PREFIX": 72,
+    "B_DEF_NAME_WITH_PREFIX": 72,
+    "B_EFF_NAME_WITH_PREFIX": 72,
+    "B_CURRENT_MOVE": 66,
+    "B_LAST_ITEM": 66,
+    "PKMN": 16,
+    "POKEBLOCK": 35,
+    "LV": 10,
+    "KUN": 0,
+    "CHAN": 0,
+}
+
+# Zero-width control / formatting macros
+ZERO_WIDTH_MACROS = {
+    "COLOR", "HIGHLIGHT", "SHADOW", "COLOR_HIGHLIGHT_SHADOW", "PALETTE",
+    "FONT", "RESET_FONT", "PAUSE", "PAUSE_UNTIL_PRESS", "WAIT_SE",
+    "PLAY_BGM", "ESCAPE", "SHIFT_RIGHT", "SHIFT_DOWN", "FILL_WINDOW",
+    "PLAY_SE", "CLEAR", "SKIP", "CLEAR_TO", "MIN_LETTER_SPACING",
+    "JPN", "ENG", "PAUSE_MUSIC", "RESUME_MUSIC", "DYNAMIC",
+    "RED", "GREEN", "BLUE", "DARK_GRAY", "LIGHT_GRAY", "WHITE",
+    "LIGHT_RED", "LIGHT_GREEN", "LIGHT_BLUE", "TRANSPARENT",
+    "SHADOW_COLOR", "TEXT_SPEED",
+}
+
 
 def load_charmap(charmap_path: Path):
-    """Parse charmap.txt and return (valid_chars, valid_macros)."""
-    valid_chars = set()
+    """Parse charmap.txt and return (char_to_bytes, valid_macros, valid_escapes)."""
+    char_to_bytes = {}
     valid_macros = set()
-
-    # Standard escapes supported by preproc
     valid_escapes = {"n", "l", "p", '"', "\\", "$"}
 
     with charmap_path.open("r", encoding="utf-8") as f:
@@ -56,34 +86,59 @@ def load_charmap(charmap_path: Path):
             line = raw_line.split("@", 1)[0].strip()
             if not line or "=" not in line:
                 continue
-            lhs = line.rsplit("=", 1)[0].strip()
+            lhs, rhs = line.rsplit("=", 1)
+            lhs = lhs.strip()
+            hex_bytes = [int(tok, 16) for tok in rhs.strip().split() if re.fullmatch(r"[0-9A-Fa-f]{2}", tok)]
             if lhs.startswith("'") and lhs.endswith("'"):
                 inner = lhs[1:-1]
                 if inner == "\\'":
-                    valid_chars.add("'")
+                    char_to_bytes["'"] = hex_bytes
                 elif inner == "\\\\":
-                    valid_chars.add("\\")
+                    char_to_bytes["\\"] = hex_bytes
                 elif inner == '\\"':
-                    valid_chars.add('"')
+                    char_to_bytes['"'] = hex_bytes
                 elif inner.startswith("\\"):
                     valid_escapes.add(inner[1:])
                 else:
-                    valid_chars.add(inner)
+                    char_to_bytes[inner] = hex_bytes
             else:
-                # Macro / constant name (e.g. PLAYER, PAUSE, COLOR, PKMN, etc.)
                 valid_macros.add(lhs)
 
-    return valid_chars, valid_macros, valid_escapes
+    return char_to_bytes, valid_macros, valid_escapes
 
 
-def measure_gba_string(text: str, valid_chars: set, valid_macros: set, valid_escapes: set):
+def load_font_widths(fonts_path: Path):
+    """Parse gFontNormalLatinGlyphWidths from src/fonts.c."""
+    if not fonts_path.exists():
+        return []
+    txt = fonts_path.read_text(encoding="utf-8", errors="ignore")
+    m = re.search(r"gFontNormalLatinGlyphWidths\[\]\s*=\s*\{([^}]+)\};", txt, re.S)
+    if not m:
+        return []
+    return [int(x) for x in re.findall(r"\d+", m.group(1))]
+
+
+def measure_gba_string(text: str, char_to_bytes: dict, valid_macros: set, valid_escapes: set, font_widths=None):
     """
-    Validate a pokeemerald string body (inside quotes) and return (byte_len, errors).
+    Validate a pokeemerald string body (inside quotes) and return:
+      (byte_len, max_line_px, widest_segment, errors)
     """
     errors = []
     byte_len = 0
+    cur_px = 0
+    max_px = 0
+    cur_seg = []
+    widest_seg = ""
     i = 0
     n = len(text)
+
+    def flush_line():
+        nonlocal cur_px, max_px, cur_seg, widest_seg
+        if cur_px > max_px:
+            max_px = cur_px
+            widest_seg = "".join(cur_seg)
+        cur_px = 0
+        cur_seg = []
 
     while i < n:
         ch = text[i]
@@ -92,12 +147,16 @@ def measure_gba_string(text: str, valid_chars: set, valid_macros: set, valid_esc
                 errors.append("Dangling backslash at end of string")
                 break
             nxt = text[i + 1]
-            if nxt in valid_escapes:
+            if nxt in ("n", "l", "p"):
+                flush_line()
+                byte_len += 1
+                i += 2
+                continue
+            elif nxt in valid_escapes:
                 byte_len += 1
                 i += 2
                 continue
             elif nxt == "x":
-                # hex escape \xNN
                 byte_len += 1
                 i += 4
                 continue
@@ -119,39 +178,45 @@ def measure_gba_string(text: str, valid_chars: set, valid_macros: set, valid_esc
                 and not macro_name.startswith("0x")
                 and not macro_name.isdigit()
             ):
-                # Some dynamic/special macros like COLOR, SHADOW, HIGHLIGHT, PAUSE, CLEAR_TO, etc.
-                # are in charmap.txt; flag unknown ones.
                 errors.append(f"Unknown macro {{{macro_content}}}")
             byte_len += MULTI_BYTE_MACROS.get(macro_name, 1)
+            if macro_name not in ZERO_WIDTH_MACROS:
+                cur_px += MACRO_PIXEL_ESTIMATES.get(macro_name, 6)
+                cur_seg.append("{" + macro_content + "}")
             i = end + 1
             continue
         elif ch == "$":
-            # String terminator in .inc files
             i += 1
             continue
         else:
-            if ch not in valid_chars:
+            if ch not in char_to_bytes:
                 errors.append(f"Invalid charmap character: {ch!r} (U+{ord(ch):04X})")
+                cur_px += 6
+            else:
+                if font_widths:
+                    for b in char_to_bytes[ch]:
+                        cur_px += font_widths[b] if b < len(font_widths) else 6
+                else:
+                    cur_px += 6
+            cur_seg.append(ch)
             byte_len += 1
             i += 1
 
-    return byte_len, errors
+    flush_line()
+    return byte_len, max_px, widest_seg, errors
 
 
-C_STRING_RE = re.compile(r'_\(\s*"((?:[^"\\]|\\.)*)"\s*\)')
 ASM_STRING_RE = re.compile(r'^\s*\.string\s+"((?:[^"\\]|\\.)*)"')
 
 
 def extract_c_strings(content: str):
     """Yield (line_no, string_body) for all _(...) strings, handling multi-line concatenation."""
-    # Handle _("line1"\n "line2") by finding _( and collecting adjacent string literals
     idx = 0
     n = len(content)
     while True:
         pos = content.find("_(", idx)
         if pos == -1:
             break
-        # Make sure it's not part of an identifier like foo_(
         if pos > 0 and (content[pos - 1].isalnum() or content[pos - 1] == "_"):
             idx = pos + 2
             continue
@@ -189,44 +254,59 @@ def extract_c_strings(content: str):
         idx = max(j, pos + 2)
 
 
-def validate_file(filepath: Path, valid_chars, valid_macros, valid_escapes):
-    """Return list of error strings for a single file."""
+def validate_file(filepath: Path, char_to_bytes, valid_macros, valid_escapes, font_widths=None, max_px=None):
+    """Return (errors, width_warnings) for a single file."""
     errors = []
+    warnings = []
     rel = filepath.relative_to(REPO_ROOT).as_posix()
     try:
         text = filepath.read_text(encoding="utf-8")
     except UnicodeDecodeError as e:
-        return [f"{rel}: UTF-8 decode error: {e}"]
+        return [f"{rel}: UTF-8 decode error: {e}"], []
 
     if filepath.suffix in (".c", ".h"):
         for line_no, body in extract_c_strings(text):
-            _, errs = measure_gba_string(body, valid_chars, valid_macros, valid_escapes)
+            _, line_px, widest, errs = measure_gba_string(body, char_to_bytes, valid_macros, valid_escapes, font_widths)
             for err in errs:
                 errors.append(f"{rel}:{line_no}: {err} | {body[:60]!r}")
+            if max_px and line_px > max_px:
+                warnings.append(f"{rel}:{line_no}: {line_px}px > {max_px}px | {widest[:60]!r}")
     elif filepath.suffix in (".inc", ".s"):
-        for line_no, line in enumerate(text.splitlines(), 1):
-            m = ASM_STRING_RE.match(line)
-            if m:
-                body = m.group(1)
-                _, errs = measure_gba_string(body, valid_chars, valid_macros, valid_escapes)
-                for err in errs:
-                    errors.append(f"{rel}:{line_no}: {err} | {body[:60]!r}")
+        lines = text.splitlines()
+        i = 0
+        while i < len(lines):
+            m = ASM_STRING_RE.match(lines[i])
+            if not m:
+                i += 1
+                continue
+            start_line = i + 1
+            parts = []
+            while i < len(lines):
+                ms = ASM_STRING_RE.match(lines[i])
+                if ms:
+                    parts.append(ms.group(1))
+                    i += 1
+                else:
+                    break
+            body = "".join(parts)
+            _, line_px, widest, errs = measure_gba_string(body, char_to_bytes, valid_macros, valid_escapes, font_widths)
+            for err in errs:
+                errors.append(f"{rel}:{start_line}: {err} | {body[:60]!r}")
+            if max_px and line_px > max_px:
+                warnings.append(f"{rel}:{start_line}: {line_px}px > {max_px}px | {widest[:60]!r}")
 
-    return errors
+    return errors, warnings
 
 
-def validate_fixed_buffers(valid_chars, valid_macros, valid_escapes):
+def validate_fixed_buffers(char_to_bytes, valid_macros, valid_escapes):
     """Validate strict C array buffer sizes."""
     errors = []
-
-    # 1. Simple indexed tables: [KEY] = _("...")
     entry_re = re.compile(r'\[\s*([A-Z0-9_]+)\s*\]\s*=\s*_\("((?:[^"\\]|\\.)*)"\)')
     for rel, (table_name, max_len) in BUFFER_LIMITS.items():
         path = REPO_ROOT / rel
         if not path.exists():
             continue
         text = path.read_text(encoding="utf-8")
-        # Restrict to table_name block if abilities.h (which also has descriptions)
         start = text.find(table_name)
         if start == -1:
             continue
@@ -237,33 +317,31 @@ def validate_fixed_buffers(valid_chars, valid_macros, valid_escapes):
         base_line = text.count("\n", 0, start) + 1
         for m in entry_re.finditer(block):
             key, body = m.group(1), m.group(2)
-            byte_len, _ = measure_gba_string(body, valid_chars, valid_macros, valid_escapes)
+            byte_len, _, _, _ = measure_gba_string(body, char_to_bytes, valid_macros, valid_escapes)
             if byte_len > max_len:
                 line_no = base_line + block.count("\n", 0, m.start())
                 errors.append(
                     f"{rel}:{line_no}: BUFFER OVERFLOW {key} = {body!r} ({byte_len} > {max_len})"
                 )
 
-    # 2. src/data/items.h: .name = _("...") <= 14
     items_path = REPO_ROOT / "src/data/items.h"
     if items_path.exists():
         text = items_path.read_text(encoding="utf-8")
         for m in re.finditer(r'\.name\s*=\s*_\("((?:[^"\\]|\\.)*)"\)', text):
             body = m.group(1)
-            byte_len, _ = measure_gba_string(body, valid_chars, valid_macros, valid_escapes)
+            byte_len, _, _, _ = measure_gba_string(body, char_to_bytes, valid_macros, valid_escapes)
             if byte_len > 14:
                 line_no = text.count("\n", 0, m.start()) + 1
                 errors.append(
                     f"src/data/items.h:{line_no}: BUFFER OVERFLOW item name {body!r} ({byte_len} > 14)"
                 )
 
-    # 3. src/data/pokemon/pokedex_entries.h: .categoryName = _("...") <= 11
     dex_path = REPO_ROOT / "src/data/pokemon/pokedex_entries.h"
     if dex_path.exists():
         text = dex_path.read_text(encoding="utf-8")
         for m in re.finditer(r'\.categoryName\s*=\s*_\("((?:[^"\\]|\\.)*)"\)', text):
             body = m.group(1)
-            byte_len, _ = measure_gba_string(body, valid_chars, valid_macros, valid_escapes)
+            byte_len, _, _, _ = measure_gba_string(body, char_to_bytes, valid_macros, valid_escapes)
             if byte_len > 11:
                 line_no = text.count("\n", 0, m.start()) + 1
                 errors.append(
@@ -273,7 +351,7 @@ def validate_fixed_buffers(valid_chars, valid_macros, valid_escapes):
     return errors
 
 
-def validate_region_map_json(valid_chars, valid_macros, valid_escapes):
+def validate_region_map_json(char_to_bytes, valid_macros, valid_escapes):
     errors = []
     path = REPO_ROOT / "src/data/region_map/region_map_sections.json"
     if not path.exists():
@@ -283,7 +361,7 @@ def validate_region_map_json(valid_chars, valid_macros, valid_escapes):
         name = entry.get("name", "")
         if not name:
             continue
-        _, errs = measure_gba_string(name, valid_chars, valid_macros, valid_escapes)
+        _, _, _, errs = measure_gba_string(name, char_to_bytes, valid_macros, valid_escapes)
         for err in errs:
             errors.append(f"region_map_sections.json ({entry.get('map_section')}): {err} | {name!r}")
     return errors
@@ -293,14 +371,26 @@ def main():
     parser = argparse.ArgumentParser(description="Validate Modern Emerald FR translation.")
     parser.add_argument("--strict", action="store_true", help="Exit 1 if any error is found.")
     parser.add_argument("--file", type=str, help="Validate a single file relative to repo root.")
+    parser.add_argument(
+        "--max-px",
+        type=int,
+        default=0,
+        help="Warn on lines wider than N pixels using gFontNormalLatinGlyphWidths (e.g. 208 for dialogue boxes).",
+    )
     args = parser.parse_args()
 
-    valid_chars, valid_macros, valid_escapes = load_charmap(REPO_ROOT / "charmap.txt")
+    char_to_bytes, valid_macros, valid_escapes = load_charmap(REPO_ROOT / "charmap.txt")
+    font_widths = load_font_widths(REPO_ROOT / "src/fonts.c") if args.max_px else None
     all_errors = []
+    all_warnings = []
 
     if args.file:
         target = REPO_ROOT / args.file
-        all_errors.extend(validate_file(target, valid_chars, valid_macros, valid_escapes))
+        errs, warns = validate_file(
+            target, char_to_bytes, valid_macros, valid_escapes, font_widths, args.max_px or None
+        )
+        all_errors.extend(errs)
+        all_warnings.extend(warns)
     else:
         for root_dir in ("src", "data"):
             base = REPO_ROOT / root_dir
@@ -308,9 +398,20 @@ def main():
                 for fname in filenames:
                     if fname.endswith((".c", ".h", ".inc", ".s")):
                         fpath = Path(dirpath) / fname
-                        all_errors.extend(validate_file(fpath, valid_chars, valid_macros, valid_escapes))
-        all_errors.extend(validate_fixed_buffers(valid_chars, valid_macros, valid_escapes))
-        all_errors.extend(validate_region_map_json(valid_chars, valid_macros, valid_escapes))
+                        errs, warns = validate_file(
+                            fpath, char_to_bytes, valid_macros, valid_escapes, font_widths, args.max_px or None
+                        )
+                        all_errors.extend(errs)
+                        all_warnings.extend(warns)
+        all_errors.extend(validate_fixed_buffers(char_to_bytes, valid_macros, valid_escapes))
+        all_errors.extend(validate_region_map_json(char_to_bytes, valid_macros, valid_escapes))
+
+    if all_warnings:
+        print(f"Found {len(all_warnings)} pixel-width warning(s) (> {args.max_px}px):")
+        for w in all_warnings[:50]:
+            print(f"  [WARN]  {w}")
+        if len(all_warnings) > 50:
+            print(f"  ... and {len(all_warnings) - 50} more.")
 
     if all_errors:
         print(f"Found {len(all_errors)} validation error(s):")

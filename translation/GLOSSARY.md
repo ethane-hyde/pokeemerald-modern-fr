@@ -32,7 +32,7 @@ Ce glossaire fige les choix terminologiques récurrents du projet afin d'assurer
 | Nature | Nature | |
 | Party | Équipe | Pokémon actuellement transportés |
 | Poké Mart | Boutique Pokémon | |
-| Pokéblock | Pokébloc (`{POKEBLOCK}`) | Utiliser la macro quand présente |
+| Pokéblock | Pokébloc / Pokéblocs | Texte brut (ne plus utiliser `{POKEBLOCK}`, qui rend le glyphe anglais `POKéBLOCK`) ; `BoîtePokébloc` dans `items.h` |
 | Pokédex | Pokédex | Graphie officielle |
 | Pokémon Center | Centre Pokémon | Graphie officielle |
 | PokéNav | PokéNav | Graphie officielle Hoenn |

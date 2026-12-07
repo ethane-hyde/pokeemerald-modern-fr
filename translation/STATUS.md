@@ -21,7 +21,7 @@
 | **Phase 3 — Import vanille FR (casse mixte)** | Import complet depuis `kleeenexfeu/pokeemerald-french` (rejet de tout texte EN + normalisation casse mixte) : **7 679** dialogues `data/` (361 fichiers) + **4 059** chaînes `src/` (53 fichiers) + **1 485** noms (Dresseurs, Zone de Combat, Tente, Concours, Baies, Décorations) | `traduit, à valider en jeu` |
 | **Phase 4 — Données Pokémon FR** | Espèces (462), capacités (375 + desc.), talents (81 + desc.), natures (25), types (19), classes Dresseurs (Meneurs de Zone vérifiés VF), objets + desc., Pokédex (435), carte Hoenn + 4 lieux ME | `traduit, à valider en jeu` |
 | **Phase 5 — Delta inédit Modern Emerald** | Chaînes inédites/modifiées `src/` (Lots 1 à 3) + **591** labels restants `data/` (Lot 4, mesurés par `--audit-en`) | `à traduire` (Lots 1 et 2 traduits, à valider en jeu) |
-| **Phase 6 — Graphismes & Playtest** | 23 badges types/concours FR + badge `FÉE`, écran titre, compilation finale, playtest mGBA & patch `.bps` (Lot 5) | `à traduire` |
+| **Phase 6 — Graphismes & Playtest** | Badges types/concours FR + badge `FÉE`, écran titre, écran de nom, outillage patch `.bps` (Lot 5) ; reste : écrans Résumé/Équipe/Sac, playtest final | `en cours` |
 
 ---
 
@@ -136,9 +136,14 @@ Principaux fichiers concernés :
 
 | Élément | Détail | Statut |
 |---|---|---|
-| `graphics/types/*.png` (22 badges vanilles + concours) | Importer versions FR (`kleeenexfeu/pokeemerald-french`) | `à traduire` |
-| `graphics/types/fairy.png` | Créer le badge **`FÉE`** (palette et dimensions GBA) | `à traduire` |
-| `graphics/battle_interface/move_type_icons_battle.png` | Mettre à jour la planche de badges combat | `à traduire` |
-| Écran titre (`emerald_version.png`, `press_start.png`) | Vérifier / localiser en FR | `à traduire` |
-| Validation finale (`--strict --audit-en --fail-on-en --check-caps`) | 0 erreur, 0 anglais restant, 0 CAPS 3G | `à traduire` |
-| Compilation `make modern` & patch `.bps` | Vérifier build CI vert et playtest complet sur mGBA | `à traduire` |
+| `graphics/types/*.png` (18 badges types + `???` + 5 concours) | Versions FR importées de `kleeenexfeu/pokeemerald-french` (`INSECT`, `TENEBR`, `GRACE`, `ROBUS.`…) | `validé en jeu` (Résumé : `NORMAL`, `GRACE`, `ROBUS.`) |
+| `graphics/types/fairy.png` | Badge **`FÉE`** créé (glyphes de `FEU`, É accentué, palette rose d'origine) | `validé en jeu` (Résumé, option *Type Fée : Moderne*) |
+| `graphics/battle_interface/move_type_icons_battle.png` | Planche de combat régénérée avec les 19 libellés FR (fond bicolore d'origine conservé) | `validé en jeu` (`PLANTE`, `POISON`) |
+| Écran titre (`press_start.png`) | « APPUYEZ SUR START » (tuiles FR officielles), version `v3.6.1` conservée | `validé en jeu` |
+| Écran titre (`emerald_version.png`) | Logo « Modern Emerald » conservé (nom du projet) | `ignoré (choix projet)` |
+| Écran de nom (`graphics/naming_screen/`) | `MAJ.` / `min.` / `autres`, `RET.` + `BOUTON B`, `OK` + `START` | `validé en jeu` |
+| Écran Résumé (`graphics/summary_screen/tiles.png`) | `PROFILE`, `ABILITY`, `TRAINER MEMO`, `ITEM`, `RIBBON`, `STATS`, `EXP`, `MOVES`, `EFFECT`, `DESCRIPTION`, `IVS`/`EVS` : jeu de tuiles modifié par Modern Emerald, à redessiner (termes modernes : `TALENT`, `MÉMO DRESSEUR`…) | `à traduire` |
+| Équipe (`graphics/party_menu/bg.png`) et Sac (`graphics/bag/menu.png`) | Invites `SEL◆ORDER` et `STA◆Sort` ajoutées par Modern Emerald | `à traduire` |
+| Patch `.bps` | `tools/fr_translation/make_patch.sh` + `bps.py`, workflow `patch.yml` ; patch vérifié à l'octet près (`bps.py` et moteur BPS de mGBA). Voir [PATCH.md](PATCH.md) | `terminé` |
+| Validation finale (`--strict --audit-en --fail-on-en --check-caps`) | 0 erreur, 0 anglais restant, 0 CAPS 3G | `à faire après Lots 1, 3, 4` |
+| Playtest complet mGBA | Méthode et parcours dans [PATCH.md §4](PATCH.md) | `à faire après Lots 1, 3, 4` |

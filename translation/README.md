@@ -38,4 +38,5 @@ Ce dossier regroupe les règles, le glossaire, les sources de référence et le 
 - [Glossaire](GLOSSARY.md) — terminologie Pokémon officielle, noms de Hoenn, mécaniques *Modern Emerald* et abréviations C
 - [Sources et priorité](SOURCES.md) — hiérarchie des dépôts et bases françaises utilisées
 - [Suivi de la traduction](STATUS.md) — avancement fichier par fichier et découpage en lots
+- [Patch `.bps` et méthode de test mGBA](PATCH.md) — production du patch, application, parcours de playtest
 - [Notice IA de reprise](AI_HANDOFF.md) — consignes prêtes à l'emploi pour reprendre la traduction dans une nouvelle session

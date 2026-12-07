@@ -79,27 +79,28 @@ RustboroCity_Flat1_2F_EventScript_PokeDoll::
 	end
 
 RustboroCity_Flat1_2F_Text_ComingUpWithMealsIsHard:
-	.string "Oh, it's so hard every day…\p"
-	.string "What's hard?\n"
-	.string "You need to ask?\p"
-	.string "It's trying to figure out what to\n"
-	.string "make for meals every day.\p"
-	.string "It really isn't easy coming up with\n"
-	.string "meals every day.$"
+	.string "Oh, c'est chaque jour si difficile…\p"
+	.string "Ce qui est difficile?\n"
+	.string "Tu me le demandes?\p"
+	.string "Tous les jours, je dois décider ce que\n"
+	.string "je vais préparer pour le repas.\p"
+	.string "C'est vraiment pas facile de trouver\n"
+	.string "des idées différentes chaque jour.$"
 
 RustboroCity_Flat1_2F_Text_HelloDoYouKnowFunnyPhrase:
-	.string "Oh, hello!\n"
-	.string "Welcome to the PEPPER household.\p"
-	.string "I have a question for you.\n"
-	.string "Have you ever baby-sat?\p"
-	.string "You see, I'm a new father, so raising\n"
-	.string "a child is all new to me.\p"
-	.string "And I have a problem. My daughter\n"
-	.string "WALDA doesn't laugh enough.\p"
-	.string "I think she'd laugh for me if I told\n"
-	.string "her something funny.\p"
-	.string "Do you know of a funny word or\n"
-	.string "phrase you can tell me?$"
+	.string "Oh, bonjour!\n"
+	.string "Bienvenue chez les BOFOND.\p"
+	.string "J'ai une question à te poser. As-tu\n"
+	.string "déjà fait du baby-sitting?\p"
+	.string "Tu vois, je viens d'être papa, alors\n"
+	.string "élever un enfant est quelque chose\l"
+	.string "de nouveau pour moi.\p"
+	.string "Et j'ai un problème, ma fille BERCIA\n"
+	.string "ne rit pas beaucoup.\p"
+	.string "Je pense qu'elle rirait plus si je lui\n"
+	.string "disais quelque chose d'amusant.\p"
+	.string "Connaîtrais-tu un mot ou une phrase\n"
+	.string "amusante que je pourrais lui dire?$"
 
 RustboroCity_Flat1_2F_Text_BeenSayingXDoYouKnowBetterPhrase:
 	.string "I've been saying «{STR_VAR_1}»\n"
@@ -108,33 +109,36 @@ RustboroCity_Flat1_2F_Text_BeenSayingXDoYouKnowBetterPhrase:
 	.string "a phrase that might work?$"
 
 RustboroCity_Flat1_2F_Text_WonderfulLetsHearSuggestion:
-	.string "Oh, that's wonderful.\n"
-	.string "So, let's hear it, your suggestion.$"
+	.string "Oh, formidable!\n"
+	.string "Alors donne-moi ta suggestion.$"
 
 RustboroCity_Flat1_2F_Text_OhIsThatRight:
-	.string "Oh, is that right?\p"
-	.string "Well, if you come up with a good\n"
-	.string "suggestion, I'm all ears.$"
+	.string "Oh, vraiment?\p"
+	.string "N'hésite pas à me le dire si tu\n"
+	.string "as une suggestion.$"
 
 RustboroCity_Flat1_2F_Text_LetsGiveItATry2:
-	.string "Ah, I see.\n"
-	.string "Well, let's give it a try, shall we?$"
+	.string "Ah, je vois.\n"
+	.string "Eh bien, nous n'avons plus qu'à essayer.\l"
+	.string "D'accord?$"
 
 RustboroCity_Flat1_2F_Text_OhShesLaughing:
-	.string "{STR_VAR_1}.\n"
-	.string "{STR_VAR_1}.\p"
-	.string "Oh, yes! She's laughing!\n"
-	.string "Oh, I am as delighted as she!$"
+	.string "“{STR_VAR_1}”\n"
+	.string "“{STR_VAR_1}”\p"
+	.string "Oh oui! Elle rigole!\n"
+	.string "Oh, je suis aussi heureux qu'elle!$"
 
 RustboroCity_Flat1_2F_Text_LetsGiveItATry:
-	.string "Ah, I see.\n"
-	.string "Well, let's give it a try, shall we?$"
+	.string "Ah, je vois.\n"
+	.string "Eh bien, nous n'avons plus qu'à essayer.\l"
+	.string "D'accord?$"
 
 RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll:
-	.string "{STR_VAR_1}.\n"
-	.string "{STR_VAR_1}.\p"
-	.string "Hmmm… She's not smiling at all.\n"
-	.string "Maybe WALDA is one serious child…$"
+	.string "“{STR_VAR_1}”\n"
+	.string "“{STR_VAR_1}”\p"
+	.string "Hmmm… Ça n'a pas l'air de fonctionner.\p"
+	.string "Peut-être que BERCIA est juste un\n"
+	.string "bébé trop sérieux…$"
 
 RustboroCity_Flat1_2F_Text_ThinkOfMyOwnPhrase:
 	.string "Oh, so you don't know any good words.\n"
@@ -144,17 +148,18 @@ RustboroCity_Flat1_2F_Text_ThinkOfMyOwnPhrase:
 	.string "Let's see if that will work.$"
 
 RustboroCity_Flat1_2F_Text_ShesNotSmilingAtAll2:
-	.string "{STR_VAR_1}.\n"
-	.string "{STR_VAR_1}.\p"
-	.string "Hmmm… She's not smiling at all.\n"
-	.string "Maybe WALDA is one serious child…$"
+	.string "“{STR_VAR_1}”\n"
+	.string "“{STR_VAR_1}”\p"
+	.string "Hmmm… Ça n'a pas l'air de fonctionner.\p"
+	.string "Peut-être que BERCIA est juste un\n"
+	.string "bébé trop sérieux…$"
 
 RustboroCity_Flat1_2F_Text_OhYouDontKnowAny:
-	.string "Oh, so you don't know any good words.\n"
-	.string "I guess I'll try to amuse her with\l"
-	.string "the saying I used before.\p"
-	.string "Anyways, if you have a good suggestion,\n"
-	.string "don't hesitate in telling me, okay?$"
+	.string "Tu ne connais pas de bons mots alors…\n"
+	.string "Je vais essayer de l'amuser avec les\l"
+	.string "mots que j'utilisais avant.\p"
+	.string "Quoi qu'il en soit, n'hésite pas à me le\n"
+	.string "dire si tu as une suggestion.$"
 
 RustboroCity_Flat1_2F_Text_ThankYouIllGiveYouWallpaper:
 	.string "Thank you!\p"
@@ -174,5 +179,5 @@ RustboroCity_Flat1_2F_Text_ThankYouIllGiveYouWallpaper:
 	.string "wallpaper patterns.$"
 
 RustboroCity_Flat1_2F_Text_ItsAPokemonPlushDoll:
-	.string "It's a POKéMON plush DOLL!$"
+	.string "C'est une POUPEE POKéMON!$"
 

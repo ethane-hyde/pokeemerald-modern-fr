@@ -286,15 +286,15 @@ DewfordTown_Hall_Text_DeepLinkBetweenXAndY:
 
 DewfordTown_Hall_Text_MyHunchWasRight:
 	.string "Oh!\n"
-	.string "So, my hunch was right!\p"
-	.string "I'm one step closer to being hip and\n"
-	.string "happening, yowza!$"
+	.string "J'ai eu une bonne intuition, alors!\p"
+	.string "Je dois être encore branché,\n"
+	.string "yéhé!$"
 
 DewfordTown_Hall_Text_NotEasyToKeepUp:
-	.string "What?!\n"
-	.string "Is that so?!\p"
-	.string "It's not easy for an older fellow like\n"
-	.string "me to keep up with trends!$"
+	.string "Quoi?!?\n"
+	.string "Vraiment?!?\p"
+	.string "Oh, ce n'est pas facile de suivre les\n"
+	.string "modes sans se tromper!$"
 
 DewfordTown_Hall_Text_TVShowAboutTrend:
 	.string "This whole business about\n"
@@ -430,12 +430,12 @@ DewfordTown_Hall_Text_WellBeTrendDuo:
 	.string "Hahahah!$"
 
 DewfordTown_Hall_Text_GiveYouSludgeBomb:
-	.string "For me, SLUDGE BOMB is at the peak\n"
-	.string "of popularity. It's the one.\p"
-	.string "Hunh? You're telling me that you don't\n"
-	.string "know about SLUDGE BOMB?\p"
-	.string "That's outright pitiful.\n"
-	.string "I'll give you one.$"
+	.string "Pour moi, la BOMB-BEURK, c'est le nec\n"
+	.string "plus ultra. Pas de doute possible.\p"
+	.string "Hein? Tu ne sais pas ce que c'est\n"
+	.string "qu'une BOMB-BEURK?\p"
+	.string "C'est carrément dommage.\n"
+	.string "Je t'en donnerai une.$"
 
 DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo:
 	.string "I love SLUDGE BOMB.\p"

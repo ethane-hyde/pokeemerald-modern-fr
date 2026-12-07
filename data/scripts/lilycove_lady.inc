@@ -584,7 +584,8 @@ LilycoveCity_PokemonCenter_1F_Text_TakeQuizChallenge:
 	.string "Pour le gagnant, il y a de fabuleux\nprix à la clé!\pTu veux essayer de répondre aux\nquestions du quiz?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitForAnswer:
-	.string "… … … … … …\n… … … … … …$"
+	.string "… … … … … …\n"
+	.string "… … … … … …$"
 
 LilycoveCity_PokemonCenter_1F_Text_HowBoringBye:
 	.string "Oh, que c'est ennuyeux!\nAu revoir!$"
@@ -603,7 +604,8 @@ LilycoveCity_PokemonCenter_1F_Text_YouGotItRightYouveWonPersonsPrize:
 
 @ Unused
 LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY:
-	.string "{STR_VAR_1} received\none {STR_VAR_2}!$"
+	.string "{STR_VAR_1} received\n"
+	.string "one {STR_VAR_2}!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YourBagIsFilledUp:
 	.string "Oh, ton SAC est plein.\pFais de la place dans ton SAC et\nreviens me voir.$"
@@ -634,7 +636,8 @@ LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizQuestion:
 
 @ Unused
 LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer:
-	.string "Are you going to quit choosing\nyour quiz answer?$"
+	.string "Are you going to quit choosing\n"
+	.string "your quiz answer?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllLookForAChallenger:
 	.string "Merci!\nTu as fait un bon quiz.\pA moi de trouver une personne qui va\nessayer de répondre aux questions!$"

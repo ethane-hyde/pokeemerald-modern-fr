@@ -177,20 +177,21 @@ MauvilleCity_BikeShop_EventScript_ExitAcroHandbook::
 	end
 
 MauvilleCity_BikeShop_Text_RydelGreeting:
-	.string "Well, well, what have we here?\n"
-	.string "A most energetic customer!\p"
-	.string "Me? You may call me RYDEL.\n"
-	.string "I'm the owner of this cycle shop.$"
+	.string "Bon, bon, bon… Qu'est-ce qu'on a là?\n"
+	.string "Un client des plus énergiques!\p"
+	.string "Moi? Tu peux m'appeler RODOLPHE.\n"
+	.string "Je suis le propriétaire de ce magasin\l"
+	.string "de vélos.$"
 
 MauvilleCity_BikeShop_Text_DidYouComeFromFarAway:
-	.string "RYDEL: Your RUNNING SHOES…\n"
-	.string "They're awfully filthy.\p"
-	.string "Did you come from far away?$"
+	.string "RODOLPHE: Tes CHAUSSURES DE SPORT…\n"
+	.string "Elles sont dégoûtantes!\p"
+	.string "Tu viens de loin?$"
 
 MauvilleCity_BikeShop_Text_GuessYouDontNeedBike:
-	.string "RYDEL: Is that right?\p"
-	.string "Then, I guess you have no need for\n"
-	.string "any of my BIKES.$"
+	.string "RODOLPHE: C'est vrai?\p"
+	.string "Alors je suppose que tu n'as pas\n"
+	.string "besoin de mes VELOS.$"
 
 MauvilleCity_BikeShop_Text_GuessYouDontNeedBike2:
 	.string "Rydel: Is that right?\p"
@@ -222,7 +223,7 @@ MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne:
 	.string "So, do you want a Bike?$"
 
 MauvilleCity_BikeShop_Text_ChoseMachBike:
-	.string "{PLAYER} chose the MACH BIKE.$"
+	.string "{PLAYER} choisit le VELO COURSE.$"
 
 MauvilleCity_BikeShop_Text_ChoseAcroBike:
 	.string "{PLAYER} got a Bike.$"
@@ -239,92 +240,91 @@ MauvilleCity_BikeShop_Text_WantToSwitchBikes:
 	.string "R button to change the Bike mode.$"
 
 MauvilleCity_BikeShop_Text_IllSwitchBikes:
-	.string "RYDEL: Okay, no problem!\n"
-	.string "I'll switch BIKES for you!$"
+	.string "RODOLPHE: D'accord, pas de problème!\n"
+	.string "Je t'échange ton VELO contre l'autre.$"
 
 MauvilleCity_BikeShop_Text_ExchangedMachForAcro:
-	.string "{PLAYER} got the MACH BIKE exchanged\n"
-	.string "for an ACRO BIKE.$"
+	.string "{PLAYER} reçoit le VELO CROSS en\n"
+	.string "échange du VELO COURSE.$"
 
 MauvilleCity_BikeShop_Text_ExchangedAcroForMach:
-	.string "{PLAYER} got the ACRO BIKE exchanged\n"
-	.string "for a MACH BIKE.$"
+	.string "{PLAYER} reçoit le VELO COURSE en\n"
+	.string "échange du VELO CROSS.$"
 
 MauvilleCity_BikeShop_Text_HappyYouLikeIt:
-	.string "RYDEL: Good, good!\n"
-	.string "I'm happy that you like it!$"
+	.string "RODOLPHE: Très bien!\n"
+	.string "Content qu'il te convienne!$"
 
 MauvilleCity_BikeShop_Text_OhYourBikeIsInPC:
-	.string "Oh? What happened to that BIKE\n"
-	.string "I gave you?\p"
-	.string "Oh, I get it, you stored it using your PC.\p"
-	.string "Well, take it out of PC storage,\n"
-	.string "and I'll be happy to exchange it!\p"
-	.string "May the wind always be at your back\n"
-	.string "on your adventure!$"
+	.string "Oh? Qu'est-ce qui est arrivé au VELO\n"
+	.string "que je t'avais donné?\p"
+	.string "Ah, je vois! Tu l'as stocké sur ton PC.\p"
+	.string "Bon, sors-le du PC et je te l'échangerai!\p"
+	.string "Que les vents te soient favorables!$"
 
 MauvilleCity_BikeShop_Text_HandbooksAreInBack:
-	.string "I'm learning about BIKES while\n"
-	.string "I work here.\p"
-	.string "If you need advice on how to ride your\n"
-	.string "BIKE, there're a couple handbooks in\l"
-	.string "the back.$"
+	.string "J'apprends beaucoup de choses sur les\n"
+	.string "VELOS depuis que je travaille ici.\p"
+	.string "Si tu as besoin de conseils pour\n"
+	.string "conduire ton vélo, il y a deux ou\l"
+	.string "trois manuels derrière.$"
 
 MauvilleCity_BikeShop_Text_MachHandbookWhichPage:
-	.string "It's a handbook on the MACH BIKE.\p"
-	.string "Which page do you want to read?$"
+	.string "C'est un guide sur le VELO COURSE.\p"
+	.string "Lire quelle page?$"
 
 MauvilleCity_BikeShop_Text_HowToRideMachBike:
-	.string "A BIKE moves in the direction that\n"
-	.string "the + Control Pad is pressed.\p"
-	.string "It will speed up once it gets rolling.\p"
-	.string "To stop, release the + Control Pad.\n"
-	.string "The BIKE will slow to a stop.\p"
-	.string "Want to read a different page?$"
+	.string "Le VELO prend la direction indiquée\n"
+	.string "sur la manette +.\p"
+	.string "Il accélère dès qu'il commence à rouler.\p"
+	.string "Quand la manette + n'est plus utilisée,\n"
+	.string "le VELO ralentit et s'arrête.\p"
+	.string "Lire une autre page?$"
 
 MauvilleCity_BikeShop_Text_HowToTurnMachBike:
-	.string "A MACH BIKE is speedy, but it can't\n"
-	.string "stop very quickly.\p"
-	.string "It gets a little tricky to get around\n"
-	.string "a corner.\p"
-	.string "Release the + Control Pad a little\n"
-	.string "before the corner and slow down.\p"
-	.string "Want to read a different page?$"
+	.string "Le VELO COURSE est rapide, mais il ne\n"
+	.string "s'arrête pas immédiatement.\p"
+	.string "C'est aussi un peu difficile de prendre\n"
+	.string "les virages.\p"
+	.string "Il faut relâcher la manette +\n"
+	.string "et ralentir un peu avant le virage.\p"
+	.string "Lire une autre page?$"
 
 MauvilleCity_BikeShop_Text_SandySlopes:
-	.string "There are small sandy slopes\n"
-	.string "throughout the HOENN region.\p"
-	.string "The loose, crumbly sand makes it\n"
-	.string "impossible to climb normally.\p"
-	.string "But if you have a MACH BIKE, you can\n"
-	.string "zip up a sandy slope.\p"
-	.string "Want to read a different page?$"
+	.string "De petites coulées de sable parsèment\n"
+	.string "toute la région de HOENN.\p"
+	.string "Ce sable fin empêche d'avancer\n"
+	.string "normalement.\p"
+	.string "Mais avec un VELO COURSE, il est\n"
+	.string "possible de gravir un versant de sable.\p"
+	.string "Lire une autre page?$"
 
 MauvilleCity_BikeShop_Text_AcroHandbookWhichPage:
-	.string "It's a handbook on the ACRO BIKE.\p"
-	.string "Which page do you want to read?$"
+	.string "C'est un guide sur le VELO CROSS.\p"
+	.string "Lire quelle page?$"
 
 MauvilleCity_BikeShop_Text_Wheelies:
-	.string "Press the B Button while riding,\n"
-	.string "and the front wheel lifts up.\p"
-	.string "You can zip around with the front\n"
-	.string "wheel up using the + Control Pad.\p"
-	.string "This technique is called a wheelie.\p"
-	.string "Want to read a different page?$"
+	.string "Si vous appuyez sur le bouton B en\n"
+	.string "roulant, la roue avant se soulève.\p"
+	.string "Vous pouvez rouler sur une roue\n"
+	.string "en utilisant la manette +.\p"
+	.string "Cette technique se nomme\n"
+	.string "la roue arrière.\p"
+	.string "Lire une autre page?$"
 
 MauvilleCity_BikeShop_Text_BunnyHops:
-	.string "Keeping the B Button pressed,\n"
-	.string "your BIKE can hop on the spot.\p"
-	.string "This technique is called a bunny hop.\p"
-	.string "You can ride while hopping, too.\p"
-	.string "Want to read a different page?$"
+	.string "En maintenant le bouton B enfoncé,\n"
+	.string "vous pourrez sauter sur des rebords.\p"
+	.string "Cette technique est appelée bunny hop.\p"
+	.string "Vous pouvez aussi avancer en sautant.\p"
+	.string "Lire une autre page?$"
 
 MauvilleCity_BikeShop_Text_Jumps:
-	.string "Press the B Button and the + Control\n"
-	.string "Pad at the same time to jump.\p"
-	.string "Press the + Control Pad to the side\n"
-	.string "to jump sideways.\p"
-	.string "Press it backwards to make the BIKE\n"
-	.string "change directions while jumping.\p"
-	.string "Want to read a different page?$"
+	.string "Appuyez simultanément sur le bouton B\n"
+	.string "et sur la manette + pour faire un saut.\p"
+	.string "Appuyez sur gauche ou droite sur la\n"
+	.string "manette + pour faire un saut latéral.\p"
+	.string "Appuyez sur haut sur la manette + pour\n"
+	.string "changer de direction en sautant.\p"
+	.string "Voir une autre page?$"
 

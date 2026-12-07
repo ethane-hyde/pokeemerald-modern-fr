@@ -225,87 +225,86 @@ SlateportCity_OceanicMuseum_1F_Movement_FamiliarGruntExitNorth:
 	step_end
 
 SlateportCity_OceanicMuseum_1F_Text_WouldYouLikeToEnter:
-	.string "Welcome to the OCEANIC MUSEUM.\p"
-	.string "The entrance fee is ¥50.\n"
-	.string "Would you like to enter?$"
+	.string "Bienvenue au MUSEE OCEANOGRAPHIQUE.\p"
+	.string "L'entrée coûte 50¥.\n"
+	.string "Voulez-vous entrer?$"
 
 SlateportCity_OceanicMuseum_1F_Text_PleaseEnjoyYourself:
-	.string "Please enjoy yourself.$"
+	.string "Bonne visite!$"
 
 SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney:
-	.string "Oh? I'm sorry, but you don't seem to\n"
-	.string "have enough money.$"
+	.string "Oh, désolée, mais vous ne semblez pas\n"
+	.string "avoir suffisamment d'argent.$"
 
 SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup:
-	.string "Oh? You're with that group that\n"
-	.string "went in earlier?\p"
-	.string "You're the only one who's late.\n"
-	.string "You'd better go catch up to them!$"
+	.string "Oh, vous faites partie du groupe qui\n"
+	.string "est entré tout à l'heure?\p"
+	.string "Ils doivent déjà être loin.\n"
+	.string "Vous feriez bien de les rattraper!$"
 
 SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll:
-	.string "We, TEAM AQUA, exist for the good\n"
-	.string "of all!$"
+	.string "Nous, la TEAM AQUA, nous existons \n"
+	.string "pour le bien de tous!$"
 
 SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere:
-	.string "We were told to assemble here,\n"
-	.string "so we did, but…\p"
-	.string "Our BOSS, the linchpin, isn't here.$"
+	.string "On nous a dit de nous regrouper ici,\n"
+	.string "alors on l'a fait, mais…\p"
+	.string "Notre CHEF, le pivot du groupe,\n"
+	.string "n'est pas là.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WouldStuffHereMakeMeRich:
-	.string "If I ripped off the stuff here,\n"
-	.string "would it make me rich?$"
+	.string "Si je piquais tout ce qu'il y a ici,\n"
+	.string "est-ce que ça me rendrait riche?$"
 
 SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds:
-	.string "What I learn here, I can put to use on\n"
-	.string "nefarious deeds…$"
+	.string "Ce que j'apprends ici, je peux m'en\n"
+	.string "servir pour agir de façon infâme…$"
 
 SlateportCity_OceanicMuseum_1F_Text_RustboroBungled:
-	.string "If our goons didn't bungle things\n"
-	.string "in RUSTBORO, we wouldn't be here!$"
+	.string "Si cet imbécile n'avait pas échoué\n"
+	.string "à MEROUVILLE, on n'en serait pas là.$"
 
 SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney:
-	.string "I didn't have ¥50, so it took a long\n"
-	.string "time getting by the receptionist.$"
+	.string "Je n'avais pas les 50¥, alors j'ai dû\n"
+	.string "parlementer avec la réceptionniste.$"
 
 SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
-	.string "I want to learn about the sea and\n"
-	.string "use that knowledge for battling.$"
+	.string "Je veux tirer des enseignements de la\n"
+	.string "mer et m'en servir pour combattre.$"
 
 SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel:
-	.string "I get all giddy and gooey when\n"
-	.string "I see the sea!\p"
-	.string "For me, CAPT. STERN is the number\n"
-	.string "one role model!$"
+	.string "Je suis tout excité quand je vois\n"
+	.string "la mer!\p"
+	.string "Le CAPT. POUPE est un exemple pour moi!$"
 
 SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow:
-	.string "The sea is vast without end, and\n"
-	.string "infinitely deep…\p"
-	.string "There must be many POKéMON that\n"
-	.string "we don't know about.$"
+	.string "La mer est sans limite et d'une\n"
+	.string "infinie profondeur…\p"
+	.string "Il doit y avoir de nombreux POKéMON\n"
+	.string "dont on ignore tout.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WantSeaPokemon:
-	.string "I want a sea POKéMON.\p"
-	.string "I think it would feel cool and nice\n"
-	.string "to hug.$"
+	.string "Je veux un POKéMON de la mer.\p"
+	.string "Je crois que ce serait sympa de le tenir\n"
+	.string "contre moi.$"
 
 SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis:
-	.string "Aiyeeeh!\n"
-	.string "What are you doing here?\p"
-	.string "Me? I'm the TEAM AQUA member\n"
-	.string "you thumped before, remember?\l"
-	.string "Back in RUSTURF TUNNEL?\p"
-	.string "Here, take this!\n"
-	.string "You have to forgive me!$"
+	.string "Héééé!\n"
+	.string "Qu'est-ce que tu fais là?\p"
+	.string "Moi? Je suis le membre de la TEAM AQUA\n"
+	.string "que tu as déjà affronté. Tu t'souviens?\l"
+	.string "C'était dans le TUNNEL MERAZON!\p"
+	.string "Tiens, prends ça!\n"
+	.string "Et pardonne-moi!$"
 
 SlateportCity_OceanicMuseum_1F_Text_HopeINeverSeeYouAgain:
-	.string "That TM, it suits you more than it\n"
-	.string "does me.\p"
-	.string "Hope I never see you again!\n"
-	.string "Wahahaha!$"
+	.string "Cette CT te sera plus utile qu'à moi.\p"
+	.string "J'espère ne jamais te revoir!\n"
+	.string "Ouahahaha!$"
 
 SlateportCity_OceanicMuseum_1F_Text_YouHaveToTakeThis:
-	.string "Awww, come on!\n"
-	.string "You have to take this and let me go!$"
+	.string "Allez, viens!\n"
+	.string "Prends ça et laisse-moi partir!$"
 
 SlateportCity_OceanicMuseum_1F_Text_WhirlpoolExperiment:
 	.string "A blue fluid is spiraling inside\n"
@@ -373,8 +372,8 @@ SlateportCity_OceanicMuseum_1F_Text_FossilDisplay:
 	.string "called a ripple mark.»$"
 
 SlateportCity_OceanicMuseum_1F_Text_DepthMeasuringMachine:
-	.string "A strange machine is rotating under\n"
-	.string "a glass dome.\p"
-	.string "Maybe it's for measuring the depth\n"
-	.string "of something…$"
+	.string "Un engin étrange pivote sous un\n"
+	.string "dôme en verre.\p"
+	.string "Peut-être est-ce pour mesurer la\n"
+	.string "profondeur de quelque chose…$"
 

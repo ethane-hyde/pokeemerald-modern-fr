@@ -238,7 +238,8 @@ MauvilleCity_PokemonCenter_1F_Text_HaveYouAnyLegendaryTales:
 
 @ Unused
 MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale:
-	.string "Incidentally… Would you care to hear\nanother legendary tale?$"
+	.string "Incidentally… Would you care to hear\n"
+	.string "another legendary tale?$"
 
 MauvilleCity_PokemonCenter_1F_Text_NotWorthyOfLegend:
 	.string "Hum…\nJe suis un peu déçu…\pJ'aurais aimé que tu me racontes une\nhistoire digne d'être appelée légende.$"

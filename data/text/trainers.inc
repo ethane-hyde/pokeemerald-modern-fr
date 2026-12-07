@@ -3374,7 +3374,8 @@ Route134_Text_HitoshiIntro:
 	.string "Tu es DRESSEUR de POKéMON.\nLes mots sont inutiles. Agissons!$"
 
 Route134_Text_HitoshiDefeat:
-	.string "… … … … … …\n… … … … … …$"
+	.string "… … … … … …\n"
+	.string "… … … … … …$"
 
 Route134_Text_HitoshiPostBattle:
 	.string "C'est moi qui te défie et c'est moi\nqui perds. J'ai vraiment honte…$"

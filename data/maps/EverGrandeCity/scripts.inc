@@ -26,11 +26,11 @@ EverGrandeCity_EventScript_SetVisitedEverGrande::
 	end
 
 EverGrandeCity_Text_EnteringVictoryRoad:
-	.string "ENTERING VICTORY ROAD$"
+	.string "DEBUT DE LA ROUTE VICTOIRE$"
 
 EverGrandeCity_Text_EnteringPokemonLeague:
-	.string "ENTERING POKéMON LEAGUE\n"
-	.string "CENTER GATE$"
+	.string "ENTREE DE LA LIGUE POKéMON\n"
+	.string "DROIT DEVANT$"
 
 EverGrandeCity_Text_CitySign:
 	.string "EVER GRANDE CITY\p"

@@ -148,8 +148,8 @@ AbandonedShip_HiddenFloorCorridors_Text_Rm6DoorIsLocked:
 	.string "«RM. 6» is painted on the door.$"
 
 AbandonedShip_HiddenFloorCorridors_Text_InsertedKey:
-	.string "{PLAYER} inserted and turned the\n"
-	.string "KEY.\p"
-	.string "The inserted KEY stuck fast,\n"
-	.string "but the door opened.$"
+	.string "{PLAYER} insère et tourne la\n"
+	.string "CLE.\p"
+	.string "La CLE insérée se coince un peu,\n"
+	.string "mais la porte s'ouvre.$"
 

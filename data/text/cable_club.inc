@@ -40,7 +40,8 @@ gText_AwaitingLinkup::
 
 @ Unused
 CableClub_Text_OkayToSaveProgress::
-	.string "Your progress must be saved before\nlinking. Is it okay to save?$"
+	.string "Your progress must be saved before\n"
+	.string "linking. Is it okay to save?$"
 
 CableClub_Text_PleaseEnter:
 	.string "Veuillez entrer.$"
@@ -163,7 +164,8 @@ CableClub_Text_CanMixRecords::
 
 @ Unused
 CableClub_Text_GuideToVariousServices:
-	.string "A guide to the WIRELESS CLUB's\nvarious services.$"
+	.string "A guide to the WIRELESS CLUB's\n"
+	.string "various services.$"
 
 CableClub_Text_CancelSelectedItem::
 	.string "Annuler le MENU sélectionné.$"
@@ -190,7 +192,8 @@ CableClub_Text_UnionRoomAdapterNotConnected:
 
 @ Unused
 CableClub_Text_OhExcuseMe:
-	.string "Oh…\nExcuse me!$"
+	.string "Oh…\n"
+	.string "Excuse me!$"
 
 CableClub_Text_PlayerIsWaiting:
 	.string "On dirait que {STR_VAR_1} est en\ntrain de jouer.\lAllez-y!$"
@@ -227,7 +230,8 @@ MossdeepCity_GameCorner_1F_Text_AllGoodToGo:
 
 @ Unused
 MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain:
-	.string "Are you leaving now?\nDo come again!$"
+	.string "Are you leaving now?\n"
+	.string "Do come again!$"
 
 MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon:
 	.string "Aucun de vos POKéMON ne peut\nparticiper…\pVoulez-vous savoir quels POKéMON\npeuvent participer?$"
@@ -240,7 +244,8 @@ MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed:
 
 @ Unused
 MossdeepCity_GameCorner_1F_Text_RetryPlease:
-	.string "Could you retry this from the start\nagain, please?$"
+	.string "Could you retry this from the start\n"
+	.string "again, please?$"
 
 CableClub_Text_WelcomeWhichDirectCornerRoom:
 	.string "Bienvenue au CLUB SANS FIL\nPOKéMON.\pVous pouvez communiquer avec\nvos amis à partir d'ici.\pA quelle salle voulez-vous\naccéder?$"

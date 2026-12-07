@@ -770,55 +770,55 @@ Route110_TrickHouseEntrance_Text_LeavingOnJourneyNote:
 	.string "me chercher. LE MAITRE DES PIEGES»$"
 
 Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick:
-	.string "For the next time, I'll use this trick,\n"
-	.string "and that scheme, and those ruses…\p"
-	.string "Mufufufu… If I may say so, it's\n"
-	.string "brilliantly difficult, even for me!$"
+	.string "La prochaine fois, j'utiliserai ce truc,\n"
+	.string "cette ruse aussi, et cette feinte…\p"
+	.string "Héhéhéhé… Si je peux me permettre,\n"
+	.string "ça va être super dur, même pour moi!$"
 
 Route110_TrickHouseEntrance_Text_InMidstOfDevisingNewChallenges:
-	.string "Hah? What?!\n"
-	.string "Oh, it's you!\p"
-	.string "I'm in the midst of devising new tricky\n"
-	.string "challenges!\p"
-	.string "It's not too much to ask for a bit more\n"
-	.string "time for me to think, is it now?\l"
-	.string "You wouldn't begrudge me that?\l"
-	.string "Come back in a little while!$"
+	.string "Hein? Quoi?!\n"
+	.string "Oh, c'est toi!\p"
+	.string "Je suis en train de réfléchir à de\n"
+	.string "nouveaux défis astucieux!\p"
+	.string "Tu pourrais quand même me laisser\n"
+	.string "réfléchir encore un peu, tu ne\l"
+	.string "crois pas? C'est la moindre des choses!\l"
+	.string "Reviens me voir plus tard!$"
 
 Route110_TrickHouseEntrance_Text_YoureHereToAcceptReward:
-	.string "Ah, it's you! You're here to accept the\n"
-	.string "reward from before, isn't that right?\l"
-	.string "Yes, right I am!\p"
-	.string "Here!\n"
-	.string "I'll give it to you now!$"
+	.string "Ah, c'est toi! Tu viens chercher\n"
+	.string "la récompense de la dernière fois,\l"
+	.string "n'est-ce pas? Je suis perspicace!\p"
+	.string "Tiens!\n"
+	.string "Je vais te la donner!$"
 
 Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward:
 	.string "Hein? Tu ne viens pas chercher\n"
 	.string "ta récompense?$"
 
 Route110_TrickHouseEntrance_Text_MechadollWhichTent:
-	.string "MECHADOLL 5 I AM!\n"
-	.string "IF REWARD IS NOT TAKEN BY YOU,\l"
-	.string "THEN TRICK MASTER YOU CANNOT FOLLOW.\p"
-	.string "RED TENT OR BLUE TENT,\n"
-	.string "WHICH DO YOU PREFER?$"
+	.string "MECAPOUPEE 5 JE SUIS!\n"
+	.string "SI RECOMPENSE PAS PRISE PAR TOI, ALORS\l"
+	.string "MAITRE DES PIEGES PAS POUVOIR SUIVRE.\p"
+	.string "TENTE ROUGE OU TENTE BLEUE,\n"
+	.string "LAQUELLE TOI PREFERER?$"
 
 Route110_TrickHouseEntrance_Text_ThenFarewell:
 	.string "AU REVOIR DONC.$"
 
 Route110_TrickHouseEntrance_Text_PCFullAgain:
-	.string "YOUR PC STATUS: FULL AGAIN.\n"
-	.string "MEAN, YOU ARE.$"
+	.string "ETAT DU PC: ENCORE PLEIN.\n"
+	.string "C'EST PAS SYMPA.$"
 
 Route110_TrickHousePuzzle_Text_FoundAScroll:
-	.string "{PLAYER} found a scroll.$"
+	.string "{PLAYER} a trouvé un parchemin.$"
 
 Route110_TrickHousePuzzle_Text_MemorizedSecretCode:
-	.string "{PLAYER} memorized the secret code\n"
-	.string "written on the scroll.$"
+	.string "{PLAYER} a mémorisé le code secret écrit\n"
+	.string "sur le parchemin.$"
 
 Route110_TrickHousePuzzle_Text_SecretCodeWrittenOnIt:
-	.string "A secret code is written on it.$"
+	.string "Un code secret est écrit dessus.$"
 
 Route110_TrickHouseEntrance_Text_DoorLockedWriteSecretCodeHere:
 	.string "The door is locked.\p"

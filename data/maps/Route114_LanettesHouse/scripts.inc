@@ -46,18 +46,19 @@ Route114_LanettesHouse_EventScript_PC::
 	end
 
 Route114_LanettesHouse_Text_EverythingClutteredKeepThis:
-	.string "LANETTE: Oh! {PLAYER}{KUN}!\p"
-	.string "I'm sorry everything is so cluttered…\n"
-	.string "When I get engrossed in research,\l"
-	.string "things end up this way…\p"
-	.string "This is embarrassing… Please keep\n"
-	.string "this a secret in exchange for this.$"
+	.string "ANNETTE: Oh! {PLAYER}{KUN}!\p"
+	.string "Je suis désolée. C'est la pagaille. Quand\n"
+	.string "je suis plongée dans mes recherches,\l"
+	.string "je n'ai pas le temps de ranger…\p"
+	.string "C'est très embarrassant… Si tu n'en\n"
+	.string "parles à personne, je te donne ça.$"
 
 Route114_LanettesHouse_Text_OrganizeYourBoxes:
-	.string "May I offer advice about my POKéMON\n"
-	.string "Storage System?\p"
-	.string "You should organize your BOXES so you\n"
-	.string "can tell which POKéMON are in them.$"
+	.string "Je peux te donner un conseil sur mon\n"
+	.string "programme de Gestion de Stocks de\l"
+	.string "POKéMON?\p"
+	.string "Tu peux organiser tes BOITES pour\n"
+	.string "savoir quels POKéMON elles contiennent.$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage1:
 	.string "It's Lanette's research notes.\n"
@@ -68,24 +69,24 @@ Route114_LanettesHouse_Text_ResearchNotesPage1:
 	.string "Keep reading?$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage2:
-	.string "A marking system should be added to\n"
-	.string "make POKéMON easier to organize.\p"
-	.string "The name and wallpaper design of each\n"
-	.string "BOX will be made changeable to please\l"
-	.string "the stored POKéMON.\p"
-	.string "Keep reading?$"
+	.string "Ajouter un système de marquage pour\n"
+	.string "faciliter l'organisation des POKéMON.\p"
+	.string "Le nom et le fond de chaque BOITE\n"
+	.string "pourront être modifiés pour satisfaire\l"
+	.string "les POKéMON stockés.\p"
+	.string "Continuer à lire?$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage3:
-	.string "When storing a POKéMON, it should be\n"
-	.string "sent to the BOX inspected last.\p"
-	.string "If that BOX is full, the received\n"
-	.string "POKéMON is stored in the next BOX.\p"
-	.string "In other words, when a BOX is examined,\n"
-	.string "it is automatically selected as the BOX\l"
-	.string "to which POKéMON are sent.$"
+	.string "Quand un POKéMON est stocké, il est\n"
+	.string "envoyé dans la dernière BOITE ouverte.\p"
+	.string "Si cette BOITE est pleine, le POKéMON\n"
+	.string "reçu sera stocké dans la suivante.\p"
+	.string "En bref, la dernière BOITE ouverte\n"
+	.string "devient la BOITE dans laquelle les\l"
+	.string "POKéMON seront envoyés.$"
 
 Route114_LanettesHouse_Text_ClosedTheNotebook:
-	.string "{PLAYER} closed the notebook.$"
+	.string "{PLAYER} ferme le cahier.$"
 
 Route114_LanettesHouse_Text_EmailFromBill:
 	.string "There's an e-mail from someone on\n"

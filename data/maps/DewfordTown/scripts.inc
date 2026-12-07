@@ -641,9 +641,10 @@ DewfordTown_EventScript_PhraseNotTrendyEnough::
 	end
 
 DewfordTown_Text_TinyIslandCommunity:
-	.string "DEWFORD is a tiny island community.\n"
-	.string "If something gets trendy here,\l"
-	.string "everyone picks up on it right away.$"
+	.string "Le VILLAGE MYOKARA est une petite\n"
+	.string "communauté insulaire.\p"
+	.string "Ici, quand un truc est à la mode,\n"
+	.string "tout le monde se l'arrache.$"
 
 DewfordTown_Text_TownSign:
 	.string "DEWFORD TOWN\n"
@@ -659,59 +660,58 @@ DewfordTown_Text_HallSign:
 	.string "«Everyone's information exchange!»$"
 
 Route104_Text_LandedInDewfordDeliverLetter:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "We've hit land in DEWFORD.\p"
-	.string "I suppose you're off to deliver that\n"
-	.string "LETTER to, who was it now, STEVEN!$"
+	.string "M. MARCO: Oyé!\n"
+	.string "Nous sommes arrivés à MYOKARA.\p"
+	.string "Je suppose que tu vas aller remettre\n"
+	.string "cette LETTRE à ce… comment… PIERRE!$"
 
 DewfordTown_Text_SetSailBackToPetalburg:
-	.string "MR. BRINEY: Have you delivered your\n"
-	.string "LETTER?\p"
-	.string "Or were you meaning to sail back to\n"
-	.string "PETALBURG?$"
+	.string "M. MARCO: As-tu donné ta LETTRE?\p"
+	.string "Ou comptes-tu retourner à CLEMENTI?$"
 
 DewfordTown_Text_PetalburgWereSettingSail2:
-	.string "MR. BRINEY: PETALBURG it is, then!\p"
-	.string "Anchors aweigh!\n"
-	.string "PEEKO, we're setting sail, my darling!$"
+	.string "M. MARCO: Allons-y pour\n"
+	.string "CLEMENTI-VILLE!\p"
+	.string "On lève l'ancre!\n"
+	.string "PIKO, on embarque, mon chou!$"
 
 DewfordTown_Text_GoDeliverIllBeWaiting:
-	.string "MR. BRINEY: Then you go on and deliver\n"
-	.string "the LETTER. I'll be waiting.$"
+	.string "M. MARCO: Alors tu y vas et tu donnes la\n"
+	.string "LETTRE. Je t'attendrai.$"
 
 DewfordTown_Text_BrineyLandedInDewford:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "We've hit land in DEWFORD!\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail again!$"
+	.string "M. MARCO: Oyé!\n"
+	.string "Nous sommes arrivés à MYOKARA!\p"
+	.string "Tu y vas et tu n'auras qu'à me prévenir\n"
+	.string "quand tu voudras repartir en mer!$"
 
 DewfordTown_Text_WhereAreWeBound:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "For you, I'll go out to sea anytime!\p"
-	.string "Now, my friend, where are we bound?$"
+	.string "M. MARCO: Ohé!\n"
+	.string "Pour toi, je sors en mer quand tu veux!\p"
+	.string "Alors, mon camarade, où partons-nous?$"
 
 DewfordTown_Text_PetalburgWereSettingSail:
-	.string "MR. BRINEY: PETALBURG, is it?\p"
-	.string "Anchors aweigh!\n"
-	.string "PEEKO, we're setting sail, my darling!$"
+	.string "M. MARCO: CLEMENTI-VILLE, c'est ça?\p"
+	.string "On lève l'ancre!\n"
+	.string "PIKO, on embarque, mon chou!$"
 
 DewfordTown_Text_SlateportWereSettingSail:
-	.string "MR. BRINEY: SLATEPORT, is it?\p"
-	.string "Anchors aweigh!\n"
-	.string "PEEKO, we're setting sail, my darling!$"
+	.string "M. MARCO: POIVRESSEL, c'est bien ça?\p"
+	.string "On lève l'ancre!\n"
+	.string "PIKO, on embarque, mon chou!$"
 
 DewfordTown_Text_JustTellMeWhenYouNeedToSetSail:
-	.string "MR. BRINEY: You just tell me whenever\n"
-	.string "you need to set sail again!$"
+	.string "M. MARCO: Tu n'auras qu'à me prévenir\n"
+	.string "quand tu auras besoin d'embarquer!$"
 
 DewfordTown_Text_GettingItchToFish:
-	.string "This is a renowned fishing spot.\n"
-	.string "Are you getting the itch to fish?$"
+	.string "C'est un endroit renommé pour la pêche.\n"
+	.string "T'as attrapé le virus de la pêche?$"
 
 DewfordTown_Text_GiveYouOneOfMyRods:
-	.string "I hear you, and I like what\n"
-	.string "you're saying!\p"
-	.string "I'll give you one of my fishing RODS.$"
+	.string "J'ai entendu ce que tu as dit\n"
+	.string "et j'ai apprécié tes paroles!\p"
+	.string "Je te donne une de mes CANNES à pêche.$"
 
 DewfordTown_Text_ThrowInFishingAdvice:
 	.string "And, as an added bonus, I'll even throw\n"
@@ -734,16 +734,16 @@ DewfordTown_Text_ThrowInFishingAdvice:
 	.string "will lose your fishing strike!$"
 
 DewfordTown_Text_ThatsTooBadThen:
-	.string "Oh, is that so?\n"
-	.string "That's too bad, then.$"
+	.string "Ah, c'est comme ça?\n"
+	.string "C'est vraiment dommage.$"
 
 DewfordTown_Text_HowsYourFishing:
 	.string "Yo!\n"
-	.string "How's your fishing?$"
+	.string "Alors, ça va la pêche?$"
 
 DewfordTown_Text_GreatHaulInSomeBigOnes:
-	.string "Is that right! That's great!\n"
-	.string "Haul in some big ones!$"
+	.string "C'est bien! Super!\n"
+	.string "Ramène de grosses prises!$"
 
 DewfordTown_Text_FishingAdvice:
 	.string "Oh, hey, don't get down on yourself!\n"
@@ -811,8 +811,8 @@ DewfordTown_Text_XHuhIThinkYIsCool:
 	.string "is what's real in cool.$"
 
 DewfordTown_Text_HearOfAnyTrendsComeShareWithMe:
-	.string "Well, if you hear of any happening new\n"
-	.string "trends, come share them with me, okay?$"
+	.string "Si tu entends parler de nouvelles\n"
+	.string "modes, viens m'en parler, d'accord?$"
 
 DewfordTown_Text_YeahDefinitionOfInRightNow:
 	.string "Yeah, absolutely right!\p"

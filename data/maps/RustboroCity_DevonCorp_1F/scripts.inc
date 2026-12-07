@@ -81,43 +81,42 @@ RustboroCity_DevonCorp_1F_EventScript_ProductsDisplay::
 	end
 
 RustboroCity_DevonCorp_1F_Text_WelcomeToDevonCorp:
-	.string "Hello and welcome to the DEVON\n"
-	.string "CORPORATION.\p"
-	.string "We're proud producers of items and\n"
-	.string "medicine that enhance your life.$"
+	.string "Bonjour et bienvenue à la DEVON SARL.\p"
+	.string "Nous produisons avec fierté des objets\n"
+	.string "et médicaments qui simplifient la vie.$"
 
 RustboroCity_DevonCorp_1F_Text_StaffGotRobbed:
-	.string "One of our research staff stupidly\n"
-	.string "got robbed of an important parcel.$"
+	.string "Une de nos équipes de chercheurs s'est\n"
+	.string "fait voler un important paquet.$"
 
 RustboroCity_DevonCorp_1F_Text_ThoseShoesAreOurProduct:
-	.string "Hey, those RUNNING SHOES!\n"
-	.string "They're one of our products!\p"
-	.string "It makes me happy when I see someone\n"
-	.string "using something we made.$"
+	.string "Hé, ces CHAUSSURES DE SPORT!\n"
+	.string "Elles sortent de nos ateliers!\p"
+	.string "J'aime constater que ce que nous\n"
+	.string "avons produit sert à quelqu'un.$"
 
 RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright:
-	.string "That stolen parcel…\p"
-	.string "Well, sure it's important, but it's not\n"
-	.string "anything that anyone can use.\p"
-	.string "In my estimation, that robber must not\n"
-	.string "have been very bright.$"
+	.string "Ce paquet qui a été volé…\p"
+	.string "Bien sûr, c'est important, mais ce n'est\n"
+	.string "pas utile à tout le monde.\p"
+	.string "Et d'après mes calculs, le voleur ne\n"
+	.string "doit pas être très intelligent.$"
 
 RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered:
-	.string "It sounds like they've recovered\n"
-	.string "the ripped-off DEVON GOODS.$"
+	.string "Ils ont l'air d'avoir retrouvé le\n"
+	.string "PACK DEVON qui avait été volé.$"
 
 RustboroCity_DevonCorp_1F_Text_OnlyAuthorizedPeopleEnter:
-	.string "I'm sorry, only authorized people\n"
-	.string "are allowed to enter here.$"
+	.string "Désolé, mais seules les personnes\n"
+	.string "autorisées peuvent entrer ici.$"
 
 RustboroCity_DevonCorp_1F_Text_HowCouldWeGetRobbed:
-	.string "It's beyond stupid.\n"
-	.string "How could we get robbed?$"
+	.string "C'est trop bête!\n"
+	.string "Comment a-t-on pu se faire voler?$"
 
 RustboroCity_DevonCorp_1F_Text_YoureAlwaysWelcomeHere:
-	.string "Hi, there!\n"
-	.string "You're always welcome here!$"
+	.string "Bonjour! C'est toujours avec grand\n"
+	.string "plaisir que nous vous accueillons ici!$"
 
 RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay:
 	.string "Samples of rocks and metal are\n"

@@ -107,17 +107,17 @@ MeteorFalls_StevensCave_Text_ArceusEvent2:
 	.string "Fufufu… who knows…$"
 
 MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
-	.string "STEVEN: Oh, wow, {PLAYER}{KUN}.\n"
-	.string "I'm amazed you knew where to find me.\p"
-	.string "Do you, uh…maybe think of me as\n"
-	.string "just a rock maniac?\p"
-	.string "No, that can't be right.\p"
-	.string "We battled alongside each other at\n"
-	.string "the SOOTOPOLIS SPACE CENTER.\p"
-	.string "You should have a very good idea\n"
-	.string "about how good I am.\p"
-	.string "Okay, {PLAYER}{KUN}, if you're going to mount\n"
-	.string "a serious challenge, expect the worst!$"
+	.string "PIERRE: Oh, waouh, {PLAYER}{KUN}. Je suis\n"
+	.string "surpris que tu aies su où me trouver.\p"
+	.string "Est-ce que… tu me considères juste\n"
+	.string "comme un maniaque du type ROCHE?\p"
+	.string "Non, je ne pense pas…\p"
+	.string "Nous nous sommes battus côte à côte\n"
+	.string "au CENTRE SPATIAL d'ALGATIA.\p"
+	.string "Tu dois savoir mieux que quiconque de\n"
+	.string "quelle façon je me bats.\p"
+	.string "OK, {PLAYER}{KUN}, si tu cherches un vrai défi,\n"
+	.string "je suis ton homme!$"
 
 MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst2:
 	.string "Steven: Oh, hey, {PLAYER}{KUN}.\p"
@@ -129,8 +129,8 @@ MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst2:
 	.string "Okay, {PLAYER}{KUN}, let's go for it!$"
 
 MeteorFalls_StevensCave_Text_StevenDefeat:
-	.string "You…\n"
-	.string "I had no idea you'd become so strong…$"
+	.string "Toi… Je ne pensais pas que tu\n"
+	.string "avais progressé à ce point…$"
 
 MeteorFalls_StevensCave_Text_StevenDefeat2:
 	.string "You…\n"

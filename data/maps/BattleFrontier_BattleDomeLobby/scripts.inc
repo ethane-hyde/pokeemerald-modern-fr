@@ -477,9 +477,9 @@ BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge:
 	.string "De Combat, vous devez sauvegarder. OK?$"
 
 BattleFrontier_BattleDomeLobby_Text_WhichLevelMode:
-	.string "The tournament offers two levels\n"
-	.string "of challenge, Normal and Hard.\l"
-	.string "Which is your choice?$"
+	.string "Le tournoi propose deux niveaux de\n"
+	.string "défi: Normal et Difficile.\l"
+	.string "Que choisissez-vous?$"
 
 BattleFrontier_BattleDomeLobby_Text_SelectThreeMons:
 	.string "Veuillez choisir les trois Pokémon que\n"
@@ -496,13 +496,16 @@ BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLv50:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible Pokémon.\p"
-	.string "You must have three different Pokémon.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "Please come see me when you are ready.$"
+	.string "Je regrette!\p"
+	.string "Vous n'avez pas trois Pokémon\n"
+	.string "aptes à participer.\p"
+	.string "Il vous faut trois Pokémon\n"
+	.string "différents.\p"
+	.string "Ils doivent aussi tenir des objets\n"
+	.string "différents.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "Revenez me voir quand vous aurez\n"
+	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleDomeLobby_Text_ShowYouToBattleDome:
 	.string "Veuillez me suivre dans le\n"
@@ -521,8 +524,8 @@ BattleFrontier_BattleDomeLobby_Text_CongratsForWinningTourney:
 
 @ Unused
 BattleFrontier_BattleDomeLobby_Text_HereIsYourPrize:
-	.string "Here is your prize for your Battle\n"
-	.string "Tournament victory.$"
+	.string "Voici votre prix pour votre victoire\n"
+	.string "au Tournoi de Combat.$"
 
 @ Used by Verdanturf Tent
 BattleFrontier_BattleDomeLobby_Text_ReceivedPrize:
@@ -531,9 +534,9 @@ BattleFrontier_BattleDomeLobby_Text_ReceivedPrize:
 
 @ Unused
 BattleFrontier_BattleDomeLobby_Text_BagFullMakeRoom:
-	.string "Oh, your Bag appears to be full.\p"
-	.string "Please make room in your Bag, then come\n"
-	.string "see me.$"
+	.string "Oh, votre Sac semble plein.\p"
+	.string "Faites-y de la place, puis revenez\n"
+	.string "me voir.$"
 
 BattleFrontier_BattleDomeLobby_Text_ThankYouForPlaying:
 	.string "Merci d'avoir joué!$"
@@ -583,20 +586,20 @@ BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge:
 	.string "vous ne pourrez pas reprendre le défi.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLv50:
-	.string "They're the results of the last\n"
-	.string "Normal Level Single Battle Tournament.$"
+	.string "Résultats du dernier Tournoi de\n"
+	.string "Combat Solo, niveau Normal.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLv50:
-	.string "They're the results of the last\n"
-	.string "Normal Level Double Battle Tournament.$"
+	.string "Résultats du dernier Tournoi de\n"
+	.string "Combat Duo, niveau Normal.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLvOpen:
-	.string "They're the results of the last\n"
-	.string "Hard Level Single Battle Tournament.$"
+	.string "Résultats du dernier Tournoi de\n"
+	.string "Combat Solo, niveau Difficile.$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLvOpen:
-	.string "They're the results of the last\n"
-	.string "Hard Level Double Battle Tournament.$"
+	.string "Résultats du dernier Tournoi de\n"
+	.string "Combat Duo, niveau Difficile.$"
 
 BattleFrontier_BattleDomeLobby_Text_LastWinnerWasTough:
 	.string "Tu as assisté au dernier\n"

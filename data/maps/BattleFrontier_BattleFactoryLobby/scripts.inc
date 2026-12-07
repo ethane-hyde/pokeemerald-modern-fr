@@ -358,8 +358,8 @@ BattleFrontier_BattleFactoryLobby_Text_LookForwardToNextVisit:
 	.string "nos participants une prochaine fois.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WhichLevelMode:
-	.string "Which level do you wish to challenge?\n"
-	.string "Normal or Hard?$"
+	.string "Quel niveau choisissez-vous?\n"
+	.string "Normal ou Difficile?$"
 
 BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge:
 	.string "Avant de commencer, votre partie doit\n"
@@ -367,8 +367,8 @@ BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping:
-	.string "Okay, I will hold your Pokémon for\n"
-	.string "safekeeping while you compete.$"
+	.string "Très bien, je vais garder vos Pokémon\n"
+	.string "pendant le défi.$"
 
 BattleFrontier_BattleFactoryLobby_Text_StepThisWay:
 	.string "Suivez-moi, je vous prie.$"
@@ -382,8 +382,8 @@ BattleFrontier_BattleFactoryLobby_Text_ReturnMonsSaveResults:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReturnMons:
-	.string "I will return your Pokémon in exchange\n"
-	.string "for our rental Pokémon.$"
+	.string "Je vous rends vos Pokémon en échange\n"
+	.string "de nos Pokémon de location.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins:
 	.string "Félicitations! Vous avez gagné sept\n"
@@ -391,15 +391,15 @@ BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak:
-	.string "In recognition of your 7-win streak,\n"
-	.string "we award you these Battle Point(s).$"
+	.string "Pour vos 7 victoires d'affilée,\n"
+	.string "nous vous offrons ces Points de Combat.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints:
 	.string "Oh, oh, oh!\p"
-	.string "Your Battle Points are maxed.\p"
-	.string "Please come back after using\n"
-	.string "some Battle Points.$"
+	.string "Vous avez le maximum de Points\n"
+	.string "de Combat.\p"
+	.string "Revenez après en avoir dépensé.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume:
 	.string "Nous vous attendions!\p"
@@ -415,11 +415,11 @@ BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WellReturnMons:
-	.string "We'll return your personal Pokémon.$"
+	.string "Nous allons vous rendre vos Pokémon.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReceivedPrizeItem:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} reçoit le prix:\n"
 	.string "{STR_VAR_1}.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle:
@@ -501,12 +501,12 @@ BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints:
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried:
-	.string "Like, I'm really tough, but I get bored\n"
-	.string "really easily, so I just kept swapping\l"
-	.string "and battling over and over.\p"
-	.string "So anyway, when I kept entering\n"
-	.string "Battle Swap events, I noticed they\l"
-	.string "varied the rental Pokémon.$"
+	.string "Genre, je suis super fort, mais je\n"
+	.string "m'ennuie vite, alors j'échangeais et\l"
+	.string "je combattais encore et encore.\p"
+	.string "Bref, à force de participer aux\n"
+	.string "Combats Échange, j'ai remarqué que\l"
+	.string "les Pokémon de location variaient.$"
 
 BattleFrontier_BattleFactoryLobby_Text_RulesAreListed:
 	.string "Règles du Combat Échange.$"
@@ -547,6 +547,6 @@ BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules:
 	.string "échangez des Pokémon.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules:
-	.string "In the Hard Level, the rental Pokémon\n"
-	.string "and the opposing Trainers' Pokémon\l"
-	.string "are all Level 50 too.$"
+	.string "En niveau Difficile, les Pokémon de\n"
+	.string "location et ceux des adversaires\l"
+	.string "sont aussi tous de niveau 50.$"

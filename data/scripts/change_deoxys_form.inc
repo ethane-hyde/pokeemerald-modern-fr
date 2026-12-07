@@ -98,39 +98,40 @@ ChangeDeoxysForm_End_Nothing_Happened::
 	end
 
 ChangeDeoxysForm_Text_NormalForm:
-	.string "Looks like a {COLOR RED}normal{COLOR DARK_GRAY} meteorite.\n"
-	.string "It has a rough, dry surface.$"
+	.string "On dirait une météorite {COLOR RED}normale{COLOR DARK_GRAY}.\n"
+	.string "Sa surface est rugueuse et sèche.$"
 
 ChangeDeoxysForm_Text_DefenseForm:
-	.string "Looks like a {COLOR RED}sturdy{COLOR DARK_GRAY} meteorite.\n"
-	.string "Seems unbreakeable, like a diamond.$"
+	.string "On dirait une météorite {COLOR RED}solide{COLOR DARK_GRAY}.\n"
+	.string "Elle semble incassable, tel un diamant.$"
 
 ChangeDeoxysForm_Text_AttackForm:
-	.string "Looks like a {COLOR RED}powerful{COLOR DARK_GRAY} meteorite.\n"
-	.string "It's hot to the touch.$"
+	.string "On dirait une météorite {COLOR RED}puissante{COLOR DARK_GRAY}.\n"
+	.string "Elle est brûlante au toucher.$"
 
 ChangeDeoxysForm_Text_SpeedForm:
-	.string "Looks like a {COLOR RED}lightweight{COLOR DARK_GRAY} meteorite.\n"
-	.string "I can lift it very easily!$"
+	.string "On dirait une météorite {COLOR RED}légère{COLOR DARK_GRAY}.\n"
+	.string "Je peux la soulever sans effort!$"
 
 ChangeDeoxysForm_Text_Beginning:
-	.string "Deoxys reacted to the it!$"
+	.string "Deoxys réagit à la météorite!$"
 
 ChangeDeoxysForm_Text_End:
-	.string "I should get going.$"
+	.string "Je devrais y aller.$"
 
 ChangeDeoxysForm_Text_End_Wrong_Pokemon:
-	.string "My Pokémon enjoyed touching the\n"
-	.string "meteorite more than I expected!\p"
-	.string "But nothing happened…\n"
-	.string "I should get going.$"
+	.string "Mon Pokémon a adoré toucher la\n"
+	.string "météorite, plus que je ne le pensais!\p"
+	.string "Mais il ne s'est rien passé…\n"
+	.string "Je devrais y aller.$"
 
 ChangeDeoxysForm_Text_Select:
-	.string "Should I let Deoxys touch\n"
-	.string "the meteorite?$"
+	.string "Laisser Deoxys toucher\n"
+	.string "la météorite?$"
 
 ChangeDeoxysForm_Text_Success:
-	.string "Something has happened to Deoxys!$"
+	.string "Il s'est passé quelque chose\n"
+	.string "avec Deoxys!$"
 
 ChangeDeoxysForm_Movement:
 	emote_question_mark

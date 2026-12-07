@@ -1394,9 +1394,9 @@ LilycoveCity_ContestLobby_Text_ContestReception:
 
 @ Unused
 LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests:
-	.string "Hello!\p"
-	.string "This reception counter is only\n"
-	.string "for 4-player Pokémon Contests.$"
+	.string "Bonjour!\p"
+	.string "Ce guichet est réservé aux Concours\n"
+	.string "Pokémon à quatre joueurs.$"
 
 LilycoveCity_ContestLobby_Text_EnterContest1:
 	.string "Voulez-vous faire participer un de vos\n"
@@ -1594,11 +1594,12 @@ ContestHall_Text_PickUpPrizeAtCounterLater:
 
 @ Unused
 ContestHall_Text_OnlyRegister4Players:
-	.string "I only register four players for\n"
-	.string "Pokémon Contests.\p"
-	.string "If three other players link up, all\n"
-	.string "four may enter the same Contest.\p"
-	.string "Would you like to take part?$"
+	.string "Je n'inscris que les groupes de quatre\n"
+	.string "joueurs aux Concours Pokémon.\p"
+	.string "Si trois autres joueurs se connectent,\n"
+	.string "vous pourrez tous les quatre\l"
+	.string "participer au même Concours.\p"
+	.string "Voulez-vous participer?$"
 
 LilycoveCity_ContestLobby_Text_ProgressWillBeSaved:
 	.string "Avant de débuter un Concours,\n"
@@ -1610,27 +1611,28 @@ LilycoveCity_ContestLobby_Text_ParticipateAnotherTime:
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterContest2:
-	.string "Would you like to enter a Contest?$"
+	.string "Voulez-vous participer à un Concours?$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_Explain4PlayerContest:
-	.string "When four players are ready, connect\n"
-	.string "over a Game Link cable, and register\l"
-	.string "with me, please.\p"
-	.string "Please choose the same Contest\n"
-	.string "as your fellow contestants.\p"
-	.string "The Contest begins as soon as all\n"
-	.string "players register their entry.\p"
-	.string "After that, the usual Contest rules\n"
-	.string "apply.$"
+	.string "Quand les quatre joueurs sont prêts,\n"
+	.string "reliez-vous avec un Câble Link,\l"
+	.string "puis inscrivez-vous auprès de moi.\p"
+	.string "Choisissez le même Concours que\n"
+	.string "les autres participants.\p"
+	.string "Le Concours commence dès que tous\n"
+	.string "les joueurs sont inscrits.\p"
+	.string "Ensuite, les règles habituelles\n"
+	.string "des Concours s'appliquent.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterWhichContest2:
-	.string "Which Contest would you like to enter?$"
+	.string "À quel Concours voulez-vous\n"
+	.string "participer?$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon2:
-	.string "Which Pokémon would you like to enter?$"
+	.string "Quel Pokémon voulez-vous inscrire?$"
 
 LilycoveCity_ContestLobby_Text_Transmitting:
 	.string "Transmission…$"
@@ -1652,13 +1654,13 @@ LilycoveCity_ContestLobby_Text_PleaseWaitBButtonCancel:
 
 @ Unused
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime2:
-	.string "We hope you will participate another\n"
-	.string "time.$"
+	.string "Nous espérons vous revoir une\n"
+	.string "prochaine fois.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain:
-	.string "Transmission error.\n"
-	.string "Please try again.$"
+	.string "Erreur de transmission.\n"
+	.string "Veuillez réessayer.$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNumX:
 	.string "Je vais inscrire votre Pokémon au\n"

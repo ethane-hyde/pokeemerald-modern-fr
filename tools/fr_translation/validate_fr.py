@@ -110,6 +110,8 @@ ALLOWED_CAPS = {
     "ID", "XP", "NO", "GBA", "AGB", "PNJ", "PKMN", "LV", "HP", "BP", "PCO",
     "LINK", "GTS", "EX", "SELECT", "START", "II", "III", "VI", "VII", "VIII",
     "IX", "XI", "XII", "HM", "TM", "PS", "RN", "MT", "MME", "MLLE", "UNUSED",
+    # Sigles des menus Modern Emerald (Lot 2) : STAB, jeux abrégés
+    "STAB", "DPPL", "HGSS", "RFVF",
     "BWAHAHA", "MOUAHAHA", "HAHA", "HAHAHA", "HIHI", "HOHO", "STOP", "WHOA",
     "WOAH", "WAOUH", "OUAIS", "GRRR", "ROAR", "BOOM", "BOUM", "CRAC", "CLIC",
     "DING", "DONG", "GLOUPS", "MIAM", "BZZZ", "ZZZZ", "AAAAH", "AAAH", "OHHH",

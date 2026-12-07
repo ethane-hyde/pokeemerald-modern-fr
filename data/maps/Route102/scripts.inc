@@ -76,36 +76,36 @@ Route102_EventScript_Allen::
 	end
 
 Route102_Text_WatchMeCatchPokemon:
-	.string "Wally: {PLAYER}…\n"
-	.string "Pokémon hide in tall grass like this,\l"
-	.string "don't they?\p"
-	.string "Please watch me and see if I can\n"
-	.string "catch one properly.\p"
-	.string "…Whoa!$"
+	.string "Timmy: {PLAYER}…\n"
+	.string "Les Pokémon se cachent dans les hautes\l"
+	.string "herbes comme celles-là, pas vrai?\p"
+	.string "Observe-moi et regarde si j'arrive à en\n"
+	.string "attraper un correctement.\p"
+	.string "… Waouh!$"
 
 Route102_Text_WallyIDidIt:
-	.string "Wally: I did it… It's my…\n"
-	.string "My Pokémon!$"
+	.string "Timmy: J'ai réussi… C'est mon…\n"
+	.string "Mon Pokémon!$"
 
 Route102_Text_LetsGoBack:
-	.string "{PLAYER}, thank you!\n"
-	.string "Let's go back to the Gym!$"
+	.string "Merci, {PLAYER}!\n"
+	.string "Retournons à l'Arène!$"
 
 Route102_Text_ImNotVeryTall:
-	.string "I'm…not very tall, so I sink right\n"
-	.string "into tall grass.\p"
-	.string "The grass goes up my nose and…\n"
-	.string "Fwafwafwafwafwa…\p"
-	.string "Fwatchoo!$"
+	.string "Je… ne suis pas très grand, alors je\n"
+	.string "m'enfonce dans les hautes herbes.\p"
+	.string "L'herbe chatouille mes narines…\n"
+	.string "Aaaaaaaaaaaaaa…\p"
+	.string "Atchoum!$"
 
 Route102_Text_CatchWholeBunchOfPokemon:
-	.string "I'm going to catch a whole bunch of\n"
+	.string "Je vais attraper tout un tas de\n"
 	.string "Pokémon!$"
 
 Route102_Text_RouteSignOldale:
 	.string "Route 102\n"
-	.string "{RIGHT_ARROW} Oldale Town$"
+	.string "{RIGHT_ARROW} Rosyères$"
 
 Route102_Text_RouteSignPetalburg:
 	.string "Route 102\n"
-	.string "{LEFT_ARROW} Petalburg City$"
+	.string "{LEFT_ARROW} Clémenti-Ville$"

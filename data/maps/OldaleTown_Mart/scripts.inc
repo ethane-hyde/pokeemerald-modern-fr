@@ -58,16 +58,16 @@ OldaleTown_Mart_EventScript_Boy::
 	end
 
 OldaleTown_Mart_Text_PokeBallsAreSoldOut:
-	.string "The clerk says they're all sold out.\n"
-	.string "I can't buy any Poké Balls.$"
+	.string "Le stock est épuisé. Je ne peux pas\n"
+	.string "acheter de Poké Balls.$"
 
 OldaleTown_Mart_Text_ImGoingToBuyPokeBalls:
-	.string "I'm going to buy a bunch of Poké Balls\n"
-	.string "and catch a bunch of Pokémon!$"
+	.string "Je vais acheter plein de Poké Balls\n"
+	.string "et attraper plein de Pokémon!$"
 
 OldaleTown_Mart_Text_RestoreHPWithPotion:
-	.string "If a Pokémon gets hurt and loses its HP\n"
-	.string "and faints, it won't be able to battle.\p"
-	.string "To prevent your Pokémon from fainting,\n"
-	.string "restore its HP with a Potion.$"
+	.string "Si un Pokémon est blessé et perd ses\n"
+	.string "PV, il est K.O. et ne peut plus se battre.\p"
+	.string "Pour éviter que tes Pokémon ne soient\n"
+	.string "K.O., soigne-les avec une Potion.$"
 

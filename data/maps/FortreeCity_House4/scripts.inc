@@ -65,33 +65,33 @@ FortreeCity_House4_EventScript_Wingull::
 	end
 
 FortreeCity_House4_Text_BringsWorldCloserTogether:
-	.string "By being together with Pokémon,\n"
-	.string "people make more and more friends.\p"
-	.string "And that brings the world closer\n"
-	.string "together. I think it's wonderful!$"
+	.string "En vivant avec les Pokémon, les\n"
+	.string "humains se font de plus en plus d'amis.\p"
+	.string "Et ça unit le monde!\n"
+	.string "Je trouve ça merveilleux.$"
 
 FortreeCity_House4_Text_GoBirdPokemon:
-	.string "There!\n"
-	.string "Go, Bird Pokémon!$"
+	.string "Là-bas!\n"
+	.string "Vas-y, Pokémon Oiseau!$"
 
 FortreeCity_House4_Text_AskedWingullToRunErrand:
-	.string "Heheh, I asked my Wingull to run\n"
-	.string "an errand for me.$"
+	.string "Hé, j'ai chargé Goélise de faire\n"
+	.string "une course pour moi.$"
 
 FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb:
-	.string "Good!\n"
-	.string "Welcome back, Wingull!\p"
-	.string "Huh? What is this?\n"
-	.string "What is it holding?\p"
-	.string "A Mental Herb?\n"
-	.string "It must have picked it up somewhere.\p"
-	.string "But I'm not a Trainer, so you can\n"
-	.string "have it.$"
+	.string "Bien!\n"
+	.string "Heureux de te revoir, Goélise!\p"
+	.string "Hum? Qu'est-ce que c'est?\n"
+	.string "Qu'est-ce qu'il rapporte là?\p"
+	.string "Une Herbe Mental?\n"
+	.string "Il a dû ramasser ça quelque part.\p"
+	.string "Mais je ne suis pas Dresseur,\n"
+	.string "alors tu peux la garder.$"
 
 FortreeCity_House4_Text_FriendsFarAwayThanksToWingull:
-	.string "Thanks to my Wingull, I have friends\n"
-	.string "who live far away.$"
+	.string "Grâce à Goélise, je peux avoir\n"
+	.string "des amis qui vivent loin d'ici.$"
 
 FortreeCity_House4_Text_Wingull:
-	.string "Wingull: Pihyoh!$"
+	.string "Goélise: Goéééliiise!$"
 

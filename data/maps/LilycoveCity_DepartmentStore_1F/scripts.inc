@@ -251,32 +251,34 @@ LilycoveCity_DepartmentStore_1F_TraderWoman_Text:
 	.string "Corp. products!$"
 
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:
-	.string "Welcome to Lilycove Department Store.$"
+	.string "Bienvenue au Centre Commercial\n"
+	.string "Nénucrique.$"
 
 LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:
-	.string "Whenever I come to the Department\n"
-	.string "Store, I always end up buying all sorts\l"
-	.string "of things because it's so fun.$"
+	.string "Quand je viens au Centre Commercial,\n"
+	.string "j'achète toujours un tas de choses.\l"
+	.string "C'est tellement sympa!$"
 
 LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture:
-	.string "Today, my mom is going to buy me some\n"
-	.string "nice furniture.$"
+	.string "Aujourd'hui, ma maman va m'acheter de\n"
+	.string "jolies choses.$"
 
 LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill:
-	.string "I'm buying something for my Azumarill\n"
-	.string "as a reward for winning a Contest.$"
+	.string "Je vais acheter quelque chose à mon\n"
+	.string "Azumarill pour le récompenser de sa\l"
+	.string "victoire au Concours.$"
 
 LilycoveCity_DepartmentStore_1F_Text_Azumarill:
-	.string "Azumarill: Maririroo!$"
+	.string "Azumarill: Mamarill!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
-	.string "1F: Service Counter\n"
-	.string "    Lottery Corner\p"
-	.string "2F: Trainer's Zone\p"
-	.string "3F: Battle Collection\p"
-	.string "4F: TM Corner\p"
-	.string "5F: Poké Doll Floor\p"
-	.string "Rooftop: Rooftop Plaza$"
+	.string "RC: Accueil   \n"
+	.string "      Loterie\p"
+	.string "1{SUPER_ER} E: Espace Dresseurs\p"
+	.string "2{SUPER_E} E: Fournitures DE Combat\p"
+	.string "3{SUPER_E} E: Centre CT\p"
+	.string "4{SUPER_E} E: Etage Poképoupée\p"
+	.string "Toit: Terrasse$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:

@@ -42,25 +42,26 @@ LavaridgeTown_HerbShop_EventScript_ExplainCharcoal::
 	end
 
 LavaridgeTown_HerbShop_Text_WelcomeToHerbShop:
-	.string "Welcome to the Herb Shop, home of\n"
-	.string "effective and inexpensive medicine!$"
+	.string "Bienvenue à l'Herboristerie, la maison\n"
+	.string "des médicaments efficaces à bas prix!$"
 
 LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine:
-	.string "You've come to look at herbal medicine\n"
-	.string "in Lavaridge?\p"
-	.string "That's rather commendable.\p"
-	.string "I like you! Take this!$"
+	.string "Tu viens chercher des médicaments\n"
+	.string "à base de plantes à Vermilava?\p"
+	.string "C'est très honorable.\p"
+	.string "Je t'aime bien! Prends ça!$"
 
 LavaridgeTown_HerbShop_Text_ExplainCharcoal:
-	.string "That Charcoal I gave you, it's used\n"
-	.string "for making herbal medicine.\p"
-	.string "It also does wonders when held by\n"
-	.string "a Pokémon.\p"
-	.string "It intensifies the power of Fire-type\n"
-	.string "moves.$"
+	.string "Le Charbon que je t'ai donné est utilisé\n"
+	.string "pour faire des médicaments naturels.\p"
+	.string "Il fait aussi des merveilles lorsqu'il\n"
+	.string "est tenu par un Pokémon.\p"
+	.string "Il augmente la puissance des attaques\n"
+	.string "de type Feu.$"
 
 LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike:
-	.string "Herbal medicine works impressively well.\n"
-	.string "But your Pokémon will dislike you for it.\l"
-	.string "It must be horribly bitter!$"
+	.string "La médecine à base de plantes est\n"
+	.string "extrêmement efficace. Mais tes Pokémon\p"
+	.string "risquent de ne pas apprécier.\n"
+	.string "Les médicaments sont très amers!$"
 

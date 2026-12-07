@@ -36,21 +36,20 @@ MauvilleCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
-	.string "That man over there, he says weird\n"
-	.string "things!\p"
-	.string "He's funny in a weird way.\n"
-	.string "I doubt I'll forget about him!$"
+	.string "L'homme qui est là-bas dit des choses\n"
+	.string "étranges.\p"
+	.string "Il est marrant, mais bizarre aussi.\n"
+	.string "Je ne suis pas près de l'oublier!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
-	.string "When I accessed the Record Corner,\n"
-	.string "the data for what's hot in Dewford\l"
-	.string "got updated.\p"
-	.string "Now that bit of data is the same\n"
-	.string "as my friend's!$"
+	.string "Quand j'ai échangé des données au\n"
+	.string "Centre DE Donnees, il y a eu une mise à\l"
+	.string "jour de ce qui est à la mode à Myokara.\p"
+	.string "Maintenant, j'ai les mêmes que mes amis!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
-	.string "A Record Corner opened upstairs in\n"
-	.string "the Pokémon Center.\p"
-	.string "I don't know what it's about, but it\n"
-	.string "sounds fun. I'll go check it out!$"
+	.string "Un Centre DE Donnees a ouvert à l'étage\n"
+	.string "du Centre Pokémon.\p"
+	.string "Je ne sais pas de quoi il s'agit au juste,\n"
+	.string "mais ça a l'air sympa. Je passerai voir!$"
 

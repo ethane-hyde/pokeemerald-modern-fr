@@ -257,165 +257,164 @@ MauvilleCity_Gym_EventScript_GymStatue::
 	end
 
 MauvilleCity_Gym_Text_GymGuideAdvice:
-	.string "Hey, how's it going, Champion-\n"
-	.string "bound {PLAYER}?\p"
-	.string "Wattson, the Leader of Mauville\n"
-	.string "Gym, uses Electric-type Pokémon.\p"
-	.string "If you challenge him with Water-type\n"
-	.string "Pokémon, he'll zap them! Bzzt!\p"
-	.string "And, he's put in switch-controlled\n"
-	.string "doors all over his Gym! Eccentric!\p"
-	.string "Hey, go for it!$"
+	.string "Hé, comment ça va, futur\n"
+	.string "Maître {PLAYER}?\p"
+	.string "Voltère, le Champion de Lavandia\n"
+	.string "utilise des Pokémon du type Électrik.\p"
+	.string "Si tu utilises des Pokémon du type Eau,\n"
+	.string "il n'en fera qu'une bouchée! Bzitt!\p"
+	.string "Et il a placé des points de passage\n"
+	.string "électrifiés dans toute l'Arène!\p"
+	.string "Allez, vas-y!$"
 
 MauvilleCity_Gym_Text_GymGuidePostVictory:
-	.string "Whoa, you're electrifying!\n"
-	.string "You've powered the door open!$"
+	.string "Waouh, électrisant!\n"
+	.string "T'as réussi à ouvrir le passage!$"
 
 MauvilleCity_Gym_Text_KirkIntro:
-	.string "My electric soul, it'll shatter your\n"
-	.string "dreams whole, whoa-yeahah!$"
+	.string "Mon âme électrique va briser tous\n"
+	.string "tes rêves, waouh, yé!$"
 
 MauvilleCity_Gym_Text_KirkDefeat:
-	.string "That was plugged in, amped up,\n"
-	.string "over-driven electric, man!$"
+	.string "C'était branché, amplifié, survolté, yé!$"
 
 MauvilleCity_Gym_Text_KirkPostBattle:
-	.string "Pokémon and rock, it's all about heart,\n"
-	.string "whoa-yeah!$"
+	.string "Les Pokémon et la musique, tout est\n"
+	.string "question de cœur. Waouh, yé!$"
 
 MauvilleCity_Gym_Text_ShawnIntro:
-	.string "I trained under Wattson!\n"
-	.string "There ain't no way I'll lose easily!$"
+	.string "J'ai suivi l'entraînement de Voltère.\n"
+	.string "Ça va être dur de me battre!$"
 
 MauvilleCity_Gym_Text_ShawnDefeat:
-	.string "Unplugged and turned off…$"
+	.string "Je suis à plat…$"
 
 MauvilleCity_Gym_Text_ShawnPostBattle:
-	.string "Wattson, our Gym Leader, has been\n"
-	.string "around for a long, long time.\p"
-	.string "He was battling even before your\n"
-	.string "daddy was born, that tough coot.$"
+	.string "Voltère, notre Champion, est ici\n"
+	.string "depuis très, très longtemps.\p"
+	.string "Il combattait déjà alors que ton père\n"
+	.string "n'était pas né, le coriace!$"
 
 MauvilleCity_Gym_Text_BenIntro:
-	.string "This Gym's got puzzles!\n"
-	.string "Isn't it fun?$"
+	.string "Cette Arène est piégée de partout!\n"
+	.string "Marrant, non?$"
 
 MauvilleCity_Gym_Text_BenDefeat:
-	.string "It's no fun to lose…$"
+	.string "C'est pas marrant d'perdre…$"
 
 MauvilleCity_Gym_Text_BenPostBattle:
-	.string "Wattson says he likes setting up\n"
-	.string "little traps with switches.$"
+	.string "Voltère dit qu'il aime créer des\n"
+	.string "petits pièges avec des interrupteurs.$"
 
 MauvilleCity_Gym_Text_VivianIntro:
-	.string "With my charm and my Pokémon's moves,\n"
-	.string "you'll be shocked!$"
+	.string "Mon charme et les capacités de mes\n"
+	.string "Pokémon vont te surprendre!$"
 
 MauvilleCity_Gym_Text_VivianDefeat:
-	.string "I'm shocked by your power!$"
+	.string "Je suis surprise par ta puissance!$"
 
 MauvilleCity_Gym_Text_VivianPostBattle:
-	.string "I've heard that Mauville was founded\n"
-	.string "by Wattson.\p"
-	.string "He was a Trainer long before we\n"
-	.string "became Trainers.\l"
-	.string "He must know all sorts of things!$"
+	.string "J'ai entendu dire que Lavandia\n"
+	.string "avait été fondée par Voltère.\p"
+	.string "Il était Dresseur bien avant qu'on\n"
+	.string "ne le devienne nous-mêmes.\p"
+	.string "Il doit en connaître des choses!$"
 
 MauvilleCity_Gym_Text_AngeloIntro:
-	.string "I love shiny things!$"
+	.string "J'adore les choses qui brillent!$"
 
 MauvilleCity_Gym_Text_AngeloDefeat:
 	.string "Oh…\n"
-	.string "My eyes are frazzled…$"
+	.string "Mes yeux sont trop fatigués…$"
 
 MauvilleCity_Gym_Text_AngeloPostBattle:
-	.string "Mauville Gym's Wattson has a shiny\n"
-	.string "forehead. It makes me happy!$"
+	.string "Le Champion D'Arène de Lavandia,\n"
+	.string "Voltère, est encore là pour longtemps.\l"
+	.string "Ça me rend heureux!$"
 
 MauvilleCity_Gym_Text_WattsonIntro:
-	.string "I've given up on my plans to convert\n"
-	.string "the city, I have.\p"
-	.string "And so, I put my time into making\n"
-	.string "door traps in my Gym.\p"
-	.string "Oh? Now, what are you doing here?\p"
-	.string "What's that? You say you've gotten\n"
-	.string "past all my rigged doors?\p"
+	.string "J'ai abandonné l'idée de transformer la\n"
+	.string "ville. J'y ai été contraint.\p"
+	.string "Alors je passe mon temps à installer\n"
+	.string "des portes piégées dans mon Arène.\p"
+	.string "Oh, mais que fais-tu ici?\p"
+	.string "Comment? Tu dis que tu as réussi à\n"
+	.string "passer toutes les portes piégées?\p"
 	.string "Wahahahah!\n"
-	.string "Now, that is amusing!\p"
-	.string "Then, I, Wattson, the Leader of\n"
-	.string "Mauville Gym, shall electrify you!$"
+	.string "Ça, c'est surprenant!\p"
+	.string "Alors moi, Voltère, le Champion D'Arène\n"
+	.string "de Lavandia, je vais t'électriser!$"
 
 MauvilleCity_Gym_Text_WattsonDefeat:
 	.string "Wahahahah!\n"
-	.string "Fine, I lost!\p"
-	.string "You ended up giving me a thrill!\n"
-	.string "Take this Badge!$"
+	.string "Bon, j'ai perdu!\p"
+	.string "Tu as réussi à me donner des frissons!\n"
+	.string "Prends ce Badge!$"
 
 MauvilleCity_Gym_Text_ReceivedDynamoBadge:
-	.string "{PLAYER} received the Dynamo Badge\n"
-	.string "from Wattson.$"
+	.string "{PLAYER} reçoit le Badge Dynamo\n"
+	.string "de la part de Voltère.$"
 
 MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis:
-	.string "With the Dynamo Badge, Pokémon can\n"
-	.string "use Rock Smash out of battle.\p"
-	.string "And, it will make your Pokémon a little\n"
-	.string "bit faster, too.\p"
-	.string "Hmm…\n"
-	.string "You should take this, too!$"
+	.string "Avec le Badge Dynamo, un Pokémon\n"
+	.string "peut utiliser Éclate-Roc hors combat.\p"
+	.string "Et ça le rend même un peu plus\n"
+	.string "rapide.\p"
+	.string "Hum…\n"
+	.string "Tu devrais aussi prendre ça!$"
 
 MauvilleCity_Gym_Text_ExplainShockWave:
-	.string "That TM34 there contains Shock Wave.\p"
-	.string "It's a trustworthy move that never\n"
-	.string "misses! You can count on it!\p"
+	.string "Cette CT34 contient Onde de Choc.\p"
+	.string "C'est une capacité très fiable qui ne\n"
+	.string "rate jamais. Tu peux compter dessus!\p"
 	.string "… … … … … …$"
 
 MauvilleCity_Gym_Text_RegisteredWattson:
-	.string "Registered Gym Leader Wattson\n"
-	.string "in the Pokénav.$"
+	.string "Vous avez enregistré le Champion\n"
+	.string "D'Arène Voltère dans le PokéNav.$"
 
 MauvilleCity_Gym_Text_WattsonPostBattle:
-	.string "I swell with optimism, seeing a promising\n"
-	.string "young Trainer like you!$"
+	.string "Ça me rend optimiste de voir un jeune\n"
+	.string "Dresseur aussi prometteur que toi!$"
 
 MauvilleCity_Gym_Text_WattsonGoForthAndEndeavor:
 	.string "Wahahahah!\n"
-	.string "Go forth and endeavor, youngster!$"
+	.string "Continue et donne tout, mon p'tit!$"
 
 MauvilleCity_Gym_Text_GymStatue:
-	.string "Mauville City Pokémon Gym$"
+	.string "Arène Pokémon de Lavandia$"
 
 MauvilleCity_Gym_Text_GymStatueCertified:
-	.string "Mauville City Pokémon Gym\p"
-	.string "Wattson's Certified Trainers:\n"
+	.string "Arène Pokémon de Lavandia\p"
+	.string "Nouveau Dresseur Reconnu PAR Voltère:\n"
 	.string "{PLAYER}$"
 
 MauvilleCity_Gym_Text_WattsonPreRematch:
-	.string "Wattson: Ah-ha! Here at last!\n"
-	.string "I know what you want.\l"
-	.string "You want to battle my Pokémon!\p"
-	.string "Wahahahaha!\p"
-	.string "I'll make sparks fly from you!\n"
-	.string "Don't say I didn't warn you!$"
+	.string "Voltère: Aaah! Enfin!\n"
+	.string "Je sais pourquoi tu es là.\l"
+	.string "Tu es là pour affronter mes Pokémon!\p"
+	.string "Wahahaha!\p"
+	.string "Ça va faire des étincelles!\n"
+	.string "Ne viens pas te plaindre après!$"
 
 MauvilleCity_Gym_Text_WattsonRematchDefeat:
-	.string "Oof…\n"
-	.string "Our batteries ran dry…$"
+	.string "Wooh…\n"
+	.string "Mes batteries sont vides…$"
 
 MauvilleCity_Gym_Text_WattsonPostRematch:
-	.string "Wattson: We'll have to recharge our\n"
-	.string "batteries again.\p"
-	.string "When we're fully charged up, we'll\n"
-	.string "gladly accept your challenge.\p"
-	.string "So, come back again sometime,\n"
-	.string "won't you?$"
+	.string "Voltère: Je n'ai plus qu'à encore\n"
+	.string "recharger mes batteries.\p"
+	.string "Quand ça sera fait, j'accepterai\n"
+	.string "volontiers de t'affronter à nouveau.\p"
+	.string "Reviens plus tard, d'accord?$"
 
 MauvilleCity_Gym_Text_WattsonRematchNeedTwoMons:
-	.string "Wattson: Ah-ha! Here at last!\n"
-	.string "I know what you want.\l"
-	.string "You want to battle my Pokémon!\p"
-	.string "Wahahahaha!\p"
-	.string "Oops! Wait!\n"
-	.string "You've only one Pokémon with you!\p"
-	.string "Come see me with two or more\n"
-	.string "Pokémon, all right?$"
+	.string "Voltère: Aaah! Enfin!\n"
+	.string "Je sais pourquoi tu es là.\l"
+	.string "Tu es là pour affronter mes Pokémon!\p"
+	.string "Wahahaha!\p"
+	.string "Oooh! Attends!\n"
+	.string "Tu n'as qu'un Pokémon avec toi?\p"
+	.string "Reviens me voir avec au moins\n"
+	.string "deux Pokémon, d'accord?$"
 

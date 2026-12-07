@@ -84,15 +84,15 @@ EverGrandeCity_PhoebesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
-	.string "Ahahaha!\p"
-	.string "I'm Phoebe of the Elite Four.\n"
-	.string "I did my training on Mt. Pyre.\p"
-	.string "While I trained, I gained the ability\n"
-	.string "to commune with Ghost-type Pokémon.\p"
-	.string "Yes, the bond I developed with Pokémon\n"
-	.string "is extremely tight.\p"
-	.string "So, come on, just try and see if you can\n"
-	.string "even inflict damage on my Pokémon!$"
+	.string "Ah, ah, ah!\p"
+	.string "Je suis Spectra du Conseil 4.\n"
+	.string "Je me suis entraînée au Mont Mémoria.\p"
+	.string "Là-bas, j'ai appris à communier avec\n"
+	.string "les Pokémon du type Spectre.\p"
+	.string "Oui, le lien que j'ai créé avec eux\n"
+	.string "est très étroit.\p"
+	.string "Viens! On verra si tu arrives à infliger\n"
+	.string "des dommages à mes Pokémon!$"
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech_DoublesOrSingles:
 	.string "Ahahaha! It's you again!\p"
@@ -109,19 +109,19 @@ EverGrandeCity_PhoebesRoom_Text_IntroSpeech2:
 	.string "Because it won't be like last time!$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
-	.string "Oh, darn.\n"
-	.string "I've gone and lost.$"
+	.string "Oh, non!\n"
+	.string "J'ai lancé le défi et j'ai perdu…$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat2:
 	.string "Oh, darn…\n"
 	.string "It happened again.$"
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
-	.string "There's a definite bond between you\n"
-	.string "and your Pokémon, too.\p"
-	.string "I didn't recognize it, so it's only\n"
-	.string "natural that I lost.\p"
-	.string "Yup, I'd like to see how far your bond\n"
-	.string "will carry you.\p"
-	.string "Go ahead, move on to the next room.$"
+	.string "Toi aussi, un lien fort t'unit\n"
+	.string "à tes Pokémon.\p"
+	.string "Je n'ai pas voulu le reconnaître et\n"
+	.string "forcément, j'ai perdu.\p"
+	.string "J'aimerais bien voir jusqu'où ce lien\n"
+	.string "si fort te mènera.\p"
+	.string "Avance jusqu'à la prochaine pièce.$"
 

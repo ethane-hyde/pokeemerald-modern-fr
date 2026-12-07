@@ -87,17 +87,17 @@ EverGrandeCity_DrakesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_DrakesRoom_Text_IntroSpeech:
-	.string "I am the last of the Pokémon League\n"
-	.string "Elite Four, Drake the Dragon master!\p"
-	.string "In their natural state, Pokémon are\n"
-	.string "wild living things. They are free.\p"
-	.string "At times, they hinder us.\n"
-	.string "At times, they help us.\p"
-	.string "For us to battle with Pokémon as\n"
-	.string "partners, do you know what it takes?\p"
-	.string "Do you know what is needed?\p"
-	.string "If you don't, then you will never\n"
-	.string "prevail over me!$"
+	.string "Je suis le dernier du Conseil 4,\n"
+	.string "Aragon, le maître Dragon.\p"
+	.string "A l'état naturel, les Pokémon sont des\n"
+	.string "créatures sauvages. Ils sont libres.\p"
+	.string "Parfois, ils nous font obstacle.\n"
+	.string "Parfois, ils nous aident.\p"
+	.string "Combattre en s'alliant avec les\n"
+	.string "Pokémon, tu sais ce que ça représente?\p"
+	.string "Tu sais ce qu'il faut pour y parvenir?\p"
+	.string "Si tu ne le sais pas, alors tu ne pourras\n"
+	.string "jamais me dominer!$"
 
 EverGrandeCity_DrakesRoom_Text_DoublesOrSingles:
 	.string "I am the last of the Pokémon League\n"
@@ -115,7 +115,7 @@ EverGrandeCity_DrakesRoom_Text_IntroSpeech2:
 	.string "Prevail over me! Let's dance!$"
 
 EverGrandeCity_DrakesRoom_Text_Defeat:
-	.string "Superb, it should be said.$"
+	.string "Superbe! Ça vaut la peine d'être dit!$"
 
 EverGrandeCity_DrakesRoom_Text_Defeat2:
 	.string "Ha, ha, ha!\n"
@@ -124,15 +124,16 @@ EverGrandeCity_DrakesRoom_Text_Defeat2:
 	.string "You really are the best.$"
 
 EverGrandeCity_DrakesRoom_Text_PostBattleSpeech:
-	.string "You deserve every credit for coming\n"
-	.string "this far as a Trainer of Pokémon.\p"
-	.string "You do seem to know what is needed.\p"
-	.string "Yes, what a Trainer needs is a\n"
-	.string "virtuous heart.\p"
-	.string "Pokémon touch the good hearts of\n"
-	.string "Trainers and learn good from wrong.\p"
-	.string "They touch the good hearts of\n"
-	.string "Trainers and grow strong.\p"
-	.string "Go! Go onwards!\n"
-	.string "The Champion is waiting!$"
+	.string "Quel mérite d'avoir fait tout ce chemin\n"
+	.string "en tant que Dresseur de Pokémon!\p"
+	.string "Tu sembles avoir la qualité que\n"
+	.string "possèdent les vrais Dresseurs.\p"
+	.string "Oui, ce qu'un Dresseur doit avoir, c'est\n"
+	.string "un cœur vertueux.\p"
+	.string "Les Pokémon touchent le cœur vertueux\n"
+	.string "des Dresseurs et apprennent le bien.\p"
+	.string "Ils touchent le cœur vertueux des\n"
+	.string "Dresseurs et deviennent forts.\p"
+	.string "Allez, en avant!\n"
+	.string "Le Maître t'attend!$"
 

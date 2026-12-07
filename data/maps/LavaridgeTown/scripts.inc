@@ -289,14 +289,14 @@ LavaridgeTown_EventScript_HerbShopSign::
 	end
 
 LavaridgeTown_Text_MayNiceBadgesTakeThis:
-	.string "{RIVAL}: {PLAYER}{KUN}! Long time no see!\p"
-	.string "Oh? While I visited the hot springs,\n"
-	.string "you got the Lavaridge Gym Badge.\p"
-	.string "You must have collected\n"
-	.string "good Pokémon…\l"
-	.string "No, I believe you raised some.\p"
-	.string "I guess it would be okay for you to\n"
-	.string "have this.$"
+	.string "{RIVAL}: {PLAYER}{KUN}! Ça faisait un bail!\p"
+	.string "Oh? Tu as eu le Badge de Vermilava\n"
+	.string "pendant que j'étais aux sources.\p"
+	.string "Tu as dû attraper pas mal de Pokémon…\n"
+	.string "Enfin, je devrais plutôt dire “dresser”\l"
+	.string "pas mal de Pokémon.\p"
+	.string "Je pense que ce serait bien pour toi\n"
+	.string "d'avoir ça.$"
 
 LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:
 	.string "{RIVAL}: With those Go-Goggles, you'll\n"
@@ -324,12 +324,13 @@ LavaridgeTown_Text_MayExplainGoGogglesChallengeDadNoMints:
 	.string "your dad in Petalburg Gym.$"
 
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
-	.string "{RIVAL}: {PLAYER}, hey, it's been a while.\n"
-	.string "How's it going?\p"
-	.string "Hmm…\n"
-	.string "That's a decent collection of Badges.\p"
-	.string "All right, then.\n"
-	.string "You may as well have this.$"
+	.string "{RIVAL}: Hé, {PLAYER}, ça fait un bail.\n"
+	.string "Comment ça va?\p"
+	.string "Hum…\n"
+	.string "Voilà une collection de Badges\l"
+	.string "plutôt honnête.\p"
+	.string "Bon, très bien.\n"
+	.string "Tu peux aussi prendre ça.$"
 
 LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
 	.string "{RIVAL}: Keep those with you if you're\n"
@@ -361,88 +362,90 @@ LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDadNoMints:
 	.string "he really is tough.$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt:
-	.string "I have here an Egg.\p"
-	.string "I'd hoped to hatch it by covering it in\n"
-	.string "hot sand by the hot springs.\l"
-	.string "But that doesn't seem to be enough…\p"
-	.string "I've heard it would be best if it were\n"
-	.string "kept together with Pokémon and\l"
-	.string "carried about.\p"
-	.string "You are a Trainer, yes?\n"
-	.string "And your Pokémon radiate vitality.\p"
-	.string "So, what say you?\n"
-	.string "Will you take this Egg to hatch?$"
+	.string "J'ai un Œuf ici.\p"
+	.string "J'espérais le faire éclore dans le\n"
+	.string "sable chaud, près des sources chaudes.\p"
+	.string "Mais ça n'a pas l'air de suffire…\p"
+	.string "J'ai entendu dire qu'il valait mieux qu'il\n"
+	.string "reste avec d'autres Pokémon, dans\l"
+	.string "une équipe.\p"
+	.string "Tu es Dresseur, n'est-ce pas?\n"
+	.string "Et tes Pokémon dégagent de la vitalité.\p"
+	.string "Alors, qu'est-ce que t'en dis?\n"
+	.string "Tu veux bien ajouter cet Œuf\l"
+	.string "à ton équipe pour le faire éclore?$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
-	.string "Good! I hope you'll walk plenty with\n"
-	.string "this here Egg!$"
+	.string "Bien! J'espère que cet Œuf ne va pas\n"
+	.string "vous ralentir!$"
 
 LavaridgeTown_Text_ReceivedTheEgg:
-	.string "{PLAYER} received the Egg.$"
+	.string "{PLAYER} reçoit l'Œuf.$"
 
 LavaridgeTown_Text_NoRoomForThisEgg:
-	.string "Oh? You've too many Pokémon.\n"
-	.string "There's no room for this Egg…$"
+	.string "Oh? Tu as trop de Pokémon.\n"
+	.string "Il n'y a plus de place pour cet Œuf…$"
 
 LavaridgeTown_Text_AsYouWishThen:
-	.string "As you wish, then…\p"
-	.string "If you have a change of heart about\n"
-	.string "hatching this Egg, I will be here.$"
+	.string "Bon, comme tu veux…\p"
+	.string "Si tu changes d'avis et que tu décides\n"
+	.string "de faire éclore cet Œuf, je serai là.$"
 
 LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
-	.string "Every so often, an Egg will be found at\n"
-	.string "the Pokémon Day Care.\p"
-	.string "Or at least that's how the rumor goes.$"
+	.string "Parfois, on trouve des Œufs\n"
+	.string "à la Pension Pokémon.\p"
+	.string "En tout cas, c'est ce qu'il paraît.$"
 
 LavaridgeTown_Text_HotSpringsNeverRunDry:
-	.string "We draw as much hot water as we need,\n"
-	.string "and yet the hot springs never run dry.\p"
-	.string "Isn't it magical?\p"
-	.string "These hot springs appear near active\n"
-	.string "volcanoes. Veins of water under the\l"
-	.string "ground are heated by magma to well up\l"
-	.string "as hot springs.$"
+	.string "On prend toute notre eau chaude aux\n"
+	.string "sources, mais elles ne s'assèchent pas.\p"
+	.string "N'est-ce pas magique?\p"
+	.string "Les sources chaudes se forment près\n"
+	.string "des volcans actifs. Des filets d'eau,\l"
+	.string "chauffés par le magma, jaillissent de\l"
+	.string "la terre sous forme de sources chaudes.$"
 
 LavaridgeTown_Text_PokemonNippedBackside:
-	.string "Being buried in this hot sand is…\n"
-	.string "Sigh…\p"
-	.string "So warm and heavenly…\p"
-	.string "Eh? Gyaah! Ouch!\p"
-	.string "A Pokémon nipped my backside!$"
+	.string "Etre enseveli dans ce sable chaud…\n"
+	.string "Ahhhh…\p"
+	.string "Si chaud et divin…\p"
+	.string "Eh? Aaaaah! Ouille!\p"
+	.string "Un Pokémon m'a pincé le dos!$"
 
 LavaridgeTown_Text_OhYouLikeHotSprings:
-	.string "Oh, you like hot springs, do you?\p"
-	.string "That's surprising for one as young\n"
-	.string "as you.$"
+	.string "Oh, tu aimes les sources chaudes,\n"
+	.string "n'est-ce pas?\p"
+	.string "C'est surprenant pour quelqu'un d'aussi\n"
+	.string "jeune que toi.$"
 
 LavaridgeTown_Text_BatheInHotSpringsEveryDay:
-	.string "I bathe in the hot springs every day.\p"
-	.string "I want to become a beautiful and strong\n"
-	.string "Gym Leader like Flannery.$"
+	.string "Je me baigne chaque jour dans les\n"
+	.string "sources chaudes.\p"
+	.string "Je veux être Dresseur comme\n"
+	.string "Adriane, et aussi belle et forte qu'elle.$"
 
 LavaridgeTown_Text_IfPokemonInHotSprings:
-	.string "If people put Pokémon in hot springs,\n"
-	.string "it might be seriously strange.\p"
-	.string "Why, it might be an electric bath, or\n"
-	.string "a bubble bath, or even a lava bath…$"
+	.string "Si on mettait des Pokémon dans les\n"
+	.string "sources, ça pourrait être très étrange.\p"
+	.string "Ça pourrait être un bain électrique, un\n"
+	.string "bain de bulles ou même un bain de lave…$"
 
 LavaridgeTown_Text_HotSpringsClaims:
-	.string "They're claiming that these hot springs\n"
-	.string "are good for calming nervous tension,\l"
-	.string "relieving aching muscles, solving\l"
-	.string "romantic problems, and attracting\l"
-	.string "money…$"
+	.string "Ils affirment que ces sources chaudes\n"
+	.string "calment la nervosité, soulagent les\l"
+	.string "douleurs musculaires, peuvent résoudre\l"
+	.string "les soucis de cœur et attirent l'argent.$"
 
 LavaridgeTown_Text_TownSign:
-	.string "Lavaridge Town\p"
-	.string "“Pokémon Center Hot Springs\n"
-	.string "An excellent place for relaxing!”$"
+	.string "Vermilava\p"
+	.string "“Centre Pokémon des Sources\n"
+	.string "Chaudes. Détente garantie!”$"
 
 LavaridgeTown_Text_GymSign:
-	.string "Lavaridge Town Pokémon Gym\n"
-	.string "Leader: Flannery\l"
-	.string "“One with a fiery passion that burns!”$"
+	.string "Arène Pokémon de Vermilava\n"
+	.string "Champion: Adriane\l"
+	.string "“Ici brûle le feu de la passion!”$"
 
 LavaridgeTown_Text_HerbShopSign:
-	.string "Pokémon Herb Shop\n"
-	.string "“Bitter taste--better cure!”$"
+	.string "Herboristerie Pokémon\n"
+	.string "“Plus c'est amer et plus c'est sain!”$"

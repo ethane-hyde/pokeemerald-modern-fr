@@ -173,28 +173,29 @@ Route123_EventScript_RematchFernando::
 	end
 
 Route123_Text_LoveGrassMonsHaveAny:
-	.string "I love Grass-type Pokémon!\p"
-	.string "Do you have any Grass-type Pokémon?$"
+	.string "J'adore les Pokémon du type Plante!\p"
+	.string "As-tu des Pokémon du type Plante?$"
 
 Route123_Text_YouLikeGrassMonsTooHaveThis:
 	.string "Oh?\p"
-	.string "You like Grass-type Pokémon, too,\n"
-	.string "don't you?\p"
-	.string "I'm so happy, you can have this!\n"
-	.string "It's a token of our friendship.$"
+	.string "Tu aimes aussi les Pokémon du \n"
+	.string "type Plante?\p"
+	.string "J'en suis contente, alors prends ça!\n"
+	.string "C'est un témoignage de notre amitié.$"
 
 Route123_Text_CheckTreesWithMyGrassMon:
-	.string "I check trees with my Grass-type\n"
-	.string "Pokémon. I'm like a tree doctor.$"
+	.string "Avec mes Pokémon du type Plante, \n"
+	.string "j'examine les arbres, un peu comme si\l"
+	.string "j'étais un médecin pour les arbres.$"
 
 Route123_Text_RouteSign:
 	.string "{RIGHT_ARROW} Route 123\n"
 	.string "{LEFT_ARROW} Route 118$"
 
 Route123_Text_RouteSignMtPyre:
-	.string "{UP_ARROW} Mt. Pyre\n"
-	.string "“Forbidden to the faint of heart.”$"
+	.string "{UP_ARROW} Mont Mémoria\n"
+	.string "“Interdit aux malades du cœur.”$"
 
 Route123_Text_BerryMastersHouse:
-	.string "Berry Master's House$"
+	.string "Maison DU Maître des Baies$"
 

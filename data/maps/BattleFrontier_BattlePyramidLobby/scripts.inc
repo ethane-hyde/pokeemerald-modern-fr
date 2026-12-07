@@ -529,37 +529,38 @@ BattleFrontier_BattlePyramidLobby_EventScript_ExitRules::
 	end
 
 BattleFrontier_BattlePyramidLobby_Text_WelcomeToBattlePyramid:
-	.string "Where the courage of Trainers\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the Battle Pyramid!\p"
-	.string "I am your guide to\n"
-	.string "the Battle Quest.$"
+	.string "Bienvenue à la Pyramide de Combat!\p"
+	.string "Ici, nous mettons à l'épreuve\n"
+	.string "le courage des Dresseurs!\p"
+	.string "Je serai votre guide pour le\n"
+	.string "Combat Quete.$"
 
 BattleFrontier_BattlePyramidLobby_Text_EmbarkOnChallenge:
-	.string "Have you the courage to embark on\n"
-	.string "the Battle Quest challenge?$"
+	.string "Avez-vous le courage de relever le\n"
+	.string "défi du Combat Quete?$"
 
 BattleFrontier_BattlePyramidLobby_Text_AwaitFutureChallenge:
-	.string "We await your challenge in the future!$"
+	.string "Nous attendrons votre prochain défi\n"
+	.string "avec impatience.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid:
-	.string "The Battle Quest is a battling\n"
-	.string "event in which you must explore\l"
-	.string "the Pyramid and try to reach the top.\p"
-	.string "In the Pyramid are seven floors of\n"
-	.string "mazes, all of them filled with not only\l"
-	.string "skilled Trainers but also wild Pokémon.\p"
-	.string "You must enter with three Pokémon,\n"
-	.string "none of them holding an item.\p"
-	.string "On your ascent, you will be provided\n"
-	.string "with a Battle Bag for items.\p"
-	.string "If you fail in your challenge, any item\n"
-	.string "placed in the Battle Bag disappears.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, you must select “Rest”\l"
-	.string "and save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "Lors du Combat Quete, vous devez\n"
+	.string "explorer la Pyramide et essayer d'en\l"
+	.string "atteindre le sommet.\p"
+	.string "Chacun des sept niveaux de la Pyramide\n"
+	.string "est un labyrinthe. Ils sont truffés de\l"
+	.string "Dresseurs et de Pokémon sauvages.\p"
+	.string "Vous devez y entrer avec trois Pokémon\n"
+	.string "ne portant aucun objet.\p"
+	.string "On vous fournira un Sac DE Combat\n"
+	.string "pour y mettre les objets.\p"
+	.string "Si vous échouez, vous perdez les objets\n"
+	.string "placés dans le Sac DE Combat.\p"
+	.string "Si vous voulez interrompre le défi,\n"
+	.string "sélectionnez “Repos”\l"
+	.string "et sauvegardez la partie.\p"
+	.string "Assurez-vous de bien sauvegarder, ou\n"
+	.string "vous ne pourrez pas reprendre le défi.$"
 
 BattleFrontier_BattlePyramidLobby_Text_WhichLevelMode:
 	.string "The Pyramid offers two courses,\n"
@@ -567,18 +568,18 @@ BattleFrontier_BattlePyramidLobby_Text_WhichLevelMode:
 	.string "Which will you enter?$"
 
 BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons:
-	.string "Very good. Now, please select the three\n"
-	.string "Pokémon you wish to accompany you.$"
+	.string "Très bien. Choisissez les trois Pokémon\n"
+	.string "qui vont vous accompagner.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "A slight problem, adventurer!\p"
-	.string "You seem to not have the three\n"
-	.string "Pokémon qualified for the challenge.\p"
-	.string "Please also remember to take all\n"
-	.string "items from your Pokémon.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "When you are ready, please have\n"
-	.string "a word with me.$"
+	.string "Il y a un petit problème!\p"
+	.string "Vous n'avez pas trois Pokémon\n"
+	.string "aptes à participer.\p"
+	.string "Souvenez-vous que vous devez leur\n"
+	.string "reprendre les objets qu'ils portent.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "On en reparlera quand vous aurez\n"
+	.string "ce qu'il faut.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
 	.string "A slight problem, adventurer!\p"
@@ -592,75 +593,74 @@ BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
 	.string "a word with me.$"
 
 BattleFrontier_BattlePyramidLobby_Text_OkayToSaveBeforeChallenge:
-	.string "Before you enter the Battle Pyramid,\n"
-	.string "the game must be saved. Is that okay?$"
+	.string "Pour accéder à la Pyramide de Combat,\n"
+	.string "votre partie doit être sauvegardée. OK?$"
 
 BattleFrontier_BattlePyramidLobby_Text_ShowYouIntoPyramid:
-	.string "Very good. I will now show you into\n"
-	.string "the Battle Pyramid.$"
+	.string "Très bien. Je vais vous accompagner\n"
+	.string "dans la Pyramide de Combat.$"
 
 BattleFrontier_BattlePyramidLobby_Text_WeWillHoldBagForSafekeeping:
-	.string "We will hold your Bag for safekeeping,\n"
-	.string "{PLAYER}, while you are exploring.$"
+	.string "Nous gardons votre Sac pendant votre\n"
+	.string "exploration, {PLAYER}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_PleaseTakePreviousBattleBag:
-	.string "In exchange, please take this Battle\n"
-	.string "Bag, the one you used previously.$"
+	.string "Tenez, prenez votre ancien Sac DE\n"
+	.string "Combat en échange.$"
 
 BattleFrontier_BattlePyramidLobby_Text_PleaseTakeThisBattleBag:
-	.string "In exchange, please take this\n"
-	.string "Battle Bag.$"
+	.string "Tenez, prenez ce Sac DE\n"
+	.string "Combat en échange.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExchangedBagForBattleBag:
-	.string "{PLAYER} exchanged the Bag for\n"
-	.string "the Battle Bag.$"
+	.string "{PLAYER} a échangé le Sac avec le\n"
+	.string "Sac DE Combat.$"
 
 BattleFrontier_BattlePyramidLobby_Text_StepOnFloorPanel:
-	.string "When you step on this floor panel,\n"
-	.string "you will be transported to a higher\l"
-	.string "floor in the Pyramid.\p"
-	.string "I hope for your sake that your\n"
-	.string "quest goes safely!$"
+	.string "Ce type de plaque permet d'être\n"
+	.string "transporté au niveau supérieur de\l"
+	.string "la Pyramide.\p"
+	.string "J'espère que tout va bien se passer\n"
+	.string "pour vous!$"
 
 BattleFrontier_BattlePyramidLobby_Text_DidntSaveBeforeQuittingTakeBag:
-	.string "A major problem, explorer!\p"
-	.string "You did not save before ending\n"
-	.string "your challenge the last time.\p"
-	.string "Consequently, your challenge has\n"
-	.string "been disqualified, I'm sorry to say.\p"
-	.string "Here is the Bag we've been holding\n"
-	.string "for you.\p"
-	.string "{PLAYER} got the Bag back.$"
+	.string "Il y a un gros problème!\p"
+	.string "Vous n'avez pas sauvegardé avant de\n"
+	.string "quitter votre dernier défi.\p"
+	.string "Dans ce cas, c'est la disqualification.\n"
+	.string "C'est dommage!\p"
+	.string "Je vous rends votre Sac, tenez.\p"
+	.string "{PLAYER} a récupéré le Sac.$"
 
 BattleFrontier_BattlePyramidLobby_Text_YouveConqueredPyramid:
-	.string "Excellent to see you back!\p"
-	.string "You've conquered the Pyramid!\n"
-	.string "How splendid!$"
+	.string "Quel plaisir de vous revoir!\p"
+	.string "Vous avez conquis la Pyramide!\n"
+	.string "Ce fut splendide!$"
 
 BattleFrontier_BattlePyramidLobby_Text_MonHoldingItemCannotTake:
-	.string "Ah, a slight problem.\p"
-	.string "At least one Pokémon is holding\n"
-	.string "an item.\p"
-	.string "I'm sorry to say, items obtained in\n"
-	.string "the Pyramid cannot be taken away.$"
+	.string "Il y a un petit problème!\p"
+	.string "Au moins un de vos Pokémon porte\n"
+	.string "un objet.\p"
+	.string "Malheureusement, les objets obtenus\n"
+	.string "dans la Pyramide doivent rester ici.$"
 
 BattleFrontier_BattlePyramidLobby_Text_HeldItemsMovedToBag:
-	.string "All items held by your Pokémon will be\n"
-	.string "moved to your Battle Bag, {PLAYER}.$"
+	.string "Tous les objets vont être placés dans\n"
+	.string "votre Sac DE Combat, {PLAYER}.$"
 
 BattleFrontier_BattlePyramidLobby_Text_BagCannotHoldPickItemsToKeep:
-	.string "The Battle Bag cannot hold all your\n"
-	.string "items, I'm sorry to say.\p"
-	.string "Please pick the items you'll keep in the\n"
-	.string "Battle Bag, and with your Pokémon.$"
+	.string "Le Sac DE Combat ne peut pas contenir\n"
+	.string "tous vos objets, je suis désolé.\p"
+	.string "Choisissez les objets à laisser dans le\n"
+	.string "Sac DE Combat et avec vos Pokémon.$"
 
 BattleFrontier_BattlePyramidLobby_Text_LeastOneMonHoldingItem:
-	.string "At least one Pokémon is still\n"
-	.string "holding an item.$"
+	.string "Au moins un Pokémon porte encore\n"
+	.string "un objet.$"
 
 BattleFrontier_BattlePyramidLobby_Text_PickItemsToKeep:
-	.string "Please pick the items you'll keep in the\n"
-	.string "Battle Bag, and with your Pokémon.$"
+	.string "Choisissez les objets à laisser dans le\n"
+	.string "Sac DE Combat et avec vos Pokémon.$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld:
@@ -668,14 +668,14 @@ BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld:
 	.string "the Pokémon held.$"
 
 BattleFrontier_BattlePyramidLobby_Text_UsedBattleBagWillBeKept:
-	.string "The Battle Bag you used will be kept\n"
-	.string "in readiness for your next challenge.\p"
-	.string "{PLAYER} turned the Battle Bag over\n"
-	.string "for the Bag's return.$"
+	.string "Votre Sac DE Combat va être conservé\n"
+	.string "pour votre prochain défi.\p"
+	.string "{PLAYER} a rendu le Sac DE Combat et a\n"
+	.string "repris le Sac.$"
 
 BattleFrontier_BattlePyramidLobby_Text_RecordResultsWait:
-	.string "I must record your results.\n"
-	.string "Please wait.$"
+	.string "Votre résultat va être sauvegardé.\n"
+	.string "Veuillez patienter.$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ForConqueringPyramidTakeThis:
@@ -690,19 +690,18 @@ BattleFrontier_BattlePyramidLobby_Text_ReceivedPrizeItem:
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_BagIsFull:
 	.string "…Ah…\n"
-	.string "Your Bag appears to be filled.\p"
+	.string "Your BAG appears to be filled.\p"
 	.string "Please return after you've organized\n"
-	.string "your Bag's contents.$"
+	.string "your BAG's contents.$"
 
 BattleFrontier_BattlePyramidLobby_Text_DisappointingHereIsBag:
-	.string "How disappointing for you…\p"
-	.string "Here is the Bag we've been holding\n"
-	.string "for you.\p"
-	.string "{PLAYER} got the Bag back.$"
+	.string "Que c'est décevant…\p"
+	.string "Voici votre Sac.\p"
+	.string "{PLAYER} a récupéré le Sac.$"
 
 BattleFrontier_BattlePyramidLobby_Text_LookForwardToNextChallenge:
-	.string "We look forward to your\n"
-	.string "next challenge!$"
+	.string "Nous attendrons votre prochain défi\n"
+	.string "avec impatience.$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_HereIsPrize:
@@ -712,186 +711,187 @@ BattleFrontier_BattlePyramidLobby_Text_HereIsPrize:
 	.string "the Pyramid.$"
 
 BattleFrontier_BattlePyramidLobby_Text_TellYouWhatMisfortunesAwait:
-	.string "Welcome…\p"
-	.string "I shall be pleased to tell you what\n"
-	.string "misfortunes await in the Pyramid…$"
+	.string "Bienvenue à toi…\p"
+	.string "Je serais ravie de te dire les malheurs\n"
+	.string "qui t'attendent dans la Pyramide…$"
 
 BattleFrontier_BattlePyramidLobby_Text_Aah:
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
 	.string "… … … … … …\n"
-	.string "Aah!$"
+	.string "Ah!$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintParalysis:
-	.string "I see a shower of sparks…\p"
-	.string "…And in it, I see your Pokémon\n"
-	.string "struggling with paralysis…$"
+	.string "Je vois une pluie d'étincelles…\p"
+	.string "Dans cette pluie, je vois tes Pokémon\n"
+	.string "lutter contre la paralysie…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPoison:
-	.string "I see poison…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from the effects of poison…$"
+	.string "Je vois du poison…\p"
+	.string "Oui, tes Pokémon souffrent d'un\n"
+	.string "empoisonnement…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintBurn:
-	.string "I see bright red flames…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from burns…$"
+	.string "Je vois des flammes rouges…\p"
+	.string "Tes Pokémon souffrent de\n"
+	.string "brûlures…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPPWaste:
-	.string "I sense the tremendous pressure of\n"
-	.string "unrequited anger…\p"
-	.string "It is a curse…\p"
-	.string "…And, I see your Pokémon drained of\n"
-	.string "Power Points and having no recourse\l"
-	.string "but to use Struggle…$"
+	.string "Je ressens la pression d'une fureur\n"
+	.string "incontrôlable…\p"
+	.string "C'est une malédiction…\p"
+	.string "Et je vois les Points DE Pouvoir de\n"
+	.string "tes Pokémon se faire drainer.\l"
+	.string "Ils sont obligés d'utiliser Lutte…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintLevitate:
-	.string "I see Pokémon loftily airborne…\p"
-	.string "…And, I see your Pokémon frustrated\n"
-	.string "by powerless Ground-type moves…$"
+	.string "Je vois des Pokémon voler à haute\n"
+	.string "altitude…\p"
+	.string "Tes Pokémon sont frustrés face à\n"
+	.string "l'échec de leurs capacités de type Sol…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintTrapAbility:
-	.string "I sense terrific energy rising from\n"
-	.string "the ground below…\p"
-	.string "…And, I see your Pokémon unable to\n"
-	.string "escape the power's clutches…$"
+	.string "Je sens une énergie incroyable\n"
+	.string "provenant du sol…\p"
+	.string "Je vois tes Pokémon incapables\n"
+	.string "d'échapper à son emprise…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintIce:
-	.string "I see Ice-type Pokémon…\p"
-	.string "…And, I see your Pokémon fighting\n"
-	.string "the freezing effects of ice…$"
+	.string "Je vois des Pokémon de type Glace…\p"
+	.string "Tes Pokémon luttent contre le froid\n"
+	.string "mordant de la glace…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintExplosion:
-	.string "I see a flurry of moves that imperil\n"
-	.string "the user…\p"
-	.string "…And, I see your Pokémon falling\n"
-	.string "to them…$"
+	.string "Je vois une myriade de capacités\n"
+	.string "dangereuses pour celui qui les utilise…\p"
+	.string "Tes Pokémon en souffrent…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPsychic:
-	.string "I see Psychic-type Pokémon…\p"
-	.string "…And, I see your Pokémon in torment\n"
-	.string "from Psychic moves…$"
+	.string "Je vois des Pokémon de type Psy…\p"
+	.string "Tes Pokémon sont aux prises avec\n"
+	.string "des capacités de type Psy…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintRock:
-	.string "I see Rock-type Pokémon…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from Rock moves…$"
+	.string "Je vois des Pokémon de type Roche…\p"
+	.string "Et je vois tes Pokémon souffrir à cause\n"
+	.string "de capacités de type Roche…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintFighting:
-	.string "I see Fighting-type Pokémon…\p"
-	.string "…And, I see your Pokémon pummeled\n"
-	.string "by Fighting moves…$"
+	.string "Je vois des Pokémon de type Combat…\p"
+	.string "Tes Pokémon sont assaillis d'attaques\n"
+	.string "de type Combat…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintWeather:
-	.string "Rain Dance… Sunny Day…\n"
-	.string "Sandstorm… Hail…\p"
-	.string "I see Pokémon that become stronger\n"
-	.string "with the weather…\p"
-	.string "…And, I see your Pokémon confounded\n"
-	.string "by different types of moves…$"
+	.string "Danse Pluie… Zénith…\n"
+	.string "Tempetesable… Grêle…\p"
+	.string "Je vois des Pokémon qui se renforcent\n"
+	.string "avec les conditions climatiques…\p"
+	.string "Tes Pokémon sont perdus, les\n"
+	.string "capacités sont de tous types…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintBug:
-	.string "I see Bug-type Pokémon…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from different kinds of attacks…$"
+	.string "Je vois des Pokémon de type Insecte…\p"
+	.string "Tes Pokémon subissent des attaques\n"
+	.string "de différentes sortes…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintDark:
-	.string "I see Dark-type Pokémon…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from Dark-type moves…$"
+	.string "Je vois des Pokémon de type Ténèbres…\p"
+	.string "Tes Pokémon sont aux prises avec\n"
+	.string "des capacités de type Ténèbres…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintWater:
-	.string "I see Water-type Pokémon…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from Water-type moves…$"
+	.string "Je vois des Pokémon de type Eau…\p"
+	.string "Tes Pokémon sont aux prises avec\n"
+	.string "des capacités de type Eau…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintGhost:
-	.string "I see Ghost-type Pokémon…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from Ghost-type moves…$"
+	.string "Je vois des Pokémon de type Spectre…\p"
+	.string "Tes Pokémon sont aux prises avec des\n"
+	.string "capacités de type Spectre…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintSteel:
-	.string "I see Steel-type Pokémon…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from enormously powerful moves…$"
+	.string "Je vois des Pokémon de type Acier…\p"
+	.string "Tes Pokémon sont aux prises avec des\n"
+	.string "capacités très puissantes…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintFlyingDragon:
-	.string "I see flying Pokémon…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from enormously powerful moves…$"
+	.string "Je vois des Pokémon volants…\p"
+	.string "Tes Pokémon sont aux prises avec des\n"
+	.string "capacités très puissantes…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintStoneEvolve:
-	.string "I see those that have evolved from\n"
-	.string "the power of stones…\p"
-	.string "I also sense fire, water,\n"
-	.string "and electricity…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from those three powers…$"
+	.string "Je vois ceux qui dérivent du pouvoir\n"
+	.string "de la pierre…\p"
+	.string "Je sens le feu, l'eau et l'électricité…\p"
+	.string "Tes Pokémon doivent affronter ces\n"
+	.string "trois pouvoirs…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintNormal:
-	.string "I see Normal-type Pokémon…\p"
-	.string "…And, I see your Pokémon suffering\n"
-	.string "from enormously powerful moves…$"
+	.string "Je vois des Pokémon de type Normal…\p"
+	.string "Tes Pokémon sont aux prises avec des\n"
+	.string "capacités très puissantes…$"
 
 BattleFrontier_BattlePyramidLobby_Text_BelieveMyFortunesOrNot:
-	.string "Whether you believe my fortunes\n"
-	.string "or not, the choice is yours…\p"
-	.string "The future can be changed anytime…\n"
-	.string "I wish you safe passage…$"
+	.string "Que tu me croies ou non n'a aucune\n"
+	.string "importance…\p"
+	.string "Tu as le pouvoir de modifier ton avenir…\n"
+	.string "Je te souhaite de réussir…$"
 
 BattleFrontier_BattlePyramidLobby_Text_TrainersNoticeRunning:
-	.string "Did you know?\p"
-	.string "If you run fast, Trainers may notice\n"
-	.string "and come after you for a battle.\p"
-	.string "So, if you want to avoid Trainers,\n"
-	.string "don't catch their eyes, but sneak\l"
-	.string "cautiously and quietly past them.$"
+	.string "J'ai un secret pour toi.\p"
+	.string "Si tu cours, tu risques d'attirer\n"
+	.string "l'attention des Dresseurs et ils\l"
+	.string "voudront se battre contre toi.\p"
+	.string "Pour les éviter, il faut se faire discret\n"
+	.string "et passer lentement à côté d'eux.$"
 
 BattleFrontier_BattlePyramidLobby_Text_LostLotOfItems:
-	.string "Awaaaaaaarrrrgh!\p"
-	.string "I had a whole lot of items, but I lost\n"
-	.string "them all when I lost!\p"
-	.string "Awaaaaaaarrrrgh!$"
+	.string "Ahhhhh!\p"
+	.string "J'avais plein d'objets, mais ils se sont\n"
+	.string "envolés quand j'ai perdu!\p"
+	.string "Ouin!!!!!!!!!!!!$"
 
 BattleFrontier_BattlePyramidLobby_Text_YouveDefeatedPyramidKing:
-	.string "Welcome back!\n"
-	.string "You've done the unthinkable!\p"
-	.string "You've defeated the Pyramid King\n"
-	.string "and conquered the Battle Pyramid!$"
+	.string "Vous voilà de retour!\n"
+	.string "Vous avez réussi l'impossible!\p"
+	.string "Vous avez battu le Roi Pyramide\n"
+	.string "et conquis la Pyramide de Combat!$"
 
 BattleFrontier_BattlePyramidLobby_Text_GiveYouTheseBattlePoints:
-	.string "Young explorer!\n"
-	.string "In commendation of your courage,\l"
-	.string "we give you these Battle Point(s)!$"
+	.string "Jeune intrépide!\n"
+	.string "Votre courage va être récompensé\l"
+	.string "par des Points de Combat!$"
 
 BattleFrontier_BattlePyramidLobby_Text_RulesAreListed:
-	.string "The Battle Quest rules are listed.$"
+	.string "Règles du Combat Quete.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "Quel chapitre voulez-vous lire?$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainMonRules:
-	.string "When the Pyramid is conquered,\n"
-	.string "the wild Pokémon that appear in it\l"
-	.string "are replaced by different kinds.\p"
-	.string "Explore, observe, and learn what kinds\n"
-	.string "of wild Pokémon you may encounter.$"
+	.string "Une fois la Pyramide conquise,\n"
+	.string "les Pokémon sauvages qui s'y trouvent\l"
+	.string "sont remplacés par d'autres.\p"
+	.string "Il faut en profiter pour les observer\n"
+	.string "et apprendre à connaître de\l"
+	.string "nouveaux Pokémon sauvages.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainTrainerRules:
-	.string "Trainers are lying in wait for you\n"
-	.string "inside the Pyramid.\p"
-	.string "On each floor, there are up to\n"
-	.string "eight Trainers.\p"
-	.string "When you defeat a Trainer, you will\n"
-	.string "get a helpful hint for your adventure.$"
+	.string "Des Dresseurs vous attendent à\n"
+	.string "l'intérieur de la Pyramide.\p"
+	.string "A chaque niveau, il y a jusqu'à\n"
+	.string "huit Dresseurs.\p"
+	.string "Quand vous en battez un, vous\n"
+	.string "recevez une information importante.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainMazeRules:
-	.string "The mazes in the Pyramid rearrange\n"
-	.string "themselves every time you enter it.\p"
-	.string "The mazes are poorly lit.\n"
-	.string "You must advance with caution.\p"
-	.string "The light grows brighter whenever you\n"
-	.string "defeat a wild Pokémon or a Trainer.$"
+	.string "Les labyrinthes de la Pyramide\n"
+	.string "changent à chaque fois que vous\l"
+	.string "y entrez.\p"
+	.string "Les labyrinthes sont très peu éclairés.\n"
+	.string "Vous devez avancer avec précaution.\p"
+	.string "Quand vous battez un Pokémon sauvage\n"
+	.string "ou un Dresseur, la lumière s'intensifie.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainBagRules:
 	.string "The Battle Bag serves as your Bag\n"

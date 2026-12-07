@@ -110,14 +110,14 @@ EverGrandeCity_SidneysRoom_Text_Singles::
 	.string "Single Battle$"
 
 EverGrandeCity_SidneysRoom_Text_IntroSpeech:
-	.string "Welcome, challenger!\n"
-	.string "I'm Sidney of the Elite Four.\p"
-	.string "I like that look you're giving me.\n"
-	.string "I guess you'll give me a good match.\l"
-	.string "That's good! Looking real good!\p"
-	.string "All right! You and me, let's enjoy\n"
-	.string "a battle that can only be staged\l"
-	.string "here in the Pokémon League!$"
+	.string "Bienvenue, adversaire!\n"
+	.string "Je suis Damien du Conseil 4.\p"
+	.string "J'aime la façon dont tu me regardes.\n"
+	.string "Tu vas sûrement faire un bon combat.\p"
+	.string "C'est bien! Vraiment bien!\p"
+	.string "Bon! Toi et moi, livrons un combat\n"
+	.string "comme on ne peut en voir qu'ici, à\l"
+	.string "la Ligue Pokémon!$"
 
 EverGrandeCity_SidneysRoom_Text_DoublesOrSingles::
 	.string "Welcome back, challenger!\n"
@@ -142,16 +142,16 @@ EverGrandeCity_SidneysRoom_Text_NotReady::
 	.string "Let me know when you're ready.$"
 
 EverGrandeCity_SidneysRoom_Text_Defeat:
-	.string "Well, how do you like that? I lost!\n"
-	.string "Eh, it was fun, so it doesn't matter.$"
+	.string "Alors, ça te fait plaisir? J'ai perdu!\n"
+	.string "Tant pis, c'était sympa.$"
 
 EverGrandeCity_SidneysRoom_Text_Defeat2:
 	.string "Well, how do you like that? I lost!\n"
 	.string "Again! It doesn't matter. It was fun.$"
 
 EverGrandeCity_SidneysRoom_Text_PostBattleSpeech:
-	.string "Well, listen to what this loser has\n"
-	.string "to say.\p"
-	.string "You've got what it takes to go far.\n"
-	.string "Now, go on to the next room and enjoy\l"
-	.string "your next battle!$"
+	.string "Bon, écoute ce que le perdant veut\n"
+	.string "te dire.\p"
+	.string "Tu as ce qu'il faut pour continuer.\n"
+	.string "Alors va dans la prochaine pièce et\l"
+	.string "bon combat!$"

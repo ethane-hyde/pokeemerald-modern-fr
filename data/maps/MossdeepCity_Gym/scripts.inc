@@ -370,284 +370,285 @@ MossdeepCity_Gym_EventScript_RedFloorSwitch::
 	end
 
 MossdeepCity_Gym_Text_GymGuideAdvice:
-	.string "Yo, how's it going, Champion-bound\n"
-	.string "{PLAYER}?\p"
-	.string "The Gym Leaders here use\n"
-	.string "Psychic-type Pokémon.\p"
-	.string "If you go up against them with\n"
-	.string "Fighting- or Poison-type Pokémon,\l"
-	.string "they'll inflict horrible damage!\p"
-	.string "Plus, they'll come at you with\n"
-	.string "outstanding combination attacks.\p"
-	.string "If you want to win, you'll need to show\n"
-	.string "them how tight you are with your\l"
-	.string "Pokémon. Go for it!$"
+	.string "Yo, ça baigne pour toi, futur\n"
+	.string "Maître {PLAYER}?\p"
+	.string "Les Champions D'Arène de cette ville\n"
+	.string "utilisent des Pokémon du type Psy.\p"
+	.string "Si tu te bats contre eux avec des\n"
+	.string "Pokémon du type Combat ou Poison,\l"
+	.string "ils vont t'infliger de sérieux dommages.\p"
+	.string "En plus, ils t'affronteront avec de\n"
+	.string "remarquables attaques combinées.\p"
+	.string "Si tu veux gagner, il faudra que tu\n"
+	.string "démontres combien tu es proche \l"
+	.string "de tes Pokémon. En avant!$"
 
 MossdeepCity_Gym_Text_GymGuidePostVictory:
-	.string "Wow, you're astounding!\n"
-	.string "You're one great Trainer!$"
+	.string "Waouh, renversant!\n"
+	.string "Tu es un grand Dresseur!$"
 
 MossdeepCity_Gym_Text_PrestonIntro:
-	.string "Battles hinge on the strength of your\n"
-	.string "spirit! The weak-spirited will never win!$"
+	.string "L'issue du combat dépend du mental!\n"
+	.string "Les faibles d'esprit ne gagnent jamais!$"
 
 MossdeepCity_Gym_Text_PrestonDefeat:
-	.string "I lost!\n"
-	.string "I must temper my spirit again!$"
+	.string "J'ai perdu!\n"
+	.string "Je dois renforcer mon mental!$"
 
 MossdeepCity_Gym_Text_PrestonPostBattle:
-	.string "The indecisive lose.\n"
-	.string "That's my warning to you.$"
+	.string "Les indécis perdent toujours.\n"
+	.string "C'est mon avertissement.$"
 
 MossdeepCity_Gym_Text_VirgilIntro:
-	.string "Let me see your talent!$"
+	.string "Montre-moi ton talent!$"
 
 MossdeepCity_Gym_Text_VirgilDefeat:
-	.string "You possess spectacular talent!$"
+	.string "Tu as un talent spectaculaire!$"
 
 MossdeepCity_Gym_Text_VirgilPostBattle:
-	.string "If there are prodigies in the world,\n"
-	.string "then our Gym Leaders are them!\p"
-	.string "However, you may be even more talented\n"
-	.string "than them…$"
+	.string "S'il existe au monde des prodiges,\n"
+	.string "ce sont bien nos Champions!\p"
+	.string "Mais tu as peut-être encore plus\n"
+	.string "de talent qu'eux…$"
 
 MossdeepCity_Gym_Text_BlakeIntro:
-	.string "Fufufufu… Watch me levitate a Poké\n"
-	.string "Ball telekinetically!\p"
-	.string "Wrooooooooaaaar!\n"
+	.string "Hé, hé… Regarde-moi soulever une\n"
+	.string "Poké Ball par télékinésie!\p"
+	.string "Arrrrrrrrrrrrg!\n"
 	.string "… … … … … … …\p"
-	.string "Sometimes, I'm out of sync…$"
+	.string "Je suis parfois désynchronisé…$"
 
 MossdeepCity_Gym_Text_BlakeDefeat:
-	.string "My Pokémon battling skills are out\n"
-	.string "of sync, too!$"
+	.string "Les aptitudes au combat de mon Pokémon\n"
+	.string "sont parfois désynchronisées aussi!$"
 
 MossdeepCity_Gym_Text_BlakePostBattle:
-	.string "A Poké Ball was too heavy to lift\n"
-	.string "psychically. But this dust bunny…\p"
-	.string "Whoooooooooooooooh!\n"
+	.string "La Poké Ball, c'était trop lourd à\n"
+	.string "soulever mentalement. Mais ce flocon\l"
+	.string "de poussière…\p"
+	.string "Waaaaaaaaaaaaaaaaaaouh!\n"
 	.string "… … … … … …\p"
-	.string "No, I'm not cheating!\n"
-	.string "I didn't blow on it! Honestly!$"
+	.string "Non, je ne triche pas!\n"
+	.string "Je n'ai pas soufflé dessus! Vraiment!$"
 
 MossdeepCity_Gym_Text_HannahIntro:
-	.string "When you lose to me, don't be too hard\n"
-	.string "on yourself.\p"
-	.string "It's not that you're weak--I'm just\n"
-	.string "too strong!$"
+	.string "Si tu perds contre moi, ne sois pas\n"
+	.string "trop sévère avec toi-même.\p"
+	.string "Ce n'est pas que tu sois faible, c'est\n"
+	.string "que je suis trop forte pour toi!$"
 
 MossdeepCity_Gym_Text_HannahDefeat:
-	.string "You're just too strong!$"
+	.string "T'as tout simplement un meilleur niveau!$"
 
 MossdeepCity_Gym_Text_HannahPostBattle:
-	.string "I'm not going to get down on myself for\n"
-	.string "losing. I just need to train harder.\p"
-	.string "Positive thinking--that's my strong\n"
-	.string "point!$"
+	.string "Je ne vais pas m'apitoyer parce que j'ai\n"
+	.string "perdu. Je vais m'entraîner davantage.\p"
+	.string "L'optimisme, c'est mon point fort!$"
 
 MossdeepCity_Gym_Text_SamanthaIntro:
-	.string "I see it…\n"
-	.string "I see your future…\p"
-	.string "If you can beat me, I will tell you\n"
-	.string "your future!$"
+	.string "Je vois…\n"
+	.string "Je vois ton avenir…\p"
+	.string "Si tu réussis à me battre, je te prédis\n"
+	.string "ton avenir!$"
 
 MossdeepCity_Gym_Text_SamanthaDefeat:
-	.string "I surrender!$"
+	.string "Je me rends!$"
 
 MossdeepCity_Gym_Text_SamanthaPostBattle:
-	.string "You will wage a terrifically intense\n"
-	.string "battle with our Gym Leaders…\p"
-	.string "The result…\n"
-	.string "You won't hear it from me!$"
+	.string "Tu vas livrer un combat d'une grande\n"
+	.string "intensité avec nos Champions…\p"
+	.string "Résultat…\n"
+	.string "Tu ne l'entendras pas de ma bouche!$"
 
 MossdeepCity_Gym_Text_MauraIntro:
-	.string "The roads you have traveled…\n"
-	.string "What you have experienced…\p"
-	.string "Come at me with everything you've\n"
-	.string "learned!$"
+	.string "Le chemin que tu as parcouru…\n"
+	.string "Tout ce que tu as vécu…\p"
+	.string "Fais-moi voir ce que tu as appris!$"
 
 MossdeepCity_Gym_Text_MauraDefeat:
-	.string "You've traveled a path of greatness!$"
+	.string "Tu t'es frayé une voie dans la grandeur!$"
 
 MossdeepCity_Gym_Text_MauraPostBattle:
-	.string "A bright future awaits those who have\n"
-	.string "worked diligently.\p"
-	.string "For those who lazed idly, there is\n"
-	.string "only despair at the end.\p"
-	.string "What goes around comes around…$"
+	.string "Un brillant avenir attend ceux qui ont\n"
+	.string "travaillé assidûment.\p"
+	.string "Ceux qui paressent ne connaîtront\n"
+	.string "finalement que le désespoir.\p"
+	.string "Tout finit toujours par se payer…$"
 
 MossdeepCity_Gym_Text_SylviaIntro:
-	.string "Even at the risk of life, I will win\n"
-	.string "this battle!$"
+	.string "Je gagnerai ce combat, même au\n"
+	.string "péril de ma vie!$"
 
 MossdeepCity_Gym_Text_SylviaDefeat:
-	.string "What you do…\n"
-	.string "It horrifies me…$"
+	.string "Qu'est-ce que tu as fait?\n"
+	.string "Je suis horrifiée.$"
 
 MossdeepCity_Gym_Text_SylviaPostBattle:
-	.string "How dare you beat me…\p"
-	.string "It won't be my fault if something\n"
-	.string "horrible befalls you…$"
+	.string "Comment as-tu osé me battre?\p"
+	.string "Ne viens pas te plaindre si quelque\n"
+	.string "chose t'arrive bientôt!$"
 
 MossdeepCity_Gym_Text_NateIntro:
 	.string "Hohoho.\p"
-	.string "You need me to show you how tenacious\n"
-	.string "the Psychic type can be.$"
+	.string "Je vais te montrer comme le type Psy\n"
+	.string "peut être dur à vaincre!$"
 
 MossdeepCity_Gym_Text_NateDefeat:
-	.string "Oh! My, my!\n"
-	.string "Your battle style is fantastic!$"
+	.string "Je suis abasourdi!\n"
+	.string "Ton style est fantastique!$"
 
 MossdeepCity_Gym_Text_NatePostBattle:
-	.string "I… I don't let defeat rattle m-me,\n"
-	.string "however b-badly.$"
+	.string "… Je… Je ne me… laisse pas…\n"
+	.string "abattre… par la… défaite!$"
 
 MossdeepCity_Gym_Text_KathleenIntro:
-	.string "Let me show you a perfectly awful,\n"
-	.string "horrifying time!$"
+	.string "Laisse-moi te montrer la noirceur\n"
+	.string "de ton âme!$"
 
 MossdeepCity_Gym_Text_KathleenDefeat:
-	.string "N-nooooo!$"
+	.string "N… Noooon!$"
 
 MossdeepCity_Gym_Text_KathleenPostBattle:
-	.string "Your vitality is contagious!\n"
-	.string "Get away from me quickly!$"
+	.string "Ta vitalité est contagieuse!\n"
+	.string "Eloigne-toi vite de moi!$"
 
 MossdeepCity_Gym_Text_CliffordIntro:
-	.string "I may be past my prime, but I suggest\n"
-	.string "you not patronize me.$"
+	.string "Je ne suis peut-être plus tout jeune,\n"
+	.string "mais je te suggère de ne pas me\l"
+	.string "sous-estimer.$"
 
 MossdeepCity_Gym_Text_CliffordDefeat:
-	.string "Ah, you overflow with the power\n"
-	.string "of youth!$"
+	.string "La force de la jeunesse émane de toi!$"
 
 MossdeepCity_Gym_Text_CliffordPostBattle:
-	.string "It seems that I could not overcome\n"
-	.string "your youthful energy.$"
+	.string "Je n'ai pas réussi à contrer la fougue\n"
+	.string "de la jeunesse.$"
 
 MossdeepCity_Gym_Text_MaceyIntro:
-	.string "You're not getting through to the end!\n"
-	.string "Not if I can help it!$"
+	.string "Tu n'arriveras pas au bout!\n"
+	.string "Je t'en empêcherai!$"
 
 MossdeepCity_Gym_Text_MaceyDefeat:
-	.string "How could you be so ludicrously\n"
-	.string "strong?$"
+	.string "Comment un si petit corps peut-il\n"
+	.string "cacher tant de force?$"
 
 MossdeepCity_Gym_Text_MaceyPostBattle:
-	.string "Humph! You may be strong, but you're\n"
-	.string "not suitable for the Psychic type!\p"
-	.string "The way you battle is somehow brutal!$"
+	.string "J'ai perdu mais c'est mieux ainsi!\p"
+	.string "Ta façon brutale de combattre ne\n"
+	.string "convient pas aux Pokémon Psy.$"
 
 MossdeepCity_Gym_Text_NicholasIntro:
-	.string "Wroooar! Have a taste of my super\n"
-	.string "Pokémon hard-battling power!$"
+	.string "Yahaaa! Goûte un peu à la puissance\n"
+	.string "de mon Pokémon!$"
 
 MossdeepCity_Gym_Text_NicholasDefeat:
 	.string "Oh!\n"
-	.string "Done in!$"
+	.string "Déjà?$"
 
 MossdeepCity_Gym_Text_NicholasPostBattle:
-	.string "All right! I think I'll develop a special\n"
-	.string "invincible Pokémon power next.$"
+	.string "Très bien, je n'ai plus qu'à développer\n"
+	.string "un nouveau type de Pokémon invincible!$"
 
 MossdeepCity_Gym_Text_TateAndLizaIntro:
-	.string "Tate: Hehehe… Were you surprised?\p"
-	.string "Liza: Fufufu… Were you surprised?\p"
-	.string "Tate: That there are two Gym Leaders?\n"
-	.string "Liza: That there are two Gym Leaders?\p"
-	.string "Tate: We're twins!\n"
-	.string "Liza: We're twins!\p"
-	.string "Tate: We don't need to talk because…\n"
-	.string "Liza: We can each determine what…\p"
-	.string "Tate: The other is thinking…\n"
-	.string "Liza: All in our minds!\p"
-	.string "Tate: This combination of ours…\n"
-	.string "Liza: Can you beat it?$"
+	.string "Lévy: Hé, hé… Ça te surprend?\n"
+	.string "Tatia: Ah, ah… Ça te surprend?\p"
+	.string "Lévy: Qu'il y ait deux Champions?\n"
+	.string "Tatia: Qu'il y ait deux Champions?\p"
+	.string "Lévy: On est jumeaux!\n"
+	.string "Tatia: On est jumeaux!\p"
+	.string "Lévy: On n'a pas besoin de se parler…\n"
+	.string "Tatia: On sait ce que…\p"
+	.string "Lévy: l'autre pense…\n"
+	.string "Tatia: Tout est dans nos esprits!\p"
+	.string "Lévy: Cette osmose parfaite…\n"
+	.string "Tatia: Pourras-tu la battre?$"
 
 MossdeepCity_Gym_Text_TateAndLizaDefeat:
-	.string "Tate: What?! Our combination…\n"
-	.string "Liza: Was shattered!\p"
-	.string "Tate: It can't be helped. You've won…\n"
-	.string "Liza: So, in recognition, take this.$"
+	.string "Lévy: Quoi? Notre osmose…\n"
+	.string "Tatia: a été brisée!\p"
+	.string "Lévy: Tant pis! Tu as gagné…\n"
+	.string "Tatia: Prends ça en récompense.$"
 
 MossdeepCity_Gym_Text_ReceivedMindBadge:
-	.string "{PLAYER} received the Mind Badge\n"
-	.string "from Tate and Liza.$"
+	.string "{PLAYER} reçoit le Badge Esprit de\n"
+	.string "la part de Lévy et Tatia.$"
 
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
-	.string "Tate: The Mind Badge enhances the\n"
-	.string "Sp. Atk and Sp. Def of Pokémon.\p"
-	.string "Liza: It also lets you use the HM move\n"
-	.string "Dive outside of battle.\p"
-	.string "Tate: You should also take this, too.$"
+	.string "Lévy: Le Badge Esprit augmente\n"
+	.string "l'ATQ. SPE. et la DEF. SPE. des Pokémon.\p"
+	.string "Tatia: Il permet aussi d'utiliser la CS\n"
+	.string "Plongée hors combat.\p"
+	.string "Lévy: Tu devrais prendre ça, aussi.$"
 
 MossdeepCity_Gym_Text_ExplainCalmMind:
-	.string "Tate: That TM04 contains…\n"
-	.string "Liza: Calm Mind!\p"
-	.string "Tate: It raises Sp. Atk and…\n"
-	.string "Liza: It raises Sp. Def!\p"
-	.string "Tate: It's a move that's perfect…\n"
-	.string "Liza: For Psychic Pokémon!\p"
+	.string "Lévy: Cette CT04 contient…\n"
+	.string "Tatia: Plénitude!\p"
+	.string "Lévy: Elle accroît l'ATQ. SPE. et…\n"
+	.string "Tatia: elle accroît la DEF. SPE.!\p"
+	.string "Lévy: C'est l'attaque parfaite…\n"
+	.string "Tatia: pour les Pokémon du type Psy!\p"
 	.string "… … … … … …$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:
-	.string "Registered Gym Leaders Tate & Liza\n"
-	.string "in the Pokénav.$"
+	.string "Champions D'Arène Lévy & Tatia\n"
+	.string "enregistrés dans le PokéNav.$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostBattle:
-	.string "Tate: Looks like the bond between you\n"
-	.string "and your Pokémon is far stronger than\l"
-	.string "the bond that we share as twins.\p"
-	.string "Liza: You will become even stronger!\n"
-	.string "We've battled you, so we know.$"
+	.string "Lévy: Le lien qui te lie à tes Pokémon\n"
+	.string "semble bien plus fort que celui qui nous\l"
+	.string "lie en tant que jumeaux.\p"
+	.string "Tatia: Tu vas encore t'améliorer! On\n"
+	.string "s'est battus contre toi. On sait de quoi\l"
+	.string "on parle.$"
 
 MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons:
-	.string "Tate: Hehehe… Were you surprised?\p"
-	.string "Liza: That there are two Gym Leaders?\p"
-	.string "Tate: Oops, you have only one…\n"
-	.string "Liza: Pokémon that can battle.\p"
-	.string "Tate: We can't battle that way!\p"
-	.string "Liza: If you want to challenge us,\n"
-	.string "bring some more Pokémon.$"
+	.string "Lévy: Hé, hé… Ça te surprend…\p"
+	.string "Tatia: qu'il y ait deux Champions?\p"
+	.string "Lévy: Oups, tu n'as qu'un seul…\n"
+	.string "Tatia: Pokémon pouvant combattre.\p"
+	.string "Lévy: On ne peut pas s'affronter!\p"
+	.string "Tatia: Si tu veux te mesurer à nous,\n"
+	.string "reviens avec plus de Pokémon.$"
 
 MossdeepCity_Gym_Text_GymStatue:
-	.string "Mossdeep City Pokémon Gym$"
+	.string "Arène Pokémon d'Algatia$"
 
 MossdeepCity_Gym_Text_GymStatueCertified:
-	.string "Mossdeep City Pokémon Gym\p"
-	.string "Liza and Tate's Certified Trainers:\n"
-	.string "{PLAYER}$"
+	.string "Arène Pokémon d'Algatia\p"
+	.string "Nouveau Dresseur Reconnu\n"
+	.string "PAR Tatia ET Lévy: {PLAYER}$"
 
 MossdeepCity_Gym_Text_TateAndLizaPreRematch:
-	.string "Tate: Pokémon…\n"
-	.string "Liza: Pokémon…\p"
-	.string "Tate: By changing the party's mix…\n"
-	.string "Liza: The battle style changes.\p"
-	.string "Tate: But me…\n"
-	.string "Liza: But me…\p"
-	.string "Tate: I'll always be with Liza!\n"
-	.string "Liza: I'll always be with Tate!\p"
-	.string "Tate: Our combination…\n"
-	.string "Liza: We'll show you again and again!$"
+	.string "Lévy: Pokémon…\n"
+	.string "Tatia: Pokémon…\p"
+	.string "Lévy: En changeant l'ordre de l'équipe…\n"
+	.string "Tatia: le style du combat change.\p"
+	.string "Lévy: Mais moi…\n"
+	.string "Tatia: Mais moi…\p"
+	.string "Lévy: Je serai toujours avec Tatia!\n"
+	.string "Tatia: Je serai toujours avec Lévy!\p"
+	.string "Lévy: Tu verras encore et encore…\n"
+	.string "Tatia: notre combinaison!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchDefeat:
-	.string "Tate: You and your Pokémon…\n"
-	.string "Liza: It's as if you were siblings!$"
+	.string "Lévy: Tes Pokémon et toi…\n"
+	.string "Tatia: vous êtes comme une seule\l"
+	.string "personne!$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostRematch:
-	.string "Tate: You can knock us down,\n"
-	.string "but we'll never stay down!\p"
-	.string "Liza: Because the two of us,\n"
-	.string "we always support each other!$"
+	.string "Lévy: Tu peux nous battre mais\n"
+	.string "nous nous relèverons toujours!\p"
+	.string "Tatia: Parce que nous nous soutenons\n"
+	.string "l'un l'autre!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons:
-	.string "Tate: You're back again…\n"
-	.string "Liza: You're back again…\p"
-	.string "Tate: To give us a rematch.\n"
-	.string "Liza: To give us a rematch.\p"
-	.string "Tate: But…\n"
-	.string "Liza: For our match…\p"
-	.string "Tate: You brought just one Pokémon!\n"
-	.string "Liza: You brought just one Pokémon!\p"
-	.string "Tate: We need you to bring at least…\n"
-	.string "Liza: Two Pokémon when you come back.$"
+	.string "Lévy: Tu es de retour…\n"
+	.string "Tatia: Tu es de retour…\p"
+	.string "Lévy: pour une revanche.\n"
+	.string "Tatia: pour une revanche.\p"
+	.string "Lévy: Mais…\n"
+	.string "Tatia: pour notre match…\p"
+	.string "Lévy: tu n'as qu'un Pokémon!\n"
+	.string "Tatia: tu n'as qu'un Pokémon!\p"
+	.string "Lévy: La prochaine fois…\n"
+	.string "Tatia: ramène au moins 2 Pokémon!$"

@@ -647,24 +647,22 @@ BattleFrontier_BattlePikeRoomNormal_Movement_CameraPanDown:
 	step_end
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreToFullHealth:
-	.string "Welcome…\n"
-	.string "You must be commended for your luck…\p"
-	.string "Your Pokémon shall be restored\n"
-	.string "to full health…$"
+	.string "Bienvenue…\n"
+	.string "Félicitations pour votre chance…\p"
+	.string "Je vais soigner vos Pokémon…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge:
-	.string "I urge you to enjoy the rest of your\n"
-	.string "Battle Choice challenge…$"
+	.string "Pourvu que la chance ne vous abandonne\n"
+	.string "pas pour le reste du Combat Hasard…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreOneMon:
-	.string "Ah, you're a lucky one.\n"
-	.string "I'm in somewhat-good spirits now.\p"
-	.string "I will restore one of your Pokémon\n"
-	.string "to full health.$"
+	.string "Ah, tu en as de la chance,\n"
+	.string "je suis de bonne humeur.\p"
+	.string "Je vais soigner un de tes Pokémon.$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell:
-	.string "The best of luck to you.\n"
-	.string "Farewell.$"
+	.string "Bonne chance à toi.\n"
+	.string "Adieu.$"
 
 @ Seems there was a planned room type where the player could choose to battle and would be healed if they won
 @ Possibly replaced/superseded by the hard battle room, which is the same but the battle isnt optional
@@ -696,141 +694,141 @@ BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell2:
 	.string "Farewell.$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WatchOut:
-	.string "Oh, my!\p"
-	.string "Watch out!$"
+	.string "Oh, non!\p"
+	.string "Attention!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaStop:
-	.string "Now, now!\n"
-	.string "Kirlia, stop that!$"
+	.string "Non, Kirlia!\n"
+	.string "Arrête immédiatement!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsStop:
-	.string "Now, now!\n"
-	.string "Dusclops, stop that!$"
+	.string "Téraclope, enfin!\n"
+	.string "Arrête immédiatement!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedToxic:
-	.string "Kirlia used Toxic!$"
+	.string "Kirlia utilise Toxik!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedHypnosis:
-	.string "Kirlia used Hypnosis!$"
+	.string "Kirlia utilise Hypnose!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedThunderWave:
-	.string "Kirlia used Thunder Wave!$"
+	.string "Kirlia utilise Cage-Éclair!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedWillOWisp:
-	.string "Kirlia used Will-O-Wisp!$"
+	.string "Kirlia utilise Feu Follet!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedWillOWisp:
-	.string "Dusclops used Will-O-Wisp!$"
+	.string "Téraclope utilise Feu Follet!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedIceBeam:
-	.string "Dusclops used Ice Beam!$"
+	.string "Téraclope utilise Laser Glace!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ThatsEnough:
-	.string "Look here!\n"
-	.string "That's quite enough!$"
+	.string "Par ici!\n"
+	.string "Ça suffit!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForKirlia:
-	.string "I must apologize to you…\p"
-	.string "My Kirlia has a Timid nature…$"
+	.string "Je suis vraiment désolé…\p"
+	.string "Mon Kirlia est de nature Timide…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForDusclops:
-	.string "I must apologize to you…\p"
-	.string "My Dusclops has a Timid nature…$"
+	.string "Je suis vraiment désolé…\p"
+	.string "Mon Téraclope est de nature Timide…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_AttacksWhenStartled:
-	.string "It attacks without warning if it is\n"
-	.string "startled by another person…\p"
-	.string "Are you and your Pokémon all right?$"
+	.string "Il attaque sans prévenir quand il est\n"
+	.string "surpris…\p"
+	.string "Tes Pokémon et toi allez bien?$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeHopeMonsAreFine:
-	.string "I do apologize for what happened…\n"
-	.string "I do hope your Pokémon are fine.$"
+	.string "Ce qui est arrivé est navrant… J'espère\n"
+	.string "que tes Pokémon et toi allez bien.$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_Silence:
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_BattleSomewhatToughTrainer:
-	.string "Welcome…\p"
-	.string "Here, we will have you battle\n"
-	.string "a somewhat-tough Trainer…$"
+	.string "Bienvenue…\p"
+	.string "Ici, vous allez affronter un Dresseur\n"
+	.string "plutôt coriace…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_RestoreToFullHealth:
-	.string "How wonderful…\p"
-	.string "To honor your victory, your Pokémon\n"
-	.string "shall be restored to full health…$"
+	.string "Magnifique…\p"
+	.string "Pour vous récompenser, je vais soigner\n"
+	.string "vos Pokémon…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge2:
-	.string "I urge you to enjoy the rest of your\n"
-	.string "Battle Choice challenge…$"
+	.string "Pourvu que la chance ne vous abandonne\n"
+	.string "pas pour le reste du Combat Hasard…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen:
-	.string "I am Lucy…\n"
-	.string "I am the law here…\l"
-	.string "For I am the Pike Queen…\p"
-	.string "You already know it, but to advance,\n"
-	.string "you must defeat me…\p"
-	.string "…I'm not one for idle chatter.\n"
-	.string "Hurry. Come on…$"
+	.string "Je suis Charline…\n"
+	.string "C'est moi qui commande ici…\l"
+	.string "On m'appelle la Reine Venin…\p"
+	.string "Comme tu dois le savoir, tu vas devoir\n"
+	.string "essayer de me battre…\p"
+	.string "Bon, ne reste pas là à bayer aux\n"
+	.string "corneilles. Dépêche-toi, voyons…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck:
-	.string "Your luck…\n"
-	.string "I hope you didn't use it all up here…$"
+	.string "J'espère que tu n'as pas encore épuisé\n"
+	.string "toute ta chance…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass:
-	.string "Lucy: … … … … … …\n"
-	.string "Show me your Frontier Pass…$"
+	.string "Charline: … … … … … …\n"
+	.string "Montre-moi ton Passe Zone…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ReceivedLuckSymbol:
-	.string "The Luck Symbol was embossed on\n"
-	.string "the Frontier Pass!$"
+	.string "Le Symbole Chance a été ajouté sur le\n"
+	.string "Passe Zone!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_AllThereIsDisappear:
-	.string "…That's all there is…\n"
-	.string "Disappear already…$"
+	.string "Ce sera tout…\n"
+	.string "Tu peux disposer…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain:
-	.string "Lucy: …You again…\p"
+	.string "Charline: Encore toi…\p"
 	.string "… … … … … …\p"
-	.string "…I've trampled flowers and braved\n"
-	.string "storms to get to where I am…\p"
-	.string "I don't feel any compulsion to keep\n"
-	.string "losing to the same opponent…\p"
+	.string "J'ai dû en écraser plus d'un pour arriver\n"
+	.string "là où je suis…\p"
+	.string "Je ne me sens pas obligée de continuer\n"
+	.string "à perdre contre toi…\p"
 	.string "… … … … … …\n"
-	.string "Fine… I'll do it…$"
+	.string "Bien… Allons-y…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_NowComeOn:
-	.string "Now!\n"
-	.string "Come on!$"
+	.string "Allez!\n"
+	.string "On se bouge!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyFrontierPass:
-	.string "Lucy: … … … … … …\p"
-	.string "…Frontier Pass…$"
+	.string "Charline: … … … … … …\p"
+	.string "Passe Zone…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LuckSymbolTookGoldenShine:
-	.string "The Luck Symbol took on\n"
-	.string "a golden shine!$"
+	.string "Le Symbole Chance a pris une couleur\n"
+	.string "dorée!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_IWontForget:
-	.string "…You, I won't forget…\n"
-	.string "…Ever…$"
+	.string "J'ai une très bonne mémoire…\n"
+	.string "Et je ne pardonne jamais…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal:
-	.string "I welcome you…\p"
-	.string "Giggle…\n"
-	.string "You seem to be bereft of luck…\p"
-	.string "If only you hadn't chosen this room,\n"
-	.string "your Pokémon could have been healed…$"
+	.string "Bienvenue…\p"
+	.string "Hi, hi, hi…\n"
+	.string "Ce n'est pas votre jour de chance…\p"
+	.string "Si vous aviez choisi une autre salle,\n"
+	.string "vos Pokémon auraient pu être soignés…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealOne:
-	.string "I welcome you…\p"
-	.string "Since you have chosen this room, I will\n"
-	.string "restore one Pokémon to full health…$"
+	.string "Bienvenue…\p"
+	.string "Comme vous avez choisi cette salle,\n"
+	.string "je vais soigner un de vos Pokémon…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo:
-	.string "I welcome you…\p"
-	.string "Since you have chosen this room, I will\n"
-	.string "restore two Pokémon to full health…$"
+	.string "Bienvenue…\p"
+	.string "Comme vous avez choisi cette salle,\n"
+	.string "je vais soigner deux de vos Pokémon…$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons:
@@ -841,11 +839,10 @@ BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons:
 	.string "all your Pokémon will be restored…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster:
-	.string "I shall go fetch our master…$"
+	.string "Je vais appeler la patronne…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreTwoMons:
-	.string "Ah, you're a lucky one!\n"
-	.string "I'm in good spirits now.\p"
-	.string "I will restore two of your Pokémon\n"
-	.string "to full health!$"
+	.string "Ah, c'est ton jour de chance,\n"
+	.string "je suis de bonne humeur.\p"
+	.string "Je vais soigner deux de tes Pokémon!$"
 

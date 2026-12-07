@@ -593,65 +593,67 @@ RustboroCity_DevonCorp_2F_EventScript_WorkOnNext::
 	end
 
 RustboroCity_DevonCorp_2F_Text_DeviceForTalkingToPokemon:
-	.string "We're developing a device for talking\n"
-	.string "with Pokémon.\p"
-	.string "But we haven't had much success…$"
+	.string "Nous développons un appareil\n"
+	.string "permettant de communiquer avec\l"
+	.string "les Pokémon.\p"
+	.string "Mais ce n'est pas encore au point…$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopingNewBalls:
-	.string "I'm developing new kinds of\n"
+	.string "Je mets au point de nouvelles sortes de\n"
 	.string "Poké Balls…\p"
-	.string "But I haven't made much headway…$"
+	.string "Mais je n'ai pas trop progressé…$"
 
 RustboroCity_DevonCorp_2F_Text_WeFinallyMadeNewBalls:
-	.string "We finally made new kinds of\n"
+	.string "Nous avons élaboré de nouvelles\n"
 	.string "Poké Balls!\p"
-	.string "The Repeat Ball makes it easier to\n"
-	.string "catch Pokémon you've caught before.\p"
-	.string "The Timer Ball gets better at catching\n"
-	.string "Pokémon the longer a battle runs.\p"
-	.string "Both are proudly developed by\n"
-	.string "the Devon Corporation.\p"
-	.string "Please give them a try!$"
+	.string "La Bis Ball permet d'attraper plus\n"
+	.string "facilement un type de Pokémon que\l"
+	.string "tu as déjà capturé.\p"
+	.string "La Chrono Ball est plus efficace\n"
+	.string "si le combat dure longtemps.\p"
+	.string "Toutes deux sont fièrement produites\n"
+	.string "par Devon.\p"
+	.string "Il faut les essayer!$"
 
 RustboroCity_DevonCorp_2F_Text_IMadePokenav:
-	.string "I made the Pokénav!\p"
-	.string "As an engineer, I feel blessed to have\n"
-	.string "made something so great!$"
+	.string "J'ai inventé le PokéNav!\p"
+	.string "En tant qu'ingénieur, je suis enchanté\n"
+	.string "d'avoir créé un appareil si génial!$"
 
 RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav:
-	.string "Oh, wow!\n"
-	.string "That's a Pokénav!\p"
-	.string "It came about as a result of our\n"
-	.string "President's desire to learn about\l"
-	.string "the feelings of Pokémon.\p"
-	.string "Would you like me to describe its\n"
-	.string "features in detail?\p"
-	.string "No, no. I think you'll find out just by\n"
-	.string "trying the Pokénav out.$"
+	.string "Oh, waouh!\n"
+	.string "C'est un PokéNav!\p"
+	.string "Il a été conçu pour répondre au souhait\n"
+	.string "de notre Directeur. Il voulait mieux\l"
+	.string "connaître les Pokémon.\p"
+	.string "Veux-tu que je te décrive précisément\n"
+	.string "ses caractéristiques?\p"
+	.string "Et puis non. Tu t'en rendras vite compte\n"
+	.string "rien qu'en l'essayant, de toute façon.$"
 
 RustboroCity_DevonCorp_2F_Text_DeviceToVisualizePokemonDreams:
-	.string "I'm trying to develop a device that\n"
-	.string "visually reproduces the dreams of\l"
-	.string "Pokémon…\p"
-	.string "But it's not going well.$"
+	.string "J'essaie de mettre au point un appareil\n"
+	.string "permettant de reproduire visuellement\l"
+	.string "les rêves des Pokémon…\p"
+	.string "Mais ça ne marche pas bien.$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopDeviceToResurrectFossils:
-	.string "I've been trying to develop a device\n"
-	.string "that resurrects Pokémon from fossils…\p"
-	.string "And, it's working!$"
+	.string "J'ai créé un appareil pour faire revivre\n"
+	.string "des Pokémon à partir de fossiles…\p"
+	.string "Et ça marche!$"
 
 RustboroCity_DevonCorp_2F_Text_WantToBringFossilBackToLife:
-	.string "Wait! That thing you have there…\n"
-	.string "Is that a Pokémon fossil?\p"
-	.string "Would you like to bring that Pokémon\n"
-	.string "back to life?\p"
-	.string "I can with my newly developed\n"
-	.string "Fossil Regenerator.$"
+	.string "Attends! Ce que tu as là…\n"
+	.string "C'est un fossile de Pokémon?\p"
+	.string "Veux-tu ramener ce Pokémon\n"
+	.string "à la vie?\p"
+	.string "Je peux le faire avec mon tout nouveau\n"
+	.string "Regenerateur DE Fossile.$"
 
 RustboroCity_DevonCorp_2F_Text_OhIsThatSo:
-	.string "Oh, is that so?\p"
-	.string "Devon's technological expertise\n"
-	.string "is outstanding, I tell you.$"
+	.string "Non, tu ne veux pas?\p"
+	.string "Mais le savoir-faire technologique de\n"
+	.string "Devon est remarquable, je t'assure.$"
 
 RustboroCity_DevonCorp_2F_Text_OhIsThatSo2:
 	.string "Oh, you don't have this fossil.\n"
@@ -666,29 +668,28 @@ RustboroCity_DevonCorp_2F_Text_TwoFossilsPickOne:
 	.string "fossils for regeneration?$"
 
 RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher:
-	.string "Excellent!\n"
-	.string "Let's do this right away.\p"
-	.string "{PLAYER} handed the {STR_VAR_1} to\n"
-	.string "the Devon Researcher.$"
+	.string "Parfait!\n"
+	.string "Faisons-le tout de suite!\p"
+	.string "{PLAYER} donne {STR_VAR_1} au\n"
+	.string "Chercheur DE Devon.$"
 
 RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime:
-	.string "The Fossil Regenerator, which I made,\n"
-	.string "is incredible.\p"
-	.string "But it has one drawback--it takes\n"
-	.string "a long time to work.\p"
-	.string "So, uh… How about you go for a stroll\n"
-	.string "and look around for a while?$"
+	.string "Le Regenerateur DE Fossile que\n"
+	.string "j'ai créé est incroyable!\p"
+	.string "Mais il a un inconvénient: il est\n"
+	.string "lent dans son fonctionnement.\p"
+	.string "Alors, euh… et si tu te baladais un peu\n"
+	.string "en attendant?$"
 
 RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife:
-	.string "Thanks for waiting!\p"
-	.string "Your fossilized Pokémon has been\n"
-	.string "brought back to life!\p"
-	.string "The fossil was an ancient Pokémon.\n"
-	.string "{STR_VAR_2}, it was!$"
+	.string "Merci d'avoir patienté!\p"
+	.string "Ton Pokémon fossilisé a repris vie!\p"
+	.string "Le fossile était un ancien Pokémon.\n"
+	.string "C'était un {STR_VAR_2}!$"
 
 RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher:
-	.string "{PLAYER} received {STR_VAR_2} from\n"
-	.string "the Devon Researcher.$"
+	.string "{PLAYER} reçoit {STR_VAR_2} de la part\n"
+	.string "du Chercheur DE Devon.$"
 
 @ Unused
 RustboroCity_DevonCorp_2F_Text_TooManyPokemon:
@@ -696,15 +697,15 @@ RustboroCity_DevonCorp_2F_Text_TooManyPokemon:
 	.string "You have no room for this one.$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopNewPokenavFeature:
-	.string "I'm trying to develop a new feature\n"
-	.string "for the Pokénav…\p"
-	.string "But it's not going well.$"
+	.string "J'essaie de développer une nouvelle\n"
+	.string "fonction pour le PokéNav…\p"
+	.string "Mais ce n'est pas très concluant…$"
 
 RustboroCity_DevonCorp_2F_Text_WhatToWorkOnNext:
-	.string "Well, now what shall I work on\n"
-	.string "developing next?\p"
-	.string "Our company allows us to make our\n"
-	.string "inspirations into reality.\p"
-	.string "One couldn't ask for a better\n"
-	.string "environment as an engineer.$"
+	.string "Bon, sur quoi est-ce que je vais bien\n"
+	.string "pouvoir travailler maintenant?\p"
+	.string "Cette compagnie nous permet de\n"
+	.string "travailler sur ce que l'on souhaite.\p"
+	.string "Un ingénieur ne pourrait pas rêver\n"
+	.string "de meilleur environnement.$"
 

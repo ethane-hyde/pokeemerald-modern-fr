@@ -73,9 +73,9 @@ sText_MysteryGiftEgg:
 	.string "kindness.$"
 
 sText_FullParty:
-	.string "Oh, your party appears to be full.\p"
-	.string "Please come see me after storing\n"
-	.string "a Pokémon on a PC.$"
+	.string "Oh, l'équipe est pleine.\p"
+	.string "Revenez quand vous aurez rangé\n"
+	.string "un Pokémon dans votre PC.$"
 
 MysteryGiftEggObtained_Text:
 	.string "Please raise it with love and\n"

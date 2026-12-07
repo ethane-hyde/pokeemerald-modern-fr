@@ -65,20 +65,20 @@ RustboroCity_Mart_EventScript_BugCatcher::
 	end
 
 RustboroCity_Mart_Text_BuyingHealsInCaseOfShroomish:
-	.string "I'm buying some Parlyz Heals and\n"
+	.string "J'achète des Anti-Para et des\n"
 	.string "Antidotes.\p"
-	.string "Just in case I run into Shroomish\n"
-	.string "in Petalburg Woods.$"
+	.string "C'est juste au cas où je tomberais sur\n"
+	.string "un Balignon au Bois Clémenti.$"
 
 RustboroCity_Mart_Text_ShouldBuySuperPotionsInstead:
-	.string "My Pokémon evolved.\n"
-	.string "It has a lot of HP now.\p"
-	.string "I should buy Super Potions for it\n"
-	.string "instead of ordinary Potions.$"
+	.string "Mon Pokémon a évolué.\n"
+	.string "Il a plein de PV maintenant.\p"
+	.string "Je ferais mieux d'acheter des Super\n"
+	.string "Potions plutôt que de simples Potions.$"
 
 RustboroCity_Mart_Text_GettingEscapeRopeJustInCase:
-	.string "I'm getting an Escape Rope just in\n"
-	.string "case I get lost in a cave.\p"
-	.string "I just need to use it to get back to\n"
-	.string "the entrance.$"
+	.string "J'ai pris une Corde Sortie, juste au\n"
+	.string "cas où je me perdrais dans une caverne.\p"
+	.string "Il me suffit de l'utiliser pour me\n"
+	.string "retrouver directement à l'entrée.$"
 

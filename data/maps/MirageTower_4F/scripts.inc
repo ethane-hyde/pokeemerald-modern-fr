@@ -63,20 +63,20 @@ MirageTower_4F_EventScript_CollapseMirageTower::
 	end
 
 MirageTower_4F_Text_TakeRootFossil:
-	.string "You found the Root Fossil.\p"
-	.string "If this Fossil is taken, the ground\n"
-	.string "around it will likely crumble away…\p"
-	.string "Take the Root Fossil anyway?$"
+	.string "Tu as trouvé le Foss. Racine.\p"
+	.string "Si ce Fossile est retiré, le sol autour\n"
+	.string "s'enfoncera sûrement…\p"
+	.string "Prendre le Foss. Racine quand même?$"
 
 MirageTower_4F_Text_LeftRootFossilAlone:
-	.string "{PLAYER} left the Root Fossil alone.$"
+	.string "{PLAYER} laisse le Foss. Racine en place.$"
 
 MirageTower_4F_Text_TakeClawFossil:
-	.string "You found the Claw Fossil.\p"
-	.string "If this Fossil is taken, the ground\n"
-	.string "around it will likely crumble away…\p"
-	.string "Take the Claw Fossil anyway?$"
+	.string "Tu as trouvé le Foss. Griffe.\p"
+	.string "Si ce Fossile est retiré, le sol autour\n"
+	.string "s'enfoncera sûrement…\p"
+	.string "Prendre le Foss. Griffe quand même?$"
 
 MirageTower_4F_Text_LeaveClawFossilAlone:
-	.string "{PLAYER} left the Claw Fossil alone.$"
+	.string "{PLAYER} laisse le Foss. Griffe en place.$"
 

@@ -41,10 +41,10 @@ Underwater_SeafloorCavern_EventScript_CheckStolenSub::
 	end
 
 Underwater_SeafloorCavern_Text_SubExplorer1:
-	.string "“Submarine Explorer 1” is painted\n"
-	.string "on the hull.\p"
-	.string "This is the submarine Team Aqua\n"
-	.string "stole in Slateport!\p"
-	.string "Team Aqua must have gone\n"
-	.string "ashore here.$"
+	.string "Il est inscrit sur la coque:\n"
+	.string "“Sous-Marin D'Exploration 1”.\p"
+	.string "C'est le sous-marin que la Team Aqua\n"
+	.string "a volé à Poivressel!\p"
+	.string "La Team Aqua a dû venir\n"
+	.string "jusqu'à cette rive.$"
 

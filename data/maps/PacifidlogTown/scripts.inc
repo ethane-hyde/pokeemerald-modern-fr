@@ -30,27 +30,28 @@ PacifidlogTown_EventScript_TownSign::
 	end
 
 PacifidlogTown_Text_FastRunningCurrent:
-	.string "The sea between Pacifidlog and\n"
-	.string "Slateport has a fast-running tide.\p"
-	.string "If you decide to Surf, you could end\n"
-	.string "up swept away somewhere else.$"
+	.string "Le courant de la mer entre Pacifiville\n"
+	.string "et Poivressel est très fort.\p"
+	.string "Si tu décidais de faire du Surf,\n"
+	.string "tu pourrais te faire emporter et\l"
+	.string "te retrouver très loin d'ici.$"
 
 PacifidlogTown_Text_NeatHousesOnWater:
-	.string "See, isn't it neat?\n"
-	.string "These houses are on water!\p"
-	.string "I was born here!$"
+	.string "Regarde comme c'est chouette!\n"
+	.string "Ces maisons sont construites sur l'eau.\p"
+	.string "Je suis né ici!$"
 
 PacifidlogTown_Text_SkyPillarTooScary:
-	.string "The Sky Pillar?\p"
-	.string "…Oh, you must mean that tall, tall\n"
-	.string "tower a little further out.\p"
-	.string "If you asked me, I wouldn't climb it.\n"
-	.string "It's too scary to get up that high.\p"
-	.string "Life at sea level in Pacifidlog,\n"
-	.string "that suits me fine.$"
+	.string "LE Pilier Céleste?\p"
+	.string "Oh, tu veux sûrement parler de cette\n"
+	.string "très très grande tour un peu plus loin.\p"
+	.string "Si tu veux mon avis, il faut être fou\n"
+	.string "pour vouloir monter si haut!\p"
+	.string "Vivre au niveau de la mer, ici à\n"
+	.string "Pacifiville, voilà ce qui me va!$"
 
 PacifidlogTown_Text_TownSign:
-	.string "Pacifidlog Town\p"
-	.string "“Where the morning sun smiles upon\n"
-	.string "the waters.”$"
+	.string "Pacifiville\p"
+	.string "“Là où le soleil du matin se reflète\n"
+	.string "sur les eaux.”$"
 

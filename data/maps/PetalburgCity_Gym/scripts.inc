@@ -1246,17 +1246,17 @@ PetalburgCity_Gym_EventScript_GymStatue::
 	end
 
 PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon:
-	.string "Dad: Hm?\p"
-	.string "Well, if it isn't {PLAYER}!\n"
-	.string "So you're all finished moving in?\p"
-	.string "I'm surprised that you managed to\n"
-	.string "get here by yourself.\p"
-	.string "Oh, I see.\n"
-	.string "You're with your Pokémon.\p"
-	.string "Hm… Then I guess you're going to\n"
-	.string "become a Trainer like me, {PLAYER}.\p"
-	.string "That's great news!\n"
-	.string "I'll be looking forward to it!$"
+	.string "Papa: Hum?\p"
+	.string "Tiens, mais c'est toi {PLAYER}!\n"
+	.string "Alors, le déménagement est fini?\p"
+	.string "Je suis surpris de voir que tu as réussi\n"
+	.string "à venir jusqu'ici par toi-même.\p"
+	.string "Oh, je vois.\n"
+	.string "Tu es avec tes Pokémon.\p"
+	.string "Hum… Je suppose que tu vas aussi\n"
+	.string "devenir Dresseur, {PLAYER}.\p"
+	.string "C'est une très bonne nouvelle!\n"
+	.string "J'attendais ça avec impatience!$"
 
 PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon2:
 	.string "With that being said, did Prof. Birch\n"
@@ -1264,367 +1264,369 @@ PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon2:
 	.string "of catching Pokémon in the wild?$"
 
 PetalburgCity_Gym_Text_WallyIdLikeAPokemon:
-	.string "Um… I…\n"
-	.string "I'd like to get a Pokémon, please…$"
+	.string "Oh… Je… j'aimerais avoir\n"
+	.string "un Pokémon, s'il vous plaît…$"
 
 PetalburgCity_Gym_Text_DadOhYoureWallyRight:
-	.string "Dad: Hm? You're… Uh… Oh, right.\n"
-	.string "You're Wally, right?$"
+	.string "Papa: Hein? Tu es… Heu… Oh, mais oui,\n"
+	.string "tu es Timmy, n'est-ce pas?$"
 
 PetalburgCity_Gym_Text_WallyIveNeverCaughtAPokemon:
-	.string "Wally: I'm going to go stay with my\n"
-	.string "relatives in Verdanturf Town.\p"
-	.string "I thought I would be lonely by myself,\n"
-	.string "so I wanted to take a Pokémon along.\p"
-	.string "But I've never caught a Pokémon before.\n"
-	.string "I don't know how…$"
+	.string "Timmy: Je vais dans ma famille\n"
+	.string "à Vergazon.\p"
+	.string "Comme je savais que j'allais être seul,\n"
+	.string "j'voulais attraper un Pokémon en route.\p"
+	.string "Mais je n'ai pas réussi.\n"
+	.string "Je ne sais pas comment faire…$"
 
 PetalburgCity_Gym_Text_DadHmISee:
-	.string "Dad: Hm. I see.$"
+	.string "Papa: Hum, je vois.$"
 
 PetalburgCity_Gym_Text_DadPlayerGoWithWally:
-	.string "Dad: {PLAYER}, you heard that,\n"
-	.string "right?\p"
-	.string "Go with Wally and make sure that he\n"
-	.string "safely catches a Pokémon.$"
+	.string "Papa: {PLAYER}, tu as entendu?\p"
+	.string "Va avec Timmy et assure-toi\n"
+	.string "qu'il attrape un Pokémon sans risque.$"
 
 PetalburgCity_Gym_Text_IllLoanYouMyZigzagoon:
-	.string "Wally, here, I'll loan you my Pokémon.\p"
-	.string "Wally received a Zigzagoon!$"
+	.string "Tiens, Timmy! Je te prête mon Pokémon.\p"
+	.string "Timmy reçoit un Zigzaton!$"
 
 PetalburgCity_Gym_Text_WallyThankYouAndDadGivesPokeBall:
-	.string "Wally: Oh, wow!\n"
-	.string "A Pokémon!\p"
-	.string "Dad: Hm. I'll give you a Poké Ball, too.\n"
-	.string "Go for it!\p"
-	.string "Wally received a Poké Ball!$"
+	.string "Timmy: Oh, waouh!\n"
+	.string "Un Pokémon!\p"
+	.string "Papa: Hum. Je vais aussi te donner\n"
+	.string "une Poké Ball. Allez, file!\p"
+	.string "Timmy reçoit une Poké Ball!$"
 
 PetalburgCity_Gym_Text_WallyOhWowThankYou:
-	.string "Wally: Oh, wow!\n"
-	.string "Thank you!$"
+	.string "Timmy: Oh, waouh!\n"
+	.string "Merci!$"
 
 PetalburgCity_Gym_Text_WouldYouReallyComeWithMe:
-	.string "{PLAYER}… Would you really come\n"
-	.string "with me?$"
+	.string "{PLAYER}… Tu veux bien venir\n"
+	.string "avec moi? Vraiment?$"
 
 PetalburgCity_Gym_Text_WallyGoodbye:
 	.string "{PLAYER}… I hope next time we can\n"
 	.string "properly meet!$"
 
 PetalburgCity_Gym_Text_DadSoDidItWorkOut:
-	.string "Dad: So, did it work out?$"
+	.string "Papa: Alors, ça a marché?$"
 
 PetalburgCity_Gym_Text_WallyThankYouBye:
-	.string "Wally: Thank you, yes, it did.\n"
-	.string "Here's your Pokémon back.\p"
-	.string "{PLAYER}, thank you for coming along\n"
-	.string "with me.\p"
-	.string "You two are why I was able to catch\n"
-	.string "my Pokémon.\p"
-	.string "I promise I'll take really good\n"
-	.string "care of it.\p"
-	.string "Oh! My mom's waiting for me,\n"
-	.string "so I have to go!\p"
-	.string "Bye, {PLAYER}!$"
+	.string "Timmy: Oui, en effet. Merci.\n"
+	.string "Je vous rends votre Pokémon.\p"
+	.string "{PLAYER}, merci de m'avoir accompagné.\p"
+	.string "C'est grâce à vous deux que j'ai \n"
+	.string "pu attraper mon Pokémon.\p"
+	.string "Je promets de bien m'en occuper.\p"
+	.string "Oh! Maman m'attend. J'y vais!\n"
+	.string "A plus, {PLAYER}!$"
 
 PetalburgCity_Gym_Text_DadGoCollectBadges:
-	.string "Dad: Now…\p"
-	.string "{PLAYER}, if you want to become a\n"
-	.string "strong Trainer, here's my advice.\p"
-	.string "Head for Rustboro City beyond this\n"
-	.string "town.\p"
-	.string "There, you should challenge\n"
-	.string "the Gym Leader, Roxanne.\p"
-	.string "After her, go on to other Pokémon\n"
-	.string "Gyms and defeat their Leaders.\p"
-	.string "Collect Badges from them,\n"
-	.string "understood?\p"
-	.string "Of course, I'm a Gym Leader, too.\n"
-	.string "We'll battle one day, {PLAYER}.\p"
-	.string "But that's only after you become\n"
-	.string "stronger.$"
+	.string "Papa: Bon, maintenant…\p"
+	.string "{PLAYER}, si tu veux devenir un\n"
+	.string "bon Dresseur, voici mon conseil.\p"
+	.string "Va à Mérouville, c'est la ville\n"
+	.string "qui se trouve un peu plus loin.\p"
+	.string "Là, il te faudra battre le Champion\n"
+	.string "D'Arène, Roxanne.\p"
+	.string "Ensuite, rends-toi dans les autres\n"
+	.string "Arènes et bats les Champions.\p"
+	.string "Tu dois obtenir leurs Badges,\n"
+	.string "compris?\p"
+	.string "Bien sûr, je suis aussi un Champion.\n"
+	.string "Un jour, on s'affrontera, {PLAYER}.\p"
+	.string "Mais avant, il va falloir que tu\n"
+	.string "améliores ton niveau, {PLAYER}.$"
 
 PetalburgCity_Gym_Text_NormanGoToRustboro:
-	.string "Dad: Hm? Aren't you going to the\n"
-	.string "Pokémon Gym in Rustboro City?\p"
-	.string "There's no challenge for me to\n"
-	.string "battle a greenhorn Trainer.\p"
-	.string "{PLAYER}, I want you to challenge me\n"
-	.string "when you become a lot stronger.\p"
-	.string "I'll battle you, {PLAYER}, when you\n"
-	.string "can show me four Gym Badges, okay?$"
+	.string "Papa: Hum? Tu ne devais pas aller\n"
+	.string "à l'Arène de Mérouville?\p"
+	.string "Je n'ai aucun intérêt à affronter \n"
+	.string "un Dresseur novice.\p"
+	.string "{PLAYER}, je t'affronterai quand\n"
+	.string "tu auras un meilleur niveau.\p"
+	.string "Nous combattrons, {PLAYER}, quand tu\n"
+	.string "auras quatre Badges à me montrer, OK?$"
 
 PetalburgCity_Gym_Text_NormanGoToDewford:
-	.string "Dad: I see… So, you've beaten\n"
-	.string "the Gym Leader in Rustboro City.\p"
-	.string "But there are many more Trainers\n"
-	.string "who are stronger than you, {PLAYER}.\p"
-	.string "Across the sea in Dewford Town is a\n"
-	.string "Gym Leader named Brawly.\p"
-	.string "You should go challenge him.$"
+	.string "Papa: Je vois… Alors, tu as battu\n"
+	.string "le Champion de Mérouville.\p"
+	.string "Mais il y a bien d'autres Dresseurs\n"
+	.string "plus forts que toi, {PLAYER}.\p"
+	.string "Traverse l'océan et va au\n"
+	.string "Village Myokara.\p"
+	.string "Tu devras y affronter un Champion\n"
+	.string "nommé Bastien.$"
 
 PetalburgCity_Gym_Text_YouHaveGottenStronger:
-	.string "Dad: Hm… {PLAYER}, you have gotten\n"
-	.string "stronger.\p"
-	.string "I can tell by the number of Badges\n"
-	.string "that you've earned.$"
+	.string "Papa: Hum… {PLAYER}, tu as\n"
+	.string "bien progressé.\p"
+	.string "Je le vois au nombre de Badges\n"
+	.string "que tu as obtenus.$"
 
 PetalburgCity_Gym_Text_NormanIntro:
-	.string "Dad: Hm…\n"
-	.string "So, you did get four Gym Badges.\p"
-	.string "Fine, as I promised, we will have\n"
-	.string "a Pokémon battle.\p"
+	.string "Papa: Hum…\n"
+	.string "Alors tu as obtenu quatre Badges.\p"
+	.string "Très bien. Comme promis, nous allons\n"
+	.string "faire un combat de Pokémon.\p"
 	.string "{PLAYER}…\p"
-	.string "I'm so happy that I can have\n"
-	.string "a real battle with my own child.\p"
-	.string "But, a battle is a battle!\p"
-	.string "I will do everything in my power as\n"
-	.string "a Gym Leader to win.\p"
-	.string "{PLAYER}, you'd better give it your\n"
-	.string "best shot, too!$"
+	.string "Je suis si heureux de pouvoir\n"
+	.string "affronter mon propre enfant.\p"
+	.string "Mais un combat reste un combat!\p"
+	.string "Je ferai tout ce qui est en mon pouvoir\n"
+	.string "de Champion D'Arène pour gagner.\p"
+	.string "{PLAYER}, il va aussi falloir donner\n"
+	.string "le meilleur de toi-même!$"
 
 PetalburgCity_Gym_Text_NormanDefeat:
 	.string "…\p"
-	.string "I… I can't…\p"
-	.string "I can't believe it. {PLAYER}…\p"
-	.string "I lost to {PLAYER}?\p"
-	.string "But, rules are rules!\n"
-	.string "Here, take this.$"
+	.string "Je… Je ne peux…\p"
+	.string "Je ne peux pas le croire. {PLAYER}…\p"
+	.string "J'ai perdu contre toi?\p"
+	.string "Mais le jeu, c'est le jeu!\n"
+	.string "Voilà pour toi!$"
 
 PetalburgCity_Gym_Text_ReceivedBalanceBadge:
-	.string "{PLAYER} received the Balance Badge\n"
-	.string "from Dad!$"
+	.string "{PLAYER} reçoit le Badge Balancier\n"
+	.string "de la part de Papa!$"
 
 PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis:
-	.string "Dad: With that Badge, the Defense\n"
-	.string "of all your Pokémon will increase.\p"
-	.string "Pokémon that know the HM move Surf\n"
-	.string "will be able to travel over water.\p"
-	.string "This is my gift to you. {PLAYER}, I'm\n"
-	.string "sure you can use it correctly.$"
+	.string "Papa: Avec ce Badge, la Défense\n"
+	.string "de tous tes Pokémon va augmenter.\p"
+	.string "Tout Pokémon connaissant la CS Surf\n"
+	.string "pourra se déplacer sur l'eau.\p"
+	.string "Je te l'offre, {PLAYER}. Je suis sûr\n"
+	.string "que tu en feras bon usage.$"
 
 PetalburgCity_Gym_Text_ExplainFacade:
-	.string "Dad: TM42 contains Facade.\p"
-	.string "It doubles the power of moves if\n"
-	.string "the Pokémon is poisoned, paralyzed,\l"
-	.string "or burned.\p"
-	.string "It might be able to turn a bad\n"
-	.string "situation into an advantage.$"
+	.string "Papa: La CT42 contient Façade.\p"
+	.string "Elle double la puissance des capacités\n"
+	.string "si le Pokémon est empoisonné,\l"
+	.string "paralysé ou brûlé.\p"
+	.string "Elle peut permettre de retourner une\n"
+	.string "situation difficile à son avantage.$"
 
 PetalburgCity_Gym_Text_DadHappyAndSad:
-	.string "Dad: As the Gym Leader, I can't\n"
-	.string "express how upset I am…\p"
-	.string "But as a father, it makes me both\n"
-	.string "happy and a little sad. It's odd…$"
+	.string "Papa: En tant que Champion,\n"
+	.string "je ne peux exprimer ma déception…\p"
+	.string "Et en tant que père, ça me rend à la fois\n"
+	.string "heureux et un peu triste. Etrange…$"
 
 PetalburgCity_Gym_Text_PleaseComeWithMe:
-	.string "Ah, there you are, {PLAYER}{KUN}!\p"
-	.string "Please come with me.\n"
-	.string "I have something I want you to have.$"
+	.string "Ah, te voilà {PLAYER}{KUN}!\p"
+	.string "Viens avec moi, s'il te plaît.\n"
+	.string "Je voudrais te donner quelque chose.$"
 
 PetalburgCity_Gym_Text_LetMeBorrowPlayer:
-	.string "Norman, you don't mind, do you?\p"
-	.string "Let me borrow your {PLAYER}{KUN} for\n"
-	.string "a minute or two.$"
+	.string "Norman, ça ne t'embête pas,\n"
+	.string "n'est-ce pas?\p"
+	.string "Tu veux bien me laisser parler avec\n"
+	.string "{PLAYER}{KUN} pendant deux minutes?$"
 
 PetalburgCity_Gym_Text_DadGoingToKeepTraining:
-	.string "Dad: {PLAYER}, you should go visit\n"
-	.string "your mother every so often.\p"
-	.string "I'm going to stay here and redouble\n"
-	.string "my training.\p"
-	.string "It would bother me as a Trainer to\n"
-	.string "not avenge my loss to you, {PLAYER}!$"
+	.string "Papa: {PLAYER}, tu devrais rendre visite\n"
+	.string "à ta mère le plus souvent possible.\p"
+	.string "Je vais rester ici et je redoublerai\n"
+	.string "d'efforts pour mon entraînement.\p"
+	.string "En tant que Dresseur, je dois \n"
+	.string "prendre ma revanche, {PLAYER}!$"
 
 PetalburgCity_Gym_Text_DadNoAmountOfTrainingIsEnough:
-	.string "Dad: {PLAYER}, how are things going?\p"
-	.string "The world of Pokémon is deep.\p"
-	.string "I honestly think that no amount of\n"
-	.string "training would ever be enough.$"
+	.string "Papa: {PLAYER}, comment ça se passe?\p"
+	.string "Le monde des Pokémon est vaste.\p"
+	.string "Je pense que tout l'entraînement du\n"
+	.string "monde ne suffirait jamais.$"
 
 PetalburgCity_Gym_Text_GymGuideAdvice:
-	.string "Hey, how's it going, Champion-\n"
-	.string "bound {PLAYER}?\p"
-	.string "The doors in this Gym open when you\n"
-	.string "beat the awaiting Trainers.\p"
-	.string "Whoops! The doors in this room are\n"
-	.string "already open, so don't attack me!\p"
-	.string "The Trainers of Petalburg Gym\n"
-	.string "use all kinds of items.\p"
-	.string "The door at the left leads to\n"
-	.string "the Speed Room.\p"
-	.string "The door at the right leads to\n"
-	.string "the Accuracy Room.\p"
-	.string "The room's name will be on\n"
-	.string "the door, so choose carefully.\p"
-	.string "Once you've chosen the door…\n"
-	.string "Well, hey, go for it!$"
+	.string "Hé, comment ça va, futur Maître\n"
+	.string "{PLAYER}?\p"
+	.string "Les portes de cette Arène s'ouvrent\n"
+	.string "dès que tu bats un Dresseur.\p"
+	.string "Oups! Ici, les portes sont déjà\n"
+	.string "ouvertes. Ne m'attaque pas!\p"
+	.string "Les Dresseurs de l'Arène de Clementi\n"
+	.string "utilisent toutes sortes d'objets.\p"
+	.string "La porte de gauche mène à la\n"
+	.string "Salle Vitesse.\p"
+	.string "La porte de droite mène à la\n"
+	.string "Salle Précision.\p"
+	.string "Le nom de la salle sera inscrit\n"
+	.string "sur la porte. Fais le bon choix!\p"
+	.string "Après avoir choisi la porte…\n"
+	.string "Oh, et après tout, vas-y!$"
 
 PetalburgCity_Gym_Text_GymGuidePostVictory:
-	.string "{PLAYER}! Whoa! You've overcome even\n"
-	.string "your own father!\p"
-	.string "Like, whoa!\n"
-	.string "What a stunning turn of events!$"
+	.string "{PLAYER}! Waouh! Tu as même battu\n"
+	.string "ton propre père!\p"
+	.string "Oh, waouh! Quel retournement\n"
+	.string "de situation exceptionnel!$"
 
 PetalburgCity_Gym_Text_RandallIntro:
-	.string "The ability to attack before the\n"
-	.string "opponent…\p"
-	.string "Just that alone puts me at a great\n"
-	.string "advantage, don't you agree?$"
+	.string "La capacité d'attaquer avant l'ennemi…\p"
+	.string "Rien que ça suffit à donner un avantage\n"
+	.string "certain, pas vrai?$"
 
 PetalburgCity_Gym_Text_RandallDefeat:
-	.string "That was a magnificent battle!$"
+	.string "C'était un très beau combat!$"
 
 PetalburgCity_Gym_Text_RandallPostBattle:
-	.string "Go on to the next room where a new\n"
-	.string "challenge awaits you.\p"
-	.string "At the left is the Confusion Room.\p"
-	.string "The right door leads to the Defense\n"
-	.string "Room.$"
+	.string "Va dans la salle suivante!\n"
+	.string "Un autre combat t'attend.\p"
+	.string "A gauche, se trouve la Salle\n"
+	.string "Confusion.\p"
+	.string "A droite, se trouve la Salle Défense.$"
 
 PetalburgCity_Gym_Text_RandallPostBadge:
-	.string "Whomever you beat, and whomever you\n"
-	.string "may lose to, you never shirk from\l"
-	.string "training yourself and your Pokémon.\p"
-	.string "That's what I think being a\n"
-	.string "Gym Leader is all about.$"
+	.string "Peu importe qui tu bats ou contre\n"
+	.string "qui tu perds, tu ne dois jamais négliger\l"
+	.string "l'entraînement ni tes Pokémon.\p"
+	.string "D'après moi, c'est avant tout\n"
+	.string "le devoir d'un Champion D'Arène.$"
 
 PetalburgCity_Gym_Text_ParkerIntro:
-	.string "This is the Confusion Room.\p"
-	.string "Let me see how well bonded you are\n"
-	.string "with your Pokémon!$"
+	.string "C'est la Salle Confusion.\p"
+	.string "Laisse-moi voir si tu es vraiment\n"
+	.string "proche de tes Pokémon!$"
 
 PetalburgCity_Gym_Text_ParkerDefeat:
-	.string "I couldn't confuse your team enough…\n"
-	.string "You share a strong bond together.$"
+	.string "Je n'ai pas réussi à vous rendre\n"
+	.string "suffisamment confus…\p"
+	.string "Le lien qui t'unit à tes Pokémon\n"
+	.string "est vraiment très fort.$"
 
 PetalburgCity_Gym_Text_ParkerPostBattle:
-	.string "The next room is the Strength Room.\n"
-	.string "Can you withstand brute force?$"
+	.string "La salle suivante est la Salle Force.\n"
+	.string "Peux-tu résister à la force pure?$"
 
 PetalburgCity_Gym_Text_ParkerPostBadge:
-	.string "After you beat our Leader, the\n"
-	.string "training has become a lot tougher.$"
+	.string "Après ta victoire sur notre Champion,\n"
+	.string "l'entraînement s'est intensifié.$"
 
 PetalburgCity_Gym_Text_GeorgeIntro:
-	.string "Just when you think you're going to\n"
-	.string "win, your opponent restores HP…\p"
-	.string "Can you just imagine how awful that\n"
-	.string "must feel?\p"
-	.string "I'll show you exactly how awful it\n"
-	.string "feels!$"
+	.string "C'est au moment où tu crois gagner\n"
+	.string "que ton adversaire récupère ses PV…\p"
+	.string "Tu peux imaginer comme c'est\n"
+	.string "frustrant?\p"
+	.string "Je vais justement te montrer\n"
+	.string "à quel point ça l'est!$"
 
 PetalburgCity_Gym_Text_GeorgeDefeat:
-	.string "I couldn't restore HP enough…\n"
-	.string "What Attack power…$"
+	.string "Je n'ai pas pu récupérer assez de PV…\n"
+	.string "Quelle puissance d'Attaque…$"
 
 PetalburgCity_Gym_Text_GeorgePostBattle:
-	.string "I should have expected no less from\n"
-	.string "our Leader's kid.\p"
-	.string "No, wait! A Trainer's abilities are\n"
-	.string "earned only through effort.\p"
-	.string "I lost because my own efforts\n"
-	.string "weren't enough.\p"
-	.string "Go on! The One-Hit KO Room is next.$"
+	.string "Je n'en attendais pas moins d'un\n"
+	.string "enfant de Champion.\p"
+	.string "Non, attends! Il faut se donner du mal\n"
+	.string "pour avoir les capacités d'un Dresseur.\p"
+	.string "J'ai perdu parce que je n'ai pas fait\n"
+	.string "suffisamment d'efforts.\p"
+	.string "En avant vers la Salle Coup Critique!$"
 
 PetalburgCity_Gym_Text_GeorgePostBadge:
-	.string "I'm going to keep training at Gyms.\n"
-	.string "One day, I'll become a Leader.$"
+	.string "Je vais continuer à m'entraîner dans\n"
+	.string "les Arènes et je deviendrai Champion.$"
 
 PetalburgCity_Gym_Text_BerkeIntro:
-	.string "I'm not going to take it easy just\n"
-	.string "because you're our Leader's kid.\p"
-	.string "I'll show you how horrid it is for\n"
-	.string "a Pokémon to take a critical hit!$"
+	.string "Je ne vais pas te faciliter les choses\n"
+	.string "parce que tu es l'enfant du Champion.\p"
+	.string "Tu vas voir comme un coup critique\n"
+	.string "peut être terrible pour un Pokémon!$"
 
 PetalburgCity_Gym_Text_BerkeDefeat:
-	.string "Your power…\n"
-	.string "You're the real deal.$"
+	.string "Quelle puissance!\n"
+	.string "Je ne regrette pas ce combat.$"
 
 PetalburgCity_Gym_Text_BerkePostBattle:
-	.string "Your father really is strong.\n"
-	.string "He's a Trainer worth my respect.\p"
-	.string "And, I sense the same glow coming\n"
-	.string "from you as your father.\p"
-	.string "I hope that you'll stage a terrific\n"
-	.string "battle with your father!$"
+	.string "Ton père est très fort. C'est un\n"
+	.string "Champion que je respecte.\p"
+	.string "Et je discerne en toi la même ardeur\n"
+	.string "que celle de ton père.\p"
+	.string "J'espère que tu affronteras ton\n"
+	.string "père dans un remarquable combat.$"
 
 PetalburgCity_Gym_Text_BerkePostBadge:
-	.string "Since your dad became the Leader,\n"
-	.string "the Trainers of Petalburg City have\l"
-	.string "become a lot tougher.$"
+	.string "Depuis que ton père est le Champion,\n"
+	.string "les Dresseurs de Clémenti-Ville\l"
+	.string "sont plus résistants.$"
 
 PetalburgCity_Gym_Text_MaryIntro:
-	.string "Giggle…\n"
-	.string "This is the Accuracy Room.\p"
-	.string "It's pretty nasty when every attack\n"
-	.string "lands without fail.$"
+	.string "Hi hi hi…\n"
+	.string "C'est la Salle Précision.\p"
+	.string "C'est pénible de voir que certains\n"
+	.string "ne ratent jamais aucune attaque.$"
 
 PetalburgCity_Gym_Text_MaryDefeat:
-	.string "You were a cut above me…$"
+	.string "A côté de moi, tu joues dans la\n"
+	.string "cour des grands…$"
 
 PetalburgCity_Gym_Text_MaryPostBattle:
-	.string "There are some even stronger\n"
-	.string "Trainers waiting for you.\p"
-	.string "The left is the Defense Room, and\n"
-	.string "the right is the Recovery Room.\p"
-	.string "Your Pokémon's Attack power will be\n"
-	.string "on trial either way.$"
+	.string "D'autres Dresseurs, encore\n"
+	.string "plus forts, t'attendent.\p"
+	.string "A gauche, c'est la Salle Défense\n"
+	.string "et à droite, la Salle Recuperation.\p"
+	.string "De toute façon, la puissance d'Attaque\n"
+	.string "de tes Pokémon sera mise à l'épreuve.$"
 
 PetalburgCity_Gym_Text_MaryPostBadge:
-	.string "Do you know what we're trying to\n"
-	.string "achieve as Trainers?\p"
-	.string "We're striving to become soul mates\n"
-	.string "with our Pokémon.$"
+	.string "Sais-tu ce à quoi nous aspirons\n"
+	.string "en tant que Dresseurs?\p"
+	.string "Nous nous efforçons d'être en\n"
+	.string "totale osmose avec nos Pokémon.$"
 
 PetalburgCity_Gym_Text_AlexiaIntro:
-	.string "The higher the Defense, the more\n"
-	.string "reckless I can be in attack.$"
+	.string "Plus ma Défense est élevée, plus\n"
+	.string "audacieuse je peux être en attaquant.$"
 
 PetalburgCity_Gym_Text_AlexiaDefeat:
-	.string "Our defenses weren't enough…$"
+	.string "Nos défenses n'ont pas suffi…$"
 
 PetalburgCity_Gym_Text_AlexiaPostBattle:
-	.string "I think you've taught me a valuable\n"
-	.string "lesson here.\p"
-	.string "Now, go on! The left door goes to\n"
-	.string "the Strength Room.\p"
-	.string "The right door opens to\n"
-	.string "the One-Hit KO Room.\p"
-	.string "Both of them have Trainers who are\n"
-	.string "skilled at offense.$"
+	.string "Je dois dire que tu m'as donné\n"
+	.string "une bonne leçon.\p"
+	.string "Allez, continue! La porte de gauche\n"
+	.string "mène à la Salle Force.\p"
+	.string "La porte de droite donne sur\n"
+	.string "la Salle Coup Critique.\p"
+	.string "Toutes deux mènent à des Dresseurs\n"
+	.string "spécialisés dans l'offensive.$"
 
 PetalburgCity_Gym_Text_AlexiaPostBadge:
-	.string "Hi! Have you tried using Surf?$"
+	.string "Salut! Tu as déjà utilisé Surf? Si ce\n"
+	.string "n'est pas le cas, tu devrais essayer.$"
 
 PetalburgCity_Gym_Text_JodyIntro:
-	.string "Our Gym Leader told us to go all out\n"
-	.string "and beat you.\p"
-	.string "Even if you happen to be the\n"
-	.string "Leader's kid!$"
+	.string "Notre Champion nous a dit de\n"
+	.string "tout donner pour te battre.\p"
+	.string "Même si tu es son enfant!$"
 
 PetalburgCity_Gym_Text_JodyDefeat:
-	.string "But… I went all out!$"
+	.string "Mais… J'ai pourtant tout donné!$"
 
 PetalburgCity_Gym_Text_JodyPostBattle:
-	.string "The way you use your Pokémon…\n"
-	.string "It's like your father's style.\p"
-	.string "Go on through! The Gym Leader, your\n"
-	.string "father, is waiting!$"
+	.string "La façon dont tu utilises tes Pokémon…\n"
+	.string "C'est tout ton père!\p"
+	.string "Continue! Le Champion, ton père,\n"
+	.string "t'attend.$"
 
 PetalburgCity_Gym_Text_JodyPostBadge:
-	.string "Sure, it's fine to make your Pokémon\n"
-	.string "stronger.\p"
-	.string "But what decides the winner?\p"
-	.string "Why, it's the feelings Trainers have\n"
-	.string "for their Pokémon.$"
+	.string "En effet, c'est très bien de rendre\n"
+	.string "tes Pokémon plus forts.\p"
+	.string "Mais qu'est-ce qui détermine\n"
+	.string "la victoire?\p"
+	.string "Ce sont les sentiments des Dresseurs\n"
+	.string "pour leurs Pokémon.$"
 
 PetalburgCity_Gym_Text_DoorAppearsLocked:
-	.string "This door appears to be locked\n"
-	.string "right now…$"
+	.string "Cette porte semble être fermée\n"
+	.string "à clé pour le moment…$"
 
 PetalburgCity_Gym_Text_EnterSpeedRoom:
-	.string "“Speed Room,” the sign says.\p"
-	.string "Do you want to go through?$"
+	.string "“Salle Vitesse”\n"
+	.string "est inscrit sur cette porte.\p"
+	.string "Voulez-vous entrer?$"
 
 @ Unused
 PetalburgCity_Gym_Text_DoorAppearsLocked2:
@@ -1632,77 +1634,84 @@ PetalburgCity_Gym_Text_DoorAppearsLocked2:
 	.string "right now…$"
 
 PetalburgCity_Gym_Text_EnterAccuracyRoom:
-	.string "“Accuracy Room,” the sign says.\p"
-	.string "Do you want to go through?$"
+	.string "“Salle Précision”\n"
+	.string "est inscrit sur cette porte.\p"
+	.string "Voulez-vous entrer?$"
 
 PetalburgCity_Gym_Text_EnterConfusionRoom:
-	.string "“Confusion Room,” the sign says.\p"
-	.string "Do you want to go through?$"
+	.string "“Salle Confusion”\n"
+	.string "est inscrit sur cette porte.\p"
+	.string "Voulez-vous entrer?$"
 
 PetalburgCity_Gym_Text_EnterDefenseRoom:
-	.string "“Defense Room,” the sign says.\p"
-	.string "Do you want to go through?$"
+	.string "“Salle Défense”\n"
+	.string "est inscrit sur cette porte.\p"
+	.string "Voulez-vous entrer?$"
 
 PetalburgCity_Gym_Text_EnterRecoveryRoom:
-	.string "“Recovery Room,” the sign says.\p"
-	.string "Do you want to go through?$"
+	.string "“Salle Recuperation”\n"
+	.string "est inscrit sur cette porte.\p"
+	.string "Voulez-vous entrer?$"
 
 PetalburgCity_Gym_Text_EnterStrengthRoom:
-	.string "“Strength Room,” the sign says.\p"
-	.string "Do you want to go through?$"
+	.string "“Salle Force”\n"
+	.string "est inscrit sur cette porte.\p"
+	.string "Voulez-vous entrer?$"
 
 PetalburgCity_Gym_Text_EnterOHKORoom:
-	.string "“One-Hit KO Room,” the sign says.\p"
-	.string "Do you want to go through?$"
+	.string "“Salle Coup Critique”\n"
+	.string "est inscrit sur cette porte.\p"
+	.string "Voulez-vous entrer?$"
 
 PetalburgCity_Gym_Text_EnterGymLeadersRoom:
-	.string "“Gym Leader's Room\p"
-	.string "“See for yourself what Pokémon await\n"
-	.string "you!” the sign says.\p"
-	.string "Do you want to go through?$"
+	.string "Salle du Champion D'Arène\p"
+	.string "“Va voir quels Pokémon t'attendent!”\n"
+	.string "est inscrit sur cette porte.\p"
+	.string "Voulez-vous entrer?$"
 
 PetalburgCity_Gym_Text_GymStatue:
-	.string "Petalburg City Pokémon Gym$"
+	.string "Arène Pokémon de Clémenti-Ville$"
 
 PetalburgCity_Gym_Text_GymStatueCertified:
-	.string "Petalburg City Pokémon Gym\p"
-	.string "Norman's Certified Trainers:\n"
+	.string "Arène Pokémon de Clémenti-Ville\p"
+	.string "Nouveau Dresseur Reconnu PAR Norman:\n"
 	.string "{PLAYER}$"
 
 PetalburgCity_Gym_Text_NormanPreRematch:
-	.string "Dad: {PLAYER}…\n"
-	.string "I had a feeling that you would come.\p"
-	.string "I would never refuse to accept\n"
-	.string "a challenge from you.\p"
-	.string "You do understand, don't you?\p"
-	.string "Inside a Gym, it doesn't matter that\n"
-	.string "we are a parent and child.\p"
-	.string "…No, because we are parent and child,\n"
-	.string "we owe it to each other to do the best\l"
-	.string "we can. Isn't that right, {PLAYER}?$"
+	.string "Papa: {PLAYER}…\n"
+	.string "Je savais que tu viendrais.\p"
+	.string "Je ne peux pas refuser un\n"
+	.string "combat contre toi.\p"
+	.string "Tu comprends, n'est-ce pas?\p"
+	.string "Dans une Arène, les liens du sang\n"
+	.string "ne comptent pas.\p"
+	.string "… Nous sommes de la même\n"
+	.string "famille, mais nous ne nous ferons pas\l"
+	.string "de cadeau!\p"
+	.string "N'est-ce pas, {PLAYER}?$"
 
 PetalburgCity_Gym_Text_NormanRematchDefeat:
-	.string "Uh… Haha…\n"
-	.string "Maybe that was going too hard…$"
+	.string "Hein… Haha…\n"
+	.string "Tu n'as vraiment pas retenu tes coups…$"
 
 PetalburgCity_Gym_Text_NormanPostRematch:
-	.string "Dad: {PLAYER}…\n"
-	.string "What is your dream?\p"
-	.string "My dream…\n"
+	.string "Papa: {PLAYER}…\n"
+	.string "Etait-ce un rêve?\p"
+	.string "Mon rêve…\n"
 	.string "Hahaha…\l"
-	.string "It has already come true, actually.$"
+	.string "En fait, il s'est déjà réalisé.$"
 
 PetalburgCity_Gym_Text_NormanRematchNeedTwoMons:
-	.string "Dad: {PLAYER}…\n"
-	.string "I had a feeling that you would come.\p"
-	.string "I would never refuse to accept\n"
-	.string "a challenge from you.\p"
-	.string "You do understand, don't you?\p"
-	.string "Inside a Gym, it doesn't matter that\n"
-	.string "we are a parent and child.\p"
-	.string "Hm? Wait a second, {PLAYER}.\p"
-	.string "Do you only have one Pokémon that is\n"
-	.string "capable of battle?\p"
-	.string "Sorry, but you'll have to come back\n"
-	.string "with at least two Pokémon.$"
+	.string "Papa: {PLAYER}…\n"
+	.string "Je savais que tu viendrais.\p"
+	.string "Je ne peux pas refuser un\n"
+	.string "combat contre toi.\p"
+	.string "Tu comprends, n'est-ce pas?\p"
+	.string "Dans une Arène, les liens du sang\n"
+	.string "ne comptent pas.\p"
+	.string "… Une seconde, {PLAYER}.\n"
+	.string "N'as-tu vraiment qu'un Pokémon\l"
+	.string "capable de se battre?\p"
+	.string "Désolé, mais tu devras revenir avec\n"
+	.string "au moins deux Pokémon.$"
 

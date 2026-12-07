@@ -308,219 +308,224 @@ BattleFrontier_OutsideWest_EventScript_PokefanF::
 	end
 
 BattleFrontier_OutsideWest_Text_BattleDomeSign:
-	.string "This is the Battle Dome!\n"
-	.string "Your path to the invincible superstar!$"
+	.string "Dôme de Combat\n"
+	.string "“La voie toute tracée vers la\l"
+	.string "célébrité!”$"
 
 BattleFrontier_OutsideWest_Text_BattleFactorySign:
-	.string "This is the Battle Factory!\n"
-	.string "Seek out the toughest Pokémon!$"
+	.string "Usine de Combat\n"
+	.string "“Nos Pokémon sont les plus forts!”$"
 
 BattleFrontier_OutsideWest_Text_BattlePikeSign:
-	.string "This is the Battle Pike!\n"
-	.string "Choose one of three paths!$"
+	.string "Reptile de Combat\n"
+	.string "“Choisissez un des trois chemins!”$"
 
 BattleFrontier_OutsideWest_Text_ThisIsBattleTower:
-	.string "This is the Battle Tower.\p"
-	.string "Trainers bring their best-raised\n"
-	.string "Pokémon for elimination-style matches.$"
+	.string "Voici la Tour de Combat.\p"
+	.string "Les Dresseurs y amènent leurs\n"
+	.string "meilleurs Pokémon pour participer à des\l"
+	.string "matchs éliminatoires.$"
 
 BattleFrontier_OutsideWest_Text_MayISeeYourTicket:
-	.string "Hello, are you here for the ferry?\n"
-	.string "May I see your Ticket?$"
+	.string "Bonjour, vous venez pour le ferry?\n"
+	.string "Puis-je voir votre Passe Bateau?$"
 
 BattleFrontier_OutsideWest_Text_MustHaveTicketToBoard:
-	.string "{PLAYER} doesn't have the Ticket…\p"
-	.string "I'm terribly sorry.\p"
-	.string "You must have a Ticket to board\n"
-	.string "the ferry.$"
+	.string "{PLAYER} n'a pas de Passe Bateau…\p"
+	.string "Je suis absolument désolée.\p"
+	.string "Il vous faut un Passe pour embarquer\n"
+	.string "à bord du ferry.$"
 
 BattleFrontier_OutsideWest_Text_WhereWouldYouLikeToGo:
-	.string "{PLAYER} flashed the Ticket.\p"
-	.string "Perfect! That's all you need!\p"
-	.string "And where would you like to go?$"
+	.string "{PLAYER} montre son Passe Bateau.\p"
+	.string "Parfait! Vous pouvez entrer!\p"
+	.string "Où voulez-vous aller?$"
 
 BattleFrontier_OutsideWest_Text_SlateportItIs:
-	.string "Slateport City it is, then!$"
+	.string "Poivressel? C'est parti!$"
 
 BattleFrontier_OutsideWest_Text_LilycoveItIs:
-	.string "Lilycove City it is, then!$"
+	.string "Nénucrique? C'est parti!$"
 
 BattleFrontier_OutsideWest_Text_SailWithUsAnotherTime:
-	.string "Please sail with us another time!$"
+	.string "Revenez nous voir une autre fois!$"
 
 BattleFrontier_OutsideWest_Text_PleaseBoardFerry:
-	.string "Please board the ferry and wait for\n"
-	.string "departure.$"
+	.string "Veuillez embarquer à bord du ferry et\n"
+	.string "attendre le départ.$"
 
 BattleFrontier_OutsideWest_Text_ThenWhereWouldYouLikeToGo:
-	.string "Then, where would you like to go?$"
+	.string "Alors, où voulez-vous aller?$"
 
 BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends:
-	.string "I'm the best out of all my friends.\n"
-	.string "But here…\l"
-	.string "I've been useless!$"
+	.string "Je suis meilleur que tous mes copains.\n"
+	.string "Mais ici…\l"
+	.string "Je suis nul!$"
 
 BattleFrontier_OutsideWest_Text_CantFindBattleTower:
-	.string "I want to go to the Battle Tower,\n"
-	.string "but I can't find it even though I have\l"
-	.string "a map of the Battle Frontier.\p"
-	.string "This place is just too big!$"
+	.string "Je veux aller à la Tour de Combat,\n"
+	.string "mais je ne la trouve pas. Pourtant, j'ai\l"
+	.string "une carte de la Zone de Combat.\p"
+	.string "Cet endroit est vraiment immense!$"
 
 BattleFrontier_OutsideWest_Text_GotSeasickOnWayHere:
-	.string "I wanted to take a challenge as soon\n"
-	.string "as I arrived here.\p"
-	.string "But on the way, I got seasick…\n"
+	.string "Mon intention était de relever un défi\n"
+	.string "dès mon arrivée ici.\p"
+	.string "Mais en chemin, j'ai eu le mal de mer…\n"
 	.string "Urrrrp…$"
 
 BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere:
-	.string "It's not as if just anyone can come\n"
-	.string "here, you know?\p"
-	.string "Only those Trainers who've been\n"
-	.string "recognized as tough are brought here.\p"
-	.string "That's why many Trainers don't even\n"
-	.string "know about the Battle Frontier.$"
+	.string "Tout le monde ne peut pas venir ici,\n"
+	.string "tu sais.\p"
+	.string "Seuls les Dresseurs dont le talent\n"
+	.string "a été reconnu sont ici.\p"
+	.string "Beaucoup de Dresseurs n'ont jamais\n"
+	.string "entendu parler de la Zone de Combat.$"
 
 BattleFrontier_OutsideWest_Text_SureWeCanChallengeWithNoMons:
-	.string "Hey, bro…\p"
-	.string "Are you sure we can make challenges\n"
-	.string "even if we don't have any Pokémon?$"
+	.string "Dis…\p"
+	.string "Tu penses qu'on peut participer même si\n"
+	.string "on n'a pas de Pokémon?$"
 
 BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons:
-	.string "Uh…\n"
-	.string "I'm sure it'll be okay.\p"
-	.string "I think…\p"
-	.string "But remember that big scary guy?\n"
-	.string "He said, “I'll lend you Pokémon!”$"
+	.string "Heu…\n"
+	.string "Ben, c'est ce qu'on m'a dit.\p"
+	.string "Enfin, je crois…\p"
+	.string "Et tu te souviens de ce que m'a dit le\n"
+	.string "colosse?\p"
+	.string "Il m'a dit qu'il me prêterait des\n"
+	.string "Pokémon!$"
 
 BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons:
-	.string "That's the Battle Factory.\n"
-	.string "You can rent strong Pokémon there.\p"
-	.string "But it makes me wonder.\n"
-	.string "Who's raising those rental Pokémon?$"
+	.string "C'est l'Usine de Combat.\n"
+	.string "Tu peux y louer des Pokémon très forts.\p"
+	.string "Mais au fait… Je me demande\n"
+	.string "qui élève ces Pokémon de location!?!$"
 
 BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper:
-	.string "I'm scared of going into the Battle\n"
-	.string "Pike because of Seviper…\p"
-	.string "B-but I came all the way here, so I will\n"
-	.string "try to conquer everything!\l"
-	.string "…Shudder…$"
+	.string "J'ai peur d'aller au Reptile de Combat\n"
+	.string "à cause de Séviper…\p"
+	.string "Mais je ne suis pas venue ici pour rien!\n"
+	.string "Je vais me battre!\l"
+	.string "… J'ai peur…$"
 
 BattleFrontier_OutsideWest_Text_LetsPlayRockPaperScissors:
-	.string "Let's play rock, paper, scissors!\n"
-	.string "One, two, three!\p"
+	.string "Jouons à pierre, papier, ciseaux!\n"
+	.string "Un, deux, trois!\p"
 	.string "… … … … … …$"
 
 BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge:
-	.string "Yay! I won!\n"
-	.string "I will take the Battle Pike challenge!$"
+	.string "Oui! J'ai gagné! Je vais relever le défi\n"
+	.string "du Reptile de Combat!$"
 
 BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge:
-	.string "Oh, no…\n"
-	.string "I lost.\p"
-	.string "I guess I'm not very lucky today.\n"
-	.string "I'll put off my Battle Pike challenge\l"
-	.string "until tomorrow.$"
+	.string "Oh, non…\n"
+	.string "J'ai perdu.\p"
+	.string "Ce n'est pas mon jour de chance.\n"
+	.string "Je vais attendre demain pour relever le\l"
+	.string "défi du Reptile de Combat.$"
 
 BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling:
-	.string "I believe I'm the only person here who,\n"
-	.string "for some unknown reason, would choose\l"
-	.string "fishing over battling.\p"
-	.string "Huh? You can't catch anything here?\n"
-	.string "That's disappointing…$"
+	.string "Je suis persuadé que je suis la seule\n"
+	.string "personne ici qui préfère la pêche aux\l"
+	.string "combats.\p"
+	.string "Comment? Il n'y a rien à pêcher ici?\n"
+	.string "C'est dommage, c'est un bel endroit…$"
 
 BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol:
-	.string "Today, I'm going to keep battling, no\n"
-	.string "matter what, until I get a Symbol.$"
+	.string "Aujourd'hui, je n'arrêterai de combattre\n"
+	.string "que quand j'aurai un symbole!$"
 
 BattleFrontier_OutsideWest_Text_YoureOffToChallengeDome:
-	.string "Oh? You're off to challenge\n"
-	.string "the Battle Dome?\p"
-	.string "I'll wish you the best of luck.\n"
-	.string "Let us both win our way up and meet\l"
-	.string "in challenges.$"
+	.string "Tu veux relever le défi du Dome DE\n"
+	.string "Combat?\p"
+	.string "Je te souhaite bonne chance.\n"
+	.string "Ce serait amusant, si l'on se retrouvait\l"
+	.string "face à face lors d'un combat.$"
 
 BattleFrontier_OutsideWest_Text_DomeIsHereGrandpa:
-	.string "Grandpa, over here!\n"
-	.string "The Battle Dome is here!\l"
-	.string "Go get 'em, Grandpa!$"
+	.string "Papy, par ici!\n"
+	.string "Le Dôme de Combat est là!\l"
+	.string "Vas-y, papy!$"
 
 BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe:
-	.string "Ah, so this here is the Battle Dome?\n"
-	.string "I won't let Gentlemen beat me!\p"
-	.string "But where is the entrance?$"
+	.string "C'est donc ça, le Dôme de Combat?\n"
+	.string "Aucun Gentleman ne pourra me battre!\p"
+	.string "Mais où est l'entrée?$"
 
 BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo:
-	.string "There used to be nothing here not all\n"
-	.string "that long ago.\p"
-	.string "But, now look at this place! Amazing!\n"
-	.string "I'll bring my mother out to see this.$"
+	.string "Il n'y a pas si longtemps, il n'y avait\n"
+	.string "rien à cet endroit.\p"
+	.string "Mais maintenant, regarde! Incroyable!\n"
+	.string "Il faut que j'emmène ma mère ici.$"
 
 BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier:
-	.string "I've finally arrived at the Battle\n"
-	.string "Frontier!\p"
-	.string "I'm sure to grab attention with\n"
-	.string "my looks and ability!$"
+	.string "Je suis enfin arrivée à la Zone DE\n"
+	.string "Combat!\p"
+	.string "Mon physique avantageux et ma\n"
+	.string "technique me feront sûrement gagner!$"
 
 BattleFrontier_OutsideWest_Text_SquareFilledWithToughPeople:
-	.string "Munch, munch…\p"
-	.string "It looks like this square's filled with\n"
-	.string "tough people.\p"
-	.string "Munch, munch…$"
+	.string "Miam, miam…\p"
+	.string "On dirait que tout le monde est très\n"
+	.string "fort ici.\p"
+	.string "Miam, miam…$"
 
 BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike:
-	.string "Crunch, munch…\p"
-	.string "A while back, I met this older girl\n"
-	.string "at the Battle Pike.\p"
-	.string "She had these eyes that were scary\n"
-	.string "in a real ornery way.\p"
-	.string "Crunch, munch…\p"
-	.string "She got all furious: “Will you quit\n"
-	.string "eating!” Then she whaled on me.\p"
-	.string "It was a hair-raising kind of\n"
-	.string "scary experience, sure enough.\p"
-	.string "Crunch, munch…$"
+	.string "Miam, miam…\p"
+	.string "Il y a un certain temps, j'ai rencontré\n"
+	.string "cette femme au Reptile de Combat.\p"
+	.string "Elle avait un regard effrayant, ça m'a\n"
+	.string "fichu la frousse.\p"
+	.string "Miam, miam…\p"
+	.string "Elle m'a hurlé dessus: “Arrête de\n"
+	.string "manger!” et s'est mise à rire!\p"
+	.string "J'en ai eu la chair de poule…\n"
+	.string "J'entends encore son rire…\p"
+	.string "Miam, miam…$"
 
 BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet:
-	.string "Huh? Will you listen to yourself?\n"
-	.string "That's nothing!\p"
-	.string "Why, the last time I cheered for him,\n"
-	.string "our eyes met and sparks flew!$"
+	.string "Non mais, écoute ce que tu dis!\n"
+	.string "Ça ne veut rien dire, ça!\p"
+	.string "Lors du dernier match, il m'a regardée\n"
+	.string "et j'ai vu des étincelles dans ses yeux!$"
 
 BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering:
-	.string "Whaaaaaat?!\n"
+	.string "Quoi???\n"
 	.string "Pfft!\p"
-	.string "That only happened because\n"
-	.string "I happened to be sitting next to you!\p"
-	.string "The Dome Ace only looked our way\n"
-	.string "because my cheering was so loud!$"
+	.string "Si je n'avais pas été assis à côté de\n"
+	.string "toi, il ne t'aurait même pas regardée!\p"
+	.string "Ce sont mes encouragements qui ont\n"
+	.string "attiré le regard de la Star du Dôme!$"
 
 BattleFrontier_OutsideWest_Text_DomeAceIsMine:
-	.string "Oh, shush!\n"
-	.string "Keep that racket down!\p"
-	.string "You fair-weather fans should stick\n"
-	.string "to cheering for some Gym Leader!\p"
-	.string "The Dome Ace is mine!\n"
-	.string "The only idol for me!$"
+	.string "Oh, chut!\n"
+	.string "Mettez-la un peu en sourdine!\p"
+	.string "Vous, les fans, vous devriez vous\n"
+	.string "contenter des Champion D'Arène!\p"
+	.string "La Star du Dôme est à moi!\n"
+	.string "C'est mon idole!$"
 
 BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers:
-	.string "Those people squabbling over there…\p"
-	.string "It's hard to believe, but they once\n"
-	.string "were Trainers, and good ones, too.\p"
-	.string "They used to be incredibly tough,\n"
-	.string "and they were famous, too.\p"
-	.string "But they were obliterated by this\n"
-	.string "certain Trainer at a tournament.\p"
-	.string "They were so thoroughly whipped,\n"
-	.string "they became smitten by the Trainer.\p"
-	.string "Now they're just fans of the Trainer.\n"
-	.string "They go cheer for their idol at the\l"
-	.string "Battle Dome every day now.$"
+	.string "Ces gens qui se disputent là-bas…\p"
+	.string "C'est dur à croire, mais ils étaient\n"
+	.string "Dresseurs, avant. Ils étaient bons.\p"
+	.string "Ils avaient une force incroyable et ils\n"
+	.string "étaient même célèbres!\p"
+	.string "Mais ils se sont fait écraser par un\n"
+	.string "Dresseur lors d'un tournoi.\p"
+	.string "Leur défaite a été telle qu'ils ont été\n"
+	.string "subjugués par lui.\p"
+	.string "Maintenant, ce sont des fans.\n"
+	.string "Ils vont au Dôme de Combat\l"
+	.string "tous les jours pour l'encourager.$"
 
 BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier:
-	.string "I heard a rumor that someone saw\n"
-	.string "a Pokémon with an unusually long tail\l"
-	.string "somewhere in the Battle Frontier.\p"
-	.string "It must be adorable. I'm sure of it…\p"
-	.string "Oh, challenges can wait. I feel driven\n"
-	.string "to find the delightful creature!$"
+	.string "Il paraît que quelqu'un a vu un Pokémon\n"
+	.string "avec une queue incroyablement\l"
+	.string "longue dans la Zone de Combat.\p"
+	.string "Il doit être adorable…\p"
+	.string "Les défis peuvent bien attendre!\n"
+	.string "Je vais tenter de trouver cette\l"
+	.string "charmante créature!$"
 

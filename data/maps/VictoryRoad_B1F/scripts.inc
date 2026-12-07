@@ -29,65 +29,68 @@ VictoryRoad_B1F_EventScript_Halle::
 	end
 
 VictoryRoad_B1F_Text_SamuelIntro:
-	.string "The thought that I'm getting closer to\n"
-	.string "the Pokémon League…\p"
-	.string "I'm getting stage fright…$"
+	.string "Penser que je me rapproche de\n"
+	.string "la Ligue Pokémon…\p"
+	.string "J'ai le trac…$"
 
 VictoryRoad_B1F_Text_SamuelDefeat:
-	.string "I couldn't do a thing…$"
+	.string "Je n'ai rien pu faire…$"
 
 VictoryRoad_B1F_Text_SamuelPostBattle:
-	.string "The Pokémon League became distant\n"
-	.string "again… What a letdown…$"
+	.string "La Ligue Pokémon s'éloigne à nouveau…\n"
+	.string "Quelle déception…$"
 
 VictoryRoad_B1F_Text_ShannonIntro:
-	.string "To win your way through the Pokémon\n"
-	.string "League, you need the trust of your\l"
+	.string "Pour réussir à parcourir le chemin qui\n"
+	.string "te mènera à la Ligue Pokémon, il te\l"
+	.string "faudra avoir la confiance de tes\l"
 	.string "Pokémon.$"
 
 VictoryRoad_B1F_Text_ShannonDefeat:
-	.string "Your relationship is based on\n"
-	.string "solid trust.$"
+	.string "Votre relation est basée sur une\n"
+	.string "solide confiance.$"
 
 VictoryRoad_B1F_Text_ShannonPostBattle:
-	.string "By being together all the time, trust\n"
-	.string "grows between Pokémon and Trainers.$"
+	.string "Comme les Pokémon et les Dresseurs\n"
+	.string "sont toujours ensemble, leur confiance\l"
+	.string "mutuelle grandit.$"
 
 VictoryRoad_B1F_Text_MichelleIntro:
-	.string "This isn't the goal. It's only a place\n"
-	.string "on the way to the Pokémon League.$"
+	.string "Ce n'est pas encore là. Ce n'est qu'une\n"
+	.string "étape sur la route de la Ligue Pokémon.$"
 
 VictoryRoad_B1F_Text_MichelleDefeat:
-	.string "That's the way!$"
+	.string "C'est en ce sens qu'il faut aller!$"
 
 VictoryRoad_B1F_Text_MichellePostBattle:
-	.string "You'll do fine, for sure!\n"
-	.string "Your Pokémon are all eager to go!$"
+	.string "Tu vas te débrouiller, c'est sûr!\n"
+	.string "Tes Pokémon ont tous envie d'y aller!$"
 
 VictoryRoad_B1F_Text_MitchellIntro:
-	.string "My Pokémon are cosmically\n"
-	.string "awe inspiring!$"
+	.string "Mes Pokémon me font penser\n"
+	.string "aux étoiles!$"
 
 VictoryRoad_B1F_Text_MitchellDefeat:
-	.string "I've never met anyone like you before.$"
+	.string "Je n'avais encore jamais rencontré\n"
+	.string "quelqu'un comme toi!$"
 
 VictoryRoad_B1F_Text_MitchellPostBattle:
-	.string "Even outside of battle, I sense\n"
-	.string "incredible power emanating from you\l"
-	.string "and your Pokémon.$"
+	.string "Même quand tu ne te bats pas, j'arrive\n"
+	.string "à sentir une grande force émanant\l"
+	.string "de tes Pokémon et toi…$"
 
 VictoryRoad_B1F_Text_HalleIntro:
-	.string "Okay, no need to get your back up!\n"
-	.string "Relax, let's take it easy!$"
+	.string "OK, pas besoin de t'énerver!\n"
+	.string "Relax, ça va bien se passer!$"
 
 VictoryRoad_B1F_Text_HalleDefeat:
-	.string "Whoa!\n"
-	.string "Wonderful!$"
+	.string "Ouah!\n"
+	.string "Formidable!$"
 
 VictoryRoad_B1F_Text_HallePostBattle:
-	.string "Sure, this is Victory Road.\p"
-	.string "But it's not all that different from\n"
-	.string "the path you've taken so far.\p"
-	.string "Try to enjoy things the rest of\n"
-	.string "the way!$"
+	.string "C'est bien la Route Victoire.\p"
+	.string "Mais ce n'est pas si différent de la\n"
+	.string "route que tu as déjà empruntée.\p"
+	.string "Essaie de profiter du reste du\n"
+	.string "chemin à parcourir!$"
 

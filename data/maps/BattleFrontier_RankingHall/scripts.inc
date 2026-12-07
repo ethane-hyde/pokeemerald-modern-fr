@@ -101,34 +101,34 @@ BattleFrontier_RankingHall_EventScript_Boy::
 	end
 
 BattleFrontier_RankingHall_Text_ExplainRankingHall:
-	.string "This is the Ranking Hall.\p"
-	.string "This is where we recognize the immortal\n"
-	.string "Trainers who left great records in\l"
-	.string "Battle Frontier events.$"
+	.string "Voici le Hall DE Classement.\p"
+	.string "Ici, nous immortalisons les Dresseurs\n"
+	.string "qui ont obtenu les meilleurs résultats\l"
+	.string "dans la Zone de Combat.$"
 
 BattleFrontier_RankingHall_Text_DomePikeFactoryRecords:
-	.string "Battle Dome, Battle Pike,\n"
-	.string "and Battle Factory Records$"
+	.string "Records du Dôme de Combat, du Reptile\n"
+	.string "DE Combat et de l'Usine de Combat.$"
 
 BattleFrontier_RankingHall_Text_PalaceArenaPyramidRecords:
-	.string "Battle Palace, Battle Arena,\n"
-	.string "and Battle Pyramid Records$"
+	.string "Records du Palace de Combat, du Dojo\n"
+	.string "DE Combat et de la Pyramide de Combat.$"
 
 BattleFrontier_RankingHall_Text_IsYourNameOnThisList:
-	.string "Hi, is your name on this list?$"
+	.string "Salut, ton nom est sur la liste?$"
 
 BattleFrontier_RankingHall_Text_WowThatsSuper:
-	.string "Wow, that's super!\n"
-	.string "I'll have to try harder, too!$"
+	.string "La chance!!!\n"
+	.string "Moi, il faut que je m'entraîne plus!$"
 
 BattleFrontier_RankingHall_Text_WorkHarderIfYouSawFriendsName:
-	.string "Oh, is that right?\p"
-	.string "If you saw your friend's name up here,\n"
-	.string "I bet it would make you work harder!$"
+	.string "Ah oui?\p"
+	.string "Si tu voyais le nom de tes amis ici, tu\n"
+	.string "ferais sûrement plus d'efforts!$"
 
 BattleFrontier_RankingHall_Text_MyNamesNotUpThere:
-	.string "Hmm…\n"
-	.string "My name's not up there…\p"
-	.string "Well, it's only natural since I haven't\n"
-	.string "taken any challenges yet.$"
+	.string "Hum…\n"
+	.string "Y a pas mon nom…\p"
+	.string "Faut dire que j'ai participé à aucun\n"
+	.string "défi, donc c'est plutôt normal…$"
 

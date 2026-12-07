@@ -84,12 +84,12 @@ FallarborTown_CozmosHouse_EventScript_CozmoIsHappy::
 	end
 
 FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow:
-	.string "Prof. Cozmo: Oh…\n"
-	.string "I never should have let myself be\l"
-	.string "conned into telling Team Magma where\l"
-	.string "you can find Meteorites…\p"
-	.string "That Meteorite from Meteor Falls…\n"
-	.string "It's never going to be mine now…$"
+	.string "Prof. Kosmo: Oh…\n"
+	.string "Je n'aurais jamais dû me laisser rouler\l"
+	.string "dans la farine et avouer à la Team Magma\l"
+	.string "où on peut trouver des Meteorites…\p"
+	.string "Ce Météorite du Site Météore…\n"
+	.string "Il ne sera jamais à moi, maintenant…$"
 
 FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt:
 	.string "Oh!\n"
@@ -108,30 +108,30 @@ FallarborTown_CozmosHouse_Text_PleaseUseThisTM:
 	.string "Please use it!$"
 
 FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch:
-	.string "Prof. Cozmo: Oh, I can't believe it.\n"
-	.string "This is really, really great!\p"
-	.string "This is really going to help my research!$"
+	.string "Prof. Kosmo: Oh, je n'arrive pas à\n"
+	.string "y croire. C'est vraiment super génial!\p"
+	.string "Ça va faire avancer mes recherches!$"
 
 FallarborTown_CozmosHouse_Text_CrushedWithDisappointment:
-	.string "Prof. Cozmo: Oh, but…\n"
-	.string "I'm crushed with disappointment…$"
+	.string "Prof. Kosmo: Oh, mais…\n"
+	.string "Je suis extrêmement déçu…$"
 
 FallarborTown_CozmosHouse_Text_MayIHaveMeteorite:
-	.string "Prof. Cozmo: Please, may I have that\n"
-	.string "Meteorite?\p"
-	.string "I'm not asking for it for free.\n"
-	.string "How about in exchange for this TM?$"
+	.string "Prof. Kosmo: S'il te plaît, tu peux\n"
+	.string "me donner ce Météorite?\p"
+	.string "Je suis prêt à te l'échanger contre un\n"
+	.string "objet de valeur. Que dirais-tu d'une CT?$"
 
 FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls:
-	.string "Prof. Cozmo went off to Meteor Falls\n"
-	.string "on Route 114 with some people from\l"
-	.string "Team Magma.$"
+	.string "Le Prof. Kosmo est parti au Site\n"
+	.string "Meteore, sur la Route 114, avec\l"
+	.string "des types de la Team Magma.$"
 
 FallarborTown_CozmosHouse_Text_FeelSorryForCozmo:
-	.string "Poor Prof. Cozmo…\n"
-	.string "He's so depressed… I feel sorry for him.$"
+	.string "Pauvre Prof. Kosmo… Il est si déprimé…\n"
+	.string "Ça me fend le cœur.$"
 
 FallarborTown_CozmosHouse_Text_CozmoIsSoHappy:
-	.string "Look at Prof. Cozmo…\n"
-	.string "He's so happy! I think it's cute.$"
+	.string "Regarde le Prof. Kosmo…\n"
+	.string "Il est tellement content! C'est génial!$"
 

@@ -452,75 +452,75 @@ BattleFrontier_ExchangeServiceCorner_Text_YouAlreadyHaveThis:
 	.string "You already have this item.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
-	.string "Hello, this is the Exchange Service\n"
-	.string "Corner.\p"
-	.string "We exchange the Battle Points you\n"
-	.string "have collected for lovely prizes.\p"
-	.string "Please choose a prize from this list.$"
+	.string "Bonjour! Vous êtes au Service\n"
+	.string "D'Échange.\p"
+	.string "Nous échangeons vos Points de Combat\n"
+	.string "contre de magnifiques prix.\p"
+	.string "Veuillez choisir un objet.$"
 
 @ Unused
 BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize:
 	.string "Please choose a prize from this list.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmKissPoster:
-	.string "You've chosen the Kiss Poster.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Poster Baiser.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmKissCushion:
-	.string "You've chosen the Kiss Cushion.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix\n"
+	.string "Coussin Baiser. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmSmoochumDoll:
-	.string "You've chosen the Smoochum Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Poupee\n"
+	.string "Lippouti. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmTogepiDoll:
-	.string "You've chosen the Togepi Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Poupee Togepi.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmMeowthDoll:
-	.string "You've chosen the Meowth Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix\n"
+	.string "Poupee Miaouss. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmClefairyDoll:
-	.string "You've chosen the Clefairy Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix\n"
+	.string "Poupee Mélofée. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmDittoDoll:
-	.string "You've chosen the Ditto Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Poup.\n"
+	.string "Métamorph. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmCyndaquilDoll:
-	.string "You've chosen the Cyndaquil Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Poup.\n"
+	.string "Héricendre. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmChikoritaDoll:
-	.string "You've chosen the Chikorita Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix\n"
+	.string "Poup. Germignon. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmTotodileDoll:
-	.string "You've chosen the Totodile Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix\n"
+	.string "Poupee Kaiminus. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmLaprasDoll:
-	.string "You've chosen the Lapras Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Poupee\n"
+	.string "Lokhlass. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmSnorlaxDoll:
-	.string "You've chosen the Snorlax Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix \n"
+	.string "Poupee Ronflex. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmVenusaurDoll:
-	.string "You've chosen the Venusaur Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Poup.\n"
+	.string "Florizarre. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmCharizardDoll:
-	.string "You've chosen the Charizard Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Poup.\n"
+	.string "Dracaufeu. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmBlastoiseDoll:
-	.string "You've chosen the Blastoise Doll.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Poupee\n"
+	.string "Tortank. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmEonTicket:
 	.string "You've chosen the Eon Ticket.\n"
@@ -547,140 +547,140 @@ BattleFrontier_ExchangeServiceCorner_Text_ConfirmUpgrade:
 	.string "Is that correct?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmBrightpowder:
-	.string "You've chosen the BrightPowder.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Poudreclaire.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmWhiteHerb:
-	.string "You've chosen the White Herb.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Herbeblanche.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmQuickClaw:
-	.string "You've chosen the Quick Claw.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Vive Griffe.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmMentalHerb:
-	.string "You've chosen the Mental Herb.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Herbe Mental.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmChoiceBand:
-	.string "You've chosen the Choice Band.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Band. Choix.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmKingsRock:
-	.string "You've chosen the King's Rock.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Roche Royale.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmFocusBand:
-	.string "You've chosen the Focus Band.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Bandeau.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmScopeLens:
-	.string "You've chosen the Scope Lens.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Lentilscope.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmLeftovers:
-	.string "You've chosen the Leftovers.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le prix Restes.\n"
+	.string "C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC:
-	.string "Thank you!\n"
-	.string "We'll send it to your PC at home.$"
+	.string "Merci!\n"
+	.string "Ce sera envoyé chez vous, sur votre PC.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize:
-	.string "Here is your prize!$"
+	.string "Voici votre prix!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints:
-	.string "I'm so sorry…\n"
-	.string "You don't have enough Battle Points…$"
+	.string "Je suis désolée, mais vous n'avez pas\n"
+	.string "assez de Points de Combat…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_PCIsFull:
-	.string "I'm so sorry…\n"
-	.string "Your PC appears to be full…$"
+	.string "Je suis désolée, mais votre PC semble\n"
+	.string "être plein…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt:
-	.string "I'm so sorry…\n"
-	.string "You don't have space to hold it…$"
+	.string "Je suis désolée, mais vous n'avez pas\n"
+	.string "assez de place…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:
-	.string "Thank you very much.\p"
-	.string "Please visit us when you have\n"
-	.string "saved up Battle Points.$"
+	.string "Merci de votre visite.\n"
+	.string "Revenez quand vous voulez.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls:
-	.string "Oh, they're so nice!\n"
-	.string "I wish I had them!\l"
-	.string "Cute cushions!\l"
-	.string "Big plush Dolls!\l"
-	.string "Little plush Dolls!\l"
-	.string "I wish I had them all!$"
+	.string "Oh, ce que c'est beau!\n"
+	.string "J'aimerais tout avoir!\l"
+	.string "Les jolis Coussins!\l"
+	.string "Les grosses Poupees!\l"
+	.string "Les petites Poupees!\l"
+	.string "J'aimerais tout avoir!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
-	.string "Leave it to your mommy!\p"
-	.string "If it's anything you want, I'll go\n"
-	.string "through anything to get it, honey!$"
+	.string "Dis à maman ce que tu veux.\p"
+	.string "Si tu veux quelque chose, je ferai\n"
+	.string "tout pour te l'offrir, mon chéri!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
-	.string "If I can get hold of the items here,\n"
-	.string "my Pokémon will get tougher.\p"
-	.string "You bet they will!\n"
-	.string "No question about it!$"
+	.string "Si j'arrive à me procurer ces objets, \n"
+	.string "mes Pokémon vont devenir plus forts.\p"
+	.string "Oui, plutôt deux fois qu'une!\n"
+	.string "Il me faut ces objets!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
-	.string "Hah?\n"
-	.string "What are you gawking at?\p"
-	.string "I don't like you staring at my plush\n"
-	.string "doll like that.\p"
-	.string "If you want it, go get one yourself!\n"
-	.string "Isn't that right, Smoochum?$"
+	.string "Tiens?\n"
+	.string "Mais qu'est-ce que tu regardes, là?\p"
+	.string "Arrête de reluquer ma poupée\n"
+	.string "comme ça.\p"
+	.string "Si tu en veux une, tu n'as qu'à\n"
+	.string "l'acheter! Pas vrai, Lippouti?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
-	.string "Did you know?\p"
-	.string "If you stretch your record at any of\n"
-	.string "the Battle facilities, they start\l"
-	.string "giving you more and more Battle Points.$"
+	.string "Dis, tu savais ça?\p"
+	.string "Si tu rejoues et améliores ton résultat\n"
+	.string "dans un bâtiment de la Zone de Combat,\l"
+	.string "tu obtiens plus de Points de Combat.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc::
-	.string "A large poster with a Smoochum print.$"
+	.string "Un grand poster avec l'image de\n"
+	.string "Lippouti.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc::
-	.string "A Smoochum cushion.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un coussin Lippouti à poser\n"
+	.string "sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc::
-	.string "A Smoochum Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Une poupée Lippouti à poser\n"
+	.string "sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
-	.string "A Togepi Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Une poupée Togepi à poser\n"
+	.string "sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
-	.string "A Meowth Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Une poupée Miaouss à poser\n"
+	.string "sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
-	.string "A Clefairy Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Une poupée Mélofée à poser\n"
+	.string "sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
-	.string "A Ditto Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Une poupée Métamorph à poser\n"
+	.string "sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
-	.string "A Cyndaquil Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Une poupée Héricendre à poser\n"
+	.string "sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
-	.string "A Chikorita Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Une poupée Germignon à poser\n"
+	.string "sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
-	.string "A Totodile Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Une poupée Kaiminus à poser\n"
+	.string "sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
-	.string "A large Doll.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Une grande poupée.\n"
+	.string "A poser sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
 	.string "A strange ticket that will get\n"
@@ -706,37 +706,37 @@ BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
 	.string "by Silph Co.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
-	.string "A hold item that gradually restores\n"
-	.string "HP in battle.$"
+	.string "Objet tenu permettant de restaurer\n"
+	.string "les PV au combat.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc::
-	.string "A hold item that restores any\n"
-	.string "lowered stat.$"
+	.string "Objet tenu qui restaure les stats\n"
+	.string "baissées.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
-	.string "A hold item that occasionally allows\n"
-	.string "the first strike.$"
+	.string "Objet tenu qui permet parfois de\n"
+	.string "frapper le premier.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
-	.string "A hold item that snaps Pokémon out\n"
-	.string "of infatuation.$"
+	.string "Objet tenu qui annule l'attirance\n"
+	.string "d'un Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::
-	.string "A hold item that casts a glare to\n"
-	.string "reduce accuracy.$"
+	.string "Objet tenu qui intimide et baisse\n"
+	.string "la précision.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc::
-	.string "Raises a move's power, but permits\n"
-	.string "only that move.$"
+	.string "Monte la puissance d'une attaque.\n"
+	.string "Désactive les autres.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc::
-	.string "A hold item that may cause flinching\n"
-	.string "when the foe is hit.$"
+	.string "Objet tenu pouvant apeurer l'ennemi\n"
+	.string "s'il est touché.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
-	.string "A hold item that occasionally\n"
-	.string "prevents fainting.$"
+	.string "Objet tenu pouvant parfois empêcher\n"
+	.string "d'être mis K.O.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
-	.string "A hold item that raises the\n"
-	.string "critical-hit rate.$"
+	.string "Objet tenu pour monter le taux de\n"
+	.string "critiques.$"

@@ -44,22 +44,25 @@ MossdeepCity_Mart_EventScript_Sailor::
 	end
 
 MossdeepCity_Mart_Text_ReviveIsFantastic:
-	.string "Revive is fantastic!\p"
-	.string "Give it to a fainted Pokémon,\n"
-	.string "and the Pokémon will arise.\p"
-	.string "But be careful, Revive doesn't restore\n"
-	.string "the used-up PP of moves.$"
+	.string "Rappel est fabuleux!\p"
+	.string "Si tu en donnes à un Pokémon K.O.,\n"
+	.string "il reprend connaissance.\p"
+	.string "Mais attention, Rappel ne restitue\n"
+	.string "pas les PP des capacités déjà utilisés.$"
 
 MossdeepCity_Mart_Text_MaxRepelLastsLongest:
-	.string "Max Repel keeps all weak Pokémon away.\p"
-	.string "Out of all the Repel sprays, it lasts\n"
-	.string "the longest.$"
+	.string "Max Repousse maintient les Pokémon\n"
+	.string "faibles à l'écart.\p"
+	.string "Parmi tous les Repousses, c'est celui\n"
+	.string "qui dure le plus longtemps.$"
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:
-	.string "The Net and Dive Balls are rare Poké\n"
-	.string "Balls that are only made in Mossdeep.\p"
-	.string "A Net Ball is effective against\n"
-	.string "Bug-type and Water-type Pokémon.\p"
-	.string "A Dive Ball works best on Pokémon\n"
-	.string "at the bottom of the sea.$"
+	.string "Les Filet Balls et les Scuba Balls\n"
+	.string "sont des Poké Balls rares, qui ne\l"
+	.string "sont fabriquées qu'à Algatia.\p"
+	.string "La Filet Ball est efficace contre les\n"
+	.string "Pokémon des types Insecte et Eau.\p"
+	.string "La Scuba Ball est plus efficace\n"
+	.string "contre les Pokémon qui vivent\l"
+	.string "au fond de la mer.$"
 

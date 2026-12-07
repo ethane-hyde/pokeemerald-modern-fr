@@ -136,99 +136,102 @@ MagmaHideout_4F_EventScript_Tabitha::
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
-	.string "I want to see Groudon, too, but they\n"
-	.string "won't let me see even its tail…\p"
-	.string "It's got me feeling really frustrated.\p"
-	.string "Oh, no!\n"
-	.string "I blabbed about Groudon!$"
+	.string "Moi aussi je voudrais voir Groudon…\n"
+	.string "Mais ils ne me laissent même pas voir\l"
+	.string "le bout de sa queue.\p"
+	.string "C'est vraiment pas sympa.\p"
+	.string "Oh non! Je viens de cracher\n"
+	.string "le morceau!$"
 
 MagmaHideout_4F_Text_Grunt11Defeat:
-	.string "I guess it's impossible to win if one\n"
-	.string "doesn't have a calm mind…$"
+	.string "Je devais être trop énervé pour pouvoir\n"
+	.string "gagner ce combat.$"
 
 MagmaHideout_4F_Text_Grunt11PostBattle:
-	.string "I wonder if Groudon even has a tail?$"
+	.string "En fait, je ne sais même pas si\n"
+	.string "Groudon a une queue…$"
 
 MagmaHideout_4F_Text_Grunt12Intro:
-	.string "Fuhahaha!\n"
-	.string "Soon! Very soon!\l"
-	.string "Our grand objective will be achieved!$"
+	.string "Wahaha!\n"
+	.string "Bientôt… Très bientôt!\l"
+	.string "Nous sommes sur le point de réussir!$"
 
 MagmaHideout_4F_Text_Grunt12Defeat:
 	.string "Grrr…\n"
-	.string "I've come so far, but now this?$"
+	.string "J'y étais presque!$"
 
 MagmaHideout_4F_Text_Grunt12PostBattle:
-	.string "Maxie, sir!\n"
-	.string "An intruder is headed your way!$"
+	.string "Max!\n"
+	.string "Un intrus vient vers vous!$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
-	.string "You're not finished yet!\n"
-	.string "You're not getting by me easily!$"
+	.string "Ne crois pas pouvoir passer facilement.\n"
+	.string "Tu ne m'as pas encore battu!$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
-	.string "Was I that easy to knock down?$"
+	.string "T'as juste eu de la chance!$"
 
 MagmaHideout_4F_Text_Grunt13PostBattle:
-	.string "C-come on, one more match…$"
+	.string "Allez… Encore un combat…$"
 
 MagmaHideout_4F_Text_TabithaIntro:
-	.string "Hehehe!\n"
-	.string "You made it this far, so I'll tell you!\p"
-	.string "That's right!\n"
-	.string "Up ahead, Groudon is sleeping!\p"
-	.string "Maxie went to Groudon just seconds\n"
-	.string "ago!\p"
-	.string "It's going to awaken real soon!\n"
-	.string "Hehe! Hehehe!$"
+	.string "Héhéhé…\n"
+	.string "Tu as réussi à venir jusqu'ici, alors je\l"
+	.string "vais tout te raconter!\p"
+	.string "C'est bien ça!\n"
+	.string "Groudon est en train de dormir,\l"
+	.string "juste un peu plus loin.\p"
+	.string "Mais Max doit déjà être avec lui.\p"
+	.string "Ce n'est plus qu'une question de\n"
+	.string "secondes avant qu'il ne le réveille!$"
 
 MagmaHideout_4F_Text_TabithaDefeat:
-	.string "Taken down again…\n"
-	.string "Hehe…$"
+	.string "Je suis humilié…\n"
+	.string "Encore une fois…$"
 
 MagmaHideout_4F_Text_TabithaPostBattle:
-	.string "…And while you wasted time with me,\n"
-	.string "Maxie should have awakened Groudon…$"
+	.string "Mais pendant que tu perdais ton temps\n"
+	.string "avec moi, Max a dû réveiller Groudon…$"
 
 MagmaHideout_4F_Text_MaxieAwakenGroudon:
-	.string "Maxie: Groudon…\p"
-	.string "Nothing could awaken you from your\n"
-	.string "sleep bathed in magma…\p"
-	.string "This Blue Orb is what you sought.\n"
-	.string "Wasn't it?\p"
-	.string "I have brought you the Blue Orb.\n"
-	.string "Let its shine awaken you!\p"
-	.string "And show me…\n"
-	.string "Show me the full extent of your power!$"
+	.string "Max: Groudon…\p"
+	.string "Rien n'a encore pu te réveiller de ton\n"
+	.string "sommeil dans ce bain de magma…\p"
+	.string "Cet Orbe Bleu, il te manquait,\n"
+	.string "n'est-ce pas?\p"
+	.string "Je t'ai ramené l'Orbe Bleu.\n"
+	.string "Que sa lumière te réveille!\p"
+	.string "Et montre-moi…\n"
+	.string "Montre-moi l'étendue de ta puissance!$"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
-	.string "Maxie: Groudon!\n"
-	.string "What's wrong?\p"
-	.string "Wasn't the Blue Orb the key?\p"
+	.string "Max: Groudon!\n"
+	.string "Que se passe-t-il?\p"
+	.string "L'Orbe Bleu était bien la clef?!\p"
 	.string "Groudon!\n"
-	.string "Where have you gone…$"
+	.string "Où es-tu parti?$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "Maxie: Oh, so it was you?\p"
-	.string "I've seen you poking around uninvited\n"
-	.string "here and there…\p"
-	.string "I get it now!\n"
-	.string "You must have pulled a cheap stunt!$"
+	.string "Max: Oh, c'était donc toi?\p"
+	.string "Tu n'as pas arrêté d'apparaître ici\n"
+	.string "et là…\p"
+	.string "Je comprends maintenant!\n"
+	.string "C'est sûrement à cause de toi!$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "What makes you so adept at handling\n"
-	.string "Pokémon?$"
+	.string "D'où te vient cette maîtrise\n"
+	.string "des Pokémon?$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "Maxie: There has to be some reason\n"
-	.string "why Groudon fled…\p"
-	.string "That's what you're trying to say,\n"
-	.string "aren't you?\p"
+	.string "Max: Il doit bien y avoir une raison pour\n"
+	.string "que Groudon soit parti comme ça…\p"
+	.string "C'est ce que tu essaies de me dire,\n"
+	.string "c'est ça?\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "Humph…\n"
-	.string "You think I didn't know that?\p"
-	.string "With Groudon gone, there is no longer\n"
-	.string "any need for this blasted volcano.\p"
-	.string "I am going after Groudon, so this\n"
-	.string "is where we part!$"
+	.string "Humpf…\n"
+	.string "Et tu crois que je le savais pas?\p"
+	.string "Groudon parti, nous n'avons plus rien\n"
+	.string "à faire dans ce volcan.\p"
+	.string "Je pars à sa recherche, nos chemins\n"
+	.string "se séparent ici!$"

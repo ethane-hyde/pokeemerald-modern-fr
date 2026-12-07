@@ -50,100 +50,100 @@ AbandonedShip_Rooms2_1F_EventScript_Garrison::
 	end
 
 AbandonedShip_Rooms2_1F_Text_DanIntro:
-	.string "Dan: While searching for treasures,\n"
-	.string "we discovered a Trainer!$"
+	.string "JOE: En cherchant des trésors,\n"
+	.string "on a découvert un Dresseur!$"
 
 AbandonedShip_Rooms2_1F_Text_DanDefeat:
-	.string "Dan: We couldn't win even though\n"
-	.string "we worked together…$"
+	.string "JOE: On n'a pas réussi à gagner,\n"
+	.string "même en se mettant ensemble…$"
 
 AbandonedShip_Rooms2_1F_Text_DanPostBattle:
-	.string "Dan: We can't find any treasures…\n"
-	.string "I wonder if someone got them already?$"
+	.string "JOE: On n'a pas trouvé de trésors…\n"
+	.string "Quelqu'un les aurait-il déjà pris?$"
 
 AbandonedShip_Rooms2_1F_Text_DanNotEnoughMons:
-	.string "Dan: You don't even have two Pokémon.\n"
-	.string "You can't expect to beat us like that.$"
+	.string "JOE: Tu n'as même pas deux Pokémon.\n"
+	.string "N'espère pas nous battre comme ça.$"
 
 AbandonedShip_Rooms2_1F_Text_KiraIntro:
-	.string "Kira: Oh?\n"
-	.string "We were searching for treasures.\l"
-	.string "But we discovered a Trainer instead!$"
+	.string "Rita: Oh?! On cherchait des trésors,\n"
+	.string "mais on n'a trouvé qu'un Dresseur.$"
 
 AbandonedShip_Rooms2_1F_Text_KiraDefeat:
-	.string "Kira: Ooh, so strong!$"
+	.string "Rita: Oh, waouh, quelle force!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraPostBattle:
-	.string "Kira: Where could the treasures be?\p"
-	.string "I've already decided what I'm buying\n"
-	.string "when we find the treasures!$"
+	.string "Rita: Je me demande où les trésors\n"
+	.string "peuvent bien être cachés.\p"
+	.string "Je sais déjà ce que je vais m'acheter\n"
+	.string "quand on les aura trouvés!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraNotEnoughMons:
-	.string "Kira: Oh, you don't have two Pokémon?\n"
-	.string "We'll have to battle some other time!$"
+	.string "Rita: Tu n'as pas deux Pokémon?\n"
+	.string "On se battra une autre fois alors!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRegister:
-	.string "Kira: Oh, you make me so angry!\n"
-	.string "I'm going to register you for that!$"
+	.string "Rita: Tu m'as mise en colère!\n"
+	.string "Je vais t'enregistrer pour la peine!$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchIntro:
-	.string "Dan: We've been searching for\n"
-	.string "treasures all this time.\p"
-	.string "Our Pokémon have grown stronger, too.\n"
-	.string "Let us show you, okay?$"
+	.string "JOE: On a passé tout ce temps à\n"
+	.string "chercher des trésors.\p"
+	.string "Nos Pokémon sont devenus plus forts.\n"
+	.string "On t'fait voir, OK?$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchDefeat:
-	.string "Dan: You're strong, as usual!$"
+	.string "JOE: Toujours autant de force!$"
 
 AbandonedShip_Rooms2_1F_Text_DanPostRematch:
-	.string "Dan: We can't find any treasures,\n"
-	.string "we lose at Pokémon…\p"
-	.string "I want to go home… But if I say that,\n"
-	.string "she gets all angry with me…$"
+	.string "JOE: On n'a pas trouvé de trésors,\n"
+	.string "on a perdu notre combat de Pokémon…\p"
+	.string "Je veux rentrer à la maison… Mais si je\n"
+	.string "dis ça, elle va m'en vouloir…$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchNotEnoughMons:
-	.string "Dan: You don't even have two Pokémon.\n"
-	.string "You can't expect to beat us like that.$"
+	.string "JOE: Tu n'as même pas deux Pokémon.\n"
+	.string "N'espère pas nous battre comme ça.$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchIntro:
-	.string "Kira: Oh? We meet again!\p"
-	.string "Just like us, you still haven't given up\n"
-	.string "searching for treasures, have you?\p"
-	.string "Want to make it so the loser has\n"
-	.string "to give up searching?$"
+	.string "Rita: Oh, salut! Comme on s'retrouve!\p"
+	.string "Tout comme nous, t'as pas arrêté de\n"
+	.string "chercher des trésors!\p"
+	.string "Si on se battait? Et le perdant arrête\n"
+	.string "de chercher!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchDefeat:
-	.string "Kira: Oh, we lost again…$"
+	.string "Rita: Oh, on a encore perdu…$"
 
 AbandonedShip_Rooms2_1F_Text_KiraPostRematch:
-	.string "Kira: We're not leaving until we raise\n"
-	.string "our Pokémon some more and we find\l"
-	.string "the treasures here!$"
+	.string "Rita: On va élever le niveau de nos\n"
+	.string "Pokémon.\p"
+	.string "Et on ne rentrera pas à la maison avant\n"
+	.string "d'avoir trouvé des trésors!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchNotEnoughMons:
-	.string "Kira: Oh, you don't have two Pokémon?\n"
-	.string "We'll have to battle some other time!$"
+	.string "Rita: Tu n'as pas deux Pokémon?\n"
+	.string "On se battra une autre fois alors!$"
 
 AbandonedShip_Rooms2_1F_Text_JaniIntro:
-	.string "I'm not good at swimming,\n"
-	.string "but I am good at battles!$"
+	.string "Je ne sais pas bien nager, mais quand\n"
+	.string "il s'agit de se battre…$"
 
 AbandonedShip_Rooms2_1F_Text_JaniDefeat:
-	.string "Oops.\n"
-	.string "That didn't go very well.$"
+	.string "Oups, ça n'a pas vraiment bien marché.$"
 
 AbandonedShip_Rooms2_1F_Text_JaniPostBattle:
-	.string "Walking around barefoot in this ship\n"
-	.string "is kind of gross.$"
+	.string "Ça ne se fait pas vraiment de marcher\n"
+	.string "pieds nus sur un bateau.$"
 
 AbandonedShip_Rooms2_1F_Text_GarrisonIntro:
-	.string "Strength and compassion…\n"
-	.string "Those are a Trainer's treasures!$"
+	.string "Force et compassion…\n"
+	.string "Ce sont les trésors d'un Dresseur!$"
 
 AbandonedShip_Rooms2_1F_Text_GarrisonDefeat:
-	.string "Ah, there is something about you\n"
-	.string "that sparkles.$"
+	.string "Quelque chose brille en toi, ça se\n"
+	.string "voit tout de suite.$"
 
 AbandonedShip_Rooms2_1F_Text_GarrisonPostBattle:
-	.string "In a cabin somewhere on board,\n"
-	.string "I saw something sparkle.$"
+	.string "J'ai vu quelque chose briller dans une\n"
+	.string "des cabines du bateau.$"

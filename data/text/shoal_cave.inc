@@ -1,53 +1,52 @@
 ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere:
-	.string "Are you planning on going deep\n"
-	.string "in there?\p"
-	.string "How about bringing me back some\n"
-	.string "Shoal Salt and Shoal Shells?\p"
-	.string "I can make you something good if\n"
-	.string "you bring me the ingredients.$"
+	.string "Tu as prévu d'aller loin?\p"
+	.string "Et si tu m'apportais des Sels Trefonds\n"
+	.string "et des Co. Tréfonds?\p"
+	.string "Je peux te préparer quelque chose\n"
+	.string "de bon si tu m'apportes ce qu'il faut.$"
 
 ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells:
-	.string "If you bring me four each of the\n"
-	.string "Shoal Salt and Shoal Shells,\l"
-	.string "I can make you a Shell Bell…\p"
-	.string "You can get those ingredients\n"
-	.string "every day.$"
+	.string "Si tu m'apportais quatre Sels Trefonds\n"
+	.string "et quatre Co. Tréfonds, je pourrais te\l"
+	.string "faire un Grelot Coque.\p"
+	.string "Tu peux te procurer ces ingrédients\n"
+	.string "tous les jours.$"
 
 ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell:
-	.string "Oh, hey! Shoal Salt and Shoal Shells!\n"
-	.string "And enough of them, too!\p"
-	.string "Would you like me to make you\n"
-	.string "a Shell Bell with them?$"
+	.string "Oh, hé! Des Sels Trefonds et des \n"
+	.string "Co. Tréfonds! Et suffisamment!\p"
+	.string "Tu veux que je les utilise\n"
+	.string "pour faire un Grelot Coque?$"
 
 ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway:
-	.string "All righty, then! I'll make you\n"
-	.string "a Shell Bell right away.\p"
+	.string "Bon, d'accord! Je te fais un\n"
+	.string "Grelot Coque sur-le-champ.\p"
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
-	.string "There! Done!$"
+	.string "Voilà! C'est prêt!$"
 
 ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell:
-	.string "Have a Pokémon hold on to that.\n"
-	.string "It'll love it, that's for certain.\p"
-	.string "Why, the Shell Bell's chime…\n"
-	.string "It's simply sublime!\p"
-	.string "You can get its ingredients every day,\n"
-	.string "so I can make you more.$"
+	.string "Gardes-en pour un Pokémon.\n"
+	.string "Il va adorer ça, c'est sûr!\p"
+	.string "Quoi, le carillon du Grelot Coque…\n"
+	.string "Sublime!\p"
+	.string "Tu peux avoir ses ingrédients tous les\n"
+	.string "jours. Alors je peux t'en faire d'autres.$"
 
 ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell:
-	.string "Oh… Is that so…\n"
-	.string "I wanted to make a Shell Bell…$"
+	.string "Oh… Dans ce cas…\n"
+	.string "Je voulais faire un Grelot Coque…$"
 
 ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag:
-	.string "You don't have space in your Bag\n"
-	.string "if I were to make it for you.\p"
-	.string "You should make room and come back\n"
-	.string "for a Shell Bell.$"
+	.string "Tu n'as pas assez de place dans ton Sac\n"
+	.string "pour recevoir ça.\p"
+	.string "Tu devrais faire de la place et\n"
+	.string "revenir pour avoir un Grelot Coque.$"
 
 ShoalCave_Text_WasShoalSaltNowNothing:
-	.string "There was some Shoal Salt here.\n"
-	.string "But, there's nothing here now.$"
+	.string "Il y avait du Sel Tréfonds ici.\n"
+	.string "Mais il n'y a plus rien.$"
 
 ShoalCave_Text_WasShoallShellNowNothing:
-	.string "There was a Shoal Shell here.\n"
-	.string "But, there's nothing here now.$"
+	.string "Il y avait un Co. Tréfonds ici.\n"
+	.string "Mais il n'y a plus rien.$"

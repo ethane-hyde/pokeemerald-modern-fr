@@ -20,16 +20,16 @@ GraniteCave_1F_EventScript_ReceivedFlash::
 	end
 
 GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
-	.string "Hey, you.\n"
-	.string "It gets awfully dark ahead.\l"
-	.string "It'll be tough trying to explore.\p"
-	.string "That guy who came by earlier…\n"
-	.string "Steven, I think it was.\p"
-	.string "He knew how to use Flash, so he ought\n"
-	.string "to be all right, but…\p"
-	.string "Well, for us Hikers, helping out those\n"
-	.string "that we meet is our motto.\p"
-	.string "Here you go, I'll pass this on to you.$"
+	.string "Hé, toi!\n"
+	.string "Il fait terriblement sombre là-dedans.\l"
+	.string "Ça va être difficile à explorer.\p"
+	.string "Ce type qui est passé tout à l'heure…\n"
+	.string "Pierre, je crois que c'était ça.\p"
+	.string "Il savait utiliser Flash, alors il n'a pas\n"
+	.string "dû avoir de problème, mais…\p"
+	.string "Pour nous, les Montagnards, la devise\n"
+	.string "est d'aider ceux que l'on rencontre.\p"
+	.string "Vas-y et bon courage!$"
 
 GraniteCave_1F_Text_ExplainFlash:
 	.string "You can use Flash if you have the HM in\n"

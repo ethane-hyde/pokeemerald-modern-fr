@@ -179,26 +179,26 @@ Route114_EventScript_Kai::
 	end
 
 Route114_Text_AllMyMonDoesIsRoarTakeThis:
-	.string "All my Pokémon does is Roar…\n"
-	.string "No one dares to come near me…\p"
-	.string "Sigh… If you would, please take\n"
-	.string "this TM away…$"
+	.string "Mon Pokémon ne connaît que Hurlement.\n"
+	.string "Personne n'ose m'approcher…\p"
+	.string "Pfff… Tu devrais prendre\n"
+	.string "cette CT…$"
 
 Route114_Text_ExplainRoar:
-	.string "TM05 contains Roar.\n"
-	.string "A Roar sends Pokémon scurrying.$"
+	.string "La CT05 contient Hurlement.\n"
+	.string "Un Hurlement fait filer les Pokémon.$"
 
 Route114_Text_Poochyena:
-	.string "Bow! Bowwow!$"
+	.string "Bouh! Bouhou!$"
 
 Route114_Text_MeteorFallsSign:
-	.string "Meteor Falls\n"
-	.string "Rustboro City through here$"
+	.string "Site Météore\n"
+	.string "Vers Mérouville$"
 
 Route114_Text_FossilManiacsHouseSign:
-	.string "Fossil Maniac's House\n"
-	.string "“Fossils gratefully accepted!”$"
+	.string "Maison DU Maniaque DES Fossiles\n"
+	.string "“Les fossiles sont les bienvenus!”$"
 
 Route114_Text_LanettesHouse:
-	.string "Lanette's House$"
+	.string "Maison D'Annette$"
 

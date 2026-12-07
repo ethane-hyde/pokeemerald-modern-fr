@@ -39,22 +39,23 @@ MtPyre_1F_EventScript_Man::
 	end
 
 MtPyre_1F_Text_TakeThisForYourOwnGood:
-	.string "All sorts of beings wander the slopes\n"
-	.string "of Mt. Pyre…\p"
-	.string "There is no telling what may happen.\n"
-	.string "Take this. It's for your own good.$"
+	.string "Toutes sortes d'êtres se promènent sur\n"
+	.string "les versants du Mont Mémoria…\p"
+	.string "On ne sait jamais ce qui peut arriver.\n"
+	.string "Prends ça. C'est pour ton bien.$"
 
 MtPyre_1F_Text_ExplainCleanseTag:
-	.string "Have a Pokémon hold that\n"
-	.string "Cleanse Tag.\p"
-	.string "It will help ward off wild Pokémon.$"
+	.string "Fais tenir cette Rune Purif. à l'un\n"
+	.string "de tes Pokémon.\p"
+	.string "Ça éloignera les Pokémon sauvages.$"
 
 MtPyre_1F_Text_ComeToPayRespects:
-	.string "Did you come to pay your respect\n"
-	.string "to the spirits of departed Pokémon?\p"
-	.string "You must care for your Pokémon a lot.$"
+	.string "Es-tu là pour présenter tes respects\n"
+	.string "aux esprits des défunts Pokémon?\p"
+	.string "Tu dois prendre grand soin de tes\n"
+	.string "Pokémon.$"
 
 MtPyre_1F_Text_RestingPlaceOfZigzagoon:
-	.string "This is the final resting place of my\n"
-	.string "Zigzagoon. I cherished it…$"
+	.string "C'est ici que repose mon Zigzaton.\n"
+	.string "C'est un endroit que je chéris…$"
 

@@ -1,96 +1,96 @@
 gContestHallPaintingCaption::
 	.string "{STR_VAR_1}\n"
-	.string "{STR_VAR_2}'s {STR_VAR_3}$"
+	.string "{STR_VAR_3} de {STR_VAR_2}$"
 
 @ Unused
 gContestPaintingContest::
 	.string "Contest$"
 
 gContestRankNormal::
-	.string "Normal Rank$"
+	.string "Categorie Normal$"
 
 gContestRankSuper::
-	.string "Super Rank$"
+	.string "Categorie Super$"
 
 gContestRankHyper::
-	.string "Hyper Rank$"
+	.string "Categorie Hyper$"
 
 gContestRankMaster::
-	.string "Master Rank$"
+	.string "Categorie Master$"
 
 gContestLink::
-	.string "Link$"
+	.string "LINK$"
 
 gContestCoolness::
-	.string "Coolness$"
+	.string "Sang-Froid$"
 
 gContestBeauty::
-	.string "Beauty$"
+	.string "Beauté$"
 
 gContestCuteness::
-	.string "Cuteness$"
+	.string "Grâce$"
 
 gContestSmartness::
-	.string "Smartness$"
+	.string "Intelligence$"
 
 gContestToughness::
-	.string "Toughness$"
+	.string "Robustesse$"
 
 gContestPaintingCool1::
-	.string "Nonstop supercool--\n"
-	.string "the inestimable {STR_VAR_1}$"
+	.string "Le super cool,\n"
+	.string "l'inestimable {STR_VAR_1}$"
 
 gContestPaintingCool2::
-	.string "Hey, there!\n"
-	.string "The good-looking Pokémon {STR_VAR_1}$"
+	.string "Hé!\n"
+	.string "Le joli Pokémon {STR_VAR_1} $"
 
 gContestPaintingCool3::
-	.string "The marvelous, wonderful, and\n"
-	.string "very great {STR_VAR_1}$"
+	.string "L'extraordinaire, le merveilleux et\n"
+	.string "superbe {STR_VAR_1} $"
 
 gContestPaintingBeauty1::
-	.string "This century's last Venus--\n"
-	.string "the beautiful {STR_VAR_1}$"
+	.string "La splendeur de ce siècle, le\n"
+	.string "magnifique {STR_VAR_1} $"
 
 gContestPaintingBeauty2::
-	.string "{STR_VAR_1}'s dazzling,\n"
-	.string "glittering smile$"
+	.string "L'éblouissant et somptueux\n"
+	.string "sourire de {STR_VAR_1} $"
 
 gContestPaintingBeauty3::
-	.string "Pokémon Center's super idol--\n"
-	.string "the incomparable {STR_VAR_1}$"
+	.string "L'idole du Centre Pokémon:\n"
+	.string "l'incomparable {STR_VAR_1} $"
 
 gContestPaintingCute1::
-	.string "The lovely and sweet {STR_VAR_1}$"
+	.string "Le gentil et adorable {STR_VAR_1} $"
 
 gContestPaintingCute2::
-	.string "The pretty {STR_VAR_1}'s\n"
-	.string "winning portrait$"
+	.string "Portrait de la victoire du joli\n"
+	.string "{STR_VAR_1} $"
 
 gContestPaintingCute3::
-	.string "Give us a wink!\n"
-	.string "The cutie Pokémon {STR_VAR_1}$"
+	.string "Fais-nous un clin d'œil!\n"
+	.string "Mignon Pokémon {STR_VAR_1} $"
 
 gContestPaintingSmart1::
-	.string "The smartness maestro--\n"
-	.string "the wise Pokémon {STR_VAR_1}$"
+	.string "Le maestro de l'intelligence:\n"
+	.string "le sage Pokémon {STR_VAR_1} $"
 
 gContestPaintingSmart2::
-	.string "{STR_VAR_1}--the one chosen\n"
-	.string "above all Pokémon$"
+	.string "Le Pokémon élu:\n"
+	.string "le seul et l'unique {STR_VAR_1} $"
 
 gContestPaintingSmart3::
-	.string "The excellent {STR_VAR_1}'s\n"
-	.string "moment of elegance$"
+	.string "Toute l'élégance\n"
+	.string "de l'excellent {STR_VAR_1} $"
 
 gContestPaintingTough1::
-	.string "The powerfully muscular\n"
-	.string "speedster {STR_VAR_1}$"
+	.string "Tout en muscles, le fou\n"
+	.string "de vitesse {STR_VAR_1} $"
 
 gContestPaintingTough2::
-	.string "The strong, stronger, and\n"
-	.string "strongest {STR_VAR_1}$"
+	.string "C'est incontestablement le\n"
+	.string "plus fort, {STR_VAR_1} $"
 
 gContestPaintingTough3::
-	.string "The mighty tough\n"
-	.string "hyper Pokémon {STR_VAR_1}$"
+	.string "Le puissant et robuste Pokémon\n"
+	.string "{STR_VAR_1} $"

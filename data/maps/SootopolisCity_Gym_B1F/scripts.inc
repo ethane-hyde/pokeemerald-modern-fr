@@ -52,132 +52,131 @@ SootopolisCity_Gym_B1F_EventScript_Daphne::
 	end
 
 SootopolisCity_Gym_B1F_Text_AndreaIntro:
-	.string "I'll show you the sublime techniques\n"
-	.string "I learned from our Leader Juan!$"
+	.string "Tu vas voir les super techniques que\n"
+	.string "notre Champion Juan m'a apprises!$"
 
 SootopolisCity_Gym_B1F_Text_AndreaDefeat:
-	.string "Please forgive me, Juan…$"
+	.string "De grâce, pardonne-moi, Juan…$"
 
 SootopolisCity_Gym_B1F_Text_AndreaPostBattle:
-	.string "Watch what happens if you crack all\n"
-	.string "the floor tiles.$"
+	.string "Regarde ce qui arrive si tu casses tous\n"
+	.string "les carreaux du sol.$"
 
 SootopolisCity_Gym_B1F_Text_CrissyIntro:
-	.string "You came all the way here, but you won't\n"
-	.string "get to see Juan.\p"
-	.string "Not if you lose to me, you won't!$"
+	.string "Tu as fait tout le chemin jusqu'ici, mais\n"
+	.string "tu n'auras pas l'occasion de voir Juan.\p"
+	.string "Pas si tu perds contre moi en tout cas!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyDefeat:
-	.string "You're strong!\n"
-	.string "I was fooled by your cute looks!$"
+	.string "Quelle force tu as!\n"
+	.string "Ton air tout gentil est trompeur!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyPostBattle:
-	.string "You might be good enough to avoid\n"
-	.string "being wiped out in one hit by Juan.$"
+	.string "Tu réussiras peut-être à ne pas te\n"
+	.string "faire démolir par Juan en un seul coup.$"
 
 SootopolisCity_Gym_B1F_Text_DaphneIntro:
-	.string "The sight of Juan conducting\n"
-	.string "a battle…\p"
-	.string "The very beauty of it compelled me to\n"
-	.string "become a Trainer.$"
+	.string "Voir Juan mener un combat…\p"
+	.string "Rien que la beauté de ce spectacle \n"
+	.string "m'a incitée à devenir Dresseur.$"
 
 SootopolisCity_Gym_B1F_Text_DaphneDefeat:
-	.string "You battled with more beauty than\n"
-	.string "I could muster…$"
+	.string "Tu as combattu avec plus de brio\n"
+	.string "que je n'ai su le faire…$"
 
 SootopolisCity_Gym_B1F_Text_DaphnePostBattle:
-	.string "The grace you bring to battle is\n"
-	.string "fabulous.\p"
-	.string "Oh… I'm so fortunate to have found\n"
-	.string "Pokémon.$"
+	.string "L'élégance que tu dégages au combat\n"
+	.string "est fabuleuse.\p"
+	.string "Oh… J'ai vraiment de la chance d'avoir\n"
+	.string "trouvé des Pokémon.$"
 
 SootopolisCity_Gym_B1F_Text_ConnieIntro:
-	.string "I should teach you how harsh battles\n"
-	.string "can be.$"
+	.string "Je devrais t'apprendre combien les\n"
+	.string "combats peuvent être rudes.$"
 
 SootopolisCity_Gym_B1F_Text_ConnieDefeat:
-	.string "Oh.\n"
-	.string "You're strong.$"
+	.string "Oh!\n"
+	.string "Quelle puissance!$"
 
 SootopolisCity_Gym_B1F_Text_ConniePostBattle:
-	.string "I'll tell you something good.\p"
-	.string "If you want to reach Juan, you\n"
-	.string "need to walk on each floor tile once.$"
+	.string "Je vais te donner un conseil.\p"
+	.string "Si tu veux rejoindre Juan, tu dois\n"
+	.string "fouler chaque carreau une seule fois.$"
 
 SootopolisCity_Gym_B1F_Text_BridgetIntro:
-	.string "The Pokémon Gym of the highest level\n"
-	.string "in the Hoenn region…\p"
-	.string "That's the Sootopolis Gym.$"
+	.string "La meilleure Arène Pokémon de la\n"
+	.string "région de Hoenn…\p"
+	.string "C'est l'Arène d'Atalanopolis.$"
 
 SootopolisCity_Gym_B1F_Text_BridgetDefeat:
-	.string "What a high level you are!$"
+	.string "Quel bon niveau tu as!$"
 
 SootopolisCity_Gym_B1F_Text_BridgetPostBattle:
-	.string "Rather than being satisfied by being\n"
-	.string "in a strong Gym, I imagine training in\l"
-	.string "other places will make you stronger.\l"
-	.string "But above all, it looks more fun.$"
+	.string "Plutôt que de se contenter d'être dans\n"
+	.string "une Arène puissante, j'imagine que\l"
+	.string "s'entraîner ailleurs rend plus fort. Et\l"
+	.string "ça a surtout l'air plus sympa.$"
 
 SootopolisCity_Gym_B1F_Text_OliviaIntro:
-	.string "I train my Pokémon together with\n"
-	.string "Juan.\p"
-	.string "Don't think I'm a pushover.$"
+	.string "Je m'entraîne avec Juan.\n"
+	.string "Je ne suis pas une adversaire facile!$"
 
 SootopolisCity_Gym_B1F_Text_OliviaDefeat:
-	.string "I was beaten…$"
+	.string "Je me suis fait battre…$"
 
 SootopolisCity_Gym_B1F_Text_OliviaPostBattle:
-	.string "I think you have potential.\n"
-	.string "Why don't you stay and train with us?$"
+	.string "Je pense que tu as du potentiel. Tu\n"
+	.string "devrais rester t'entraîner avec nous.$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyIntro:
-	.string "A graceful glide across the ice while\n"
-	.string "crossing no lines…\p"
-	.string "A Trainer putting on that performance\n"
-	.string "would be elegantly beautiful!$"
+	.string "Une élégante glissade sur la glace\n"
+	.string "sans dépasser aucune ligne…\p"
+	.string "Un Dresseur capable de cette prouesse\n"
+	.string "serait d'une élégance folle!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyDefeat:
-	.string "Well, excuse me?!$"
+	.string "Eh bien, tu m'excuses?!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyPostBattle:
-	.string "This is really obvious, but how strong\n"
-	.string "you are as a Trainer has nothing to do\l"
-	.string "with how young or old you are.$"
+	.string "Il est évident que l'âge n'a rien à voir\n"
+	.string "avec la puissance que tu peux avoir\l"
+	.string "en tant que Dresseur.$"
 
 SootopolisCity_Gym_B1F_Text_BethanyIntro:
-	.string "When I'm with my Pokémon, the time\n"
-	.string "flies by before you can say, “Oops!”$"
+	.string "Quand je suis avec mes Pokémon,\n"
+	.string "le temps défile à la vitesse de l'éclair.$"
 
 SootopolisCity_Gym_B1F_Text_BethanyDefeat:
-	.string "Oops!$"
+	.string "Oups!$"
 
 SootopolisCity_Gym_B1F_Text_BethanyPostBattle:
-	.string "I wish I could forget about lost causes\n"
-	.string "before I can manage an “Oops!”$"
+	.string "J'aimerais aussi oublier les défaites\n"
+	.string "à la vitesse de l'éclair.$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaIntro:
-	.string "I can battle with really rare Pokémon\n"
-	.string "if you'd like.$"
+	.string "Si tu veux, je peux me battre avec des\n"
+	.string "Pokémon très rares.$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaDefeat:
-	.string "Oh, there now! Did you have a good look\n"
-	.string "at my Pokémon?$"
+	.string "Oh! Tu as eu le temps de bien voir\n"
+	.string "mes Pokémon?$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaPostBattle:
-	.string "I came to this Gym because Juan\n"
-	.string "praised me for my darling Pokémon.\p"
-	.string "Oh, if only I'd met Juan years ago\n"
-	.string "when I was younger…$"
+	.string "Je suis venue dans cette Arène\n"
+	.string "parce que Juan m'avait fait les\l"
+	.string "louanges de mes Pokémon chéris.\p"
+	.string "Oh, si seulement je l'avais rencontré\n"
+	.string "quand j'étais plus jeune…$"
 
 SootopolisCity_Gym_B1F_Text_BriannaIntro:
-	.string "Giggle…\n"
-	.string "Your grim look is so charming.$"
+	.string "Hi hi…\n"
+	.string "Ton regard est vraiment charmant.$"
 
 SootopolisCity_Gym_B1F_Text_BriannaDefeat:
-	.string "Oh, dear.\n"
-	.string "I went much too easy on you.$"
+	.string "Eh bien. Je devais être trop sûre de\n"
+	.string "ma victoire.$"
 
 SootopolisCity_Gym_B1F_Text_BriannaPostBattle:
-	.string "You couldn't lay a finger on Juan,\n"
-	.string "I'm sure. Giggle…$"
+	.string "Tu ne pourras pas poser un doigt\n"
+	.string "sur Juan, j'en suis sûre!$"
 

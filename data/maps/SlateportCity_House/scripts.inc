@@ -10,14 +10,15 @@ SlateportCity_House_EventScript_Girl::
 	end
 
 SlateportCity_House_Text_NatureToDoWithStatGains:
-	.string "My Pokémon has a Hasty nature.\p"
-	.string "It has higher Speed compared to\n"
-	.string "my other Pokémon.\p"
-	.string "Maybe their nature has something to\n"
-	.string "do with the stat gains of Pokémon.$"
+	.string "Mon Pokémon est Pressé.\n"
+	.string "C'est sa nature.\p"
+	.string "Sa Vitesse est plus élevée que celle de\n"
+	.string "mes autres Pokémon.\p"
+	.string "La nature des Pokémon a peut-être\n"
+	.string "un rapport avec leurs stats.$"
 
 SlateportCity_House_Text_MustBeGoingToBattleTent:
-	.string "You're a Trainer, aren't you?\p"
-	.string "Since you came to Slateport City,\n"
-	.string "you must be going to the Battle Tent.$"
+	.string "Tu es un Dresseur, n'est-ce pas?\p"
+	.string "Tu dois vouloir te rendre à la Tente\n"
+	.string "DE Combat de Poivressel, non?$"
 

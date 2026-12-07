@@ -1,115 +1,115 @@
 gBirchDexRatingText_AreYouCurious::
-	.string "Prof. Birch: Ah, {PLAYER}{KUN}!\p"
-	.string "Are you curious about how your\n"
-	.string "Pokédex is coming along?$"
+	.string "Prof. Seko: Ah, {PLAYER}{KUN}!\p"
+	.string "Tu veux que je te donne mon avis\n"
+	.string "sur ton Pokédex?$"
 
 gBirchDexRatingText_Cancel::
-	.string "Hm? Oh, you haven't caught enough\n"
-	.string "Pokémon to make it worthwhile.$"
+	.string "Hum? Oh, tu n'as pas attrapé assez\n"
+	.string "de Pokémon pour que ça en vaille\l"
+	.string "la peine.$"
 
 gBirchDexRatingText_SoYouveSeenAndCaught::
-	.string "Hmhm…\p"
-	.string "So, you've seen {STR_VAR_1} Pokémon,\n"
-	.string "and you've caught {STR_VAR_2} Pokémon…$"
+	.string "Hum…\p"
+	.string "Tu as rencontré {STR_VAR_1} Pokémon\n"
+	.string "et tu en as attrapé {STR_VAR_2}…$"
 
 gBirchDexRatingText_LessThan10::
-	.string "Go into grassy areas more and look\n"
-	.string "for Pokémon more carefully.$"
+	.string "Tu devrais aller plus souvent dans\n"
+	.string "les herbes et mieux chercher\l"
+	.string "les Pokémon.$"
 
 gBirchDexRatingText_LessThan20::
-	.string "I guess you're getting the hang\n"
-	.string "of it. But, it gets harder from here.$"
+	.string "Je suppose que tu as bien\n"
+	.string "compris ça. Mais désormais,\l"
+	.string "ça va devenir plus dur.$"
 
 gBirchDexRatingText_LessThan30::
-	.string "Some Pokémon only appear in\n"
-	.string "certain areas.\l"
-	.string "You must be persistent.$"
+	.string "Certains Pokémon n'apparaissent\n"
+	.string "que dans des zones précises.\l"
+	.string "Sois tenace!$"
 
 gBirchDexRatingText_LessThan40::
-	.string "Well, it could use more quantity,\n"
-	.string "but this is looking more like\l"
-	.string "a Pokédex now.$"
+	.string "Bon, il pourrait être un peu plus\n"
+	.string "rempli, mais il ressemble déjà plus\l"
+	.string "à un Pokédex.$"
 
 gBirchDexRatingText_LessThan50::
-	.string "This is coming along pretty good.\n"
-	.string "Keep up the effort.$"
+	.string "Hé, il commence à être plutôt\n"
+	.string "pas mal. Continue sur ta lancée!$"
 
 gBirchDexRatingText_LessThan60::
-	.string "Are you using any Rods?\n"
-	.string "There are many Pokémon in the sea.$"
+	.string "Est-ce que tu utilises des Cannes?\n"
+	.string "Il y a beaucoup de Pokémon\l"
+	.string "dans la mer.$"
 
 gBirchDexRatingText_LessThan70::
-	.string "Instead of just catching Pokémon,\n"
-	.string "how about making them evolve, too?$"
+	.string "Plutôt que juste attraper des\n"
+	.string "Pokémon, pourquoi ne pas aussi\l"
+	.string "les faire évoluer?$"
 
 gBirchDexRatingText_LessThan80::
-	.string "This is going to be a fantastic\n"
-	.string "Pokédex.\l"
-	.string "That's the feeling I'm getting.$"
+	.string "Ce Pokédex va être formidable.\n"
+	.string "J'en ai bien l'impression.$"
 
 gBirchDexRatingText_LessThan90::
-	.string "You've collected this many…\n"
-	.string "Your talent is remarkable!$"
+	.string "Tu as collecté tout ça…\n"
+	.string "Tu as un talent remarquable!$"
 
 gBirchDexRatingText_LessThan100::
-	.string "Have you visited the Safari Zone?\p"
-	.string "I hear there are some Pokémon that\n"
-	.string "can only be caught there.$"
+	.string "As-tu visité le Parc Safari?\p"
+	.string "J'ai entendu dire que certains\n"
+	.string "Pokémon ne s'attrapent que là-bas.$"
 
 gBirchDexRatingText_LessThan110::
-	.string "You've finally reached\n"
-	.string "the 100-kind mark.\p"
-	.string "This is an impressive Pokédex!$"
+	.string "Tu as atteint la barre des 100.\n"
+	.string "C'est un Pokédex impressionnant!$"
 
 gBirchDexRatingText_LessThan120::
-	.string "There might be Pokémon that can be\n"
-	.string "found using Rock Smash.$"
+	.string "En utilisant Éclate-Roc, tu peux\n"
+	.string "trouver des Pokémon.$"
 
 gBirchDexRatingText_LessThan130::
-	.string "You should get some more Pokémon\n"
-	.string "by trading with others.$"
+	.string "Tu devrais faire des échanges pour\n"
+	.string "te procurer d'autres Pokémon.$"
 
 gBirchDexRatingText_LessThan140::
-	.string "I've heard of Pokémon that evolve\n"
-	.string "when they come to fully love their\l"
-	.string "Trainers.$"
+	.string "Certains Pokémon évoluent quand\n"
+	.string "ils aiment vraiment leur Dresseur.$"
 
 gBirchDexRatingText_LessThan150::
-	.string "I had no idea that there were so\n"
-	.string "many Pokémon species in the Hoenn\l"
-	.string "region.$"
+	.string "Je ne savais pas qu'il y avait\n"
+	.string "autant d'espèces de Pokémon\l"
+	.string "à Hoenn.$"
 
 gBirchDexRatingText_LessThan160::
-	.string "On occasion, some Pokémon appear\n"
-	.string "in large numbers like outbreaks.\p"
-	.string "Don't miss opportunities like\n"
-	.string "those.$"
+	.string "Il arrive que certains Pokémon\n"
+	.string "sortent en grand nombre, telle une\l"
+	.string "horde sauvage.\p"
+	.string "Ne rate pas ce genre d'occasion!$"
 
 gBirchDexRatingText_LessThan170::
-	.string "One can get a very good idea about\n"
-	.string "the Pokémon of the Hoenn region\l"
-	.string "by looking through your Pokédex.$"
+	.string "On a une bonne représentation des\n"
+	.string "Pokémon de la région de Hoenn\l"
+	.string "en regardant ton Pokédex.$"
 
 gBirchDexRatingText_LessThan180::
-	.string "I would say you already qualify as\n"
-	.string "a Pokémon Professor, and a good\l"
-	.string "one, too!$"
+	.string "Je pourrais déjà te donner le titre\n"
+	.string "de Professeur Pokémon!$"
 
 gBirchDexRatingText_LessThan190::
-	.string "With a Pokédex this complete,\n"
-	.string "you're a real professional at this!$"
+	.string "Avec un Pokédex aussi bien rempli,\n"
+	.string "tu passes en professionnel!$"
 
 gBirchDexRatingText_LessThan200::
-	.string "You're very close to completing\n"
-	.string "this Pokédex.\l"
-	.string "I can feel it in my bones!$"
+	.string "Tu es à deux doigts de compléter\n"
+	.string "ce Pokédex. Je le vois!$"
 
 gBirchDexRatingText_DexCompleted::
-	.string "Congratulations!\n"
-	.string "Your Pokédex is complete!$"
+	.string "Félicitations!\n"
+	.string "Ton Pokédex est complet!$"
 
 gBirchDexRatingText_OnANationwideBasis::
-	.string "Hmhm…\n"
-	.string "On a nationwide basis…\p"
-	.string "You've seen {STR_VAR_1} Pokémon,\n"
-	.string "and you've caught {STR_VAR_2} Pokémon…$"
+	.string "Hum…\n"
+	.string "Sur l'ensemble du territoire…\p"
+	.string "Tu as rencontré {STR_VAR_1} Pokémon\n"
+	.string "et tu as attrapé {STR_VAR_2} Pokémon…$"

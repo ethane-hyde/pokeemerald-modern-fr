@@ -935,13 +935,13 @@ MauvilleCity_GameCorner_EventScript_NoCoinCase::
 	end
 
 MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner:
-	.string "This is Mauville Game Corner.$"
+	.string "C'est le Casino DE Lavandia.$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:
-	.string "Okay, you wanted some Coins for\n"
-	.string "the games?\p"
-	.string "But you don't have a Coin Case for\n"
-	.string "stowing the Coins.$"
+	.string "Oui, vous vouliez quelques Jetons\n"
+	.string "pour jouer?\p"
+	.string "Mais vous n'avez pas de Boîte Jetons\n"
+	.string "pour les ranger.$"
 
 MauvilleCity_GameCorner_Text_WereYouLookingForCoins:
 	.string "Were you looking for Coins?\p"
@@ -949,8 +949,8 @@ MauvilleCity_GameCorner_Text_WereYouLookingForCoins:
 	.string "Would you like some?$"
 
 MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins:
-	.string "Thank you very much!\n"
-	.string "Here are your Coins!$"
+	.string "Merci beaucoup!\n"
+	.string "Voilà vos Jetons!$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoney:
 	.string "Um… You don't appear to have\n"
@@ -961,27 +961,27 @@ MauvilleCity_GameCorner_Text_NoRoomForCoins:
 	.string "Your Coin Case can't fit those Coins...$"
 
 MauvilleCity_GameCorner_Text_DontNeedCoinsThen:
-	.string "Oh… You don't need Coins, then?\n"
-	.string "Good luck on your adventure!$"
+	.string "Alors vous n'avez pas besoin de Jetons?\n"
+	.string "Bonne chance pour la suite!$"
 
 MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes:
-	.string "Welcome.\p"
-	.string "You can exchange your Coins for\n"
-	.string "prizes here.$"
+	.string "Bienvenue.\p"
+	.string "Vous pouvez échanger vos Jetons\n"
+	.string "contre les prix à gagner ici.$"
 
 MauvilleCity_GameCorner_Text_WhichPrize:
-	.string "Which prize would you like?$"
+	.string "Quel prix souhaiteriez-vous recevoir?$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX:
-	.string "So your choice is\n"
-	.string "the {STR_VAR_1} {STR_VAR_2}?$"
+	.string "Vous choisissez\n"
+	.string "{STR_VAR_1} {STR_VAR_2}?$"
 
 MauvilleCity_GameCorner_Text_SendToYourHomePC:
-	.string "Thank you!\n"
-	.string "We'll send it to your PC at home.$"
+	.string "Merci!\n"
+	.string "Ce sera envoyé chez vous, sur votre PC.$"
 
 MauvilleCity_GameCorner_Text_NotEnoughCoins:
-	.string "You don't have enough Coins.$"
+	.string "Vous n'avez pas assez de Jetons.$"
 
 @ Unused
 MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
@@ -989,100 +989,103 @@ MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
 	.string "placing {STR_VAR_1}.$"
 
 MauvilleCity_GameCorner_Text_OhIsThatSo:
-	.string "Oh, is that so? \n"
-	.string "You need to save some Coins before\l"
-	.string "coming back here.$"
+	.string "Merci de votre visite.\n"
+	.string "Revenez quand vous voulez.$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsX:
-	.string "So your choice is {STR_VAR_1}?$"
+	.string "Vous choisissez {STR_VAR_1}?$"
 
 MauvilleCity_GameCorner_Text_HereYouGo:
-	.string "Here you go!$"
+	.string "Voilà!$"
 
 @ Unused
 MauvilleCity_GameCorner_Text_CantCarryAnyMore:
 	.string "Oh, you can't carry any more than that.$"
 
 MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne:
-	.string "I made a mistake and got two of\n"
-	.string "the same Dolls.\p"
-	.string "Would you like one of them?$"
+	.string "Je me suis trompée. J'ai deux fois\n"
+	.string "la même Poupee.\p"
+	.string "Tu en veux une?$"
 
 MauvilleCity_GameCorner_Text_HereYouGo2:
-	.string "Here you go!$"
+	.string "Voici!$"
 
 MauvilleCity_GameCorner_Text_YouWantItButNotNow:
-	.string "Huh?\n"
-	.string "You want it, but not right now?$"
+	.string "Hein?\n"
+	.string "Tu la veux, mais pas tout de suite?$"
 
 MauvilleCity_GameCorner_Text_DontBeNegative:
-	.string "Oh, don't be so negative!\n"
-	.string "You can have this!$"
+	.string "Oh, ne t'en fais pas!\n"
+	.string "Tu sais, tu peux la prendre.$"
 
 MauvilleCity_GameCorner_Text_CantWinJackpot:
-	.string "There's a prize I want, but I can't win\n"
-	.string "the jackpot.$"
+	.string "Il y a un prix que j'aimerais bien avoir,\n"
+	.string "mais je ne peux pas gagner le jackpot.$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseGoNextDoor:
-	.string "Hey, kid, if you want to play here,\n"
-	.string "you need a Coin Case.\p"
-	.string "I think the young lady next door\n"
-	.string "had one. Go see her!$"
+	.string "Hé, mon p'tit, si tu veux jouer ici,\n"
+	.string "il te faut une Boîte Jetons.\p"
+	.string "Je pense que la jeune femme de la\n"
+	.string "maison voisine en a une. Va la voir!$"
 
 MauvilleCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins:
-	.string "My luck can only last so long.\n"
-	.string "This is too much for me.\l"
-	.string "Here, take some Coins!$"
+	.string "La chance continue!\n"
+	.string "C'est trop pour moi.\p"
+	.string "Tiens, prends des Jetons!$"
 
 MauvilleCity_GameCorner_Text_MauvilleSomethingForEveryone:
-	.string "Mauville has something for\n"
-	.string "everyone.\p"
-	.string "For me, it's the Game Corner.$"
+	.string "On a tous une bonne raison\n"
+	.string "d'aimer Lavandia.\p"
+	.string "La mienne, c'est le Casino.$"
 
 MauvilleCity_GameCorner_Text_RouletteTablesDifferentRates:
-	.string "The Roulette tables have different\n"
-	.string "rates.\p"
-	.string "Check your Coins if you're going to\n"
-	.string "pick a table.$"
+	.string "La mise n'est pas la même pour\n"
+	.string "toutes les tables de Roulette.\p"
+	.string "Vérifie tes Jetons avant de choisir\n"
+	.string "une table de jeu.$"
 
 MauvilleCity_GameCorner_Text_EasyToLoseTrackOfTime:
-	.string "It's easy to lose track of time in here. \n"
-	.string "I should get back to work.$"
+	.string "On perd vite la notion du temps ici!\n"
+	.string "Je ferais bien de retourner travailler.$"
 
 MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay:
-	.string "Coins are needed to play here\n"
-	.string "in the Game Corner.$"
+	.string "Il faut des Jetons pour jouer\n"
+	.string "au Casino.$"
 
 MauvilleCity_GameCorner_Text_RouletteOnlyLuck:
-	.string "This Roulette thing…\n"
-	.string "It's rather demanding.\p"
-	.string "Win or lose, it's only by luck.$"
+	.string "Cette Roulette…\n"
+	.string "C'est très difficile.\p"
+	.string "Gagner ou perdre, tout est une question\n"
+	.string "de chance.$"
 
 MauvilleCity_GameCorner_Text_UpTo3CoinsCanBeUsed:
-	.string "Up to three Coins can be used to play\n"
-	.string "the Slots.$"
+	.string "Il est possible de mettre jusqu'à trois\n"
+	.string "Jetons dans une Machine A Sous.\p"
+	.string "Plus tu mets de Jetons, plus tu as\n"
+	.string "de chances de gagner le jackpot.$"
 
 MauvilleCity_GameCorner_Text_DifficultToStopOn7:
-	.string "It's very difficult to make it stop\n"
-	.string "right on “7.”\p"
-	.string "If it stops on “7” during the Reel Time\n"
-	.string "bonus game, you'll receive extra Coins.$"
+	.string "C'est très dur de la faire s'arrêter en\n"
+	.string "plein sur le “7”.\p"
+	.string "Si ça s'arrête sur “7”\n"
+	.string "pendant le jeu bonus du Reel Time, tu\l"
+	.string "gagnes des Jetons en plus.$"
 
 MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo:
-	.string "Here's some information for you\n"
-	.string "about the Slots.\p"
-	.string "The more lightning bolts you stock,\n"
-	.string "the more Reel Time chances you get.\p"
-	.string "In a game with the maximum five\n"
-	.string "Reel Time chances…\p"
-	.string "It is possible to receive four regular\n"
-	.string "bonuses, then a big bonus.\p"
-	.string "That would total 660 Coins, but it's\n"
-	.string "very difficult to get.$"
+	.string "Voilà quelques petits trucs à savoir\n"
+	.string "à propos des Machines A Sous.\p"
+	.string "Plus tu as d'éclairs, plus tu as de\n"
+	.string "chances de tomber sur le Reel Time.\p"
+	.string "Dans une partie avec un maximum de\n"
+	.string "5 chances pour le Reel Time…\p"
+	.string "Il est possible d'avoir quatre bonus\n"
+	.string "et après, un big bonus.\p"
+	.string "Ça fait un total de 660 Jetons,\n"
+	.string "mais c'est très difficile de l'avoir.$"
 
 MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
-	.string "You can't play if you don't have\n"
-	.string "a Coin Case.$"
+	.string "Tu ne peux pas jouer si tu n'as\n"
+	.string "pas de Boîte Jetons.$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoneyFor50:
 	.string "Um… You don't appear to have\n"

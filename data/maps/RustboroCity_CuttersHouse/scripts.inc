@@ -22,16 +22,16 @@ RustboroCity_CuttersHouse_EventScript_Lass::
 	end
 
 RustboroCity_CuttersHouse_Text_YouCanPutThisHMToGoodUse:
-	.string "That determined expression…\n"
-	.string "That limber way you move…\l"
-	.string "And your well-trained Pokémon…\p"
-	.string "You're obviously a skilled Trainer!\p"
-	.string "No, wait, don't say a word.\n"
-	.string "I can tell just by looking at you.\p"
-	.string "I'm sure that you can put this\n"
-	.string "Hidden Machine to good use.\p"
-	.string "No need to be modest or shy.\n"
-	.string "Go on, take it!$"
+	.string "Ton air déterminé…\n"
+	.string "La souplesse de tes mouvements…\p"
+	.string "Tes Pokémon bien entraînés…\n"
+	.string "Tu es à l'évidence un Dresseur averti!\p"
+	.string "Non, attends, ne dis rien!\n"
+	.string "Je devine tout rien qu'à te voir.\p"
+	.string "Je suis sûr que tu seras capable\n"
+	.string "de faire bon usage de cette CS.\p"
+	.string "Ne sois pas modeste ni timide!\n"
+	.string "Allez, prends-la!$"
 
 RustboroCity_CuttersHouse_Text_ExplainCut:
 	.string "That Hidden Machine, or HM for\n"
@@ -45,8 +45,8 @@ RustboroCity_CuttersHouse_Text_ExplainCut:
 	.string "have to teach the move. It just works.$"
 
 RustboroCity_CuttersHouse_Text_DadHelpedClearLandOfTrees:
-	.string "When they were expanding the city of\n"
-	.string "Rustboro, my dad helped out.\p"
-	.string "He made his Pokémon use Cut to clear\n"
-	.string "the land of trees.$"
+	.string "Quand ils ont agrandi Mérouville,\n"
+	.string "mon papa les a aidés.\p"
+	.string "Il a fait utiliser Coupe à son Pokémon\n"
+	.string "pour qu'il déboise le terrain.$"
 

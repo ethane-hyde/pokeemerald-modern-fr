@@ -370,69 +370,72 @@ Route120_EventScript_Callie::
 	end
 
 Route120_Text_StevenGreeting:
-	.string "Steven: Hm? {PLAYER}{KUN}, hi.\n"
-	.string "It's been a while.\p"
-	.string "There's something here that you can't\n"
-	.string "see, right?\p"
-	.string "Now, if I were to use this device on\n"
-	.string "the invisible obstacle…\p"
-	.string "No, no. Rather than describing it,\n"
-	.string "I should just show you.\l"
-	.string "That would be more fun.\p"
-	.string "{PLAYER}{KUN}, are your Pokémon ready for\n"
-	.string "battle?$"
+	.string "Pierre: Hum? Salut {PLAYER}{KUN}.\n"
+	.string "Ça faisait longtemps.\p"
+	.string "Il y a quelque chose ici que tu ne peux\n"
+	.string "pas voir, n'est-ce pas?\p"
+	.string "Et si j'utilisais cet appareil sur cet\n"
+	.string "obstacle invisible…\p"
+	.string "Non, non. Plutôt que de t'expliquer,\n"
+	.string "je ferais mieux de te montrer.\p"
+	.string "Ce serait plus sympa.\p"
+	.string "{PLAYER}{KUN}, tes Pokémon sont-ils\n"
+	.string "prêts à se battre?$"
 
 Route120_Text_StevenIllWaitHere:
-	.string "Steven: No?\p"
-	.string "I'll wait here, so you can get ready.$"
+	.string "Pierre: Non?\p"
+	.string "Alors j'attends ici qu'ils soient prêts.$"
 
 Route120_Text_StevenReadyForBattle:
-	.string "Steven: {PLAYER}{KUN}, are your Pokémon\n"
-	.string "ready for battle?$"
+	.string "Pierre: {PLAYER}{KUN}, tes Pokémon sont-ils\n"
+	.string "prêts à se battre?$"
 
 Route120_Text_StevenShowMeYourPower:
-	.string "Steven: {PLAYER}{KUN}, show me your true\n"
-	.string "power as a Trainer!$"
+	.string "Pierre: {PLAYER}{KUN}, montre-moi tes\n"
+	.string "véritables pouvoirs de Dresseur!$"
 
 Route120_Text_StevenUsedDevonScope:
-	.string "Steven used the Devon Scope.\p"
-	.string "An invisible Pokémon became completely\n"
-	.string "visible!\p"
-	.string "The startled Pokémon attacked!$"
+	.string "Pierre utilise le Devon Scope.\p"
+	.string "Un Pokémon invisible devient\n"
+	.string "entièrement visible!\p"
+	.string "Le Pokémon effrayé attaque!$"
 
 Route120_Text_StevenGiveDevonScope:
-	.string "Steven: I see…\n"
-	.string "Your battle style is intriguing.\p"
-	.string "Your Pokémon have obviously grown\n"
-	.string "since I first met you in Dewford.\p"
-	.string "I'd like you to have this\n"
-	.string "Devon Scope.\p"
-	.string "Who knows, there may be other\n"
-	.string "concealed Pokémon.$"
+	.string "Pierre: Je vois…\n"
+	.string "Ta façon de combattre est intrigante.\p"
+	.string "Tes Pokémon ont en effet grandi depuis\n"
+	.string "notre dernière rencontre à Myokara.\p"
+	.string "J'aimerais que tu prennes\n"
+	.string "ce Devon Scope.\p"
+	.string "Qui sait? Il pourrait y avoir un autre\n"
+	.string "Pokémon caché.$"
 
 Route120_Text_StevenGoodbye:
-	.string "Steven: {PLAYER}{KUN}.\p"
-	.string "I enjoy seeing Pokémon and Trainers\n"
-	.string "who strive together.\p"
-	.string "I think you're doing great.\p"
-	.string "Well, let's meet again somewhere.$"
+	.string "Pierre: {PLAYER}{KUN}.\p"
+	.string "J'aime voir des Pokémon et des\n"
+	.string "Dresseurs se donner du mal ensemble.\p"
+	.string "Je trouve que tu le fais très bien.\p"
+	.string "Bon, on s'affrontera ailleurs une\n"
+	.string "prochaine fois.$"
 
 Kecleon_Text_SomethingUnseeable:
-	.string "Something unseeable is in the way.$"
+	.string "Quelque chose d'invisible bloque la\n"
+	.string "voie.$"
 
 Kecleon_Text_WantToUseDevonScope:
-	.string "Something unseeable is in the way.\p"
-	.string "Want to use the Devon Scope?$"
+	.string "Quelque chose d'invisible bloque la\n"
+	.string "voie.\p"
+	.string "Voulez-vous utiliser le Devon Scope?$"
 
 Kecleon_Text_UseDevonScopeMonAttacked:
-	.string "{PLAYER} used the Devon Scope.\p"
-	.string "An invisible Pokémon became completely\n"
-	.string "visible!\p"
-	.string "The startled Pokémon attacked!$"
+	.string "{PLAYER} utilise le Devon Scope.\p"
+	.string "Un Pokémon invisible devient tout à\n"
+	.string "coup entièrement visible!\p"
+	.string "Le Pokémon effrayé attaque!$"
 
 Route120_Text_RouteSignFortree:
 	.string "Route 120\n"
-	.string "{LEFT_ARROW} Fortree City$"
+	.string "{LEFT_ARROW} Cimetronelle$"
 
 Route120_Text_RouteSign121:
 	.string "{RIGHT_ARROW} Route 121\n"

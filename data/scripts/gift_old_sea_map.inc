@@ -35,24 +35,23 @@ OldSeaMap_Obtained:
 	end
 
 sText_MysteryGiftOldSeaMapForYou:
-	.string "Thank you for using the Mystery\n"
-	.string "Gift System.\p"
-	.string "Let me confirm--you are {PLAYER}?\p"
-	.string "We received this Old Sea Map\n"
-	.string "addressed to you.$"
+	.string "Merci d'utiliser le système\n"
+	.string "Cadeau Myst.\p"
+	.string "Vous devez être {PLAYER}.\n"
+	.string "Il y a une Vieillecarte pour vous.$"
 
 sText_MysteryGiftOldSeaMapUseAtPort:
-	.string "It appears to be for use at the\n"
-	.string "Lilycove City port.\p"
-	.string "Why not give it a try and see what\n"
-	.string "it is about?$"
+	.string "Elle peut être utilisée au port de\n"
+	.string "Nénucrique.\p"
+	.string "Essayez-la pour voir de quoi \n"
+	.string "il s'agit.$"
 
 sText_MysteryGiftOldSeaMapThankYou:
-	.string "Thank you for using the Mystery\n"
-	.string "Gift System.$"
+	.string "Merci d'utiliser le système\n"
+	.string "Cadeau Myst.$"
 
 sText_MysteryGiftOldSeaMapBagFull:
-	.string "Oh, I'm sorry, {PLAYER}.\n"
-	.string "Your Bag's Key Items Pocket is full.\p"
-	.string "Please store something on your PC,\n"
-	.string "then come back for this.$"
+	.string "Oh, je regrette, {PLAYER}. La Poche\n"
+	.string "OBJ. Rares du Sac est pleine.\p"
+	.string "Faites de la place dans votre Sac\n"
+	.string "et revenez me voir.$"

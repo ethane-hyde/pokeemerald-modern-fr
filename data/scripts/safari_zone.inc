@@ -73,222 +73,226 @@ SafariZone_EventScript_PokeblockPresent::
 	end
 
 SafariZone_Text_WouldYouLikeToExit:
-	.string "Would you like to exit the Safari\n"
-	.string "Zone right now?$"
+	.string "Voulez-vous quitter le Parc Safari\n"
+	.string "tout de suite?$"
 
 SafariZone_Text_TimesUp:
-	.string "Ding-dong! Time's up!\n"
-	.string "Your Safari Game is over.$"
+	.string "Ding-dong! Le temps est écoulé!\n"
+	.string "Votre partie de Safari est terminée.$"
 
 SafariZone_Text_OutOfBalls:
-	.string "You've run out of Safari Balls.\n"
-	.string "Your Safari Game is over.$"
+	.string "Vous n'avez plus de Safari Balls.\n"
+	.string "Votre partie de Safari est terminée.$"
 
 SafariZone_Text_PlacePokeblockOnFeeder:
-	.string "Would you like to place a {POKEBLOCK}\n"
-	.string "on the {POKEBLOCK} Feeder?$"
+	.string "Voulez-vous placer un {POKEBLOCK}\n"
+	.string "dans la Mangeoire {POKEBLOCK}?$"
 
 SafariZone_Text_PokeblockStillHere:
-	.string "The {STR_VAR_1} you left\n"
-	.string "before is still here.$"
+	.string "Le {STR_VAR_1} que vous aviez\n"
+	.string "placé là y est encore.$"
 
 SafariZone_Text_PokeblockWasPlaced:
-	.string "The {STR_VAR_1} was placed\n"
-	.string "on the {POKEBLOCK} Feeder.$"
+	.string "Le {STR_VAR_1} a été placé\n"
+	.string "dans la Mangeoire {POKEBLOCK}.$"
 
 Route121_SafariZoneEntrance_Text_WelcomeToSafariZone:
-	.string "Welcome to the Safari Zone!\p"
-	.string "Here, you may witness many kinds of\n"
-	.string "Pokémon rarely seen in Hoenn.\p"
-	.string "And, you'll see them in their wild,\n"
-	.string "untamed state in natural habitats.\p"
-	.string "What's more, we've thrown open the\n"
-	.string "gates to Pokémon Trainers.\p"
-	.string "You're encouraged to catch Pokémon\n"
-	.string "for keeps!\p"
-	.string "Come in and enjoy the Safari Zone!$"
+	.string "Bienvenue dans le Parc Safari!\p"
+	.string "Ici, vous pourrez admirer de nombreuses\n"
+	.string "espèces de Pokémon rares à Hoenn.\p"
+	.string "Et vous pourrez les voir à l'état\n"
+	.string "sauvage, dans leur habitat naturel.\p"
+	.string "De plus, les Dresseurs DE Pokémon\n"
+	.string "sont les bienvenus dans ce parc.\p"
+	.string "Vous êtes encouragés à attraper des\n"
+	.string "Pokémon et à les garder!\p"
+	.string "Entrez et amusez-vous au Parc Safari!$"
 
 Route121_SafariZoneEntrance_Text_WelcomeFirstTime:
-	.string "Welcome to the Safari Zone!\n"
-	.string "Is it your first time here?$"
+	.string "Bienvenue au Parc Safari!\n"
+	.string "C'est la première fois que vous venez?$"
 
 Route121_SafariZoneEntrance_Text_ComeInAndEnjoy:
-	.string "Come in and enjoy the Safari Zone!$"
+	.string "Entrez et amusez-vous au Parc Safari!$"
 
 Route121_SafariZoneEntrance_Text_FirstTimeInfo:
-	.string "When you enter the Safari Zone, you\n"
-	.string "start with 30 Safari Balls for\l"
-	.string "catching Pokémon.\p"
-	.string "The Safari Game is over when you run\n"
-	.string "out of Safari Balls, or when you've\l"
-	.string "walked 500 steps.\p"
-	.string "Come in and enjoy the Safari Zone!$"
+	.string "Lorsque vous entrez dans le Parc\n"
+	.string "Safari, vous recevez 30 Safari\l"
+	.string "Balls pour attraper des Pokémon.\p"
+	.string "La partie de Safari se termine lorsque\n"
+	.string "vous n'avez plus de Safari Balls ou\l"
+	.string "lorsque vous avez parcouru 500 pas.\p"
+	.string "Entrez et amusez-vous au Parc Safari!$"
 
 Route121_SafariZoneEntrance_Text_WouldYouLikeToPlay:
-	.string "Welcome to the Safari Zone!\p"
-	.string "All you can catch for just ¥500!\n"
-	.string "Would you like to play a Safari Game?$"
+	.string "Bienvenue au Parc Safari!\p"
+	.string "Attrapez un max de Pokémon pour 500¥!\n"
+	.string "Voulez-vous faire un Safari?$"
 
 Route121_SafariZoneEntrance_Text_PlayAnotherTime:
-	.string "Okay.\n"
-	.string "Please play another time!$"
+	.string "D'accord.\n"
+	.string "Revenez nous voir une autre fois!$"
 
 Route121_SafariZoneEntrance_Text_NotEnoughMoney:
-	.string "You don't have enough money.\n"
-	.string "Sorry.$"
+	.string "Vous n'avez pas assez d'argent.\n"
+	.string "Désolé.$"
 
 Route121_SafariZoneEntrance_Text_ThatWillBe500Please:
-	.string "That will be ¥500, please.$"
+	.string "Cela fera 500¥, s'il vous plaît.$"
 
 Route121_SafariZoneEntrance_Text_HereAreYourSafariBalls:
-	.string "Here are your Safari Balls.$"
+	.string "Voici vos Safari Balls.$"
 
 Route121_SafariZoneEntrance_Text_Received30SafariBalls:
-	.string "{PLAYER} received 30 Safari Balls.$"
+	.string "{PLAYER} reçoit 30 Safari Balls.$"
 
 Route121_SafariZoneEntrance_Text_PleaseEnjoyYourself:
-	.string "We'll let you know when your game\n"
-	.string "is over.\p"
-	.string "So, until then, enjoy yourself, please!\n"
-	.string "Off you go on your wild excursion!$"
+	.string "Nous vous préviendrons quand votre\n"
+	.string "Safari sera terminé.\p"
+	.string "En attendant, amusez-vous bien!\n"
+	.string "Profitez de votre équipée sauvage!$"
 
 Route121_SafariZoneEntrance_Text_PCIsFull:
-	.string "Excuse me!\n"
-	.string "Your PC Box is full.$"
+	.string "Je regrette!\n"
+	.string "La Boîte de votre PC est pleine.$"
 
 Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase:
-	.string "Excuse me!\n"
-	.string "You seem to be without a {POKEBLOCK} Case.\p"
-	.string "Your Safari Game will be much more\n"
-	.string "fruitful if you use {POKEBLOCK}s.\p"
-	.string "Please come back with a {POKEBLOCK} Case.\p"
-	.string "You may obtain a {POKEBLOCK} Case from\n"
-	.string "the Lilycove Contest Hall.$"
+	.string "Je regrette!\n"
+	.string "Vous n'avez pas de Boîte {POKEBLOCK}S.\p"
+	.string "Vous attraperez bien plus de Pokémon\n"
+	.string "si vous utilisez des {POKEBLOCK}S.\p"
+	.string "Revenez nous voir avec une\n"
+	.string "Boîte {POKEBLOCK}S.\p"
+	.string "On vous en fournira peut-être une dans\n"
+	.string "la Salle DE Concours de Nénucrique.$"
 
 SafariZone_South_Text_StillHaveTimeExit:
-	.string "You still have time left. Would you like\n"
-	.string "to exit the Safari Zone now?$"
+	.string "Votre temps n'est pas encore écoulé.\n"
+	.string "Voulez-vous quitter le Parc Safari?$"
 
 SafariZone_South_Text_EnjoyTheRestOfYourAdventure:
-	.string "Please enjoy the rest of your wild\n"
-	.string "adventure!$"
+	.string "Amusez-vous bien et profitez de votre\n"
+	.string "équipée sauvage!$"
 
 SafariZone_South_Text_ExitEarlyThankYouForPlaying:
-	.string "Okay.\p"
-	.string "I'll take back your remaining Safari\n"
-	.string "Balls.\p"
-	.string "Thank you for playing.\n"
-	.string "We hope to see you again.$"
+	.string "Bien.\p"
+	.string "Je vais reprendre vos Safari Balls\n"
+	.string "restantes.\p"
+	.string "Merci d'avoir joué.\n"
+	.string "Nous espérons vous revoir bientôt.$"
 
 SafariZone_South_Text_GoodLuck:
-	.string "Good luck!\p"
-	.string "If you need anything, don't hesitate\n"
-	.string "to tell me, please!$"
+	.string "Bonne chance!\p"
+	.string "Si vous avez besoin de quoi que ce soit,\n"
+	.string "n'hésitez pas à venir me voir!$"
 
 SafariZone_South_Text_Boy:
-	.string "Did you know?\p"
-	.string "If you put a {POKEBLOCK} in that square box,\n"
-	.string "Pokémon gather around.$"
+	.string "Le savais-tu?\p"
+	.string "Si tu mets un {POKEBLOCK} dans cette boîte\n"
+	.string "carrée, les Pokémon tourneront autour.$"
 
 SafariZone_South_Text_Man:
-	.string "I want to keep going deeper, but I\n"
-	.string "forgot to bring a Bike.\p"
-	.string "Something tells me that rare Pokémon\n"
-	.string "live in the outlying areas.$"
+	.string "J'aimerais bien continuer plus loin, mais\n"
+	.string "j'ai oublié d'apporter un Velo.\p"
+	.string "Quelque chose me dit que des Pokémon\n"
+	.string "rares vivent dans les zones reculées.$"
 
 SafariZone_Southwest_Text_Woman:
-	.string "Sometimes, when I toss a {POKEBLOCK} at \n"
-	.string "Pokémon, it gets ignored.\p"
-	.string "Do Pokémon have likes and dislikes\n"
-	.string "about what they eat?$"
+	.string "Parfois, j'envoie un {POKEBLOCK} à un\n"
+	.string "Pokémon, mais il l'ignore.\p"
+	.string "Est-ce que les Pokémon ont des\n"
+	.string "préférences en matière de nourriture?$"
 
 SafariZone_Northwest_Text_Man:
-	.string "Gasp… Gasp…\n"
-	.string "I…made it out here…but…\p"
-	.string "I'm exhausted… I don't have the\n"
-	.string "energy to catch Pokémon…$"
+	.string "Pfou… Pfou…\n"
+	.string "Je… J'ai réussi à venir jusqu'ici, mais…\p"
+	.string "Je suis épuisé… Je n'ai plus la force\n"
+	.string "d'attraper des Pokémon…$"
 
 SafariZone_North_Text_Fisherman:
-	.string "I'm on a mission to find Water Pokémon\n"
-	.string "you don't see in Hoenn.\p"
-	.string "Do you have any idea where the lake is?$"
+	.string "J'ai pour mission de trouver des\n"
+	.string "Pokémon Eau introuvables à Hoenn.\p"
+	.string "Tu sais où se trouve le lac?$"
 
 SafariZone_North_Text_Man:
-	.string "I'm going to catch a lot of rare Pokémon\n"
-	.string "here and trade them with my friends!$"
+	.string "Je vais attraper plein de Pokémon rares\n"
+	.string "ici et je les échangerai avec mes amis!$"
 
 SafariZone_South_Text_Youngster:
-	.string "I put a {POKEBLOCK} on the {POKEBLOCK} Feeder.\n"
-	.string "But it seems to have disappeared.\p"
-	.string "I guess Pokémon must have eaten it\n"
-	.string "without me noticing.$"
+	.string "J'ai mis un {POKEBLOCK} dans la Mangeoire.\n"
+	.string "Mais apparemment, il a disparu.\p"
+	.string "Je suppose qu'un Pokémon l'a mangé\n"
+	.string "pendant que je ne regardais pas.$"
 
 Route121_SafariZoneEntrance_Text_TrainerTip:
-	.string "Safari Zone Trainer Tip!\p"
-	.string "Throw {POKEBLOCK}s at wild Pokémon to make\n"
-	.string "them less likely to flee.$"
+	.string "Parc Safari - Conseil AUX Dresseurs!\p"
+	.string "Lancez des {POKEBLOCK}S aux Pokémon\n"
+	.string "sauvages pour éviter qu'ils s'enfuient.$"
 
 SafariZone_Southwest_Text_RestHouseSign:
-	.string "“Relieve your tired feet.”\n"
-	.string "Rest House$"
+	.string "“Reposez vos jambes fatiguées.”\n"
+	.string "Refuge$"
 
 SafariZone_RestHouse_Text_Youngster:
-	.string "I don't have any {POKEBLOCK}s, but I caught\n"
-	.string "a good number of Pokémon.\p"
-	.string "You can improve your chances of making\n"
-	.string "a catch by getting closer to them\l"
-	.string "before throwing a Safari Ball.$"
+	.string "Je n'ai pas de {POKEBLOCK}, mais j'ai quand\n"
+	.string "même attrapé beaucoup de Pokémon.\p"
+	.string "Tu peux augmenter tes chances\n"
+	.string "d'attraper un Pokémon en t'approchant\l"
+	.string "avant de jeter une Safari Ball.$"
 
 SafariZone_RestHouse_Text_PsychicM:
-	.string "If you use {POKEBLOCK}s, wild Pokémon won't\n"
-	.string "be so quick to run away.\p"
-	.string "It's not much use to give {POKEBLOCK}s to\n"
-	.string "Pokémon that don't flee easily.$"
+	.string "Si tu leur donnes des {POKEBLOCK}S, les\n"
+	.string "Pokémon s'enfuient moins vite.\p"
+	.string "Ça ne sert pas à grand-chose de donner\n"
+	.string "des {POKEBLOCK}S aux Pokémon qui ne\l"
+	.string "sont pas farouches.$"
 
 SafariZone_RestHouse_Text_FatMan:
-	.string "If you put a {POKEBLOCK} on the Feeder,\n"
-	.string "Pokémon are attracted to it.\p"
-	.string "I think Pokémon with the same sort of\n"
-	.string "nature are drawn by a certain {POKEBLOCK}.$"
+	.string "Si tu mets un {POKEBLOCK} dans la Mangeoire,\n"
+	.string "ça attirera les Pokémon.\p"
+	.string "Je crois que certains types de Pokémon\n"
+	.string "sont attirés par certains {POKEBLOCK}S.$"
 
 SafariZone_South_Text_AreaOffLimits1:
-	.string "This area is still under construction.\n"
-	.string "It's off-limits, sorry!$"
+	.string "Cette zone est encore en construction.\n"
+	.string "Vous ne pouvez pas entrer, désolé!$"
 
 SafariZone_Southeast_Text_ExpansionIsFinished:
-	.string "The Safari Zone's expansion project\n"
-	.string "is finished now.\p"
-	.string "We hope you will enjoy the new area.$"
+	.string "Les travaux d'agrandissement du\n"
+	.string "Parc Safari sont terminés.\p"
+	.string "Nous espérons que la nouvelle zone\n"
+	.string "vous apportera entière satisfaction.$"
 
 SafariZone_South_Text_AreaOffLimits2:
-	.string "This area is still under construction.\n"
-	.string "It's off-limits, sorry!$"
+	.string "Cette zone est encore en construction.\n"
+	.string "Vous ne pouvez pas entrer, désolé!$"
 
 SafariZone_Southeast_Text_LittleGirl:
-	.string "Wow! Whee! I haven't seen any of\n"
-	.string "these Pokémon before!$"
+	.string "Waouh! Délire! C'est la première fois que\n"
+	.string "je vois ce genre de Pokémon!$"
 
 SafariZone_Southeast_Text_FatMan:
-	.string "The Pokémon in this area are all\n"
-	.string "new to me.\p"
-	.string "And I'm allowed to catch these rare\n"
-	.string "Pokémon! Too cool!$"
+	.string "Je n'avais jamais vu aucun des Pokémon\n"
+	.string "de cette zone.\p"
+	.string "Et j'ai le droit d'attraper tous ces\n"
+	.string "Pokémon rares? Trop cool!$"
 
 SafariZone_Southeast_Text_RichBoy:
-	.string "The Pokémon around here seem to be\n"
-	.string "from somewhere other than Hoenn.$"
+	.string "Je ne pense pas que les Pokémon qui\n"
+	.string "se trouvent ici soient de Hoenn.$"
 
 SafariZone_Northeast_Text_Boy:
-	.string "I only have a couple Safari Balls left.\p"
-	.string "I'm having a hard time trying to\n"
-	.string "decide what I should catch.$"
+	.string "Il ne me reste que quelques\n"
+	.string "Safari Balls.\p"
+	.string "J'ai du mal à décider ce que je dois\n"
+	.string "attraper.$"
 
 SafariZone_Northeast_Text_Woman:
-	.string "I heard that you can see Pikachu here.\n"
-	.string "Where might one be?$"
+	.string "On dit qu'il y a des Pikachu ici.\n"
+	.string "Je me demande bien où ils se cachent.$"
 
 SafariZone_Northeast_Text_Girl:
-	.string "Oh, boo!\n"
-	.string "I can't seem to catch anything!\p"
-	.string "I'll end up wasting the admission\n"
-	.string "price if I don't catch something!$"
+	.string "Oh, bouh!\n"
+	.string "Je n'arrive à rien ici!\p"
+	.string "J'ai payé l'entrée, il faut absolument\n"
+	.string "que j'attrape quelque chose!$"

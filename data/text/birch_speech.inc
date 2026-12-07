@@ -1,9 +1,10 @@
 gText_Birch_Welcome::
-	.string "Hi! Sorry to keep you waiting!\p"
-	.string "Welcome to the world of Pokémon!\p"
-	.string "My name is Birch.\p"
-	.string "But everyone calls me the Pokémon\n"
-	.string "Professor.\p"
+	.string "Bonjour! Désolé pour l'attente!\p"
+	.string "Bienvenue dans le monde\n"
+	.string "des Pokémon!\p"
+	.string "Je m'appelle Seko.\p"
+	.string "Mais tout le monde ici m'appelle\n"
+	.string "le Professeur Pokémon.\p"
 	.string "$"
 
 gText_Birch_Pokemon::
@@ -12,28 +13,29 @@ gText_Birch_Pokemon::
 	.string "$"
 
 gText_Birch_MainSpeech::
-	.string "This world is widely inhabited by\n"
-	.string "creatures known as Pokémon.\p"
-	.string "We humans live alongside Pokémon,\n"
-	.string "at times as friendly playmates, and\l"
-	.string "at times as cooperative workmates.\p"
-	.string "And sometimes, we band together\n"
-	.string "and battle others like us.\p"
-	.string "But despite our closeness, we don't\n"
-	.string "know everything about Pokémon.\p"
-	.string "In fact, there are many, many\n"
-	.string "secrets surrounding Pokémon.\p"
-	.string "To unravel Pokémon mysteries,\n"
-	.string "I've been undertaking research.\l"
-	.string "That's what I do.\p"
+	.string "Ce monde est peuplé de créatures\n"
+	.string "appelées Pokémon.\p"
+	.string "Nous, les humains, vivons avec les\n"
+	.string "Pokémon. Il nous arrive de jouer\l"
+	.string "ou de travailler ensemble.\p"
+	.string "Et parfois, nous nous réunissons\n"
+	.string "pour nous affronter au cours de\l"
+	.string "formidables combats de Pokémon.\p"
+	.string "Mais malgré nos liens, nous ne\n"
+	.string "savons pas tout sur les Pokémon.\p"
+	.string "En réalité, il existe d'innombrables\n"
+	.string "secrets concernant les Pokémon.\p"
+	.string "Pour percer les mystères des\n"
+	.string "Pokémon, je les étudie. C'est\l"
+	.string "mon métier, je suis chercheur.\p"
 	.string "$"
 
 gText_Birch_AndYouAre::
-	.string "And you are?$"
+	.string "Et toi, qui es-tu?$"
 
 gText_Birch_BoyOrGirl::
-	.string "Are you a boy?\n"
-	.string "Or are you a girl?$"
+	.string "Es-tu un garçon?\n"
+	.string "Ou es-tu une fille?$"
 
 gText_Birch_Difficulty::
 	.string "Aha…\p"
@@ -103,11 +105,11 @@ gText_Birch_ChallengeHard::
 	.string "in your journey?$"
 
 gText_Birch_WhatsYourName::
-	.string "All right.\n"
-	.string "What's your name?$"
+	.string "Très bien.\n"
+	.string "Comment t'appelles-tu?$"
 
 gText_Birch_SoItsPlayer::
-	.string "So it's {PLAYER}{KUN}?$"
+	.string "Tu t'appelles {PLAYER}{KUN}?$"
 
 gText_Birch_YourePlayer::
 	.string "Ah, I remember now!\p"
@@ -117,14 +119,15 @@ gText_Birch_YourePlayer::
 	.string "$"
 
 gText_Birch_AreYouReady::
-	.string "All right, are you ready?\p"
-	.string "Your very own adventure is about\n"
-	.string "to unfold.\p"
-	.string "Take courage, and leap into the\n"
-	.string "world of Pokémon where dreams,\l"
-	.string "adventure, and friendships await!\p"
-	.string "Well, I'll be expecting you later.\n"
-	.string "Come see me in my Pokémon Lab.\p"
+	.string "Bon, comment te sens-tu?\p"
+	.string "Tu es sur le point de commencer\n"
+	.string "une aventure unique.\p"
+	.string "Fais preuve de courage et plonge\n"
+	.string "dans le monde des Pokémon où\l"
+	.string "tu vivras de belles aventures,\l"
+	.string "remplies de rêves et d'amitiés!\p"
+	.string "Bien, rejoins-moi plus tard.\n"
+	.string "Viens me voir au Labo Pokémon.\p"
 	.string "$"
 
 gText_Birch_ChallengeSelected::

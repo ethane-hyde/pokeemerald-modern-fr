@@ -222,5 +222,5 @@ SkyPillar_Top_Movement_CameraPanDown:
 	step_end
 
 SkyPillar_Top_Text_RayquazaFlewOff:
-	.string "The awakened Rayquaza flew off…$"
+	.string "Le Rayquaza réveillé s'est envolé…$"
 

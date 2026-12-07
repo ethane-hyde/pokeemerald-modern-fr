@@ -54,17 +54,17 @@ MossdeepCity_House2_Movement_WingullExitEast:
 	step_end
 
 MossdeepCity_House2_Text_SisterMailsBoyfriendInFortree:
-	.string "My little sister exchanges Mail with\n"
-	.string "her boyfriend in Fortree.\p"
-	.string "I don't envy her one bit at all.$"
+	.string "Ma petite sœur échange des Lettres\n"
+	.string "avec son petit ami de Cimetronelle.\p"
+	.string "Je ne l'envie pas du tout.$"
 
 MossdeepCity_House2_Text_PokemonCarriesMailBackAndForth:
-	.string "Even though I can't see my friend in\n"
-	.string "Fortree, my Pokémon carries Mail\l"
-	.string "back and forth for us.\p"
-	.string "I'm not lonesome, even though we're\n"
-	.string "apart.$"
+	.string "Même si je ne peux pas voir mon ami à\n"
+	.string "Cimetronelle, mon Pokémon fait les\l"
+	.string "allers et retours avec nos Lettres.\p"
+	.string "Nous sommes séparés, mais je ne\n"
+	.string "me sens pas seule.$"
 
 MossdeepCity_House2_Text_Wingull:
-	.string "Wingull: Pihyoh!$"
+	.string "Goélise: Goéééliiise!$"
 

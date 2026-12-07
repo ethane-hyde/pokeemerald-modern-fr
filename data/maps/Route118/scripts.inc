@@ -247,55 +247,56 @@ Route118_EventScript_Deandre::
 	end
 
 Route118_Text_StevenQuestions:
-	.string "Steven: Hi, {PLAYER}{KUN}!\p"
-	.string "It's me, Steven!\n"
-	.string "We met in the cave near Dewford.\p"
-	.string "Have you met many kinds of Pokémon\n"
-	.string "since I last saw you?\p"
-	.string "There are many, many kinds of Pokémon\n"
-	.string "in this wide world of ours.\p"
-	.string "If you wanted to raise only your\n"
-	.string "favorites, that's fine.\p"
-	.string "Perhaps you find it more fun to raise\n"
-	.string "all sorts of Pokémon.\p"
-	.string "As a Trainer of Pokémon,\n"
-	.string "what do you think?\p"
-	.string "Of course, it's not any of my business.\p"
-	.string "It would be nice if we were to meet\n"
-	.string "again somewhere.$"
+	.string "Pierre: Salut, {PLAYER}{KUN}!\n"
+	.string "C'est moi, Pierre!\p"
+	.string "Nous nous sommes rencontrés près\n"
+	.string "du Village Myokara.\p"
+	.string "As-tu vu beaucoup de sortes de\n"
+	.string "Pokémon depuis la dernière fois?\p"
+	.string "Dans ce vaste monde, il existe\n"
+	.string "tellement de Pokémon différents.\p"
+	.string "Elèves-tu différents types de\n"
+	.string "Pokémon?\p"
+	.string "Ou te concentres-tu sur un type\n"
+	.string "précis?\p"
+	.string "Qu'en penses-tu en tant que Dresseur?\p"
+	.string "Désolé, ça ne me regarde pas vraiment,\n"
+	.string "pas vrai?\p"
+	.string "Bon, en tout cas, j'espère qu'on se\n"
+	.string "reverra.$"
 
 Route118_Text_YouAgreeGoodRodIsGood:
-	.string "Hmm!\n"
-	.string "A Good Rod is really good!\p"
-	.string "Wouldn't you agree?$"
+	.string "Hum!\n"
+	.string "Une Super Canne, c'est vraiment bien!\p"
+	.string "Pas vrai?$"
 
 Route118_Text_IdenticalMindsTakeThis:
-	.string "Hmm!\n"
-	.string "We're of identical minds!\p"
-	.string "Hmm!\n"
-	.string "Take this Good Rod!$"
+	.string "Hum!\n"
+	.string "On est sur la même longueur d'ondes!\p"
+	.string "Hum!\n"
+	.string "Prends cette Super Canne!$"
 
 Route118_Text_TryYourLuckFishing:
-	.string "Wherever there's water, try your luck\n"
-	.string "at fishing.$"
+	.string "Lance ta Canne partout où il y a de\n"
+	.string "l'eau. On n'sait jamais!$"
 
 Route118_Text_DontYouLikeToFish:
-	.string "Don't you like to fish?$"
+	.string "Tu n'aimes pas pêcher?$"
 
 Route118_Text_TryCatchingMonWithGoodRod:
-	.string "Try catching all sorts of Pokémon\n"
-	.string "with your Good Rod.$"
+	.string "Essaie d'attraper toutes sortes de\n"
+	.string "Pokémon avec ta Super Canne.$"
 
 Route118_Text_CanCrossRiversWithSurf:
-	.string "Even if there isn't a boat, you can\n"
-	.string "cross rivers and the sea if you have\l"
-	.string "a Pokémon that knows Surf.\p"
-	.string "Pokémon can be counted on to do so\n"
-	.string "much!$"
+	.string "Même sans bateau, tu peux traverser\n"
+	.string "les rivières et la mer si tu as un\l"
+	.string "Pokémon qui connaît Surf.\p"
+	.string "On peut compter sur les Pokémon\n"
+	.string "pour tellement de choses!$"
 
 Route118_Text_RouteSignMauville:
 	.string "Route 118\n"
-	.string "{LEFT_ARROW} Mauville City$"
+	.string "{LEFT_ARROW} Lavandia$"
 
 Route118_Text_RouteSign119:
 	.string "Route 118\n"

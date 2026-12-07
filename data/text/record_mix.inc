@@ -1,6 +1,6 @@
 Text_WouldYouLikeToMixRecords:
-	.string "Would you like to mix records with\n"
-	.string "other Trainers?$"
+	.string "Voulez-vous échanger vos données\n"
+	.string "avec d'autres Dresseurs?$"
 
 Text_WeHopeToSeeYouAgain:
-	.string "We hope to see you again!$"
+	.string "A une prochaine fois peut-être!$"

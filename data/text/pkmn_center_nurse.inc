@@ -1,54 +1,50 @@
 gText_WouldYouLikeToRestYourPkmn::
-	.string "Hello, and welcome to\n"
-	.string "the Pokémon Center.\p"
-	.string "We restore your tired Pokémon\n"
-	.string "to full health.\p"
-	.string "Would you like to rest your Pokémon?$"
+	.string "Bonjour! Bienvenue au Centre\n"
+	.string "Pokémon.\p"
+	.string "Nous pouvons soigner vos Pokémon.\p"
+	.string "Voulez-vous les soigner?$"
 
 gText_IllTakeYourPkmn::
-	.string "Okay, I'll take your Pokémon\n"
-	.string "for a few seconds.$"
+	.string "OK, je prends vos Pokémon un instant.$"
 
 gText_RestoredPkmnToFullHealth::
-	.string "Thank you for waiting.\p"
-	.string "We've restored your Pokémon\n"
-	.string "to full health.$"
+	.string "Merci d'avoir attendu.\p"
+	.string "Vos Pokémon sont en super\n"
+	.string "forme.$"
 
 gText_WeHopeToSeeYouAgain::
-	.string "We hope to see you again!$"
+	.string "A une prochaine fois peut-être!$"
 
 gText_WelcomeCutShort::
-	.string "Hello, and welcome to\n"
-	.string "the Pokémon Center.\p"
-	.string "We restore your tired Pokémon\n"
-	.string "to full health.\p"
-	.string "Would you like to…$"
+	.string "Bonjour! Bienvenue au Centre\n"
+	.string "Pokémon.\p"
+	.string "Nous pouvons soigner vos Pokémon.\p"
+	.string "Voulez-vous les…$"
 
 gText_NoticesGoldCard::
-	.string "Th-that card…\n"
-	.string "Could it be… The Gold Card?!\p"
-	.string "Oh, the gold color is brilliant!\n"
-	.string "The four stars seem to sparkle!\p"
-	.string "I've seen several Trainers with\n"
-	.string "a Silver Card before, but, {PLAYER},\l"
-	.string "you're the first Trainer I've ever\l"
-	.string "seen with a Gold Card!\p"
-	.string "Okay, {PLAYER}, please allow me\n"
-	.string "the honor of resting your Pokémon!$"
+	.string "Ce… Cette carte…\n"
+	.string "Serait-ce la Carte OR?!\p"
+	.string "Oh, ce jaune or est si brillant!\n"
+	.string "Les quatre étoiles étincellent presque!\p"
+	.string "J'ai déjà vu des Dresseurs avec\n"
+	.string "des Cartes Argent, mais…\p"
+	.string "Vous êtes le premier Dresseur que je\n"
+	.string "vois avec une Carte OR!\p"
+	.string "Accordez-moi l'honneur de soigner\n"
+	.string "vos Pokémon un instant!$"
 
 gText_YouWantTheUsual::
-	.string "I'm delighted to see you, {PLAYER}!\n"
-	.string "You want the usual, am I right?$"
+	.string "Contente de vous voir, {PLAYER}!\n"
+	.string "On fait comme d'habitude?$"
 
 gText_IllTakeYourPkmn2::
-	.string "Okay, I'll take your Pokémon\n"
-	.string "for a few seconds.$"
+	.string "OK, je prends vos Pokémon un instant.$"
 
 gText_ThankYouForWaiting::
-	.string "Thank you for waiting.$"
+	.string "Merci d'avoir attendu.$"
 
 gText_WeHopeToSeeYouAgain2::
-	.string "We hope to see you again!$"
+	.string "Encore merci et à bientôt!$"
 
 gText_PkmnCenterChallenge_NoVisitsLeft:: @ tx_difficulty_challenge
     .string "Sorry, but you are playing with\n"

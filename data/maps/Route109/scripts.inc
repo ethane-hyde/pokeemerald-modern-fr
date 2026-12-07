@@ -479,88 +479,89 @@ Route109_EventScript_Elijah::
 	end
 
 DewfordTown_Text_BrineyLandedInSlateportDeliverGoods:
-	.string "Mr. Briney: Ahoy!\n"
-	.string "We've made land in Slateport!\p"
-	.string "I suppose you're going to visit Capt.\n"
-	.string "Stern and deliver the Devon Goods?$"
+	.string "M. Marco: Ohé!\n"
+	.string "Nous sommes arrivés à Poivressel!\p"
+	.string "Vas-tu aller voir le Capt. Poupe\n"
+	.string "et lui remettre le Pack Devon?$"
 
 Route109_Text_BrineySailToDewfordQuestion:
-	.string "Mr. Briney: I thought you're supposed\n"
-	.string "to deliver the Devon Goods.\p"
-	.string "Would you like to sail back to\n"
-	.string "Dewford, then?$"
+	.string "M. Marco: Vas-tu aller livrer le\n"
+	.string "Pack Devon?\p"
+	.string "Ou comptes-tu retourner au\n"
+	.string "Village Myokara?$"
 
 Route109_Text_BrineyDewfordItIs:
-	.string "Mr. Briney: Dewford it is, then!\p"
-	.string "Anchors aweigh!\n"
-	.string "Peeko, we're setting sail, my darling!$"
+	.string "M. Marco: Allons-y pour Myokara!\p"
+	.string "On lève l'ancre!\n"
+	.string "Piko, on embarque, chouchou!$"
 
 Route109_Text_BrineyDeliverDevonGoods:
-	.string "Mr. Briney: Then you go on and deliver\n"
-	.string "the Devon Goods. I'll be waiting.$"
+	.string "M. Marco: Alors tu y vas et tu livres le\n"
+	.string "Pack Devon. Je t'attendrai.$"
 
 DewfordTown_Text_BrineyLandedInSlateport:
-	.string "Mr. Briney: Ahoy! We've made land in\n"
-	.string "Slateport!\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail again!$"
+	.string "M. Marco: Ohé!\n"
+	.string "Nous sommes arrivés à Poivressel!\p"
+	.string "Tu n'as qu'à y aller et tu me préviendras\n"
+	.string "quand tu voudras repartir en mer!$"
 
 Route109_Text_BrineyWhereAreWeBound:
-	.string "Mr. Briney: Ahoy!\n"
-	.string "For you, I'll go out to sea anytime!\p"
-	.string "Now, my friend, where are we bound?$"
+	.string "M. Marco: Ohé!\n"
+	.string "Pour toi, je sors en mer quand tu veux!\p"
+	.string "Alors, où partons-nous?$"
 
 Route109_Text_BrineyTellMeWhenYouNeedToSail:
-	.string "Mr. Briney: You just tell me whenever\n"
-	.string "you need to set sail again!$"
+	.string "M. Marco: Tu n'auras qu'à me prévenir\n"
+	.string "quand tu auras besoin d'embarquer!$"
 
 Route109_Text_ChillAtMyPapasSpot:
-	.string "Yo, Trainers!\n"
-	.string "Whether you're hot to trot,\l"
-	.string "or cool cat not,\l"
-	.string "chill at my papa's spot!$"
+	.string "Yo, Dresseur!\n"
+	.string "Plus fort que mon papa?\l"
+	.string "Tu trouveras pas,\l"
+	.string "ça n'existe pas!$"
 
 Route109_Text_LittleKidsDartAround:
-	.string "Little kids can dart around so quickly…\p"
-	.string "You don't dare take your eyes off them\n"
-	.string "for an instant. It's very taxing.\p"
-	.string "Mine are with my Pokémon, so they\n"
-	.string "should be okay, but…$"
+	.string "Les petits courent dans tous les sens…\p"
+	.string "Il est donc impossible de détourner\n"
+	.string "les yeux une seconde. C'est épuisant.\p"
+	.string "Le mien est avec mon Pokémon. Il ne\n"
+	.string "devrait pas y avoir de problème, mais…$"
 
 Route109_Text_SandCastleTakingLongTime:
-	.string "Our sand castle's taking a long time\n"
-	.string "to make.$"
+	.string "Il faut du temps pour construire notre\n"
+	.string "château de sable.$"
 
 Route109_Text_YouCanHaveThis:
-	.string "You can have this!$"
+	.string "Tu peux prendre ça!$"
 
 Route109_Text_WereGoingToMakeBigCastle:
-	.string "We're going to get all the sand from\n"
-	.string "the beach and make a big castle!\p"
-	.string "And then we're going to be a king and\n"
-	.string "queen.\p"
-	.string "We'll let you be a servant.$"
+	.string "On va prendre tout le sable de la plage\n"
+	.string "et construire un gros château!\p"
+	.string "Et après, on sera le roi et la reine.\p"
+	.string "On te laissera être notre domestique.$"
 
 Route109_Text_ZigzagoonPicksUpLitter:
-	.string "The water around these parts is clean.\p"
-	.string "But, I get my Zigzagoon to pick up\n"
-	.string "litter from the shoreline at times.\p"
-	.string "Dirty water becomes rain and joins our\n"
-	.string "rivers, which we drink from…\p"
-	.string "If we pollute the sea, it all comes\n"
-	.string "back to haunt us eventually.$"
+	.string "Par ici, l'eau est propre.\p"
+	.string "Mais j'ai déjà vu mon Zigzaton\n"
+	.string "revenir du rivage avec des détritus.\p"
+	.string "L'eau polluée se transforme en pluie et\n"
+	.string "rejoint nos rivières, dont on boit l'eau.\p"
+	.string "Si on pollue la mer, ça finira par nous\n"
+	.string "retomber dessus.$"
 
 Route109_Text_ZigzagoonCry:
-	.string "Zigzagoon: Guguu?$"
+	.string "Zigzaton: Ziiiig?$"
 
 Route109_Text_SeashoreHouseSign:
-	.string "Seashore House\p"
-	.string "“May hot battles rage on hot sands!\n"
-	.string "The place for hot Trainers!”$"
+	.string "Maison DU Bord DE MER\p"
+	.string "“Combats ardents sur sable ardent. Ici\n"
+	.string "se trouve le repaire des Dresseurs\l"
+	.string "ardents!”$"
 
 Route109_Text_TrainerTipsSign:
-	.string "Trainer Tips\p"
-	.string "Pokémon at the same level may not\n"
-	.string "always have identical stats.\p"
-	.string "Pokémon raised by Trainers are said\n"
-	.string "to grow stronger than wild Pokémon.$"
+	.string "Conseils AUX Dresseurs\p"
+	.string "Des Pokémon ayant le même niveau n'ont\n"
+	.string "pas forcément les mêmes statistiques.\p"
+	.string "Les Pokémon élevés par des Dresseurs\n"
+	.string "deviennent plus forts que les\l"
+	.string "Pokémon sauvages.$"

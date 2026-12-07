@@ -299,131 +299,125 @@ BattleFrontier_ReceptionGate_EventScript_ExitFrontierPassGuide::
 	end
 
 BattleFrontier_ReceptionGate_Text_FirstTimeHereThisWay:
-	.string "Is it your first time here?\n"
-	.string "Please step this way!$"
+	.string "C'est la première fois que vous venez?\n"
+	.string "Par ici, s'il vous plaît!$"
 
 BattleFrontier_ReceptionGate_Text_WelcomeToBattleFrontier:
-	.string "The front lines of Pokémon battling!\n"
-	.string "Welcome to the Battle Frontier!$"
+	.string "Bienvenue à la Zone de Combat!\n"
+	.string "Le summum des combats de Pokémon!$"
 
 BattleFrontier_ReceptionGate_Text_IssueFrontierPass:
-	.string "For a first-time visitor, we issue\n"
-	.string "the Frontier Pass.\p"
-	.string "It's for use at all the facilities\n"
-	.string "in the Battle Frontier.\p"
-	.string "Here you are!$"
+	.string "Pour votre première visite, nous devons\n"
+	.string "vous délivrer le Passe Zone.\p"
+	.string "Vous pourrez l'utiliser dans toute la\n"
+	.string "Zone de Combat.\p"
+	.string "Tenez!$"
 
 BattleFrontier_ReceptionGate_Text_ObtainedFrontierPass:
-	.string "{PLAYER} obtained\n"
-	.string "the Frontier Pass.$"
+	.string "{PLAYER} obtient\n"
+	.string "le Passe Zone.$"
 
 BattleFrontier_ReceptionGate_Text_PlacedTrainerCardInFrontierPass:
-	.string "{PLAYER} placed the Trainer Card\n"
-	.string "in the Frontier Pass.$"
+	.string "{PLAYER} place la Carte DE Dresseur\n"
+	.string "dans le Passe Zone.$"
 
 BattleFrontier_ReceptionGate_Text_EnjoyBattleFrontier:
-	.string "We hope you enjoy all that the Battle\n"
-	.string "Frontier has to offer!$"
+	.string "Nous espérons que vous passerez un\n"
+	.string "agréable moment à la Zone de Combat!$"
 
 BattleFrontier_ReceptionGate_Text_IfItIsntPlayerYouCame:
-	.string "???: Well, if it isn't {PLAYER}{KUN}!\n"
-	.string "You came out here!$"
+	.string "???: Tiens, mais c'est {PLAYER}{KUN}!\n"
+	.string "Content de te voir ici!$"
 
 BattleFrontier_ReceptionGate_Text_OhMrScottGoodDay:
-	.string "Guide: Oh! Mr. Scott, sir!\n"
-	.string "Good day to you, sir!$"
+	.string "Guide: Oh! Scott!\n"
+	.string "Quel plaisir de vous voir!$"
 
 BattleFrontier_ReceptionGate_Text_ScottGreatToSeeYouHere:
-	.string "Scott: It's great to see you here,\n"
-	.string "it really is!\p"
-	.string "I hope you'll take your time and\n"
-	.string "explore everywhere.\p"
-	.string "Naturally, I hope you'll also experience\n"
-	.string "the pure essence of battling.\p"
-	.string "I also have my quarters here, so feel\n"
-	.string "free to visit if you have time.$"
+	.string "Scott: Je suis très heureux de te\n"
+	.string "voir ici!\p"
+	.string "J'espère que tu prendras le temps\n"
+	.string "de tout visiter.\p"
+	.string "Naturellement, j'espère aussi que tu\n"
+	.string "profiteras de l'essence même du combat.\p"
+	.string "J'ai également une maison ici,\n"
+	.string "n'hésite pas à me rendre visite.$"
 
 BattleFrontier_ReceptionGate_Text_YourGuideToFacilities:
-	.string "I'm your guide to the various facilities\n"
-	.string "here in the Battle Frontier.$"
+	.string "Je suis là pour vous guider parmi\n"
+	.string "les installations de la Zone de Combat.$"
 
 BattleFrontier_ReceptionGate_Text_LearnAboutWhich2:
-	.string "Which would you like to learn about?$"
+	.string "Sur quel bâtiment souhaitez-vous\n"
+	.string "avoir des informations?$"
 
 BattleFrontier_ReceptionGate_Text_BattleTowerInfo:
-	.string "It is the gigantic tower considered\n"
-	.string "to be the Battle Frontier's symbol.\p"
-	.string "There are four kinds of Battle Rooms\n"
-	.string "in the tower for Single, Double, Multi,\l"
-	.string "and Link Multi Battles.$"
+	.string "C'est la tour gigantesque considérée\n"
+	.string "comme le symbole de la Zone de Combat.\p"
+	.string "Il y a quatre types de Salles DE\n"
+	.string "Combat, pour les Combats Solo, DUO,\l"
+	.string "Multi et Multi LINK.$"
 
 BattleFrontier_ReceptionGate_Text_BattleDomeInfo:
-	.string "The Battle Dome is the large building\n"
-	.string "shaped like a huge egg.\p"
-	.string "Events named Battle Tourneys are held\n"
-	.string "in this facility.\p"
-	.string "The Battle Tourneys are offered in\n"
-	.string "two courses--for Single and Double\l"
-	.string "Battles.$"
+	.string "Le Dôme de Combat est un grand\n"
+	.string "bâtiment en forme d'œuf.\p"
+	.string "Des Tournois DE Combat y ont lieu.\p"
+	.string "Les Tournois DE Combat se jouent en\n"
+	.string "Combats Solo ou DUO.$"
 
 BattleFrontier_ReceptionGate_Text_BattlePalaceInfo:
-	.string "The Battle Palace is the red building\n"
-	.string "on the right of the Battle Frontier.\p"
-	.string "There are two kinds of Battle Halls\n"
-	.string "for Single and Double Battles.$"
+	.string "Le Palace de Combat est le bâtiment\n"
+	.string "rouge à droite dans la Zone de Combat.\p"
+	.string "Il contient deux types de Halls DE\n"
+	.string "Combat, pour les Combats Solo et DUO.$"
 
 BattleFrontier_ReceptionGate_Text_BattleArenaInfo:
-	.string "The Battle Arena is the dojo-like\n"
-	.string "building at the center-right of\l"
-	.string "the Battle Frontier.\p"
-	.string "An event called the Set KO Tourney\n"
-	.string "takes place at the Battle Arena.$"
+	.string "Le Dojo de Combat se trouve à la\n"
+	.string "droite du centre de la Zone de Combat.\p"
+	.string "Des Tournois K.O. y ont lieu.$"
 
 BattleFrontier_ReceptionGate_Text_BattleFactoryInfo:
-	.string "The Battle Factory is the large\n"
-	.string "building that is the closest to us.\p"
-	.string "An event called the Battle Swap\n"
-	.string "is conducted there.\p"
-	.string "The Battle Swap event is offered in\n"
-	.string "two courses for Single and Double\l"
-	.string "Battles.$"
+	.string "L'Usine de Combat est le grand bâtiment\n"
+	.string "tout près d'ici.\p"
+	.string "On y propose le Combat Échange.\p"
+	.string "Ce défi peut prendre la forme de\n"
+	.string "Combats Solo ou de Combats DUO.$"
 
 BattleFrontier_ReceptionGate_Text_BattlePikeInfo:
-	.string "The Battle Pike is the building shaped\n"
-	.string "like a Pokémon at the center-left of\l"
-	.string "the Battle Frontier.\p"
-	.string "An event called the Battle Choice\n"
-	.string "is conducted there.$"
+	.string "Le Reptile de Combat est le bâtiment\n"
+	.string "qui a la forme d'un Pokémon, à la\l"
+	.string "gauche du centre de la Zone de Combat.\p"
+	.string "L'évènement appelé Combat Hasard\n"
+	.string "y prend place.$"
 
 BattleFrontier_ReceptionGate_Text_BattlePyramidInfo:
-	.string "The Battle Pyramid is the enormous\n"
-	.string "pyramid.\p"
-	.string "An event called the Battle Quest\n"
-	.string "is conducted there.$"
+	.string "La Pyramide de Combat est l'énorme\n"
+	.string "pyramide.\p"
+	.string "L'évènement appelé Combat Quete\n"
+	.string "y a lieu.$"
 
 BattleFrontier_ReceptionGate_Text_RankingHallInfo:
-	.string "The Ranking Hall is located near\n"
-	.string "the Battle Tower.\p"
-	.string "There, you may see the most fantastic\n"
-	.string "records left by the Trainers that\l"
-	.string "took on the many challenges of\l"
-	.string "the Battle Frontier.$"
+	.string "Le Hall DE Classement se trouve près\n"
+	.string "de la Tour de Combat.\p"
+	.string "On peut y consulter les records des\n"
+	.string "meilleurs Dresseurs s'étant battus\l"
+	.string "dans la Zone de Combat.$"
 
 BattleFrontier_ReceptionGate_Text_ExchangeCornerInfo:
-	.string "The Exchange Service Corner is near\n"
-	.string "the Battle Tower.\p"
-	.string "The Battle Points you have earned in\n"
-	.string "the Battle Frontier may be exchanged\l"
-	.string "for fabulous prizes there.$"
+	.string "Le Service D'Échange se trouve près\n"
+	.string "de la Tour de Combat.\p"
+	.string "Vous pouvez y échanger les Points DE\n"
+	.string "Combat obtenus dans la Zone DE\l"
+	.string "Combat contre des prix fabuleux.$"
 
 BattleFrontier_ReceptionGate_Text_YourGuideToRules:
-	.string "I'm your guide to the basic rules that\n"
-	.string "are common to all the challenges\l"
-	.string "offered by the facilities in the Battle\l"
-	.string "Frontier.$"
+	.string "Je peux vous expliquer les règles de\n"
+	.string "base communes aux défis des différents\l"
+	.string "bâtiments de la Zone de Combat.$"
 
 BattleFrontier_ReceptionGate_Text_LearnAboutWhat:
-	.string "What would you like to learn about?$"
+	.string "Sur quel sujet désirez-vous obtenir\n"
+	.string "des informations?$"
 
 BattleFrontier_ReceptionGate_Text_LevelModeInfo:
 	.string "All the challenges at the Battle\n"
@@ -447,59 +441,61 @@ BattleFrontier_ReceptionGate_Text_OpenLevelInfo:
 	.string "if you seek a true challenge!$"
 
 BattleFrontier_ReceptionGate_Text_MonEntryInfo:
-	.string "Virtually any kind of Pokémon may take\n"
-	.string "on the challenges at all facilities.\p"
-	.string "Eggs and certain kinds of Pokémon,\n"
-	.string "however, are not permitted.\p"
-	.string "The numbers of Pokémon required for\n"
-	.string "challenges will depend on the facility.\p"
-	.string "At all facilities, however, two or more\n"
-	.string "of the same kind of Pokémon are not\l"
-	.string "permitted.$"
+	.string "Presque tous les Pokémon peuvent\n"
+	.string "relever les défis de tous les bâtiments.\p"
+	.string "Les Œufs et certains Pokémon ne\n"
+	.string "sont pas autorisés.\p"
+	.string "Le nombre de Pokémon nécessaires pour\n"
+	.string "participer varie selon l'endroit.\p"
+	.string "Cependant, il est impossible d'inscrire\n"
+	.string "deux Pokémon identiques.$"
 
 BattleFrontier_ReceptionGate_Text_HoldItemsInfo:
-	.string "When entering a challenge at a Battle\n"
-	.string "Frontier facility, Pokémon may not\l"
-	.string "be holding the same kind of item.\p"
-	.string "Please make sure that all Pokémon\n"
-	.string "entering a challenge are holding\l"
-	.string "different items.$"
+	.string "Lorsque vous relevez un défi de la Zone\n"
+	.string "DE Combat, il ne faut pas que deux de\l"
+	.string "vos Pokémon portent le même objet.\p"
+	.string "Assurez-vous que les Pokémon que vous\n"
+	.string "voulez inscrire à un défi portent tous\l"
+	.string "des objets différents.$"
 
 BattleFrontier_ReceptionGate_Text_YourGuideToFrontierPass:
-	.string "I'm your guide to the Frontier Pass.$"
+	.string "Je peux tout vous expliquer sur le\n"
+	.string "Passe Zone.$"
 
 BattleFrontier_ReceptionGate_Text_LearnAboutWhich1:
-	.string "Which would you like to learn about?$"
+	.string "Sur quel sujet désirez-vous obtenir\n"
+	.string "des informations?$"
 
 BattleFrontier_ReceptionGate_Text_SymbolsInfo:
-	.string "There are seven facilities at\n"
-	.string "the Battle Frontier.\p"
-	.string "Trainers who gain recognition for\n"
-	.string "their abilities may be rewarded with\l"
-	.string "symbols from each of the facilities.\p"
-	.string "To earn a symbol, Trainers may need\n"
-	.string "to defeat other Trainers in a row,\l"
-	.string "and may need to win events repeatedly.\p"
-	.string "It's certainly not easy to win symbols.\n"
-	.string "I wish you the best of luck!$"
+	.string "Il y a sept bâtiments dans la Zone DE\n"
+	.string "Combat où gagner des symboles.\p"
+	.string "Les Dresseurs qui ont du succès\n"
+	.string "peuvent se voir récompensés par des\l"
+	.string "symboles.\p"
+	.string "Pour obtenir un symbole, un Dresseur\n"
+	.string "devra peut-être battre plusieurs\l"
+	.string "Dresseurs à la suite et remporter un\l"
+	.string "évènement plusieurs fois.\p"
+	.string "Obtenir des symboles n'est pas facile.\n"
+	.string "Je vous souhaite bonne chance!$"
 
 BattleFrontier_ReceptionGate_Text_RecordedBattleInfo:
-	.string "It is possible to record one battle\n"
-	.string "on your Frontier Pass.\p"
-	.string "You may record a battle you had with\n"
-	.string "a friend or friends.\p"
-	.string "Or you may record a battle conducted\n"
-	.string "at the Battle Frontier excluding\l"
-	.string "matches at the Battle Pike or\l"
-	.string "the Battle Pyramid.\p"
-	.string "You may choose to record your match\n"
-	.string "at the end of a battle.$"
+	.string "Il est possible d'enregistrer un combat\n"
+	.string "sur votre Passe Zone.\p"
+	.string "Vous pouvez par exemple enregistrer\n"
+	.string "un combat contre un ou plusieurs amis.\p"
+	.string "Vous pouvez également enregistrer un\n"
+	.string "combat ayant eu lieu dans la Zone DE\l"
+	.string "Combat, sauf au Reptile DE\l"
+	.string "Combat et dans la Pyramide de Combat.\p"
+	.string "Vous pouvez décider d'enregistrer ou\n"
+	.string "non à la fin du combat.$"
 
 BattleFrontier_ReceptionGate_Text_BattlePointsInfo:
-	.string "Battle Points are rewards given to\n"
-	.string "Trainers who battled outstandingly\l"
-	.string "at the Battle Frontier.\p"
-	.string "You may trade in your Battle Points\n"
-	.string "for prizes at the Exchange Service\l"
-	.string "Corner.$"
+	.string "Les Points de Combat récompensent\n"
+	.string "les Dresseurs qui font de beaux\l"
+	.string "combats dans la Zone de Combat.\p"
+	.string "Vous pouvez échanger vos Points DE\n"
+	.string "Combat contre des prix au Service\l"
+	.string "D'Échange.$"
 

@@ -584,9 +584,9 @@ gTVMassOutbreakText00::
 
 gTV3CheersForPokeblocksText00::
 	.string "Animatrice: C'est l'heure de retrouver\n"
-	.string "“Vive les {POKEBLOCK}S”!\p"
+	.string "“Vive les Pokéblocs”!\p"
 	.string "Aujourd'hui, nous allons tester le\n"
-	.string "{POKEBLOCK} créé avec l'aide de {STR_VAR_1}.\p"
+	.string "Pokébloc fait avec {STR_VAR_1}.\p"
 	.string "Sans attendre, je vais le faire goûter\n"
 	.string "à mon Gloupti.\p"
 	.string "… …\n"
@@ -594,7 +594,7 @@ gTV3CheersForPokeblocksText00::
 
 gTV3CheersForPokeblocksText01::
 	.string "Gloupti: Gloup… Tiiii!\p"
-	.string "Animatrice: Le {POKEBLOCK} est très\n"
+	.string "Animatrice: Le Pokébloc est très\n"
 	.string "{STR_VAR_1}!\p"
 	.string "Gloupti dit que c'est {STR_VAR_2}!\p"
 	.string "Merci beaucoup {STR_VAR_3}!$"
@@ -603,11 +603,11 @@ gTV3CheersForPokeblocksText02::
 	.string "Le résultat de {STR_VAR_1} laisse\n"
 	.string "à désirer.\p"
 	.string "Si ce Dresseur pouvait mieux mixer,\n"
-	.string "le {POKEBLOCK} aurait plus de goût.$"
+	.string "le Pokébloc aurait plus de goût.$"
 
 gTV3CheersForPokeblocksText03::
 	.string "Gloupti: Gloup… Tiiii!\p"
-	.string "Animatrice: Le {POKEBLOCK} est trop\n"
+	.string "Animatrice: Le Pokébloc est trop\n"
 	.string "{STR_VAR_1}!\p"
 	.string "Gloupti dit que c'est {STR_VAR_2}!\p"
 	.string "On dirait que les erreurs de {STR_VAR_3}\n"
@@ -622,7 +622,7 @@ gTV3CheersForPokeblocksText04::
 gTV3CheersForPokeblocksText05::
 	.string "À la prochaine!\n"
 	.string "Et n'oubliez pas:\l"
-	.string "“Vive les {POKEBLOCK}S”!$"
+	.string "“Vive les Pokéblocs”!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer::
 	.string "Salut!\p"
@@ -1247,7 +1247,7 @@ gTVTodaysRivalTrainerText04::
 
 gTVTodaysRivalTrainerText05::
 	.string "Notre rival a obtenu {STR_VAR_1} Point(s)\n"
-	.string "De Combat à la Zone de Combat.$"
+	.string "de Combat à la Zone de Combat.$"
 
 gTVTodaysRivalTrainerText06::
 	.string "Alors? Feriez-vous le poids face\n"
@@ -2408,12 +2408,12 @@ gTVSafariFanClubText01::
 	.string "{STR_VAR_1} a attrapé {STR_VAR_2} Pokémon.$"
 
 gTVSafariFanClubText02::
-	.string "Ce Dresseur sait utiliser les {POKEBLOCK}S.\n"
+	.string "Ce Dresseur sait utiliser les Pokéblocs.\n"
 	.string "Je crois qu'il en a utilisé {STR_VAR_2}.$"
 
 gTVSafariFanClubText03::
 	.string "Ce Dresseur n'a pas utilisé un\n"
-	.string "seul {POKEBLOCK}!\p"
+	.string "seul Pokébloc!\p"
 	.string "Du travail de pro.$"
 
 gTVSafariFanClubText04::
@@ -2440,7 +2440,7 @@ gTVSafariFanClubText06::
 	.string " Pokémon.$"
 
 gTVSafariFanClubText07::
-	.string "Ce Dresseur utilise des {POKEBLOCK}S.\n"
+	.string "Ce Dresseur utilise des Pokéblocs.\n"
 	.string "Je crois qu'il en a utilisé {STR_VAR_2}.\p"
 	.string "J'aimerais bien que ce Dresseur\n"
 	.string "s'améliore un peu.$"
@@ -2448,7 +2448,7 @@ gTVSafariFanClubText07::
 gTVSafariFanClubText08::
 	.string "Je pense que ce Dresseur aurait\n"
 	.string "eu plus de chance en utilisant des\l"
-	.string "{POKEBLOCK}S, chose qu'il n'a pas faite.$"
+	.string "Pokéblocs, chose qu'il n'a pas faite.$"
 
 gTVSafariFanClubText09::
 	.string "Journaliste: Vraiment?\p"

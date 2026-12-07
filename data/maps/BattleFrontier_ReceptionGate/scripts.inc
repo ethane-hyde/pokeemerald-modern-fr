@@ -452,7 +452,7 @@ BattleFrontier_ReceptionGate_Text_MonEntryInfo:
 
 BattleFrontier_ReceptionGate_Text_HoldItemsInfo:
 	.string "Lorsque vous relevez un défi de la Zone\n"
-	.string "De Combat, il ne faut pas que deux de\l"
+	.string "de Combat, il ne faut pas que deux de\l"
 	.string "vos Pokémon portent le même objet.\p"
 	.string "Assurez-vous que les Pokémon que vous\n"
 	.string "voulez inscrire à un défi portent tous\l"

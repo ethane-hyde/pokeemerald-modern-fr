@@ -741,12 +741,12 @@ LilycoveCity_Text_FasterSpinBetterPokeblocks:
 	.string "Il faut s'y mettre à plusieurs pour que\n"
 	.string "ça tourne plus vite.\p"
 	.string "J'ai entendu dire que plus ça tourne\n"
-	.string "vite, meilleurs sont les {POKEBLOCK}S.$"
+	.string "vite, meilleurs sont les Pokéblocs.$"
 
 LilycoveCity_Text_ExplainBerryBlender:
 	.string "On l'utilise pour fabriquer une sorte de\n"
-	.string "bonbon appelé {POKEBLOCK}.\p"
-	.string "Si tu donnes un bon {POKEBLOCK} à un\n"
+	.string "bonbon appelé Pokébloc.\p"
+	.string "Si tu donnes un bon Pokébloc à un\n"
 	.string "Pokémon, sa condition va s'améliorer.$"
 
 LilycoveCity_Text_HeardTowerCalledSkyPillar:

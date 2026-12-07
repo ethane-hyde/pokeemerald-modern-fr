@@ -760,7 +760,8 @@ PetalburgCity_Text_AreYouRookieTrainer:
 	.string "d'Arène se trouve dans la ville.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
-	.string "Tu vois? C'est l'Arène de Clémenti.$"
+	.string "Tu vois? C'est l'Arène de\n"
+	.string "Clémenti-Ville.$"
 
 PetalburgCity_Text_ThisIsGymSign:
 	.string "Ce panneau indique les Arènes. Cherche\n"

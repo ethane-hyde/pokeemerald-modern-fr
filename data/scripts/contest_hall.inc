@@ -1376,7 +1376,7 @@ LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase:
 	.string "Vous êtes à la réception des\n"
 	.string "Concours Pokémon.\p"
 	.string "Oh? Mais vous n'avez pas encore\n"
-	.string "de Boîte {POKEBLOCK}.\p"
+	.string "de Boîte Pokébloc.\p"
 	.string "Dans ce cas, nous allons vous en\n"
 	.string "fournir une!$"
 

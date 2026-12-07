@@ -458,7 +458,7 @@ BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead:
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints:
 	.string "Votre savoir et votre intelligence vont\n"
 	.string "être récompensés par des Points\l"
-	.string "De Combat!$"
+	.string "de Combat!$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave:
 	.string "Je vous rends vos Pokémon et reprends\n"

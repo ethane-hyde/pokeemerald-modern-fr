@@ -2189,7 +2189,7 @@ const struct Item gItems[] =
 
     [ITEM_UNUSED_BERRY_1] =
     {
-        .name = _("????????"),
+        .name = _("Baie Sitrus"),
         .itemId = ITEM_SITRUS_BERRY,
         .price = 20,
         .holdEffect = HOLD_EFFECT_RESTORE_HP,
@@ -3356,7 +3356,7 @@ const struct Item gItems[] =
 
     [ITEM_POKEBLOCK_CASE] =
     {
-        .name = _("Boîte {POKEBLOCK}"),
+        .name = _("BoîtePokébloc"),
         .itemId = ITEM_POKEBLOCK_CASE,
         .price = 0,
         .description = sPokeblockCaseDesc,
@@ -7049,7 +7049,7 @@ const struct Item gItems2[] =
 
     [ITEM_UNUSED_BERRY_1] =
     {
-        .name = _("????????"),
+        .name = _("Baie Sitrus"),
         .itemId = ITEM_SITRUS_BERRY,
         .price = 20,
         .holdEffect = HOLD_EFFECT_RESTORE_HP,
@@ -8215,7 +8215,7 @@ const struct Item gItems2[] =
 
     [ITEM_POKEBLOCK_CASE] =
     {
-        .name = _("Boîte {POKEBLOCK}"),
+        .name = _("BoîtePokébloc"),
         .itemId = ITEM_POKEBLOCK_CASE,
         .price = 0,
         .description = sPokeblockCaseDesc,

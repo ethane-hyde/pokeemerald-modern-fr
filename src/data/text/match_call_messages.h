@@ -275,7 +275,7 @@ const u8 gText_MatchCallPkmnBreeder_Lydia_Intro2[] = _("et de l'amour.");
 
 const u8 gText_MatchCallPkmnBreeder_Isaac_Strategy[] = _("À l'attaque!");
 const u8 gText_MatchCallPkmnBreeder_Isaac_Pokemon[] = _("N'importe quel PKMN.");
-const u8 gText_MatchCallPkmnBreeder_Isaac_Intro1[] = _("Je leur donne des {POKEBLOCK}S");
+const u8 gText_MatchCallPkmnBreeder_Isaac_Intro1[] = _("Je leur donne des Pokéblocs");
 const u8 gText_MatchCallPkmnBreeder_Isaac_Intro2[] = _("et ils font des Concours.");
 
 const u8 gText_MatchCallPkmnBreeder_Gabrielle_Strategy[] = _("Bien entraîner ses PKMN!");

@@ -344,7 +344,7 @@ BattleFrontier_OutsideEast_Text_GoRackUpSomeWinsForDaddy:
 BattleFrontier_OutsideEast_Text_HeardPrettyGirlAtBattleArena:
 	.string "Je viens de très loin, j'avais entendu\n"
 	.string "dire qu'il y avait une jolie fille au Dojo\l"
-	.string "De Combat.\p"
+	.string "de Combat.\p"
 	.string "Tu sais ce que j'ai trouvé à\n"
 	.string "la place?\p"
 	.string "Un ramassis de fanas d'arts\n"
@@ -378,7 +378,7 @@ BattleFrontier_OutsideEast_Text_GotWipedOut:
 BattleFrontier_OutsideEast_Text_ToughTrainerInBattleTower:
 	.string "Cet homme a dû se battre contre un\n"
 	.string "Dresseur horriblement fort à la Tour\l"
-	.string "De Combat.\p"
+	.string "de Combat.\p"
 	.string "Et maintenant, regarde-le…\p"
 	.string "Si tu décides d'aller à la Tour de\n"
 	.string "Combat, fais bien attention.$"

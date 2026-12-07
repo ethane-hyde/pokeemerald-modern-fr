@@ -2453,7 +2453,7 @@ Route117_Text_LydiaRematchDefeat:
 
 Route117_Text_LydiaPostRematch:
 	.string "Les Pokémon aiment différentes sortes\n"
-	.string "de {POKEBLOCK}S selon leur nature.$"
+	.string "de Pokéblocs selon leur nature.$"
 
 Route117_Text_DylanIntro:
 	.string "Je suis en plein milieu d'un triathlon,\n"

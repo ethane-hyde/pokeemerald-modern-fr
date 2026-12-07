@@ -718,7 +718,7 @@ LilycoveCity_PokemonCenter_1F_Text_ImTheContestLady:
 	.string "J'adore les Concours!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ThankForPokeblock:
-	.string "Encore merci pour le {POKEBLOCK}!$"
+	.string "Encore merci pour le Pokébloc!$"
 
 LilycoveCity_PokemonCenter_1F_Text_MyFriendDisplaysQuality:
 	.string "Voilà {STR_VAR_1}!\n"
@@ -728,20 +728,20 @@ LilycoveCity_PokemonCenter_1F_Text_MyFriendDisplaysQuality:
 
 LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase:
 	.string "Pour cela, j'ai besoin de ton aide!\p"
-	.string "Pourrais-je avoir un {POKEBLOCK}?\n"
+	.string "Pourrais-je avoir un Pokébloc?\n"
 	.string "Je ne t'en demande qu'un!\p"
 	.string "… Oh, mais…\n"
-	.string "Tu n'as pas de Boîte {POKEBLOCK}S?\l"
+	.string "Tu n'as pas de Boîte Pokéblocs?\l"
 	.string "Tu devrais. À la prochaine, alors!$"
 
 LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock:
 	.string "J'ai besoin de ton aide!\p"
-	.string "Pourrais-je avoir un {POKEBLOCK}?\n"
+	.string "Pourrais-je avoir un Pokébloc?\n"
 	.string "Rien qu'un seul!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ICantHaveOnePokeblock:
 	.string "Comment?\n"
-	.string "Tu refuses de me donner un {POKEBLOCK}?$"
+	.string "Tu refuses de me donner un Pokébloc?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate:
 	.string "L'avarice est un vilain défaut,\n"
@@ -750,7 +750,7 @@ LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate:
 LilycoveCity_PokemonCenter_1F_Text_IllUseYourPokeblock:
 	.string "Super!\n"
 	.string "Merci!\p"
-	.string "Je vais donner ton {POKEBLOCK} à mon\n"
+	.string "Je vais donner ton Pokébloc à mon\n"
 	.string "Pokémon immédiatement.$"
 
 LilycoveCity_PokemonCenter_1F_Text_NoChangeThanks:

@@ -353,7 +353,7 @@ LilycoveCity_ContestHall_Text_EnteredBunchOfContests:
 
 LilycoveCity_ContestHall_Text_ManWhoWonEarlierHadPokeblocks:
 	.string "Le jeune garçon qui vient de gagner\n"
-	.string "avait plein de {POKEBLOCK}S différents.\p"
+	.string "avait plein de Pokéblocs différents.\p"
 	.string "Tu gagnerais, toi, si t'en avais autant?$"
 
 LilycoveCity_ContestHall_Text_IsntThisPlaceHumongous:

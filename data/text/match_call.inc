@@ -955,7 +955,7 @@ MatchCall_PersonalizedText28::
 	.string "c'est un secret! De toute façon,\l"
 	.string "je ne trouverais pas les mots.\p"
 	.string "Oh, mon petit {STR_VAR_2} me\n"
-	.string "réclame un {POKEBLOCK}!\p"
+	.string "réclame un Pokébloc!\p"
 	.string "Ce n'est pas beau de réclamer!!!\n"
 	.string "Mais il est si mignon, celui-là…\p"
 	.string "Désolé, le devoir m'appelle! Je\n"
@@ -1224,10 +1224,10 @@ MatchCall_PersonalizedText51::
 
 MatchCall_PersonalizedText52::
 	.string "Bonjour, c'est {STR_VAR_1}.\p"
-	.string "J'ai donné un {POKEBLOCK} à mon\n"
+	.string "J'ai donné un Pokébloc à mon\n"
 	.string "{STR_VAR_2}. Il a beaucoup aimé.\p"
 	.string "Les Pokémon ont tous leurs\n"
-	.string "préférences en matière de {POKEBLOCK}S.\p"
+	.string "préférences en matière de Pokéblocs.\p"
 	.string "Je trouve ça fascinant.\n"
 	.string "Au revoir.$"
 
@@ -1437,7 +1437,7 @@ MatchCall_BattleFrontierStreakText6::
 	.string "Ici {STR_VAR_1}. Comment vas-tu?\p"
 	.string "Je sais que tu as obtenu {STR_VAR_3}\n"
 	.string "victoires à la suite dans la Zone\l"
-	.string "De Combat. Où exactement? {STR_VAR_3}!\p"
+	.string "de Combat. Où exactement? {STR_VAR_3}!\p"
 	.string "Je devrais en prendre de la graine\n"
 	.string "et élever mon équipe mieux que ça.$"
 
@@ -1522,7 +1522,7 @@ MatchCall_BattleFrontierRecordStreakText1::
 	.string "Bonjour, c'est {STR_VAR_1}.\n"
 	.string "Je suis au courant!\p"
 	.string "Tu as fait des tiennes dans la Zone\n"
-	.string "De Combat! {STR_VAR_2}?\l"
+	.string "de Combat! {STR_VAR_2}?\l"
 	.string "Magnifique!\p"
 	.string "{STR_VAR_3} victoires consécutives,\n"
 	.string "n'est-ce pas? Bravo!\l"
@@ -1541,7 +1541,7 @@ MatchCall_BattleFrontierRecordStreakText3::
 	.string "Salut, {PLAYER}!\n"
 	.string "C'est moi, {STR_VAR_1}.\p"
 	.string "Tu as fait des ravages dans la Zone\n"
-	.string "De Combat? {STR_VAR_2}?\l"
+	.string "de Combat? {STR_VAR_2}?\l"
 	.string "Je ne savais pas.\p"
 	.string "Mais je sais que tu as obtenu\n"
 	.string "{STR_VAR_3} victoires consécutives…\p"

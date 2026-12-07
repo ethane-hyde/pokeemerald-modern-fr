@@ -85,8 +85,8 @@ SafariZone_Text_OutOfBalls:
 	.string "Votre partie de Safari est terminée.$"
 
 SafariZone_Text_PlacePokeblockOnFeeder:
-	.string "Voulez-vous placer un {POKEBLOCK}\n"
-	.string "dans la Mangeoire {POKEBLOCK}?$"
+	.string "Voulez-vous placer un Pokébloc\n"
+	.string "dans la Mangeoire Pokébloc?$"
 
 SafariZone_Text_PokeblockStillHere:
 	.string "Le {STR_VAR_1} que vous aviez\n"
@@ -94,7 +94,7 @@ SafariZone_Text_PokeblockStillHere:
 
 SafariZone_Text_PokeblockWasPlaced:
 	.string "Le {STR_VAR_1} a été placé\n"
-	.string "dans la Mangeoire {POKEBLOCK}.$"
+	.string "dans la Mangeoire Pokébloc.$"
 
 Route121_SafariZoneEntrance_Text_WelcomeToSafariZone:
 	.string "Bienvenue dans le Parc Safari!\p"
@@ -158,11 +158,11 @@ Route121_SafariZoneEntrance_Text_PCIsFull:
 
 Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase:
 	.string "Je regrette!\n"
-	.string "Vous n'avez pas de Boîte {POKEBLOCK}S.\p"
+	.string "Vous n'avez pas de Boîte Pokéblocs.\p"
 	.string "Vous attraperez bien plus de Pokémon\n"
-	.string "si vous utilisez des {POKEBLOCK}S.\p"
+	.string "si vous utilisez des Pokéblocs.\p"
 	.string "Revenez nous voir avec une\n"
-	.string "Boîte {POKEBLOCK}S.\p"
+	.string "Boîte Pokéblocs.\p"
 	.string "On vous en fournira peut-être une dans\n"
 	.string "la Salle de Concours de Nénucrique.$"
 
@@ -188,8 +188,8 @@ SafariZone_South_Text_GoodLuck:
 
 SafariZone_South_Text_Boy:
 	.string "Le savais-tu?\p"
-	.string "Si tu mets un {POKEBLOCK} dans cette boîte\n"
-	.string "carrée, les Pokémon tourneront autour.$"
+	.string "Si tu mets un Pokébloc dans cette\n"
+	.string "boîte, les Pokémon tourneront autour.$"
 
 SafariZone_South_Text_Man:
 	.string "J'aimerais bien continuer plus loin, mais\n"
@@ -198,7 +198,7 @@ SafariZone_South_Text_Man:
 	.string "rares vivent dans les zones reculées.$"
 
 SafariZone_Southwest_Text_Woman:
-	.string "Parfois, j'envoie un {POKEBLOCK} à un\n"
+	.string "Parfois, j'envoie un Pokébloc à un\n"
 	.string "Pokémon, mais il l'ignore.\p"
 	.string "Est-ce que les Pokémon ont des\n"
 	.string "préférences en matière de nourriture?$"
@@ -219,14 +219,14 @@ SafariZone_North_Text_Man:
 	.string "ici et je les échangerai avec mes amis!$"
 
 SafariZone_South_Text_Youngster:
-	.string "J'ai mis un {POKEBLOCK} dans la Mangeoire.\n"
+	.string "J'ai mis un Pokébloc dans la Mangeoire.\n"
 	.string "Mais apparemment, il a disparu.\p"
 	.string "Je suppose qu'un Pokémon l'a mangé\n"
 	.string "pendant que je ne regardais pas.$"
 
 Route121_SafariZoneEntrance_Text_TrainerTip:
 	.string "Parc Safari - Conseil aux Dresseurs!\p"
-	.string "Lancez des {POKEBLOCK}S aux Pokémon\n"
+	.string "Lancez des Pokéblocs aux Pokémon\n"
 	.string "sauvages pour éviter qu'ils s'enfuient.$"
 
 SafariZone_Southwest_Text_RestHouseSign:
@@ -234,24 +234,24 @@ SafariZone_Southwest_Text_RestHouseSign:
 	.string "Refuge$"
 
 SafariZone_RestHouse_Text_Youngster:
-	.string "Je n'ai pas de {POKEBLOCK}, mais j'ai quand\n"
+	.string "Je n'ai pas de Pokébloc, mais j'ai quand\n"
 	.string "même attrapé beaucoup de Pokémon.\p"
 	.string "Tu peux augmenter tes chances\n"
 	.string "d'attraper un Pokémon en t'approchant\l"
 	.string "avant de jeter une Safari Ball.$"
 
 SafariZone_RestHouse_Text_PsychicM:
-	.string "Si tu leur donnes des {POKEBLOCK}S, les\n"
+	.string "Si tu leur donnes des Pokéblocs, les\n"
 	.string "Pokémon s'enfuient moins vite.\p"
 	.string "Ça ne sert pas à grand-chose de donner\n"
-	.string "des {POKEBLOCK}S aux Pokémon qui ne\l"
+	.string "des Pokéblocs aux Pokémon qui ne\l"
 	.string "sont pas farouches.$"
 
 SafariZone_RestHouse_Text_FatMan:
-	.string "Si tu mets un {POKEBLOCK} dans la Mangeoire,\n"
-	.string "ça attirera les Pokémon.\p"
+	.string "Si tu mets un Pokébloc dans une\n"
+	.string "Mangeoire, ça attirera les Pokémon.\p"
 	.string "Je crois que certains types de Pokémon\n"
-	.string "sont attirés par certains {POKEBLOCK}S.$"
+	.string "sont attirés par certains Pokéblocs.$"
 
 SafariZone_South_Text_AreaOffLimits1:
 	.string "Cette zone est encore en construction.\n"

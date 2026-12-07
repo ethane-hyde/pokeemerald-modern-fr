@@ -1196,7 +1196,7 @@ BattleFrontier_BattleTowerLobby_Text_TakeSinglesChallenge:
 
 BattleFrontier_BattleTowerLobby_Text_ExplainSinglesChallenge:
 	.string "Les Salles de Combat Solo de la Tour\n"
-	.string "De Combat sont consacrées aux Combats\l"
+	.string "de Combat sont consacrées aux Combats\l"
 	.string "Solo avec trois Pokémon.\p"
 	.string "Il y a de nombreuses Salles de Combat\n"
 	.string "Solo dans la Tour de Combat.\p"
@@ -1226,7 +1226,7 @@ BattleFrontier_BattleTowerLobby_Text_TakeDoublesChallenge:
 
 BattleFrontier_BattleTowerLobby_Text_ExplainDoublesChallenge:
 	.string "Les Salles de Combat Duo de la Tour\n"
-	.string "De Combat sont consacrées aux Combats\l"
+	.string "de Combat sont consacrées aux Combats\l"
 	.string "Duo avec quatre Pokémon.\p"
 	.string "Il y a de nombreuses Salles de Combat\n"
 	.string "Duo dans la Tour de Combat.\p"
@@ -1256,7 +1256,7 @@ BattleFrontier_BattleTowerLobby_Text_TakeMultisChallenge:
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge:
 	.string "Les Salles de Combat Multi de la Tour\n"
-	.string "De Combat sont consacrées aux Combats\l"
+	.string "de Combat sont consacrées aux Combats\l"
 	.string "Multi.\p"
 	.string "Pour les Combats Multi, vous devez\n"
 	.string "faire équipe avec un Dresseur de la\l"

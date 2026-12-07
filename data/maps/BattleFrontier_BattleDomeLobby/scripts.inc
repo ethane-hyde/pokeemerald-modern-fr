@@ -445,7 +445,7 @@ BattleFrontier_BattleDomeLobby_Text_WelcomeSingleBattle:
 
 BattleFrontier_BattleDomeLobby_Text_TakeSinglesChallenge:
 	.string "Voulez-vous participer à un Tournoi\n"
-	.string "De Combat Solo?$"
+	.string "de Combat Solo?$"
 
 BattleFrontier_BattleDomeLobby_Text_HopeToSeeYouAgain:
 	.string "À une prochaine fois peut-être!$"
@@ -474,7 +474,7 @@ BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge:
 
 BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge:
 	.string "Avant de pouvoir me suivre dans le Dôme\n"
-	.string "De Combat, vous devez sauvegarder. OK?$"
+	.string "de Combat, vous devez sauvegarder. OK?$"
 
 BattleFrontier_BattleDomeLobby_Text_WhichLevelMode:
 	.string "Le tournoi propose deux niveaux de\n"

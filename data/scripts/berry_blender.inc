@@ -9,7 +9,7 @@
 .set NUM_OPPONENTS, VAR_0x8009
 
 BerryBlender_Text_WantToMakePokeblocks:
-	.string "Oh? Tu veux créer des {POKEBLOCK}S\n"
+	.string "Oh? Tu veux créer des Pokéblocs\n"
 	.string "avec un ancêtre comme moi?$"
 
 BerryBlender_Text_Excellent:
@@ -20,7 +20,7 @@ BerryBlender_Text_MadeOldTimerSad:
 	.string "triste du monde…$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks:
-	.string "Tu sais comment créer un {POKEBLOCK}?$"
+	.string "Tu sais comment créer un Pokébloc?$"
 
 BerryBlender_Text_LetsBerryBlender:
 	.string "Dans ce cas, allons-y!\p"
@@ -40,13 +40,13 @@ BerryBlender_Text_DontHaveAnyBerries:
 	.string "Oh?\n"
 	.string "Tu n'as pas de Baie?\p"
 	.string "Sans Baie, il est impossible de créer\n"
-	.string "des {POKEBLOCK}S.$"
+	.string "des Pokéblocs.$"
 
 BerryBlender_Text_CanHaveOneOfMyBerries:
 	.string "Bon, ça ne va pas du tout, n'est-ce pas?\p"
 	.string "Si ça ne te gêne pas de prendre mes\n"
 	.string "restes, je peux te donner une Baie.\p"
-	.string "Comme ça, on peut créer des {POKEBLOCK}S\n"
+	.string "Comme ça, on peut créer des Pokéblocs\n"
 	.string "avec le Mixeur.$"
 
 BerryBlender_Text_DontHaveAnyBerriesToSpare:
@@ -56,25 +56,25 @@ BerryBlender_Text_DontHaveAnyBerriesToSpare:
 	.string "à partager. Ce sera pour une autre fois.$"
 
 BerryBlender_Text_PokeblockCaseIsFull:
-	.string "Mais ta Boîte {POKEBLOCK}S est pleine.\p"
-	.string "Tu devrais utiliser des {POKEBLOCK}S et\n"
+	.string "Mais ta Boîte Pokéblocs est pleine.\p"
+	.string "Tu devrais utiliser des Pokéblocs et\n"
 	.string "revenir me voir.$"
 
 BerryBlender_Text_DontHavePokeblockCase:
-	.string "Mais tu n'as pas de Boîte {POKEBLOCK}S.\p"
-	.string "Trouve une Boîte {POKEBLOCK}S et\n"
+	.string "Mais tu n'as pas de Boîte Pokéblocs.\p"
+	.string "Trouve une Boîte Pokéblocs et\n"
 	.string "reviens me voir.$"
 
 BerryBlender_Text_LetsGetBlendingAlready:
 	.string "C'est parti pour le mélange!$"
 
 BerryBlender_Text_WhatKindOfPokeblockWillIGet:
-	.string "Je me demande quel type de {POKEBLOCK} je\n"
+	.string "Je me demande quel type de Pokébloc je\n"
 	.string "vais créer! C'est palpitant!$"
 
 BerryBlender_Text_WantToBlendPokeblocksWithUs:
 	.string "Salut toi!\n"
-	.string "Tu veux créer des {POKEBLOCK}S?$"
+	.string "Tu veux créer des Pokéblocs?$"
 
 BerryBlender_Text_Okay:
 	.string "Excellent!$"
@@ -85,7 +85,7 @@ BerryBlender_Text_ThatsTooBad:
 	.string "viens par ici!$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks2:
-	.string "Tu sais comment créer un {POKEBLOCK}, non?$"
+	.string "Tu sais comment créer un Pokébloc, non?$"
 
 BerryBlender_Text_LetsBerryBlender2:
 	.string "Dans ce cas, allons-y!\p"
@@ -103,24 +103,24 @@ BerryBlender_Text_DontHaveAnyBerries2:
 	.string "Oh?\n"
 	.string "Tu n'as pas de Baie?\p"
 	.string "Sans Baie, il est impossible de créer\n"
-	.string "des {POKEBLOCK}S.\p"
+	.string "des Pokéblocs.\p"
 	.string "Repasse quand tu auras quelques Baies\n"
 	.string "à mixer.$"
 
 BerryBlender_Text_PokeblockCaseIsFull2:
-	.string "Mais ta Boîte {POKEBLOCK}S est pleine.\p"
-	.string "Tu devrais utiliser des {POKEBLOCK}S et\n"
+	.string "Mais ta Boîte Pokéblocs est pleine.\p"
+	.string "Tu devrais utiliser des Pokéblocs et\n"
 	.string "repasser.$"
 
 BerryBlender_Text_DontHavePokeblockCase2:
-	.string "Mais tu n'as pas de Boîte {POKEBLOCK}S.\p"
-	.string "Trouve une Boîte {POKEBLOCK}S et\n"
+	.string "Mais tu n'as pas de Boîte Pokéblocs.\p"
+	.string "Trouve une Boîte Pokéblocs et\n"
 	.string "repasse nous voir.$"
 
 @ Unused
 BerryBlender_Text_MakePokeblocksWithOurGroup:
 	.string "Oh, bonjour! Tu veux faire des\n"
-	.string "{POKEBLOCK}s avec notre petit groupe?$"
+	.string "Pokéblocs avec notre petit groupe?$"
 
 BerryBlender_Text_OhDear:
 	.string "Oh!$"
@@ -131,7 +131,7 @@ BerryBlender_Text_LeftUsInShock:
 
 BerryBlender_Text_KnowHowToMakePokeblocks3:
 	.string "Bien sûr, tu dois savoir comment créer\n"
-	.string "un {POKEBLOCK}. N'est-ce pas que tu sais?$"
+	.string "un Pokébloc. N'est-ce pas que tu sais?$"
 
 BerryBlender_Text_LetsBerryBlender3:
 	.string "Dans ce cas, allons-y!\p"
@@ -150,19 +150,19 @@ BerryBlender_Text_DontHaveAnyBerries3:
 	.string "Oh?\n"
 	.string "Tu n'as pas de Baie?\p"
 	.string "Sans Baie, il est impossible de créer\n"
-	.string "des {POKEBLOCK}S.\p"
-	.string "Je reste ici pour faire des {POKEBLOCK}S.\n"
+	.string "des Pokéblocs.\p"
+	.string "Je reste ici pour faire des Pokéblocs.\n"
 	.string "Reviens dès que tu auras quelques\l"
 	.string "Baies!$"
 
 BerryBlender_Text_PokeblockCaseIsFull3:
-	.string "Mais ta Boîte {POKEBLOCK}S est pleine.\p"
-	.string "Tu devrais utiliser des {POKEBLOCK}S et\n"
+	.string "Mais ta Boîte Pokéblocs est pleine.\p"
+	.string "Tu devrais utiliser des Pokéblocs et\n"
 	.string "repasser.$"
 
 BerryBlender_Text_DontHavePokeblockCase3:
-	.string "Mais tu n'as pas de Boîte {POKEBLOCK}S.\p"
-	.string "Trouve une Boîte {POKEBLOCK}S et\n"
+	.string "Mais tu n'as pas de Boîte Pokéblocs.\p"
+	.string "Trouve une Boîte Pokéblocs et\n"
 	.string "repasse.$"
 
 BerryBlender_Text_SetNewBlenderRecord:
@@ -175,12 +175,12 @@ BerryBlender_Text_LookGoodAtBlendingJoinUs:
 	.string "Tu veux te joindre à nous?$"
 
 BerryBlender_Text_MakeDeliciousPokeblocks:
-	.string "Je vais faire de délicieux {POKEBLOCK}S\n"
+	.string "Je vais faire de délicieux Pokéblocs\n"
 	.string "pour rendre mes Pokémon plus gracieux.$"
 
 BerryBlender_Text_SaveGameBeforeBerryBlenderLink:
 	.string "Il va être possible de créer des\n"
-	.string "{POKEBLOCK}S entre amis en utilisant\l"
+	.string "Pokéblocs entre amis en utilisant\l"
 	.string "des Baies avec le Mixeur.\p"
 	.string "Voulez-vous sauvegarder la partie\n"
 	.string "avant de vous connecter avec vos amis?$"
@@ -204,20 +204,20 @@ BerryBlender_Text_NoBerriesLink:
 	.string "Impossible d'utiliser le Mixeur.$"
 
 BerryBlender_Text_PokeblockCaseIsFullLink:
-	.string "Votre Boîte {POKEBLOCK}S est pleine.\n"
+	.string "Votre Boîte Pokéblocs est pleine.\n"
 	.string "Impossible d'utiliser le Mixeur.$"
 
 BerryBlender_Text_DontHavePokeblockCaseLink:
-	.string "Vous n'avez pas de Boîte {POKEBLOCK}S.\n"
+	.string "Vous n'avez pas de Boîte Pokéblocs.\n"
 	.string "Impossible d'utiliser le Mixeur.$"
 
 BerryBlender_Text_LoveMakingPokeblocks:
-	.string "J'aime bien faire des {POKEBLOCK}S.\p"
+	.string "J'aime bien faire des Pokéblocs.\p"
 	.string "J'ai toujours quelques Baies sur moi.$"
 
 BerryBlender_Text_MakePokeblocksUsingBerryBlender:
 	.string "Si ça te dit, on peut faire quelques\n"
-	.string "{POKEBLOCK}S ensemble à l'aide du Mixeur.$"
+	.string "Pokéblocs ensemble à l'aide du Mixeur.$"
 
 BerryBlender_Text_DontHaveAnyBerriesHaveOne:
 	.string "Oh?\n"
@@ -227,8 +227,8 @@ BerryBlender_Text_DontHaveAnyBerriesHaveOne:
 	.string "tu peux prendre une de mes Baies.$"
 
 BerryBlender_Text_UseItToMakePokeblocksTogether:
-	.string "On va s'en servir pour faire des {POKEBLOCK}S\n"
-	.string "ensemble avec le Mixeur.$"
+	.string "On va s'en servir pour faire des\n"
+	.string "Pokéblocs ensemble avec le Mixeur.$"
 
 BerryBlender_Text_DontHaveAnyBerriesNoneToSpare:
 	.string "Oh?\n"

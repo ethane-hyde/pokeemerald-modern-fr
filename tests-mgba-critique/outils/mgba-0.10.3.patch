@@ -1,0 +1,13 @@
+diff --git a/src/gba/gba.c b/src/gba/gba.c
+index 26c2058..0a67570 100644
+--- a/src/gba/gba.c
++++ b/src/gba/gba.c
+@@ -917,7 +917,7 @@ void GBAFrameEnded(struct GBA* gba) {
+ 		if (callbacks->videoFrameEnded) {
+ 			callbacks->videoFrameEnded(callbacks->context);
+ 		}
+-		if (callbacks->savedataUpdated && wasDirty && !gba->memory.savedata.dirty) {
++		if (0 && callbacks->savedataUpdated && wasDirty && !gba->memory.savedata.dirty) {
+ 			callbacks->savedataUpdated(callbacks->context);
+ 		}
+ 	}

@@ -1,0 +1,69 @@
+diff --git a/src/overworld.c b/src/overworld.c
+index 013ef671..b23c4040 100755
+--- a/src/overworld.c
++++ b/src/overworld.c
+@@ -1528,8 +1528,11 @@ static void DoCB1_Overworld(u16 newKeys, u16 heldKeys)
+     }
+ }
+ 
++void TestHarness_Update(void);
+ void CB1_Overworld(void)
+ {
++    if (gMain.callback2 == CB2_Overworld && !ArePlayerFieldControlsLocked())
++        TestHarness_Update();
+     if (gMain.callback2 == CB2_Overworld)
+         DoCB1_Overworld(gMain.newKeys, gMain.heldKeys);
+ }
+diff --git a/src/test_harness.c b/src/test_harness.c
+new file mode 100644
+index 00000000..0d7ae23c
+--- /dev/null
++++ b/src/test_harness.c
+@@ -0,0 +1,47 @@
++// LOCAL TEST HARNESS - NOT FOR COMMIT
++#include "global.h"
++#include "event_data.h"
++#include "script.h"
++#include "overworld.h"
++#include "field_screen_effect.h"
++#include "item.h"
++#include "money.h"
++#include "script_pokemon_util.h"
++
++// Buffer written by the emulator: words. cmd, a, b, c, d, e ...
++// gTestCmdReady != 0 -> execute buffer once in overworld.
++volatile u32 gTestCmdReady;
++volatile u32 gTestCmdDone;
++volatile u32 gTestCmds[128];
++
++typedef void (*TestFn)(void);
++
++void TestHarness_Update(void)
++{
++    u32 i = 0;
++    bool32 warped = FALSE;
++    if (gTestCmdReady == 0)
++        return;
++    gTestCmdReady = 0;
++    while (i < 120 && gTestCmds[i] != 0)
++    {
++        u32 *c = (u32 *)&gTestCmds[i];
++        switch (c[0])
++        {
++        case 1: FlagSet(c[1]); i += 2; break;
++        case 2: FlagClear(c[1]); i += 2; break;
++        case 3: VarSet(c[1], c[2]); i += 3; break;
++        case 4: ScriptGiveMon(c[1], c[2], c[3], 0, 0, 0); i += 4; break;
++        case 5: AddBagItem(c[1], c[2]); i += 3; break;
++        case 6: SetWarpDestination(c[1], c[2], (s8)c[3], c[4], c[5]); DoWarp(); ResetInitialPlayerAvatarState(); warped = TRUE; i += 6; break;
++        case 7: ScriptContext_SetupScript((const u8 *)c[1]); i += 2; break;
++        case 8: SetMoney(&gSaveBlock1Ptr->money, c[1]); i += 2; break;
++        case 9: HealPlayerParty(); i += 1; break;
++        case 10: ((TestFn)c[1])(); i += 2; break;
++        default: i = 999; break;
++        }
++        if (warped)
++            break;
++    }
++    gTestCmdDone++;
++}

@@ -73,6 +73,20 @@ MACRO_PIXEL_ESTIMATES = {
     "LV": 10,
     "KUN": 0,
     "CHAN": 0,
+    # Icônes de boutons (largeurs de sKeypadIcons, gflib/text.c)
+    "A_BUTTON": 8,
+    "B_BUTTON": 8,
+    "L_BUTTON": 16,
+    "R_BUTTON": 16,
+    "START_BUTTON": 24,
+    "SELECT_BUTTON": 24,
+    "DPAD_UP": 8,
+    "DPAD_DOWN": 8,
+    "DPAD_LEFT": 8,
+    "DPAD_RIGHT": 8,
+    "DPAD_UPDOWN": 8,
+    "DPAD_LEFTRIGHT": 8,
+    "DPAD_NONE": 8,
 }
 
 ZERO_WIDTH_MACROS = {

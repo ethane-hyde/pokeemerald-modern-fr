@@ -559,7 +559,7 @@ static const u8 sText_Desc_Run_Type_B[]            = _("Appuyez sur {B_BUTTON} p
 static const u8 sText_Desc_Run_Type_B_2[]          = _("Maintenez {B_BUTTON} pour fuir les combats\navant qu'ils commencent.");
 static const u8 sText_Desc_LR_Run_On[]             = _("Affiche un message indiquant que\nvous pouvez fuir le combat.");
 static const u8 sText_Desc_LR_Run_Off[]            = _("Masque ce message de fuite.\nLa combinaison reste active.");
-static const u8 sText_Desc_Ball_Prompt_On[]        = _("{R_BUTTON} en combat pour lancer une Ball.\nMaintenez {L_BUTTON}/{R_BUTTON} pour changer de Ball.");
+static const u8 sText_Desc_Ball_Prompt_On[]        = _("{R_BUTTON} en combat pour lancer une Ball.\nMaintenez {L_BUTTON}/{R_BUTTON} pour en changer.");
 static const u8 sText_Desc_Ball_Prompt_Off[]       = _("Désactive le raccourci pour lancer\nune Poké Ball.");
 static const u8 sText_Desc_NewBackgrounds_Old[]    = _("Décors de combat d'origine.");
 static const u8 sText_Desc_NewBackgrounds_New[]    = _("Décors de combat modernisés,\nproches de la 4e génération.");
@@ -734,16 +734,16 @@ static void DrawTopBarText(void)
     switch (sOptions->submenu)
     {
         case MENU_MAIN:
-            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 94, 1, color, 0, sText_TopBar_Main);
+            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 120 - GetStringWidth(FONT_SMALL, sText_TopBar_Main, 0) / 2, 1, color, 0, sText_TopBar_Main);
             AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 222, 1, color, 0, sText_TopBar_Main_Right);
             break;
         case MENU_CUSTOM:
-            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 94, 1, color, 0, sText_TopBar_Custom);
+            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 120 - GetStringWidth(FONT_SMALL, sText_TopBar_Custom, 0) / 2, 1, color, 0, sText_TopBar_Custom);
             AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 2, 1, color, 0, sText_TopBar_Custom_Left);
             AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 222, 1, color, 0, sText_TopBar_Main_Right);
             break;
         case MENU_SOUND:
-            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 94, 1, color, 0, sText_TopBar_Sound);
+            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 120 - GetStringWidth(FONT_SMALL, sText_TopBar_Sound, 0) / 2, 1, color, 0, sText_TopBar_Sound);
             AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 2, 1, color, 0, sText_TopBar_Custom_Left);
             break;
     }
@@ -1662,7 +1662,7 @@ static void DrawChoices_Sound_Effects(int selection, int y)
 
     DrawOptionMenuChoice(sText_Sound_Effects_Gen3, 104, y, styles[0], active);
     DrawOptionMenuChoice(sText_Sound_Effects_DP, xMid, y, styles[1], active);
-    DrawOptionMenuChoice(sText_Sound_Effects_HGSS, GetStringRightAlignXOffset(1, sText_Sound_Effects_DP, 198), y, styles[2], active);
+    DrawOptionMenuChoice(sText_Sound_Effects_HGSS, GetStringRightAlignXOffset(1, sText_Sound_Effects_HGSS, 198), y, styles[2], active);
 }
 
 static void DrawChoices_BattleStyle(int selection, int y)

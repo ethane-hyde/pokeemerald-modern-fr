@@ -20,7 +20,7 @@
 | **Phase 2 — Socle technique FR** | `GAME_LANGUAGE (LANGUAGE_FRENCH)`, fix `region_map_sections.json.txt`, `charmap.txt`, `validate_fr.py` (charmap + buffers + largeurs px + `--audit-en` + `--check-caps`), `decapitalize_fr.py`, dossier `translation/` | `terminé` |
 | **Phase 3 — Import vanille FR (casse mixte)** | Import complet depuis `kleeenexfeu/pokeemerald-french` (rejet de tout texte EN + normalisation casse mixte) : **7 679** dialogues `data/` (361 fichiers) + **4 059** chaînes `src/` (53 fichiers) + **1 485** noms (Dresseurs, Zone de Combat, Tente, Concours, Baies, Décorations) | `traduit, à valider en jeu` |
 | **Phase 4 — Données Pokémon FR** | Espèces (462), capacités (375 + desc.), talents (81 + desc.), natures (25), types (19), classes Dresseurs (Meneurs de Zone vérifiés VF), objets + desc., Pokédex (435), carte Hoenn + 4 lieux ME | `traduit, à valider en jeu` |
-| **Phase 5 — Delta inédit Modern Emerald** | Chaînes inédites/modifiées `src/` (Lots 1 à 3) + **591** labels `data/` (Lot 4, mesurés par `--audit-en`) | `à traduire` (Lots 1, 2 et 4 traduits, à valider en jeu) |
+| **Phase 5 — Delta inédit Modern Emerald** | Chaînes inédites/modifiées `src/` (Lots 1 à 3) + **591** labels `data/` (Lot 4, mesurés par `--audit-en`) | `traduit, à valider en jeu` (Lots 1 à 4) |
 | **Phase 6 — Graphismes & Playtest** | Badges types/concours FR + badge `FÉE`, écran titre, écran de nom, outillage patch `.bps` (Lot 5) ; reste : écrans Résumé/Équipe/Sac, playtest final | `en cours` |
 
 ---
@@ -28,8 +28,8 @@
 ## Contrôle qualité automatique actuel (`validate_fr.py`)
 
 - **Charmap, macros & buffers C (`--strict`)** : **0 erreur**
-- **Incohérences MAJUSCULES 3G (`--check-caps`)** : **1 occurrence** restante : `ABCDEFG` du mini-jeu Dodrio (volontaire) ; **0** dans les fichiers des Lots 1, 2 et 4
-- **Chaînes anglaises restantes détectées (`--audit-en`)** : **71** multi-mots (`71` dans `src/`, dont 70 pour les suiveurs du Lot 3, `0` dans `data/`, hors fichiers ignorés) — plafond CI abaissé à `--max-en 71` après le Lot 4
+- **Incohérences MAJUSCULES 3G (`--check-caps`)** : **1 occurrence** restante : `ABCDEFG` du mini-jeu Dodrio (volontaire) ; **0** dans les fichiers des Lots 1 à 4
+- **Chaînes anglaises restantes détectées (`--audit-en`)** : **1** multi-mots (`1` dans `src/` : `src/data/easy_chat/easy_chat_group_trendy_saying.h`, `0` dans `data/`, hors fichiers ignorés) — plafond CI abaissé à `--max-en 1` après le Lot 3
 
 ---
 
@@ -103,8 +103,10 @@ Points à vérifier en priorité sur mGBA (colonnes de choix les plus serrées) 
 
 | Fichier | Chaînes totales du fichier | Statut |
 |---|---:|---|
-| `src/data/text/follower_messages.h` | 138 | `à traduire` |
-| `src/follower_helper.c` | 48 | `à traduire` |
+| `src/data/text/follower_messages.h` | 138 | `traduit, à valider en jeu` |
+| `src/follower_helper.c` | 48 | `traduit, à valider en jeu` |
+
+Conventions du Lot 3 : narration au vouvoiement (`Votre Pokémon…`, `…avec vous!`) comme dans les dialogues vanilles FR ; accords au masculin (« le Pokémon ») ; aucune tournure `de {STR_VAR_1}` pour éviter les élisions impossibles (`de Arcko`). Largeurs vérifiées avec un surnom pire cas de 60 px : ligne la plus large à 199 px.
 
 ### Lot 4 — Dialogues et scripts restants (`data/`, 591 labels mesurés par `--audit-en`)
 

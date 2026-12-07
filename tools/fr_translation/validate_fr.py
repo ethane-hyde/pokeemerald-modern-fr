@@ -551,6 +551,7 @@ def main():
     parser.add_argument("--audit-en", action="store_true", help="Report remaining untranslated English strings per file.")
     parser.add_argument("--check-caps", action="store_true", help="Report lingering 3G ALL-CAPS terms.")
     parser.add_argument("--fail-on-en", action="store_true", help="Exit 1 if any untranslated English is detected (use with --audit-en).")
+    parser.add_argument("--max-en", type=int, default=None, help="Exit 1 if more than N untranslated English strings remain (use with --audit-en). Lets CI block regressions while lots are in progress.")
     args = parser.parse_args()
 
     char_to_bytes, valid_macros, valid_escapes = load_charmap(REPO_ROOT / "charmap.txt")
@@ -626,6 +627,9 @@ def main():
         print("OK: All charmap, macro, and buffer length checks passed!")
 
     if args.audit_en and args.fail_on_en and sum(en_by_file.values()) > 0:
+        sys.exit(1)
+    if args.audit_en and args.max_en is not None and sum(en_by_file.values()) > args.max_en:
+        print(f"ERROR: {sum(en_by_file.values())} English string(s) > --max-en {args.max_en}")
         sys.exit(1)
 
 

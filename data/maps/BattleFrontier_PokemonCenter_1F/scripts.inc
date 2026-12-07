@@ -36,14 +36,14 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges::
 	end
 
 BattleFrontier_PokemonCenter_1F_Text_DisableChallenges:
-	.string "Congratulations for beating the game!\p"
-	.string "You can now disable some challenges,\n"
-	.string "if you feel like it.\p"
-	.string "Keep in mind that you won't be able to\n"
-	.string "enable them again.\p"
-	.string "Also, if any of the challenges are not\n"
-	.string "enabled, nothing will happen if you try\l"
-	.string "to disable them.$"
+	.string "Félicitations, vous avez fini le jeu!\p"
+	.string "Vous pouvez maintenant désactiver\n"
+	.string "certains défis, si vous le voulez.\p"
+	.string "Attention: vous ne pourrez pas\n"
+	.string "les réactiver ensuite.\p"
+	.string "Et si un défi n'est pas actif,\n"
+	.string "essayer de le désactiver ne fera\l"
+	.string "rien du tout.$"
 
 BattleFrontier_PokemonCenter_1F_Text_Done:
 	.string "Done!$"
@@ -65,10 +65,10 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_EvoLimit:
 	end
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_EvoLimit:
-	.string "Evolution Limit$"
+	.string "Limite évol.$"
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_EvoLimit_Disable:
-	.string "Disable Evolution Limit?$"
+	.string "Désactiver Limite évol.?$"
 
 @mirror
 BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_Mirror_Ask:
@@ -87,10 +87,10 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_Mirror:
 	end
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_Mirror:
-	.string "Mirror$"
+	.string "Mode Miroir$"
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_Mirror_Disable:
-	.string "Disable Mirror challenge?$"
+	.string "Désactiver le Mode Miroir?$"
 
 @mirror thief
 BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_MirrorThief_Ask:
@@ -109,10 +109,10 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_MirrorThief:
 	end
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_MirrorThief:
-	.string "Mirror Thief$"
+	.string "Voleur Miroir$"
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_MirrorThief_Disable:
-	.string "Disable Mirror Thief challenge?$"
+	.string "Désactiver Voleur Miroir?$"
 
 @Expensive Challenge
 BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_Expensive_Ask:
@@ -131,10 +131,10 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_Expensive:
 	end
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_Expensive:
-	.string "Ultra Expensive!$"
+	.string "Ultra cher!$"
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_Expensive_Disable:
-	.string "Disable Ultra Expensive?$"
+	.string "Désactiver Ultra cher?$"
 
 @one type
 BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_OneType_Ask:
@@ -153,10 +153,10 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_OneType:
 	end
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_OneType:
-	.string "One Type Challenge$"
+	.string "Monotype$"
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_OneType_Disable:
-	.string "Disable One Type Challenge?$"
+	.string "Désactiver Monotype?$"
 
 @party limit
 BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_PartyLimit_Ask:
@@ -175,10 +175,10 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_PartyLimit:
 	end
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_PartyLimit:
-	.string "Party Limit$"
+	.string "Limite équipe$"
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_PartyLimit_Disable:
-	.string "Disable Party Limit?$"
+	.string "Désactiver Limite équipe?$"
 
 @no item player
 BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_NoItemPlayer_Ask:
@@ -197,10 +197,10 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_NoItemPlayer:
 	end
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_NoItemPlayer:
-	.string "No Item (Player)$"
+	.string "Objets joueur$"
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_NoItemPlayer_Disable:
-	.string "Disable No Item (Player)?$"
+	.string "Désactiver Objets joueur?$"
 
 @no item TRAINER
 BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_NoItemTrainer_Ask:
@@ -219,10 +219,10 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_NoItemTrainer:
 	end
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_NoItemTrainer:
-	.string "No Item (Trainers)$"
+	.string "Objets Dresseurs$"
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_NoItemTrainer_Disable:
-	.string "Disable No Item (Trainers)?$"
+	.string "Désactiver Objets Dresseurs?$"
 
 @pkcenter challenge
 BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_PokecenterChal_Ask:
@@ -241,10 +241,10 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_PokecenterChal:
 	end
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_PokecenterChal:
-	.string "Pokécenter Challenge$"
+	.string "Centres {PKMN}$"
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_PokecenterChal_Disable:
-	.string "Disable Pokécenter Challenge?$"
+	.string "Désactiver Centres Pokémon?$"
 
 BattleFrontier_PokemonCenter_1F_EventScript_SchoolKid::
 	msgbox BattleFrontier_PokemonCenter_1F_Text_NeverSeenPokemon, MSGBOX_NPC

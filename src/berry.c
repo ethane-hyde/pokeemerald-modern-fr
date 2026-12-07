@@ -115,8 +115,8 @@ static const u8 sBerryDescriptionPart1_Starf[] = _("Trop puissante, elle fut aba
 static const u8 sBerryDescriptionPart2_Starf[] = _("au bout du monde. On parle de mirage.");
 static const u8 sBerryDescriptionPart1_Enigma[] = _("Une Baie très énigmatique qui");
 static const u8 sBerryDescriptionPart2_Enigma[] = _("détiendrait le pouvoir des étoiles.");
-const u8 sBerryDescriptionPart1_WatmelMetric[] = _("A huge berry, with some over half a");
-const u8 sBerryDescriptionPart2_WatmelMetric[] = _("meter discovered. Exceedingly sweet.");
+const u8 sBerryDescriptionPart1_WatmelMetric[] = _("Une Baie énorme, pouvant dépasser");
+const u8 sBerryDescriptionPart2_WatmelMetric[] = _("50 cm. Terriblement sucrée.");
 
 const struct Berry gBerries[] =
 {
@@ -158,7 +158,7 @@ const struct Berry gBerries[] =
 
     [ITEM_PECHA_BERRY - FIRST_BERRY_INDEX] =
     {
-        .name = _("Pecha"),
+        .name = _("Pêcha"),
         .firmness = BERRY_FIRMNESS_VERY_SOFT,
         .size = 40,
         .maxYield = 6,

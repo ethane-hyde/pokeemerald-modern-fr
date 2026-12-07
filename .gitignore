@@ -45,3 +45,6 @@ prefabs.json
 agbcc/
 /*.zip
 .porydaw/
+
+# Patchs BPS générés (tools/fr_translation/make_patch.sh)
+/dist/

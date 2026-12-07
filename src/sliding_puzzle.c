@@ -402,12 +402,12 @@ enum
     INSTRUCTION_CONTINUE,
 };
 
-static const u8 sText_MoveQuit[]            = _("{DPAD_NONE} Move {B_BUTTON} Quit");
-static const u8 sText_MovePickUpQuit[]      = _("{DPAD_NONE} Move {A_BUTTON} Pick Up {B_BUTTON} Quit");
-static const u8 sText_MovePlaceRotateQuit[] = _("{DPAD_NONE} Move {A_BUTTON} Place {L_BUTTON}{R_BUTTON} Rotate {B_BUTTON} Quit");
-static const u8 sText_MoveSwapRotateQuit[]  = _("{DPAD_NONE} Move {A_BUTTON} Swap {L_BUTTON}{R_BUTTON} Rotate {B_BUTTON} Quit");
-static const u8 sText_MoveRotateQuit[]      = _("{DPAD_NONE} Move {L_BUTTON}{R_BUTTON} Rotate {B_BUTTON} Quit");
-static const u8 sText_Continue[]            = _("{A_BUTTON}{B_BUTTON} Continue");
+static const u8 sText_MoveQuit[]            = _("{DPAD_NONE} Dépl. {B_BUTTON} Quitter");
+static const u8 sText_MovePickUpQuit[]      = _("{DPAD_NONE} Dépl. {A_BUTTON} Prendre {B_BUTTON} Quitter");
+static const u8 sText_MovePlaceRotateQuit[] = _("{DPAD_NONE} Dépl. {A_BUTTON} Poser {L_BUTTON}{R_BUTTON} Tourner {B_BUTTON} Quitter");
+static const u8 sText_MoveSwapRotateQuit[]  = _("{DPAD_NONE} Dépl. {A_BUTTON} Échanger {L_BUTTON}{R_BUTTON} Tourner {B_BUTTON} Quitter");
+static const u8 sText_MoveRotateQuit[]      = _("{DPAD_NONE} Dépl. {L_BUTTON}{R_BUTTON} Tourner {B_BUTTON} Quitter");
+static const u8 sText_Continue[]            = _("{A_BUTTON}{B_BUTTON} Continuer");
 
 static const u8 *const sInstructions[] =
 {

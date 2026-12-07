@@ -20,16 +20,16 @@
 | **Phase 2 — Socle technique FR** | `GAME_LANGUAGE (LANGUAGE_FRENCH)`, fix `region_map_sections.json.txt`, `charmap.txt`, `validate_fr.py` (charmap + buffers + largeurs px + `--audit-en` + `--check-caps`), `decapitalize_fr.py`, dossier `translation/` | `terminé` |
 | **Phase 3 — Import vanille FR (casse mixte)** | Import complet depuis `kleeenexfeu/pokeemerald-french` (rejet de tout texte EN + normalisation casse mixte) : **7 679** dialogues `data/` (361 fichiers) + **4 059** chaînes `src/` (53 fichiers) + **1 485** noms (Dresseurs, Zone de Combat, Tente, Concours, Baies, Décorations) | `traduit, à valider en jeu` |
 | **Phase 4 — Données Pokémon FR** | Espèces (462), capacités (375 + desc.), talents (81 + desc.), natures (25), types (19), classes Dresseurs (Meneurs de Zone vérifiés VF), objets + desc., Pokédex (435), carte Hoenn + 4 lieux ME | `traduit, à valider en jeu` |
-| **Phase 5 — Delta inédit Modern Emerald** | Chaînes inédites/modifiées `src/` (Lots 1 à 3) + **591** labels `data/` (Lot 4, mesurés par `--audit-en`) | `à traduire` (Lots 2 et 4 traduits, à valider en jeu) |
-| **Phase 6 — Graphismes & Playtest** | 23 badges types/concours FR + badge `FÉE`, écran titre, compilation finale, playtest mGBA & patch `.bps` (Lot 5) | `à traduire` |
+| **Phase 5 — Delta inédit Modern Emerald** | Chaînes inédites/modifiées `src/` (Lots 1 à 3) + **591** labels `data/` (Lot 4, mesurés par `--audit-en`) | `à traduire` (Lots 1, 2 et 4 traduits, à valider en jeu) |
+| **Phase 6 — Graphismes & Playtest** | Badges types/concours FR + badge `FÉE`, écran titre, écran de nom, outillage patch `.bps` (Lot 5) ; reste : écrans Résumé/Équipe/Sac, playtest final | `en cours` |
 
 ---
 
 ## Contrôle qualité automatique actuel (`validate_fr.py`)
 
 - **Charmap, macros & buffers C (`--strict`)** : **0 erreur**
-- **Incohérences MAJUSCULES 3G (`--check-caps`)** : **18 occurrences** restantes, toutes dans des fichiers du Lot 1 (`pokemon.c`, `strings.c`, `wonder_trade.c`, `dodrio_berry_picking.c`) ; **0** dans les menus du Lot 2 et les dialogues `data/` du Lot 4
-- **Chaînes anglaises restantes détectées (`--audit-en`)** : **156** multi-mots (`156` dans `src/`, `0` dans `data/`, hors fichiers ignorés) — plafond CI abaissé à `--max-en 156` après le Lot 4
+- **Incohérences MAJUSCULES 3G (`--check-caps`)** : **1 occurrence** restante : `ABCDEFG` du mini-jeu Dodrio (volontaire) ; **0** dans les fichiers des Lots 1, 2 et 4
+- **Chaînes anglaises restantes détectées (`--audit-en`)** : **71** multi-mots (`71` dans `src/`, dont 70 pour les suiveurs du Lot 3, `0` dans `data/`, hors fichiers ignorés) — plafond CI abaissé à `--max-en 71` après le Lot 4
 
 ---
 
@@ -73,19 +73,20 @@
 
 ### Lot 1 — Combat, UI globale & écrans système (`src/`)
 
-| Fichier | Périmètre restant | Statut |
+| Fichier | Périmètre | Statut |
 |---|---|---|
-| `src/battle_message.c` | Chaînes combat ME + grammaire FR | `à traduire` |
-| `src/strings.c` | Chaînes UI globales ME, Stat Editor, tri du sac | `à traduire` |
-| `src/sound_check_menu.c` | Menu Test sonore | `à traduire` |
-| `src/pokemon_summary_screen.c` | Ajouts écran Résumé (EV/IV, split, etc.) | `à traduire` |
-| `src/pokemon_size_record.c` | Mesures / records | `à traduire` |
-| `src/ui_stat_editor.c` | Éditeur de Stats | `à traduire` |
-| `src/item_menu.c` | Tri du Sac et ajouts ME | `à traduire` |
-| `src/main_menu.c` | Écran titre / Nouvelle partie / options ME | `à traduire` |
-| `src/sliding_puzzle.c` | Puzzle | `à traduire` |
-| `src/pokedex_plus_hgss.c` | Ajouts Pokédex moderne | `à traduire` |
-| Petits fichiers UI (`union_room.h`, `party_menu.c`, `pokenav_*.c`, `trade.h`, `item_use.c`, `naming_screen.c`, `start_menu.c`, etc.) | Chaînes restantes | `à traduire` |
+| `src/battle_message.c` | Chaînes combat ME, `sauvage`/`ennemi` placés **après** le nom (modif. de `HANDLE_NICKNAME_STRING_CASE` et `B_BUFF_MON_NICK_WITH_PREFIX`), cap. de type invalide, défaite/hors-jeu, Multi Exp. | `traduit, à valider en jeu` |
+| `src/strings.c` | Tout le fichier (~300 chaînes) : sauvegarde, boutiques & prix (Jetons, PCo), Mémo du Résumé (nature cachée), page Stats/Évolutions/Formes du Pokédex HGSS, Multi Exp., Repousse Inf., Boîte Tenues, Nuzlocke, Monotype, Easy Chat ; MAJUSCULES 3G et accents corrigés | `traduit, à valider en jeu` |
+| `src/main_menu.c` | Mise à jour de sauvegarde (5 écrans) ; fenêtre Facile/Normal/Difficile de Seko élargie de 6 à 7 tuiles | `traduit, à valider en jeu` |
+| `src/naming_screen.c` | `Nom du rival?` (+ `Votre nom?` dans `strings.c`) | `traduit, à valider en jeu` |
+| `src/item_menu.c` | Tri du Sac, enregistrement Select bref/long | `traduit, à valider en jeu` |
+| `src/ui_stat_editor.c` | Éditeur de Stats | `traduit, à valider en jeu` |
+| `src/sound_check_menu.c` | Menu Test sonore | `traduit, à valider en jeu` |
+| `src/pokemon_size_record.c` | Unités de mesure | `traduit, à valider en jeu` |
+| `src/data/union_room.h` | Salle Union, Tableau des Échanges, MAJUSCULES 3G | `traduit, à valider en jeu` |
+| `src/sliding_puzzle.c`, `src/party_menu.c` (Aromates, changement de Ball), `src/item_use.c`, `src/mystery_event_msg.c`, `src/berry.c`, `src/landmark.c`, `src/pokemon.c` (libellés Randomizer, journal mGBA uniquement), `src/data/text/ribbon_descriptions.h` | Chaînes restantes | `traduit, à valider en jeu` |
+
+Points à vérifier en priorité sur mGBA : `Zigzaton sauvage utilise…` et `… ennemi` en combat Dresseur ; fenêtre de difficulté de Seko ; page Stats du Pokédex (police réduite, colonnes `Capt.`, `Exp.`, `Éclosion`, groupes Œuf) ; boutons du Résumé et de l'Éditeur de Stats ; Mémo du Résumé avec nature cachée (Aromate). Les intros de Seko encore en anglais (`data/text/birch_speech.inc`) relèvent du Lot 4.
 
 ### Lot 2 — Menus Modern Emerald (`src/`)
 
@@ -126,9 +127,14 @@ Choix à signaler :
 
 | Élément | Détail | Statut |
 |---|---|---|
-| `graphics/types/*.png` (22 badges vanilles + concours) | Importer versions FR (`kleeenexfeu/pokeemerald-french`) | `à traduire` |
-| `graphics/types/fairy.png` | Créer le badge **`FÉE`** (palette et dimensions GBA) | `à traduire` |
-| `graphics/battle_interface/move_type_icons_battle.png` | Mettre à jour la planche de badges combat | `à traduire` |
-| Écran titre (`emerald_version.png`, `press_start.png`) | Vérifier / localiser en FR | `à traduire` |
-| Validation finale (`--strict --audit-en --fail-on-en --check-caps`) | 0 erreur, 0 anglais restant, 0 CAPS 3G | `à traduire` |
-| Compilation `make modern` & patch `.bps` | Vérifier build CI vert et playtest complet sur mGBA | `à traduire` |
+| `graphics/types/*.png` (18 badges types + `???` + 5 concours) | Versions FR importées de `kleeenexfeu/pokeemerald-french` (`INSECT`, `TENEBR`, `GRACE`, `ROBUS.`…) | `validé en jeu` (Résumé : `NORMAL`, `GRACE`, `ROBUS.`) |
+| `graphics/types/fairy.png` | Badge **`FÉE`** créé (glyphes de `FEU`, É accentué, palette rose d'origine) | `validé en jeu` (Résumé, option *Type Fée : Moderne*) |
+| `graphics/battle_interface/move_type_icons_battle.png` | Planche de combat régénérée avec les 19 libellés FR (fond bicolore d'origine conservé) | `validé en jeu` (`PLANTE`, `POISON`) |
+| Écran titre (`press_start.png`) | « APPUYEZ SUR START » (tuiles FR officielles), version `v3.6.1` conservée | `validé en jeu` |
+| Écran titre (`emerald_version.png`) | Logo « Modern Emerald » conservé (nom du projet) | `ignoré (choix projet)` |
+| Écran de nom (`graphics/naming_screen/`) | `MAJ.` / `min.` / `autres`, `RET.` + `BOUTON B`, `OK` + `START` | `validé en jeu` |
+| Écran Résumé (`graphics/summary_screen/tiles.png`) | `PROFILE`, `ABILITY`, `TRAINER MEMO`, `ITEM`, `RIBBON`, `STATS`, `EXP`, `MOVES`, `EFFECT`, `DESCRIPTION`, `IVS`/`EVS` : jeu de tuiles modifié par Modern Emerald, à redessiner (termes modernes : `TALENT`, `MÉMO DRESSEUR`…) | `à traduire` |
+| Équipe (`graphics/party_menu/bg.png`) et Sac (`graphics/bag/menu.png`) | Invites `SEL◆ORDER` et `STA◆Sort` ajoutées par Modern Emerald | `à traduire` |
+| Patch `.bps` | `tools/fr_translation/make_patch.sh` + `bps.py`, workflow `patch.yml` ; patch vérifié à l'octet près (`bps.py` et moteur BPS de mGBA). Voir [PATCH.md](PATCH.md) | `terminé` |
+| Validation finale (`--strict --audit-en --fail-on-en --check-caps`) | 0 erreur, 0 anglais restant, 0 CAPS 3G | `à faire après Lots 1, 3, 4` |
+| Playtest complet mGBA | Méthode et parcours dans [PATCH.md §4](PATCH.md) | `à faire après Lots 1, 3, 4` |

@@ -17,16 +17,16 @@ struct LandmarkList
 
 static const u8 LandmarkName_FlowerShop[] = _("Fleuriste");
 static const u8 LandmarkName_PetalburgWoods[] = _("Bois Clémenti");
-static const u8 LandmarkName_MrBrineysCottage[] = _("Cottage DE M. Marco");
+static const u8 LandmarkName_MrBrineysCottage[] = _("Cottage de M. Marco");
 static const u8 LandmarkName_AbandonedShip[] = _("Épave");
-static const u8 LandmarkName_SeashoreHouse[] = _("Maison DU Bord DE MER");
+static const u8 LandmarkName_SeashoreHouse[] = _("Maison du Bord de Mer");
 static const u8 LandmarkName_SlateportBeach[] = _("Plage Poivressel");
 static const u8 LandmarkName_CyclingRoad[] = _("Piste Cyclable");
 static const u8 LandmarkName_NewMauville[] = _("New Lavandia");
 static const u8 LandmarkName_TrickHouse[] = _("Maison des Pièges");
 static const u8 LandmarkName_OldLadysRestShop[] = _("Gîte Vieille Dame");
-static const u8 LandmarkName_Desert[] = _("Desert");
-static const u8 LandmarkName_WinstrateFamily[] = _("Famille Stratege");
+static const u8 LandmarkName_Desert[] = _("Désert");
+static const u8 LandmarkName_WinstrateFamily[] = _("Famille Stratège");
 static const u8 LandmarkName_CableCar[] = _("Téléphérique");
 static const u8 LandmarkName_GlassWorkshop[] = _("Atelier du Verre");
 static const u8 LandmarkName_WeatherInstitute[] = _("Centre Météo");
@@ -57,8 +57,8 @@ static const u8 LandmarkName_MirageTower[] = _("Tour Mirage");
 static const u8 LandmarkName_AlteringCave[] = _("Grotte Métamo");
 static const u8 LandmarkName_DesertUnderpass[] = _("Voie du Désert");
 static const u8 LandmarkName_TrainerHill[] = _("Mont Dresseurs");
-static const u8 LandmarkName_DracoChamber[] = _("Draco Chamber");
-static const u8 LandmarkName_CaveOfShock[] = _("Cave of Shock");
+static const u8 LandmarkName_DracoChamber[] = _("Chambre Draco");
+static const u8 LandmarkName_CaveOfShock[] = _("Grotte Choc");
 
 static const struct Landmark Landmark_FlowerShop = {LandmarkName_FlowerShop, FLAG_LANDMARK_FLOWER_SHOP};
 static const struct Landmark Landmark_PetalburgWoods = {LandmarkName_PetalburgWoods, -1};

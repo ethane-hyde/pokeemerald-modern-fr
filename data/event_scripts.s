@@ -867,8 +867,8 @@ gText_SelectWithoutRegisteredItem::
 	.string "comme fonction du bouton SELECT.$"
 
 gText_SelectWithoutRegisteredLongItem::
-	.string "A second item in the Bag can be\n"
-	.string "registered to holding Select.$"
+	.string "Un second objet du Sac peut être\n"
+	.string "assigné à Select maintenu.$"
 
 gText_PokemonTrainerSchoolEmail::
 	.string "Il y a un e-mail de l'Ecole DE Dresseurs.\p"
@@ -886,8 +886,8 @@ gText_PokeblockLinkCanceled::
 	.string "La connexion a été annulée.$"
 
 gText_UnusedNicknameReceivedPokemon::
-	.string "Want to give a nickname to\n"
-	.string "the {STR_VAR_2} you received?$"
+	.string "Veux-tu donner un surnom\n"
+	.string "au {STR_VAR_2} que tu as reçu?$"
 
 gText_PlayerWhitedOut::
 	.string "{PLAYER} n'a plus de Pokémon en forme!\p"
@@ -936,13 +936,13 @@ gText_UndergoingAdjustments::
 
 @ Unused
 gText_SorryTradeCenterInspections::
-	.string "I'm terribly sorry. The Trade Center\n"
-	.string "is undergoing inspections.$"
+	.string "Je suis vraiment désolée. Le Centre\n"
+	.string "Troc est en cours d'inspection.$"
 
 @ Unused
 gText_SorryRecordCornerPreparation::
-	.string "I'm terribly sorry. The Record Corner\n"
-	.string "is under preparation.$"
+	.string "Je suis vraiment désolée. Le Coin\n"
+	.string "Archives est en préparation.$"
 
 gText_PlayerHandedOverTheItem::
 	.string "{PLAYER} remet {STR_VAR_1}.$"

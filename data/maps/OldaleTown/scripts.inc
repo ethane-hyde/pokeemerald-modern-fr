@@ -440,31 +440,33 @@ OldaleTown_Text_TownSign:
 	.string "“Là où les choses se font rares.”$"
 
 OldaleTown_Text_InfiniteItems1:
-	.string "Hey! I got some really good items from\n"
-	.string "a really strange guy. They are…\p"
-	.string "An Infinite Repel, a Box filled with\n"
-	.string "Rare Candies, and a Healing Heart to\l"
-	.string "heal your {PKMN} party infinitely!\p"
-	.string "Plus the brand new Portable PC!\n"
-	.string "Access your PC everywhere!\p"
-	.string "But that's not all! If you accept all\n"
-	.string "these gifts, you'll be able to Edit\l"
-	.string "IVs and EVs from the Party Menu!\p"
-	.string "Isn't that convenient?\n"
-	.string "Are you interested in them?$"
+	.string "Hé! Un type vraiment bizarre m'a\n"
+	.string "donné de super objets. Il y a…\p"
+	.string "Un Repousse Inf., une Boîte remplie\n"
+	.string "de Super Bonbons, et un Cœur Soin\l"
+	.string "pour soigner ton équipe à l'infini!\p"
+	.string "Et le tout nouveau PC Portable!\n"
+	.string "Accède à ton PC partout!\p"
+	.string "Et ce n'est pas tout! Si tu acceptes\n"
+	.string "tous ces cadeaux, tu pourras\l"
+	.string "modifier les IV et les EV depuis\l"
+	.string "le menu de l'équipe!\p"
+	.string "Pratique, non?\n"
+	.string "Ils t'intéressent?$"
 
 OldaleTown_Text_InfiniteItems2:
-	.string "Hmm… Obtaining and using these items\n"
-	.string "is considered cheating…\p"
-	.string "Are you sure you want them?$"
+	.string "Hum… Obtenir et utiliser ces\n"
+	.string "objets, c'est considéré comme\l"
+	.string "de la triche…\p"
+	.string "Tu es sûr de les vouloir?$"
 
 OldaleTown_Text_InfiniteItems3:
-	.string "Do you really want them?\n"
-	.string "Just making sure…\p"
-	.string "You cannot throw them away.$"
+	.string "Tu les veux vraiment?\n"
+	.string "Je vérifie, c'est tout…\p"
+	.string "Tu ne pourras pas les jeter.$"
 
 OldaleTown_Text_InfiniteItems4:
-	.string "Cheat at your own responsibility!$"
+	.string "Triche à tes risques et périls!$"
 
 OldaleTown_Text_InfiniteItemsNo:
 	.string "Okay!$"

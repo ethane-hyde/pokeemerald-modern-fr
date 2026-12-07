@@ -33,5 +33,5 @@ RustboroCity_House3_Text_NamingPikachuPekachu:
 	.string "facile à comprendre, mais de là à…$"
 
 RustboroCity_House3_Text_Pekachu:
-	.string "Pekachu: Peka!$"
+	.string "Pekachu: Peka peka!$"
 

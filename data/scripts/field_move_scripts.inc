@@ -335,7 +335,7 @@ Text_WantToStrength:
 	.string "Voulez-vous utiliser Force?$"
 
 Text_MonUsedStrength:
-	.string "{STR_VAR_1} used Strength!$"
+	.string "{STR_VAR_1} utilise Force!$"
 
 Text_CantStrength:
 	.string "C'est un gros rocher, mais un Pokémon\n"

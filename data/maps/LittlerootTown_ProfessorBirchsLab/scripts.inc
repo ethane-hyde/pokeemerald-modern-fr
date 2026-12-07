@@ -799,8 +799,9 @@ LittlerootTown_ProfessorBirchsLab_Text_WhyNotGiveNicknameToMon:
 	.string "donner un surnom à ton {STR_VAR_1}.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_WhyNotGiveNicknameToMon_Nuzlocke:
-	.string "Prof. Birch: While you're at it, why not\n"
-	.string "give a nickname to that {STR_VAR_1}?\p$"
+	.string "Prof. Seko: Pendant que tu y es,\n"
+	.string "pourquoi ne pas donner un surnom\l"
+	.string "à ce {STR_VAR_1}?\p$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival:
 	.string "Prof. Seko: Si tu entraînes ton\n"
@@ -870,18 +871,19 @@ LittlerootTown_ProfessorBirchsLab_Text_MayGotPokedexTooTakeThese:
 	.string "Tiens, j'ai quelque chose pour toi!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CatchCutePokemonWithPokeBalls:
-	.string "{RIVAL}: It's fun if you can get a lot of\n"
-	.string "Pokémon!\p"
-	.string "I'm going to look all over the place\n"
-	.string "because I want different Pokémon.\p"
-	.string "If I find any cute Pokémon, I'll catch\n"
-	.string "them with Poké Balls!\p"
-	.string "Oh, and did you know that if you\n"
-	.string "select and use a Ball from the Bag,\p"
-	.string "you can change the Poké Ball\n"
-	.string "a Pokémon uses?\p"
-	.string "Maybe I'll put my Pokémon in a\n"
-	.string "Premier Ball. They are so neat!$"
+	.string "{RIVAL}: Tu verras, c'est marrant\n"
+	.string "d'attraper plein de Pokémon!\p"
+	.string "Je vais aller explorer un peu la région\n"
+	.string "parce que je veux d'autres Pokémon.\p"
+	.string "Si je trouve des Pokémon mignons,\n"
+	.string "je les attraperai avec des Poké Balls!\p"
+	.string "Oh, et tu savais que si tu choisis\n"
+	.string "une Ball dans ton Sac et l'utilises\l"
+	.string "sur un de tes Pokémon,\p"
+	.string "tu peux changer sa Poké Ball?\p"
+	.string "Je mettrai peut-être mes Pokémon\n"
+	.string "dans des Honor Balls. Elles sont\l"
+	.string "trop jolies!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OhYourBagsFull:
 	.string "Oh? Ton Sac est plein.$"
@@ -959,10 +961,10 @@ LittlerootTown_ProfessorBirchsLab_Text_OkayAllDone:
 	.string "Prof. Seko: Terminé!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_IHadDoneThat:
-	.string "Prof. Birch: Wait, what do you mean\n"
-	.string "you have the National Pokédex?\p"
-	.string "I had already upgraded it?\n"
-	.string "Oh well… Doesn't matter.$"
+	.string "Prof. Seko: Comment ça, tu as déjà\n"
+	.string "le Pokédex National?\p"
+	.string "Je l'avais déjà amélioré?\n"
+	.string "Bah… Peu importe.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_PokedexUpgradedToNational:
 	.string "Le Pokédex de {PLAYER} est passé\n"
@@ -1039,8 +1041,8 @@ LittlerootTown_ProfessorBirchsLab_Text_TakeYourTimeAllInvaluable:
 
 @ Unused
 LittlerootTown_ProfessorBirchsLab_Text_PickedFinePokemon:
-	.string "Prof. Birch: I see!\n"
-	.string "You picked a fine Pokémon!$"
+	.string "Prof. Seko: Je vois!\n"
+	.string "Tu as choisi un excellent Pokémon!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ReceivedJohtoStarter:
 	.string "{PLAYER} obtient\n"
@@ -1048,8 +1050,8 @@ LittlerootTown_ProfessorBirchsLab_Text_ReceivedJohtoStarter:
 
 @ Unused
 LittlerootTown_ProfessorBirchsLab_Text_NicknameJohtoStarter:
-	.string "Want to give a nickname to\n"
-	.string "the {STR_VAR_1} you received?$"
+	.string "Veux-tu donner un surnom\n"
+	.string "au {STR_VAR_1} que tu as reçu?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting:
 	.string "Prof. Seko: Écoute-moi, {PLAYER}{KUN}.\n"
@@ -1066,8 +1068,8 @@ LittlerootTown_ProfessorBirchsLab_Text_BetterLeaveOthersAlone:
 
 @ Unused
 LittlerootTown_ProfessorBirchsLab_Text_DontHaveAnyRoomForPokemon:
-	.string "Oh, you don't have any room for\n"
-	.string "this Pokémon.$"
+	.string "Oh, tu n'as plus de place pour\n"
+	.string "ce Pokémon.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere:
 	.string "{RIVAL}: {PLAYER}{KUN}, maintenant…\n"

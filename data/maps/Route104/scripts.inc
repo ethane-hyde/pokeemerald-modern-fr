@@ -1052,8 +1052,8 @@ Route104_Text_TMsAreOneTimeUse:
 	.string "Réfléchis bien avant de l'utiliser!$"
 
 Route104_Text_TMsCanBeReused:
-	.string "By the way, a TM, Technical Machine,\n"
-	.string "can be used as many times as you want!$"
+	.string "Au fait, une CT, ou Capsule\n"
+	.string "Technique, s'utilise à l'infini!$"
 
 Route104_Text_DontNeedThisTakeIt:
 	.string "Ce Fleuriste vend de petits\n"
@@ -1064,14 +1064,15 @@ Route104_Text_DontNeedThisTakeIt:
 	.string "Herbeblanche. Tu veux la prendre?$"
 
 Route104_Text_FlowerShopSellingSaplings:
-	.string "This Flower Shop started selling\n"
-	.string "saplings recently.\p"
-	.string "It made me so happy, I went overboard\n"
-	.string "shopping. Where should I put them?\p"
-	.string "Oh, did you know? If you keep\n"
-	.string "attracting Pokémon with Sweet Scent,\l"
-	.string "differently colored ones may appear.\l"
-	.string "Isn't that wild?$"
+	.string "Ce fleuriste vend de petits arbres\n"
+	.string "depuis peu.\p"
+	.string "Ça m'a fait si plaisir que j'en ai\n"
+	.string "trop acheté. Où vais-je les mettre?\p"
+	.string "Oh, tu savais? Si tu continues\n"
+	.string "d'attirer des Pokémon avec Doux\l"
+	.string "Parfum, des Pokémon d'une autre\l"
+	.string "couleur peuvent apparaître.\l"
+	.string "Fou, non?$"
 
 Route104_Text_MrBrineysCottage:
 	.string "Cottage DE M. Marco$"

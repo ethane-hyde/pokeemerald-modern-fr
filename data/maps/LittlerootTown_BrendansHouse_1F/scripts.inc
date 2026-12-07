@@ -349,8 +349,8 @@ PlayersHouse_1F_Text_YouShouldRestABit:
 	.string "Tu devrais peut-être te reposer.$"
 
 PlayersHouse_1F_Text_YouShouldRestABit_PokecenterChallenge:
-	.string "Mom: Sorry honey, you are playing\n"
-	.string "with the Pokécenter challenge!$"
+	.string "Maman: Désolée, mon chéri, tu joues\n"
+	.string "avec le défi Centres Pokémon!$"
 
 PlayersHouse_1F_Text_TakeCareHoney:
 	.string "Maman: A bientôt, mon chou!$"

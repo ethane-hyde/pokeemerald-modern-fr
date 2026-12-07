@@ -563,9 +563,9 @@ BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid:
 	.string "vous ne pourrez pas reprendre le défi.$"
 
 BattleFrontier_BattlePyramidLobby_Text_WhichLevelMode:
-	.string "The Pyramid offers two courses,\n"
-	.string "Normal and Hard.\l"
-	.string "Which will you enter?$"
+	.string "La Pyramide propose deux niveaux:\n"
+	.string "Normal et Difficile.\l"
+	.string "Que choisissez-vous?$"
 
 BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons:
 	.string "Très bien. Choisissez les trois Pokémon\n"
@@ -582,15 +582,16 @@ BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "ce qu'il faut.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
-	.string "A slight problem, adventurer!\p"
-	.string "You seem to not have the three\n"
-	.string "Pokémon qualified for the challenge.\p"
-	.string "The three Pokémon must be different.\p"
-	.string "Please also remember to take all\n"
-	.string "items from your Pokémon.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "When you are ready, please have\n"
-	.string "a word with me.$"
+	.string "Il y a un petit problème, aventurier!\p"
+	.string "Vous n'avez pas trois Pokémon\n"
+	.string "aptes à participer.\p"
+	.string "Les trois Pokémon doivent être\n"
+	.string "différents.\p"
+	.string "Souvenez-vous que vous devez leur\n"
+	.string "reprendre les objets qu'ils portent.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "On en reparlera quand vous aurez\n"
+	.string "ce qu'il faut.$"
 
 BattleFrontier_BattlePyramidLobby_Text_OkayToSaveBeforeChallenge:
 	.string "Pour accéder à la Pyramide de Combat,\n"
@@ -664,8 +665,8 @@ BattleFrontier_BattlePyramidLobby_Text_PickItemsToKeep:
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld:
-	.string "{PLAYER} returned everything that\n"
-	.string "the Pokémon held.$"
+	.string "{PLAYER} reprend tous les objets\n"
+	.string "que portaient les Pokémon.$"
 
 BattleFrontier_BattlePyramidLobby_Text_UsedBattleBagWillBeKept:
 	.string "Votre Sac de Combat va être conservé\n"
@@ -679,20 +680,20 @@ BattleFrontier_BattlePyramidLobby_Text_RecordResultsWait:
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ForConqueringPyramidTakeThis:
-	.string "As a memento for conquering\n"
-	.string "the Battle Pyramid, please take this.$"
+	.string "En souvenir de votre conquête de\n"
+	.string "la Pyramide, veuillez accepter ceci.$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ReceivedPrizeItem:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} reçoit le prix:\n"
 	.string "{STR_VAR_1}.$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_BagIsFull:
 	.string "…Ah…\n"
-	.string "Your Bag appears to be filled.\p"
-	.string "Please return after you've organized\n"
-	.string "your Bag's contents.$"
+	.string "Votre Sac semble plein.\p"
+	.string "Revenez après avoir fait du tri\n"
+	.string "dans votre Sac.$"
 
 BattleFrontier_BattlePyramidLobby_Text_DisappointingHereIsBag:
 	.string "Que c'est décevant…\p"
@@ -705,10 +706,10 @@ BattleFrontier_BattlePyramidLobby_Text_LookForwardToNextChallenge:
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_HereIsPrize:
-	.string "We have been looking forward to\n"
-	.string "your arrival!\p"
-	.string "Here is your prize for conquering\n"
-	.string "the Pyramid.$"
+	.string "Nous attendions votre arrivée\n"
+	.string "avec impatience!\p"
+	.string "Voici votre prix pour la conquête\n"
+	.string "de la Pyramide.$"
 
 BattleFrontier_BattlePyramidLobby_Text_TellYouWhatMisfortunesAwait:
 	.string "Bienvenue à toi…\p"
@@ -894,13 +895,12 @@ BattleFrontier_BattlePyramidLobby_Text_ExplainMazeRules:
 	.string "ou un Dresseur, la lumière s'intensifie.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainBagRules:
-	.string "The Battle Bag serves as your Bag\n"
-	.string "while in the Pyramid.\p"
-	.string "There are two separate Battle Bags--\n"
-	.string "one each for the Normal and\l"
-	.string "Hard level adventures.\p"
-	.string "They each can hold up to 99 pieces\n"
-	.string "of ten kinds of items.\p"
-	.string "The contents of the Battle Bag are\n"
-	.string "lost if you fail in your quest.$"
+	.string "Le Sac de Combat sera votre Sac\n"
+	.string "dans la Pyramide.\p"
+	.string "Il y a deux Sacs de Combat: un pour\n"
+	.string "Normal et un pour Difficile.\p"
+	.string "Chacun peut contenir 99 exemplaires\n"
+	.string "de dix types d'objets différents.\p"
+	.string "Le contenu du Sac de Combat est\n"
+	.string "perdu si vous échouez.$"
 

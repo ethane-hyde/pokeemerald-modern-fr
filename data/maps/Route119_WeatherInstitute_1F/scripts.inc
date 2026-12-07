@@ -142,5 +142,5 @@ Route119_WeatherInstitute_1F_Text_TakeRestInBed:
 	.string "Je vais me reposer.$"
 
 Route119_WeatherInstitute_1F_Text_TakeRestInBed_PokecenterChallenge:
-	.string "Sorry, you are playing with\n"
-	.string "the Pokécenter challenge!$"
+	.string "Désolé, tu joues avec\n"
+	.string "le défi Centres Pokémon!$"

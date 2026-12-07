@@ -104,10 +104,10 @@ EverGrandeCity_SidneysRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_SidneysRoom_Text_Doubles::
-	.string "Double Battle$"
+	.string "Combat Duo$"
 
 EverGrandeCity_SidneysRoom_Text_Singles::
-	.string "Single Battle$"
+	.string "Combat Solo$"
 
 EverGrandeCity_SidneysRoom_Text_IntroSpeech:
 	.string "Bienvenue, adversaire!\n"
@@ -120,34 +120,34 @@ EverGrandeCity_SidneysRoom_Text_IntroSpeech:
 	.string "la Ligue Pokémon!$"
 
 EverGrandeCity_SidneysRoom_Text_DoublesOrSingles::
-	.string "Welcome back, challenger!\n"
-	.string "I'm Sidney of the Elite Four.\p"
-	.string "But you already know me!\n"
-	.string "I guess you'll give me a good match\l"
-	.string "again. Looking real good!\p"
-	.string "All right! You and me, let's enjoy\n"
-	.string "a battle that can only be staged\l"
-	.string "here in the Pokémon League!\p"
-	.string "You may choose whether to have a\n"
-	.string "Double Battle or a Single Battle.$"
+	.string "Re-bienvenue, adversaire!\n"
+	.string "Je suis Damien du Conseil 4.\p"
+	.string "Mais tu me connais déjà!\n"
+	.string "Tu vas encore me faire un bon\l"
+	.string "combat, je le sens. C'est bien!\p"
+	.string "Bon! Toi et moi, livrons un combat\n"
+	.string "comme on ne peut en voir qu'ici, à\l"
+	.string "la Ligue Pokémon!\p"
+	.string "Tu peux choisir entre un Combat Duo\n"
+	.string "et un Combat Solo.$"
 
 EverGrandeCity_SidneysRoom_Text_IntroSpeech2::
-	.string "This time, I won't lose.$"
+	.string "Cette fois, je ne perdrai pas.$"
 
 EverGrandeCity_SidneysRoom_Text_NotEnoughPokemon::
-	.string "You only have one Pokémon. You need\n"
-	.string "two or more Pokémon to battle me.$"
+	.string "Tu n'as qu'un seul Pokémon. Il t'en\n"
+	.string "faut au moins deux pour m'affronter.$"
 
 EverGrandeCity_SidneysRoom_Text_NotReady::
-	.string "Let me know when you're ready.$"
+	.string "Dis-moi quand tu seras prêt.$"
 
 EverGrandeCity_SidneysRoom_Text_Defeat:
 	.string "Alors, ça te fait plaisir? J'ai perdu!\n"
 	.string "Tant pis, c'était sympa.$"
 
 EverGrandeCity_SidneysRoom_Text_Defeat2:
-	.string "Well, how do you like that? I lost!\n"
-	.string "Again! It doesn't matter. It was fun.$"
+	.string "Eh ben, ça alors! J'ai perdu!\n"
+	.string "Encore! Pas grave, c'était fun.$"
 
 EverGrandeCity_SidneysRoom_Text_PostBattleSpeech:
 	.string "Bon, écoute ce que le perdant veut\n"

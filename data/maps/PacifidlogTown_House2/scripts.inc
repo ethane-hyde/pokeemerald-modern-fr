@@ -73,7 +73,7 @@ PacifidlogTown_House2_EventScript_GiveReturnDone::
 	end
 
 PacifidlogTown_House2_Text_GiveReturnDone:
-	.string "Oh, you already have it.$"
+	.string "Oh, tu l'as déjà.$"
 
 PacifidlogTown_House2_EventScript_PutInEffort::
 	msgbox PacifidlogTown_House2_Text_PutInSomeMoreEffort, MSGBOX_DEFAULT

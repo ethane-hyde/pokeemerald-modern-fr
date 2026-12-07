@@ -944,21 +944,21 @@ MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:
 	.string "pour les ranger.$"
 
 MauvilleCity_GameCorner_Text_WereYouLookingForCoins:
-	.string "Were you looking for Coins?\p"
-	.string "It's ¥500 for 50 Coins.\n"
-	.string "Would you like some?$"
+	.string "Seriez-vous à la recherche de Jetons?\p"
+	.string "C'est 500¥ les 50 Jetons.\n"
+	.string "En voulez-vous?$"
 
 MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins:
 	.string "Merci beaucoup!\n"
 	.string "Voilà vos Jetons!$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoney:
-	.string "Um… You don't appear to have\n"
-	.string "enough money for that many Coins…$"
+	.string "Hum… Vous n'avez pas l'air d'avoir\n"
+	.string "assez d'argent pour tous ces Jetons…$"
 
 MauvilleCity_GameCorner_Text_NoRoomForCoins:
 	.string "Oh?\n"
-	.string "Your Coin Case can't fit those Coins...$"
+	.string "Votre Boîte Jetons est trop pleine…$"
 
 MauvilleCity_GameCorner_Text_DontNeedCoinsThen:
 	.string "Alors vous n'avez pas besoin de Jetons?\n"
@@ -985,8 +985,8 @@ MauvilleCity_GameCorner_Text_NotEnoughCoins:
 
 @ Unused
 MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
-	.string "There isn't any room available for\n"
-	.string "placing {STR_VAR_1}.$"
+	.string "Il n'y a plus de place pour\n"
+	.string "installer {STR_VAR_1}.$"
 
 MauvilleCity_GameCorner_Text_OhIsThatSo:
 	.string "Merci de votre visite.\n"
@@ -1000,7 +1000,7 @@ MauvilleCity_GameCorner_Text_HereYouGo:
 
 @ Unused
 MauvilleCity_GameCorner_Text_CantCarryAnyMore:
-	.string "Oh, you can't carry any more than that.$"
+	.string "Oh, vous ne pouvez pas en porter plus.$"
 
 MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne:
 	.string "Je me suis trompée. J'ai deux fois\n"
@@ -1088,18 +1088,18 @@ MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
 	.string "pas de Boîte Jetons.$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoneyFor50:
-	.string "Um… You don't appear to have\n"
-	.string "enough money to buy Coins…\p"
-	.string "Please come back when you have\n"
-	.string "at least ¥1000!$"
+	.string "Hum… Vous n'avez pas l'air d'avoir\n"
+	.string "assez d'argent pour des Jetons…\p"
+	.string "Revenez quand vous aurez au\n"
+	.string "moins 1000¥!$"
 
 MauvilleCity_GameCorner_Text_NoRoomFor50Coins:
-	.string "Oh! Your Coin Case is too full to buy\n"
-	.string "any more Coins!\p"
-	.string "Enjoy the Mauville Game Corner or\n"
-	.string "exchange your Coins for prizes before\l"
-	.string "coming back!$"
+	.string "Oh! Votre Boîte Jetons est trop pleine\n"
+	.string "pour acheter d'autres Jetons!\p"
+	.string "Profitez du Casino de\n"
+	.string "Lavandia ou échangez vos Jetons\l"
+	.string "contre des lots avant de revenir!$"
 
 MauvilleCity_GameCorner_Text_ThanksBuyCoins:
-	.string "Thank you for buying some Coins!\n"
-	.string "Good luck on your adventure!$"
+	.string "Merci pour votre achat de Jetons!\n"
+	.string "Bonne chance pour votre aventure!$"

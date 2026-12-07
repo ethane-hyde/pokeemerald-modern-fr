@@ -21,9 +21,11 @@ Route116_RoseradeEvo::
 	end
 
 Route116_RoseradeEvo_Text:
-	.string "Did you know some Pokémon evolve\n"
-	.string "when their Beauty is maxed?\p"
-	.string "That’s how my Roselia evolved!$"
+	.string "Tu savais que certains Pokémon\n"
+	.string "évoluent quand leur Beauté est\l"
+	.string "au maximum?\p"
+	.string "C'est comme ça que mon Rosélia\n"
+	.string "a évolué!$"
 
 Route116_EventScript_SetWandasBoyfriendPos::
 	setobjectxyperm LOCALID_WANDAS_BF_OUTSIDE, 38, 10

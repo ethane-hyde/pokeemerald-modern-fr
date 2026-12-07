@@ -21,7 +21,7 @@ CableClub_Text_RecordCornerUsingLinkCable::
 
 @ Unused
 CableClub_Text_CloseThisMenu:
-	.string "Close this menu.$"
+	.string "Fermer ce menu.$"
 
 CableClub_Text_NeedTwoMonsForDoubleBattle:
 	.string "Pour jouer en Combat Duo, il faut\n"
@@ -53,8 +53,8 @@ gText_AwaitingLinkup::
 
 @ Unused
 CableClub_Text_OkayToSaveProgress::
-	.string "Your progress must be saved before\n"
-	.string "linking. Is it okay to save?$"
+	.string "Vous devez sauvegarder avant de vous\n"
+	.string "connecter. Voulez-vous sauvegarder?$"
 
 CableClub_Text_PleaseEnter:
 	.string "Veuillez entrer.$"
@@ -153,16 +153,16 @@ CableClub_Text_YouHaveAMonThatCantBeTaken:
 	.string "pas être pris.$"
 
 CableClub_Text_YouHaveMESpeciesOrItems:
-	.string "You have at least one Pokémon or item\n"
-	.string "that isn't available in any of the\l"
-	.string "original Pokémon games.\p"
-	.string "If you plan on trading with those games,\n"
-	.string "please remove any post Generation III\l"
-	.string "Pokémon species or any of these items:\l"
-	.string "{COLOR BLUE}Growth Mulch, Big Nugget, Exp. Share S,\l"
-	.string "Fairy Gem, and all Mints{COLOR DARK_GRAY}.\p"
-	.string "Otherwise, the other player might see\n"
-	.string "a {COLOR RED}BAD EGG{COLOR DARK_GRAY}.$"
+	.string "Vous avez au moins un Pokémon ou un\n"
+	.string "objet absent des jeux Pokémon\l"
+	.string "d'origine.\p"
+	.string "Pour échanger avec ces jeux, retirez\n"
+	.string "tout Pokémon apparu après la 3e\l"
+	.string "génération et ces objets:\l"
+	.string "{COLOR BLUE}Fertipousse, Maxi Pépite, Multi Exp S,\l"
+	.string "Joyau Fée et tous les Aromates{COLOR DARK_GRAY}.\p"
+	.string "Sinon, l'autre joueur risque de voir\n"
+	.string "un {COLOR RED}Mauvais Œuf{COLOR DARK_GRAY}.$"
 
 RecordCorner_Text_TakeSeatAndWait:
 	.string "Veuillez prendre place et attendre.$"
@@ -196,7 +196,7 @@ CableClub_Text_Hello:
 
 @ Unused
 CableClub_Text_PleaseWait:
-	.string "Please wait.$"
+	.string "Veuillez patienter.$"
 
 CableClub_Text_YouMayTradeHere::
 	.string "Vous pouvez y faire des échanges\n"
@@ -215,19 +215,19 @@ CableClub_Text_CanMixRecords::
 
 @ Unused
 CableClub_Text_GuideToVariousServices:
-	.string "A guide to the Wireless Club's\n"
-	.string "various services.$"
+	.string "Un guide des différents services\n"
+	.string "du Club Sans Fil.$"
 
 CableClub_Text_CancelSelectedItem::
 	.string "Annuler le Menu sélectionné.$"
 
 @ Unused
 CableClub_Text_WhichBattleMode:
-	.string "Which battle mode would you like?$"
+	.string "Quel mode de combat voulez-vous?$"
 
 @ Unused
 CableClub_Text_ReturnsToPreviousStep:
-	.string "Returns to the previous step.$"
+	.string "Revenir à l'étape précédente.$"
 
 CableClub_Text_NeedBerryForBerryCrush:
 	.string "Pour utiliser le Broyeur de Baies,\n"
@@ -251,7 +251,7 @@ CableClub_Text_UnionRoomAdapterNotConnected:
 @ Unused
 CableClub_Text_OhExcuseMe:
 	.string "Oh…\n"
-	.string "Excuse me!$"
+	.string "Excusez-moi!$"
 
 CableClub_Text_PlayerIsWaiting:
 	.string "On dirait que {STR_VAR_1} est en\n"
@@ -318,8 +318,8 @@ MossdeepCity_GameCorner_1F_Text_AllGoodToGo:
 
 @ Unused
 MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain:
-	.string "Are you leaving now?\n"
-	.string "Do come again!$"
+	.string "Vous partez déjà?\n"
+	.string "Revenez quand vous voulez!$"
 
 MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon:
 	.string "Aucun de vos Pokémon ne peut\n"
@@ -343,8 +343,8 @@ MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed:
 
 @ Unused
 MossdeepCity_GameCorner_1F_Text_RetryPlease:
-	.string "Could you retry this from the start\n"
-	.string "again, please?$"
+	.string "Pourriez-vous recommencer depuis\n"
+	.string "le début, s'il vous plaît?$"
 
 CableClub_Text_WelcomeWhichDirectCornerRoom:
 	.string "Bienvenue au Club Sans Fil\n"

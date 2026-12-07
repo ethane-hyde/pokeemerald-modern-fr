@@ -100,28 +100,28 @@ EverGrandeCity_DrakesRoom_Text_IntroSpeech:
 	.string "jamais me dominer!$"
 
 EverGrandeCity_DrakesRoom_Text_DoublesOrSingles:
-	.string "I am the last of the Pokémon League\n"
-	.string "Elite Four, Drake the Dragon master!\p"
-	.string "How are your Pokémon partners?\n"
-	.string "Did they help you get stronger?\p"
-	.string "I'm sure they did! Ready?\p"
-	.string "I'll let you choose. Will you face\n"
-	.string "me in a Double or a Single Battle?$"
+	.string "Je suis le dernier membre du Conseil\n"
+	.string "4, Aragon, le maître des Dragons!\p"
+	.string "Comment vont tes Pokémon? Ils t'ont\n"
+	.string "aidé à devenir plus fort?\p"
+	.string "J'en suis sûr! Prêt?\p"
+	.string "Je te laisse choisir. M'affronteras-tu\n"
+	.string "en Combat Duo ou en Combat Solo?$"
 
 EverGrandeCity_DrakesRoom_Text_IntroSpeech2:
-	.string "You seem already fired up. Did the\n"
-	.string "other Elite Four members took a\l"
-	.string "toll on you? Don't falter me now!\p"
-	.string "Prevail over me! Let's dance!$"
+	.string "Tu sembles déjà bien échauffé. Les\n"
+	.string "autres membres du Conseil 4 t'ont\l"
+	.string "épuisé? Ne flanche pas maintenant!\p"
+	.string "Triomphe de moi! En avant!$"
 
 EverGrandeCity_DrakesRoom_Text_Defeat:
 	.string "Superbe! Ça vaut la peine d'être dit!$"
 
 EverGrandeCity_DrakesRoom_Text_Defeat2:
 	.string "Ha, ha, ha!\n"
-	.string "I can't help but laugh!\p"
-	.string "Amazing. Superb.\n"
-	.string "You really are the best.$"
+	.string "Je ne peux pas m'empêcher de rire!\p"
+	.string "Incroyable. Superbe.\n"
+	.string "Tu es vraiment le meilleur.$"
 
 EverGrandeCity_DrakesRoom_Text_PostBattleSpeech:
 	.string "Quel mérite d'avoir fait tout ce chemin\n"

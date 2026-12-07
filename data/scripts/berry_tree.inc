@@ -178,23 +178,23 @@ BerryTree_Text_ItsSoftLoamySoil:
 	.string "C'est un sol meuble et fertile.$"
 
 BerryTree_Text_BerryGrowthStage_NoWailmerPail:
-	.string "One {STR_VAR_1} was planted here.$"
+	.string "Une {STR_VAR_1} a été plantée ici.$"
 
 BerryTree_Text_BerryGrowthStage1:
-	.string "One {STR_VAR_1} was planted here.\n"
-	.string "Want to water it with the Wailmer Pail?$"
+	.string "Une {STR_VAR_1} a été plantée ici.\n"
+	.string "L'arroser avec le Wailmerrosoir?$"
 
 BerryTree_Text_BerryGrowthStage2:
-	.string "{STR_VAR_1} has sprouted.\n"
-	.string "Want to water it with the Wailmer Pail?$"
+	.string "La {STR_VAR_1} a germé.\n"
+	.string "L'arroser avec le Wailmerrosoir?$"
 
 BerryTree_Text_BerryGrowthStage3:
-	.string "This {STR_VAR_1} plant is growing taller.\n"
-	.string "Want to water it with the Wailmer Pail?$"
+	.string "Le plant de {STR_VAR_1} grandit.\n"
+	.string "L'arroser avec le Wailmerrosoir?$"
 
 BerryTree_Text_BerryGrowthStage4:
-	.string "These {STR_VAR_1} flowers are\n"
-	.string "blooming {STR_VAR_2}. Want to water them?$"
+	.string "Les fleurs de {STR_VAR_1} sont\n"
+	.string "{STR_VAR_2}. Les arroser?$"
 
 BerryTree_Text_CareAdverbGreat:
 	.string "d'une beauté incomparable$"
@@ -216,4 +216,4 @@ BerryTree_Text_ExclamationPoint:
 	.string "!$"
 
 BerryTree_Text_BerryTreeSprouted:
-	.string "The berry tree suddenly sprouted!$"
+	.string "Le plant de Baie a soudain poussé!$"

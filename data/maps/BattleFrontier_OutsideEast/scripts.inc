@@ -256,9 +256,10 @@ BattleFrontier_OutsideEast_Text_RankingHallSign:
 	.string "meilleurs!”$"
 
 BattleFrontier_OutsideEast_Text_ExchangeCornerSign:
-	.string "Battle Point Exchange Service Corner\n"
-	.string "Exchange your Battle Points and\l"
-	.string "trade with other Trainers!$"
+	.string "Comptoir d'échange des Points de\n"
+	.string "Combat. Échangez vos Points de\l"
+	.string "Combat et échangez avec d'autres\l"
+	.string "Dresseurs!$"
 
 BattleFrontier_OutsideEast_Text_BattleTowerFeelsSpecial:
 	.string "Waouh!\n"

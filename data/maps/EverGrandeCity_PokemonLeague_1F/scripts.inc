@@ -18,12 +18,13 @@ EverGrandeCity_PokemonLeague_1F_AncientPower::
 	end
 
 EverGrandeCity_PokemonLeague_1F_AncientPower_Text:
-	.string "There are three Pokémon that\n"
-	.string "evolve using a certain Move.\p"
-	.string "They are Yanma, Piloswine and Tangela.\p"
-	.string "Now… the move… I don't remember\n"
-	.string "exactly… Something about an\l"
-	.string "Ancient Move…$"
+	.string "Il y a trois Pokémon qui évoluent\n"
+	.string "grâce à une certaine capacité.\p"
+	.string "Ce sont Yanma, Cochignon et\n"
+	.string "Saquedeneu.\p"
+	.string "Et la capacité… Je ne m'en souviens\n"
+	.string "plus très bien… Un truc avec\l"
+	.string "Antique…$"
 
 EverGrandeCity_PokemonLeague_1F_EventScript_GuardsBlockDoor::
 	setobjectxyperm LOCALID_GUARD_1, 9, 2

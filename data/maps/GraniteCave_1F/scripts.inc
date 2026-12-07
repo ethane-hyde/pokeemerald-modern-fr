@@ -32,10 +32,11 @@ GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
 	.string "Vas-y et bon courage!$"
 
 GraniteCave_1F_Text_ExplainFlash:
-	.string "You can use Flash if you have the HM in\n"
-	.string "the bag and a Pokémon who can learn it.\l"
-	.string "No need to teach it.\p"
-	.string "But, to use it, you need the Gym Badge\n"
-	.string "from Dewford's Pokémon Gym.\p"
-	.string "It lights up even the inky darkness\n"
-	.string "of caves.$"
+	.string "Tu peux utiliser Flash si tu as la CS\n"
+	.string "dans ton Sac et un Pokémon capable\l"
+	.string "de l'apprendre. Pas besoin de la\l"
+	.string "lui apprendre.\p"
+	.string "Mais pour l'utiliser, il te faut le\n"
+	.string "Badge de l'Arène de Myokara.\p"
+	.string "Elle éclaire même les grottes\n"
+	.string "les plus sombres.$"

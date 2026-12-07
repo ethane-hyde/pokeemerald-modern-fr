@@ -27,14 +27,15 @@ MauvilleCity_EventScript_MagnezoneEvo::
 	end
 
 MauvilleCity_EventScript_MagnezoneEvo_Text:
-	.string "Did you know that Magneton can\n"
-	.string "evolve? Do you know how?\p"
-	.string "I am really curious about this.\p"
-	.string "I heard it involves a ThunderStone,\n"
-	.string "but if you use it, nothing happens!\p"
-	.string "What do you mean I should check the\n"
-	.string "Evolution tab in the Pokédex?\p"
-	.string "I… I don't even have one yet…$"
+	.string "Tu savais que Magnéton peut\n"
+	.string "évoluer? Tu sais comment?\p"
+	.string "Ça m'intrigue vraiment.\p"
+	.string "Il paraît qu'il faut une Pierrefoudre,\n"
+	.string "mais quand on l'utilise, il ne se\l"
+	.string "passe rien!\p"
+	.string "Comment ça, je devrais regarder\n"
+	.string "l'onglet Évolution du Pokédex?\p"
+	.string "Je… Je n'en ai même pas encore…$"
 
 MauvilleCity_EventScript_MagnezoneEvo_Magneton::
 	lock
@@ -47,7 +48,7 @@ MauvilleCity_EventScript_MagnezoneEvo_Magneton::
 	end
 
 MauvilleCity_EventScript_MagnezoneEvo_Magneton_Text:
-	.string "Magneton: Magne! Ton!$"
+	.string "Magnéton: Magné! Ton!$"
 
 MauvilleCity_EventScript_Boy::
 	msgbox MauvilleCity_Text_NurseHurtMonBackToHealth, MSGBOX_NPC

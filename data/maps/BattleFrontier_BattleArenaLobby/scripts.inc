@@ -397,9 +397,9 @@ BattleFrontier_BattleArenaLobby_Text_OkayToSave:
 	.string "Combat, vous devez sauvegarder. OK?$"
 
 BattleFrontier_BattleArenaLobby_Text_WhichLevelMode:
-	.string "The Battle Arena offers two levels\n"
-	.string "of challenge, Normal and Hard.\l"
-	.string "Which is your choice?$"
+	.string "Le Dojo de Combat propose deux\n"
+	.string "niveaux: Normal et Difficile.\l"
+	.string "Que choisissez-vous?$"
 
 BattleFrontier_BattleArenaLobby_Text_SelectThreeMons:
 	.string "Veuillez choisir les trois Pokémon que\n"
@@ -418,16 +418,16 @@ BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLv50:
-	.string "My dear challenger!\p"
-	.string "You do not have the three Pokémon\n"
-	.string "required for entry.\p"
-	.string "To qualify, you must bring three\n"
-	.string "different kinds of Pokémon.\p"
-	.string "They also must not hold the same\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "When you have made your preparations,\n"
-	.string "please do return.$"
+	.string "Je regrette, cher Dresseur!\p"
+	.string "Vous n'avez pas trois Pokémon\n"
+	.string "aptes à participer.\p"
+	.string "Il vous faut trois Pokémon\n"
+	.string "différents pour participer.\p"
+	.string "Ils doivent aussi tenir des objets\n"
+	.string "différents.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "Revenez me voir quand vous aurez\n"
+	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleArenaLobby_Text_GuideYouToArena:
 	.string "Suivez-moi dans le Dojo de Combat.$"
@@ -451,20 +451,20 @@ BattleFrontier_BattleArenaLobby_Text_RecordAchievement:
 
 @ Unused
 BattleFrontier_BattleArenaLobby_Text_PresentYouWithPrize:
-	.string "In commemoration of your 7-win streak,\n"
-	.string "we present you with this prize.$"
+	.string "Pour célébrer vos 7 victoires\n"
+	.string "d'affilée, voici votre prix.$"
 
 @ Unused
 BattleFrontier_BattleArenaLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} reçoit le prix:\n"
 	.string "{STR_VAR_1}.$"
 
 @ Unused
 BattleFrontier_BattleArenaLobby_Text_BagFullReturnForPrize:
 	.string "Oh?\n"
-	.string "Your Bag seems to be full.\p"
-	.string "I urge you to clear space and\n"
-	.string "return for your prize.$"
+	.string "Votre Sac semble plein.\p"
+	.string "Faites-y de la place et revenez\n"
+	.string "chercher votre prix.$"
 
 BattleFrontier_BattleArenaLobby_Text_ThankYouWaitWhileSave:
 	.string "Merci d'avoir participé!\p"

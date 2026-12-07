@@ -668,30 +668,30 @@ BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell:
 @ Possibly replaced/superseded by the hard battle room, which is the same but the battle isnt optional
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_CareForBattleWillRestoreMons:
-	.string "Excuse me…\p"
-	.string "Would you care for a battle?\n"
-	.string "I'll restore your Pokémon if you win.$"
+	.string "Excusez-moi…\p"
+	.string "Voulez-vous combattre? Je soignerai\n"
+	.string "vos Pokémon si vous gagnez.$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_NowShallWe:
-	.string "Very well…\n"
-	.string "Now, shall we?$"
+	.string "Très bien…\n"
+	.string "Allons-y.$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_HowUnsportingOfYou:
-	.string "I see…\n"
-	.string "How unsporting of you…$"
+	.string "Je vois…\n"
+	.string "Quel manque de fair-play…$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised:
-	.string "Magnificent…\p"
-	.string "As promised, I shall restore your\n"
-	.string "Pokémon to full health.$"
+	.string "Magnifique…\p"
+	.string "Comme promis, je vais soigner\n"
+	.string "entièrement vos Pokémon.$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell2:
-	.string "The best of luck to you.\n"
-	.string "Farewell.$"
+	.string "Bonne chance à vous.\n"
+	.string "Adieu.$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WatchOut:
 	.string "Oh, non!\p"
@@ -832,11 +832,12 @@ BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo:
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons:
-	.string "I welcome you…\p"
-	.string "Giggle…\n"
-	.string "You should thank your lucky stars…\p"
-	.string "Since you have chosen this room,\n"
-	.string "all your Pokémon will be restored…$"
+	.string "Bienvenue…\p"
+	.string "Hi hi…\n"
+	.string "Vous pouvez remercier votre bonne\l"
+	.string "étoile…\p"
+	.string "Puisque vous avez choisi cette salle,\n"
+	.string "tous vos Pokémon seront soignés…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster:
 	.string "Je vais appeler la patronne…$"

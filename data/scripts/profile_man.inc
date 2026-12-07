@@ -162,6 +162,6 @@ ProfileMan_Text_FantasticProfile:
 @ Unused
 ProfileMan_Text_YouKnowSecretSaying:
 	.string "Oh?\n"
-	.string "You know the secret saying!\p"
-	.string "That means you're now a fellow member\n"
-	.string "of the Mystery Event Club!$"
+	.string "Tu connais la phrase secrète!\p"
+	.string "Tu fais donc partie du Club\n"
+	.string "Évènement Mystère!$"

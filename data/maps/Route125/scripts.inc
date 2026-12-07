@@ -27,14 +27,14 @@ Route125_FroslassEvo::
 	end
 
 Route125_FroslassEvo_Text:
-	.string "What happened to my cute little baby?\p"
-	.string "My Snorunt evolved into…\n"
-	.string "Something I didn't expect!\p"
-	.string "I wanted a Glalie, yet I got a\n"
-	.string "Froslass. How? She just evolved out\l"
-	.string "of nowhere, when we were training\l"
-	.string "during the Morning!\p"
-	.string "I want my baby back!$"
+	.string "Qu'est-il arrivé à mon petit bébé?\p"
+	.string "Mon Stalgamin a évolué en…\n"
+	.string "quelque chose d'inattendu!\p"
+	.string "Je voulais un Oniglali, et j'ai eu\n"
+	.string "une Momartik. Comment? Elle a\l"
+	.string "évolué d'un coup, pendant notre\l"
+	.string "entraînement du matin!\p"
+	.string "Je veux mon bébé!$"
 
 Route125_EventScript_Nolen::
 	trainerbattle_single TRAINER_NOLEN, Route125_Text_NolenIntro, Route125_Text_NolenDefeat

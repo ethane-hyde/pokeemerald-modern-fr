@@ -201,5 +201,5 @@ FarawayIsland_Interior_Text_TheFeelingOfBeingWatchedFaded:
 	.string "m'observe…$"
 
 Mew_Mewtwo_Unlocked_Text:
-	.string "A fierce roar shakes\n"
-	.string "the air around.$"
+	.string "Un rugissement féroce fait\n"
+	.string "vibrer l'air alentour.$"

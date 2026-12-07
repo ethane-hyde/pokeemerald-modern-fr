@@ -420,25 +420,25 @@ BattleFrontier_ReceptionGate_Text_LearnAboutWhat:
 	.string "des informations?$"
 
 BattleFrontier_ReceptionGate_Text_LevelModeInfo:
-	.string "All the challenges at the Battle\n"
-	.string "Frontier's facilities come in\l"
-	.string "two courses--Normal and Hard.$"
+	.string "Tous les défis de la Zone de Combat\n"
+	.string "proposent deux niveaux: Normal et\l"
+	.string "Difficile.$"
 
 BattleFrontier_ReceptionGate_Text_Level50Info:
-	.string "The Normal course is now open!\n"
-	.string "All Pokémon will be set to Lv. 50.\p"
-	.string "This course serves as the entry level\n"
-	.string "for battles at the Battle Frontier.\p"
-	.string "To begin, we hope you’ll challenge\n"
-	.string "this course.$"
+	.string "Le niveau Normal est ouvert!\n"
+	.string "Tous les Pokémon passent au niv. 50.\p"
+	.string "C'est le niveau d'initiation aux\n"
+	.string "combats de la Zone de Combat.\p"
+	.string "Pour commencer, nous vous\n"
+	.string "conseillons ce niveau.$"
 
 BattleFrontier_ReceptionGate_Text_OpenLevelInfo:
-	.string "The Hard course is now open!\n"
-	.string "All Pokémon will be set to Lv. 50.\p"
-	.string "This course offers a greater challenge\n"
-	.string "for experienced trainers.\p"
-	.string "We encourage you to enter this course\n"
-	.string "if you seek a true challenge!$"
+	.string "Le niveau Difficile est ouvert!\n"
+	.string "Tous les Pokémon passent au niv. 50.\p"
+	.string "Ce niveau propose un défi plus\n"
+	.string "corsé aux Dresseurs expérimentés.\p"
+	.string "Nous vous le conseillons si vous\n"
+	.string "cherchez un vrai défi!$"
 
 BattleFrontier_ReceptionGate_Text_MonEntryInfo:
 	.string "Presque tous les Pokémon peuvent\n"

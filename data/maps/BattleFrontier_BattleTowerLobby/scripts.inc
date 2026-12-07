@@ -930,7 +930,8 @@ BattleFrontier_BattleTowerLobby_EventScript_ExitRules::
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_DirectYouToBattleRoom:
-	.string "I'll direct you to your Battle Room now.$"
+	.string "Je vais vous conduire à votre\n"
+	.string "Salle de Combat.$"
 
 BattleFrontier_BattleTowerLobby_Text_DidntSaveBeforeQuitting:
 	.string "Je regrette!\p"
@@ -946,8 +947,8 @@ BattleFrontier_BattleTowerLobby_Text_CongratsBeatenSeven:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_EarnedFabulousPrize:
-	.string "For beating seven Trainers in a row,\n"
-	.string "you have earned this fabulous prize!\p"
+	.string "Pour avoir battu sept Dresseurs\n"
+	.string "d'affilée, vous gagnez ce superbe prix!\p"
 	.string "$"
 
 BattleFrontier_BattleTowerLobby_Text_ReceivedPrize:
@@ -956,9 +957,9 @@ BattleFrontier_BattleTowerLobby_Text_ReceivedPrize:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_BagFullMakeRoom:
-	.string "Oh, your Bag appears to be full.\p"
-	.string "Please make room in your Bag, then come\n"
-	.string "see me.$"
+	.string "Oh, votre Sac semble plein.\p"
+	.string "Faites-y de la place, puis revenez\n"
+	.string "me voir.$"
 
 BattleFrontier_BattleTowerLobby_Text_ThankYouForPlaying:
 	.string "Merci d'avoir participé!\p"
@@ -1042,35 +1043,35 @@ BattleFrontier_BattleTowerLobby_Text_CanLeaveUntilLossOrSevenWins:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_DoubleBattleRoomConstruction:
-	.string "Welcome to the Battle Tower\n"
-	.string "Double Battle Corner!\p"
-	.string "Unfortunately, the Battle Rooms\n"
-	.string "are still under construction.\p"
-	.string "Please come back when the work\n"
-	.string "is completed.$"
+	.string "Bienvenue à l'espace Combat Duo\n"
+	.string "de la Tour de Combat!\p"
+	.string "Malheureusement, les Salles de\n"
+	.string "Combat sont encore en travaux.\p"
+	.string "Revenez quand les travaux seront\n"
+	.string "terminés.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_MultiBattleRoomConstruction:
-	.string "Welcome to the Battle Tower\n"
-	.string "Multi Battle Corner!\p"
-	.string "Unfortunately, the Battle Rooms\n"
-	.string "are still under construction.\p"
-	.string "Please come back when the work\n"
-	.string "is completed.$"
+	.string "Bienvenue à l'espace Combat Multi\n"
+	.string "de la Tour de Combat!\p"
+	.string "Malheureusement, les Salles de\n"
+	.string "Combat sont encore en travaux.\p"
+	.string "Revenez quand les travaux seront\n"
+	.string "terminés.$"
 
 BattleFrontier_BattleTowerLobby_Text_LookForwardToAnotherChallenge:
 	.string "Nous avons hâte de vous revoir à\n"
 	.string "la Tour de Combat.$"
 
 BattleFrontier_BattleTowerLobby_Text_WhichLevelMode:
-	.string "The Battle Room offers two levels\n"
-	.string "of challenge, Normal and Hard.\l"
-	.string "Which is your choice?$"
+	.string "Cette Salle de Combat propose deux\n"
+	.string "niveaux: Normal et Difficile.\l"
+	.string "Que choisissez-vous?$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectMons:
-	.string "Please select the Pokémon you wish\n"
-	.string "to enter.$"
+	.string "Veuillez choisir les Pokémon que\n"
+	.string "vous souhaitez inscrire.$"
 
 BattleFrontier_BattleTowerLobby_Text_OkayToSaveBeforeEntering:
 	.string "Avant d'accéder à une Salle de Combat,\n"
@@ -1086,33 +1087,41 @@ BattleFrontier_BattleTowerLobby_Text_RecordLastMatch:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50:
-	.string "Excuse me!\p"
-	.string "You don't have {STR_VAR_2} eligible Pokémon.\p"
-	.string "You must have {STR_VAR_2} different Pokémon.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "Please come see me when you are ready.$"
+	.string "Je regrette!\p"
+	.string "Vous n'avez pas {STR_VAR_2} Pokémon\n"
+	.string "aptes à participer.\p"
+	.string "Il vous faut {STR_VAR_2} Pokémon\n"
+	.string "différents.\p"
+	.string "Ils doivent aussi tenir des objets\n"
+	.string "différents.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "Revenez me voir quand vous aurez\n"
+	.string "ce qu'il faut.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Excuse me!\p"
-	.string "You don't have {STR_VAR_2} eligible Pokémon.\p"
-	.string "You must have {STR_VAR_2} different Pokémon\n"
-	.string "to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "Please come see me when you are ready.$"
+	.string "Je regrette!\p"
+	.string "Vous n'avez pas {STR_VAR_2} Pokémon\n"
+	.string "aptes à participer.\p"
+	.string "Il vous faut {STR_VAR_2} Pokémon\n"
+	.string "différents pour participer.\p"
+	.string "Ils doivent aussi tenir des objets\n"
+	.string "différents.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "Revenez me voir quand vous aurez\n"
+	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Singles:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible Pokémon.\p"
-	.string "You must have three different Pokémon.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "Please come see me when you are ready.$"
+	.string "Je regrette!\p"
+	.string "Vous n'avez pas trois Pokémon\n"
+	.string "aptes à participer.\p"
+	.string "Il vous faut trois Pokémon\n"
+	.string "différents.\p"
+	.string "Ils doivent aussi tenir des objets\n"
+	.string "différents.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "Revenez me voir quand vous aurez\n"
+	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenSingles:
 	.string "Je regrette!\p"
@@ -1127,13 +1136,16 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenSingles:
 	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Doubles:
-	.string "Excuse me!\p"
-	.string "You don't have four eligible Pokémon.\p"
-	.string "You must have four different Pokémon.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "Please come see me when you are ready.$"
+	.string "Je regrette!\p"
+	.string "Vous n'avez pas quatre Pokémon\n"
+	.string "aptes à participer.\p"
+	.string "Il vous faut quatre Pokémon\n"
+	.string "différents.\p"
+	.string "Ils doivent aussi tenir des objets\n"
+	.string "différents.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "Revenez me voir quand vous aurez\n"
+	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenDoubles:
 	.string "Je regrette!\p"
@@ -1148,13 +1160,16 @@ BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenDoubles:
 	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Multis:
-	.string "Excuse me!\p"
-	.string "You don't have two eligible Pokémon.\p"
-	.string "You must have two different Pokémon.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "Please come see me when you are ready.$"
+	.string "Je regrette!\p"
+	.string "Vous n'avez pas deux Pokémon\n"
+	.string "aptes à participer.\p"
+	.string "Il vous faut deux Pokémon\n"
+	.string "différents.\p"
+	.string "Ils doivent aussi tenir des objets\n"
+	.string "différents.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "Revenez me voir quand vous aurez\n"
+	.string "ce qu'il faut.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenMultis:
 	.string "Je regrette!\p"
@@ -1306,11 +1321,11 @@ BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons2:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_ChoseSameMonAsFriend:
-	.string "You have chosen the same kind of\n"
-	.string "Pokémon as your friend.\p"
-	.string "Please choose two Pokémon different\n"
-	.string "from your friend's, match the level\l"
-	.string "you wish to enter, and register again.$"
+	.string "Vous avez choisi la même espèce de\n"
+	.string "Pokémon que votre ami.\p"
+	.string "Choisissez deux Pokémon différents\n"
+	.string "des siens, avec le niveau souhaité,\l"
+	.string "puis réinscrivez-vous.$"
 
 BattleFrontier_BattleTowerLobby_Text_LinkMultiOnlyForTwoPlayers:
 	.string "Les Salles DE Combat Multi LINK sont\n"
@@ -1330,17 +1345,17 @@ BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlMode:
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMon:
-	.string "Your friend has chosen a different\n"
-	.string "battle level.\p"
-	.string "Your friend has also selected\n"
-	.string "the Pokémon {STR_VAR_1}.$"
+	.string "Votre ami a choisi un autre niveau\n"
+	.string "de combat.\p"
+	.string "Votre ami a aussi choisi\n"
+	.string "le Pokémon {STR_VAR_1}.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMons:
-	.string "Your friend has chosen a different\n"
-	.string "battle level.\p"
-	.string "Your friend has also selected the\n"
-	.string "Pokémon {STR_VAR_1} and {STR_VAR_2}.$"
+	.string "Votre ami a choisi un autre niveau\n"
+	.string "de combat.\p"
+	.string "Votre ami a aussi choisi les\n"
+	.string "Pokémon {STR_VAR_1} et {STR_VAR_2}.$"
 
 BattleFrontier_BattleTowerLobby_Text_ChooseDifferentMonsMatchLvlMode:
 	.string "Choisissez deux Pokémon autres que\n"

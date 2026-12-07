@@ -152,5 +152,5 @@ Ho_Oh_Text:
 	.string "Gyyaaao!$"
 
 Ho_Oh_Legendaries_Text:
-	.string "Three unknown roars echoed\n"
-	.string "through Navel Rock.$"
+	.string "Trois rugissements inconnus\n"
+	.string "résonnent dans l'Île Nombril.$"

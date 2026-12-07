@@ -6,5 +6,5 @@ gText_PleaseComeAgain::
 	.string "À la prochaine!$"
 
 gText_PlayerWhatCanIDoForYou::
-	.string "{PLAYER}{STRING 5}, welcome!\p"
-	.string "What can I do for you?$"
+	.string "Bienvenue {PLAYER}{KUN}!\p"
+	.string "Que puis-je faire pour vous?$"

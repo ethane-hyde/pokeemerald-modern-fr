@@ -81,14 +81,15 @@ gText_ApprenticeRejectTeaching0::
 	.string "Je t'en supplie!$"
 
 gText_ApprenticeWhichLevelMode0::
-	.string "Oh, really? You will?\n"
-	.string "Awesome! Wicked! Awoooh!\p"
-	.string "Oh… I'm sorry…\n"
-	.string "I'm so happy, I'm crying…\p"
-	.string "Um… Then please tell me!\n"
-	.string "It's about the Battle Tower.\p"
-	.string "Which would be better for me: Normal\n"
-	.string "or Hard Level?$"
+	.string "Vraiment?\n"
+	.string "C'est vraiment super sympa\l"
+	.string "de ta part!\p"
+	.string "Oh… Je suis désolé…\n"
+	.string "Ce sont des larmes de joie…\p"
+	.string "Hum… J'ai une question\n"
+	.string "sur la Tour de Combat.\p"
+	.string "Qu'est-ce que je dois choisir:\n"
+	.string "Normal ou Difficile?$"
 
 gText_ApprenticeLevelModeThanks0::
 	.string "{STR_VAR_1}?\n"
@@ -115,11 +116,11 @@ gText_ApprenticeRejectTeaching1::
 	.string "Apprends-moi des trucs!$"
 
 gText_ApprenticeWhichLevelMode1::
-	.string "Yay! Great!\p"
-	.string "The first thing I wanted to ask you is\n"
-	.string "about the Battle Tower!\p"
-	.string "The Normal and Hard Rooms…\n"
-	.string "Which would be perfect for me?$"
+	.string "Génial!\p"
+	.string "Je vais commencer par une question\n"
+	.string "sur la Tour de Combat.\p"
+	.string "Tu crois que je devrais choisir\n"
+	.string "Normal ou plutôt Difficile?$"
 
 gText_ApprenticeLevelModeThanks1::
 	.string "{STR_VAR_1}? D'accord!\n"
@@ -143,12 +144,12 @@ gText_ApprenticeRejectTeaching2::
 	.string "Allez… Tu peux me conseiller?$"
 
 gText_ApprenticeWhichLevelMode2::
-	.string "Thank you!\n"
-	.string "Here's my first question right away!\p"
-	.string "The Battle Tower has two levels,\n"
-	.string "Normal and Hard, right?\p"
-	.string "Which level do you think is more\n"
-	.string "suitable for me?$"
+	.string "Merci!\n"
+	.string "Voici ma première question!\p"
+	.string "Dans la Tour de Combat, on peut\n"
+	.string "choisir entre Normal et Difficile…\p"
+	.string "Qu'est-ce que je devrais choisir,\n"
+	.string "d'après toi?$"
 
 gText_ApprenticeLevelModeThanks2::
 	.string "{STR_VAR_1}?\n"
@@ -192,15 +193,16 @@ gText_ApprenticeRejectTeaching3::
 	.string "quelques conseils?$"
 
 gText_ApprenticeWhichLevelMode3::
-	.string "Really? I can't believe it!\n"
-	.string "I can't believe you'll advise me!\l"
-	.string "I… I'm so happy…\p"
-	.string "What I want to ask you is really\n"
-	.string "trivial, but I can't decide…\p"
-	.string "At the Battle Tower, they let you\n"
-	.string "choose Normal or Hard Level.\p"
-	.string "Which course do you think even I may\n"
-	.string "have a chance at?$"
+	.string "Vraiment? C'est si gentil!\n"
+	.string "C'est le plus beau jour de ma vie!\l"
+	.string "Je suis si heureuse…\p"
+	.string "J'ai une question sur la Tour\n"
+	.string "de Combat…\p"
+	.string "C'est tout bête, mais je n'arrive\n"
+	.string "pas à choisir entre Normal et\l"
+	.string "Difficile.\p"
+	.string "Tu me conseilles quoi? Lequel est\n"
+	.string "à ma portée, d'après toi?$"
 
 gText_ApprenticeLevelModeThanks3::
 	.string "{STR_VAR_1}? D'accord!\n"
@@ -230,12 +232,12 @@ gText_ApprenticeRejectTeaching4::
 	.string "t'abaisser à me parler, c'est ça?$"
 
 gText_ApprenticeWhichLevelMode4::
-	.string "Okay, so there is this something.\n"
-	.string "I want you to decide it for me.\p"
-	.string "You know that the Battle Tower has\n"
-	.string "Normal and Hard Rooms?\p"
-	.string "Which do you think would be good\n"
-	.string "for me, {PLAYER}{KUN}?$"
+	.string "Bon, j'ai quelque chose à te demander.\n"
+	.string "Donne-moi ton avis.\p"
+	.string "Tu sais, la Tour de Combat propose\n"
+	.string "les niveaux Normal et Difficile.\p"
+	.string "Je ne sais pas quoi choisir, moi!\n"
+	.string "Tu me conseilles quoi, {PLAYER}{KUN}?$"
 
 gText_ApprenticeLevelModeThanks4::
 	.string "Tu me conseilles {STR_VAR_1}?\n"
@@ -267,13 +269,12 @@ gText_ApprenticeRejectTeaching5::
 	.string "Sincèrement, j'ai besoin de toi!$"
 
 gText_ApprenticeWhichLevelMode5::
-	.string "Thank you! That's more like it!\n"
-	.string "So, let's start with an easy one!\p"
-	.string "You know about the Battle Tower's\n"
-	.string "two courses, right?\l"
-	.string "You know, Normal and Hard Level.\p"
-	.string "Me being a busy guy, which one should\n"
-	.string "I gear up for?$"
+	.string "Merci!\n"
+	.string "Ton soutien me sera précieux!\p"
+	.string "Tu connais la Tour de Combat, non?\n"
+	.string "Il y a Normal et Difficile.\p"
+	.string "Je suis très occupé… Lequel me\n"
+	.string "conviendrait le mieux?$"
 
 gText_ApprenticeLevelModeThanks5::
 	.string "{STR_VAR_1}? C'est compris.\n"
@@ -301,16 +302,16 @@ gText_ApprenticeRejectTeaching6::
 	.string "Allez, tu me donnes un petit conseil?$"
 
 gText_ApprenticeWhichLevelMode6::
-	.string "Yay! I knew you'd have a big heart,\n"
-	.string "{PLAYER}!\p"
-	.string "What should I ask you first?\n"
-	.string "…Oh, I thought of something!\p"
-	.string "Drum roll, please!\n"
-	.string "The question I have is…\p"
-	.string "If I were to take a Battle Tower\n"
-	.string "challenge, which way should I go?\p"
-	.string "Normal or Hard?\n"
-	.string "Which suits me more?$"
+	.string "Youpi! Je savais que tu avais un\n"
+	.string "cœur gros comme ça, {PLAYER}!\p"
+	.string "Que vais-je bien pouvoir te demander…\n"
+	.string "Ça y est, je sais!\p"
+	.string "Roulement de tambour!\n"
+	.string "Voici ma question.\p"
+	.string "Je veux me battre dans la Tour de\n"
+	.string "Combat. Que me conseilles-tu?\p"
+	.string "Normal ou Difficile?\n"
+	.string "Lequel est le mieux pour moi?$"
 
 gText_ApprenticeLevelModeThanks6::
 	.string "Ah, oui? {STR_VAR_1}, tu penses?\n"
@@ -343,14 +344,15 @@ gText_ApprenticeRejectTeaching7::
 	.string "de me prendre comme apprentie!$"
 
 gText_ApprenticeWhichLevelMode7::
-	.string "Oh… I'm delighted!\p"
-	.string "I don't wish to waste your time,\n"
-	.string "so please advise me on this.\p"
-	.string "I plan to take a Battle Tower\n"
-	.string "challenge soon.\p"
-	.string "However, there are two levels…\p"
-	.string "Which would be most suitable for me?\n"
-	.string "Normal or Hard?$"
+	.string "Oh! Ça me fait plaisir!\p"
+	.string "Je ne veux pas te faire perdre ton\n"
+	.string "temps, donc je me dépêche.\p"
+	.string "J'ai prévu de relever le défi de la\n"
+	.string "Tour de Combat très bientôt.\p"
+	.string "Mais il y a deux niveaux et je ne sais\n"
+	.string "pas lequel choisir…\p"
+	.string "Lequel me conseilles-tu?\n"
+	.string "Normal ou Difficile?$"
 
 gText_ApprenticeLevelModeThanks7::
 	.string "Tu me conseilles {STR_VAR_1}?\n"
@@ -381,13 +383,13 @@ gText_ApprenticeRejectTeaching8::
 	.string "Accorde-moi ton aide!$"
 
 gText_ApprenticeWhichLevelMode8::
-	.string "Hieeeeh! {PLAYER} said yes!\n"
-	.string "{PLAYER} said yes!\p"
-	.string "I won't be able to sleep tonight…\n"
-	.string "Thank you ever so much!\p"
-	.string "Then, here's my question!\p"
-	.string "At the Battle Tower, what is right\n"
-	.string "for me, Normal or Hard?$"
+	.string "Ouiiiii! {PLAYER} a dit oui!\n"
+	.string "{PLAYER} a dit oui!\p"
+	.string "Je ne vais pas en dormir de la nuit…\n"
+	.string "Merci! Merci!!!\p"
+	.string "Bon, j'ai une question à te poser!\p"
+	.string "Dans la Tour de Combat, je dois\n"
+	.string "choisir Normal ou Difficile?$"
 
 gText_ApprenticeLevelModeThanks8::
 	.string "{STR_VAR_1}, d'accord! Je choisirai\n"
@@ -415,12 +417,12 @@ gText_ApprenticeRejectTeaching9::
 	.string "S'il te plaît, ce serait un tel honneur!$"
 
 gText_ApprenticeWhichLevelMode9::
-	.string "Oh, yeah! That's a solid reply!\n"
-	.string "Excellent, I might add!\p"
-	.string "So how about a first piece of advice\n"
-	.string "on the Battle Tower?\p"
-	.string "If I were to go, what would be better?\n"
-	.string "Normal or Hard?$"
+	.string "Oui, excellente réponse!\n"
+	.string "Ça me fait sacrément plaisir!\p"
+	.string "Si on commençait par un conseil sur\n"
+	.string "la Tour de Combat?\p"
+	.string "Qu'est-ce que tu me conseillerais:\n"
+	.string "Normal ou Difficile?$"
 
 gText_ApprenticeLevelModeThanks9::
 	.string "Oh, {STR_VAR_1}!\n"
@@ -452,15 +454,15 @@ gText_ApprenticeRejectTeaching10::
 	.string "Tu verras, on va bien rigoler!$"
 
 gText_ApprenticeWhichLevelMode10::
-	.string "Yippee!\n"
-	.string "I'll buy you a boat for that!\p"
-	.string "Of course I'm lying again!\n"
-	.string "But… Thank you, master!\p"
-	.string "You know how there's Normal and\n"
-	.string "Hard Level at the Battle Tower?\p"
-	.string "I'm having trouble deciding which\n"
-	.string "level I should challenge…\p"
-	.string "Can you decide for me, master?$"
+	.string "Youpi! Pour te remercier, je vais\n"
+	.string "t'offrir un bateau!\p"
+	.string "Bien sûr, je rigole!\n"
+	.string "Je te remercie, en tout cas…\p"
+	.string "Tu sais, il y a Normal et Difficile\n"
+	.string "dans la Tour de Combat.\p"
+	.string "Entre les deux, mon cœur balance…\n"
+	.string "Lequel tu me recommandes?\p"
+	.string "Je suivrai ton conseil.$"
 
 gText_ApprenticeLevelModeThanks10::
 	.string "{STR_VAR_1}? Merci, je vais choisir\n"
@@ -495,14 +497,14 @@ gText_ApprenticeRejectTeaching11::
 	.string "Accepte, s'il te plaît!$"
 
 gText_ApprenticeWhichLevelMode11::
-	.string "That's it!\n"
-	.string "{PLAYER}, you've got the spirit!\p"
-	.string "So here's my first question\n"
-	.string "that begs your suggestion!\p"
-	.string "It's about the Battle Tower,\n"
-	.string "and it hinges on my power!\p"
-	.string "Normal and Hard Level there be,\n"
-	.string "which is the one that's good for me?$"
+	.string "Oui!\n"
+	.string "{PLAYER} a dit oui!\p"
+	.string "Voici une question. Je suis ouvert\n"
+	.string "à toute suggestion!\p"
+	.string "C'est à propos de la Tour de Combat.\n"
+	.string "Disons que j'ai l'embarras du choix!\p"
+	.string "Normal ou Difficile?\n"
+	.string "Que me conseilles-tu de choisir?$"
 
 gText_ApprenticeLevelModeThanks11::
 	.string "{STR_VAR_1}, tu dis?\n"
@@ -567,12 +569,13 @@ gText_ApprenticeRejectTeaching13::
 	.string "conseil… S'il te plaît!$"
 
 gText_ApprenticeWhichLevelMode13::
-	.string "Thank you. Mighty good of you!\n"
-	.string "…Cough! Cough!\p"
-	.string "Oogh, I have to toughen up quick…\p"
-	.string "I'll be heading off to the Battle Tower\n"
-	.string "right away, but what would be better\l"
-	.string "for me? Normal or Hard?$"
+	.string "Merci!\n"
+	.string "Oh là là, je tousse…\p"
+	.string "Il faut vite que je retrouve la\n"
+	.string "forme…\p"
+	.string "Je vais relever le défi de la Tour\n"
+	.string "de Combat. Tu penses que je devrais\l"
+	.string "choisir Normal ou Difficile?$"
 
 gText_ApprenticeLevelModeThanks13::
 	.string "D'accord, je vais choisir {STR_VAR_1}.\n"
@@ -643,13 +646,13 @@ gText_ApprenticeRejectTeaching15::
 	.string "Puis-je être ton apprenti?$"
 
 gText_ApprenticeWhichLevelMode15::
-	.string "You really are accepting me?\n"
-	.string "I don't wish to celebrate prematurely.\p"
-	.string "If it is true, I apologize.\n"
-	.string "But now, I need your advice.\p"
-	.string "If I were to enter the Battle Tower,\n"
-	.string "what would be worthy of me?\l"
-	.string "Normal or Hard?$"
+	.string "C'est vrai? J'en suis tout à fait\n"
+	.string "ravi!\p"
+	.string "Tu ne sais pas ce que ça représente\n"
+	.string "pour moi… J'ai besoin d'un conseil.\p"
+	.string "Dans la Tour de Combat, que me\n"
+	.string "conseilles-tu de choisir?\l"
+	.string "Normal ou Difficile?$"
 
 gText_ApprenticeLevelModeThanks15::
 	.string "{STR_VAR_1}?\n"

@@ -257,16 +257,16 @@ FortreeCity_Gym_Text_ReceivedFeatherBadge:
 	.string "de la part d'Alizée.$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
-	.string "With the Feather Badge, all Pokémon up\n"
-	.string "to Lv 70, even those received through\l"
-	.string "trades, will obey your every command.\p"
-	.string "You will also be able to use\n"
-	.string "the HM move Fly outside of battle,\p"
-	.string "even if the Pokémon does not know it.\p"
-	.string "The only requirement is that the\n"
-	.string "Pokémon has to be a Flying Type.\p"
-	.string "And this…\n"
-	.string "This is a gift from me.$"
+	.string "Avec le Badge Plume, tous les\n"
+	.string "Pokémon jusqu'au niveau 70, même\l"
+	.string "ceux reçus par échange, t'obéiront.\p"
+	.string "Tu pourras aussi utiliser la CS Vol\n"
+	.string "en dehors des combats,\p"
+	.string "même si le Pokémon ne la connaît pas.\p"
+	.string "La seule condition: le Pokémon doit\n"
+	.string "être de type Vol.\p"
+	.string "Et ceci…\n"
+	.string "C'est un cadeau de ma part.$"
 
 FortreeCity_Gym_Text_ExplainAerialAce:
 	.string "La CT40 contient Aéropique.\p"

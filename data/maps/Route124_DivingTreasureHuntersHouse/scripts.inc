@@ -11,10 +11,10 @@ Route124_DivingTreasureHuntersHouse_TogekissEvo::
 	end
 
 Route124_DivingTreasureHuntersHouse_TogekissEvo_Text:
-	.string "There's one Pokémon that evolves\n"
-	.string "Holding a Heart Scale during day.\p"
-	.string "That Pokémon is Togetic!\n"
-	.string "I wish I had one…$"
+	.string "Il y a un Pokémon qui évolue en\n"
+	.string "tenant une Écaille Cœur le jour.\p"
+	.string "Ce Pokémon, c'est Togetic!\n"
+	.string "J'aimerais tant en avoir un…$"
 
 Route124_DivingTreasureHuntersHouse_EventScript_TreasureHunter::
 	lock
@@ -337,11 +337,11 @@ Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind:
 	.string "Si tu changes d'avis, reviens me voir.$"
 
 Route124_DivingTreasureHuntersHouse_Text_ShardTradeBoard:
-	.string "{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\n"
-	.string "{CLEAR_TO 0x0f}Red Shard{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x7b}Fire Stone{CLEAR_TO 0xc8}\p"
-	.string "{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\n"
-	.string "{CLEAR_TO 0x06}Yellow Shard{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x73}ThunderStone{CLEAR_TO 0xc8}\p"
-	.string "{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\n"
-	.string "{CLEAR_TO 0x0c}Blue Shard{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x79}Water Stone{CLEAR_TO 0xc8}\p"
-	.string "{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\n"
-	.string "{CLEAR_TO 0x08}Green Shard{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x7b}Leaf Stone$"
+	.string "{CLEAR_TO 2}Objet recherché{CLEAR_TO 112}Objet proposé\n"
+	.string "{CLEAR_TO 10}Tesson Rouge{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 120}Pierre Feu{CLEAR_TO 200}\p"
+	.string "{CLEAR_TO 2}Objet recherché{CLEAR_TO 112}Objet proposé\n"
+	.string "{CLEAR_TO 9}Tesson Jaune{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 113}Pierrefoudre{CLEAR_TO 200}\p"
+	.string "{CLEAR_TO 2}Objet recherché{CLEAR_TO 112}Objet proposé\n"
+	.string "{CLEAR_TO 12}Tesson Bleu{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 120}Pierre Eau{CLEAR_TO 200}\p"
+	.string "{CLEAR_TO 2}Objet recherché{CLEAR_TO 112}Objet proposé\n"
+	.string "{CLEAR_TO 12}Tesson Vert{CLEAR_TO 89}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 113}Pierreplante$"

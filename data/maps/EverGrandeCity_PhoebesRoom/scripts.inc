@@ -95,26 +95,27 @@ EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
 	.string "des dommages à mes Pokémon!$"
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech_DoublesOrSingles:
-	.string "Ahahaha! It's you again!\p"
-	.string "I'm Phoebe of the Elite Four.\n"
-	.string "The bond I developed with my Pokémon\l"
-	.string "has grown even stronger!\p"
-	.string "You may choose between having a\n"
-	.string "Double Battle or a Single Battle.\l"
-	.string "Which one will you choose?$"
+	.string "Ahahaha! Encore toi!\p"
+	.string "Je suis Spectra du Conseil 4.\n"
+	.string "Le lien qui m'unit à mes Pokémon\l"
+	.string "est devenu encore plus fort!\p"
+	.string "Tu peux choisir entre un Combat\n"
+	.string "Duo et un Combat Solo.\l"
+	.string "Lequel choisis-tu?$"
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech2:
-	.string "Just try and see if you can even\n"
-	.string "inflict damage on my Pokémon.\p"
-	.string "Because it won't be like last time!$"
+	.string "Essaie un peu d'infliger des dégâts\n"
+	.string "à mes Pokémon, pour voir.\p"
+	.string "Parce que ce ne sera pas comme\n"
+	.string "la dernière fois!$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
 	.string "Oh, non!\n"
 	.string "J'ai lancé le défi et j'ai perdu…$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat2:
-	.string "Oh, darn…\n"
-	.string "It happened again.$"
+	.string "Oh, zut…\n"
+	.string "Ça s'est encore produit.$"
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
 	.string "Toi aussi, un lien fort t'unit\n"

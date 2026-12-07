@@ -26,32 +26,33 @@ MossdeepCity_EventScript_Evo::
 	end
 
 MossdeepCity_EventScript_Evo_Text:
-	.string "The Pokémon Eevee evolves in\n"
-	.string "many different ways.\p"
-	.string "Using a Thunder Stone, Fire Stone,\n"
-	.string "Water Stone… Just like, to name a\l"
-	.string "few, Electabuzz and Magmar.\p"
-	.string "They also evolve with Stones.$"
+	.string "Le Pokémon Évoli peut évoluer\n"
+	.string "de bien des manières.\p"
+	.string "Avec une Pierrefoudre, une Pierre\n"
+	.string "Feu, une Pierre Eau… Comme Élektek\l"
+	.string "et Magmar, pour n'en citer que deux.\p"
+	.string "Eux aussi évoluent avec des Pierres.$"
 
 MossdeepCity_EventScript_Evo2::
 	msgbox MossdeepCity_EventScript_Evo2_Text, MSGBOX_NPC
 	end
 
 MossdeepCity_EventScript_Evo2_Text:
-	.string "My wife loves the Pokémon Eevee.\p"
-	.string "She knows all the ways they can\n"
-	.string "evolve. Like, when holding a Water\l"
-	.string "Stone, or a Leaf Stone.\p"
-	.string "Yes, holding it! Not using it!\n"
-	.string "Did you know about it? I didn't.\p"
-	.string "Or being happy during day or night.\p"
-	.string "Or being cute whilst using a\n"
-	.string "Fairy Type move!\p"
+	.string "Ma femme adore le Pokémon Évoli.\p"
+	.string "Elle connaît toutes ses évolutions.\n"
+	.string "Par exemple, en tenant une Pierre\l"
+	.string "Eau ou une Pierreplante.\p"
+	.string "Oui, en la tenant! Pas en l'utilisant!\n"
+	.string "Tu le savais? Moi, non.\p"
+	.string "Ou en étant heureux le jour\n"
+	.string "ou la nuit.\p"
+	.string "Ou en étant mignon tout en\n"
+	.string "utilisant une capacité Fée!\p"
 	.string "…\p"
-	.string "Do you know where can I find\n"
-	.string "an Eevee in the wild?\p"
-	.string "Maybe I should capture one for her.\n"
-	.string "She's gonna love it!$"
+	.string "Tu sais où je peux trouver\n"
+	.string "un Évoli sauvage?\p"
+	.string "Je devrais peut-être en capturer\n"
+	.string "un pour elle. Elle va adorer!$"
 
 MossdeepCity_EventScript_PokefanF::
 	lock
@@ -193,14 +194,14 @@ MossdeepCity_EventScript_JirachiMoves4:
 	step_end
 
 MossdeepCity_Text_ItsAWhiteRock2:
-	.string "Something…\p"
+	.string "Quelque chose…\p"
 	.string "…\p"
-	.string "Something is moving…\n"
+	.string "Quelque chose bouge…\n"
 	.string "…$"
 
 MossdeepCity_Text_ItsAWhiteRock3:
-	.string "Something jumped you from\n"
-	.string "behind the white rock!$"
+	.string "Quelque chose a surgi de derrière\n"
+	.string "la pierre blanche!$"
 
 MossdeepCity_EventScript_GymSign::
 	msgbox MossdeepCity_Text_GymSign, MSGBOX_SIGN
@@ -536,11 +537,12 @@ MossdeepCity_Text_SpecialSpaceCenterRock:
 	.string "fontaine pour que mon vœu se réalise.$"
 
 MossdeepCity_Text_SpecialSpaceCenterRock2:
-	.string "What was that? That wasn't my wish!$"
+	.string "C'était quoi, ça? Ce n'était pas\n"
+	.string "mon vœu!$"
 
 MossdeepCity_Text_ItsAWhiteRock:
-	.string "It's a white rock.\p"
-	.string "It emanates a mysterious energy…$"
+	.string "C'est une pierre blanche.\p"
+	.string "Elle dégage une énergie mystérieuse…$"
 
 MossdeepCity_Text_GymSign:
 	.string "Arène Pokémon d'Algatia\n"

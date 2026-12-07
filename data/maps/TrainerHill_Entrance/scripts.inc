@@ -246,19 +246,21 @@ TrainerHill_Entrance_EventScript_ManTrainerHillClosed2::
 	end
 
 TrainerHill_Entrance_Text_HereToGetMoney:
-    .string "I'm here to make some cash!\n"
-    .string "Why? Because every time you reach\l"
-    .string "the top, you get a money reward!\p"
-    .string "I wonder when they'll finally open.\n"
-    .string "I can't wait!$"
+	.string "Je suis là pour me faire des sous!\n"
+	.string "Pourquoi? Parce qu'à chaque fois\l"
+	.string "qu'on atteint le sommet, on gagne\l"
+	.string "de l'argent!\p"
+	.string "Je me demande quand ça va enfin\n"
+	.string "ouvrir. J'ai trop hâte!$"
 
 TrainerHill_Entrance_Text_Money:
-    .string "Every time you reach the top,\n"
-    .string "you earn some money.\p"
-    .string "I heard you can win up to 1.000.000¥\n"
-    .string "if you finish within ten minutes!\p"
-    .string "But if it takes longer, the reward\n"
-    .string "will be reduced…$"
+	.string "À chaque fois que tu atteins le\n"
+	.string "sommet, tu gagnes de l'argent.\p"
+	.string "Il paraît qu'on peut gagner jusqu'à\n"
+	.string "1.000.000¥ en finissant en moins\l"
+	.string "de dix minutes!\p"
+	.string "Mais si ça prend plus de temps,\n"
+	.string "la récompense diminue…$"
 
 TrainerHill_Entrance_EventScript_Girl::
 	goto_if_unset FLAG_SYS_GAME_CLEAR, TrainerHill_Entrance_EventScript_GirlTrainerHillClosed
@@ -402,10 +404,10 @@ TrainerHill_Entrance_Text_ExplainTrainerHill:
 
 @ Unused
 TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon:
-	.string "Oh, I'm sorry, but you appear to have\n"
-	.string "only one Pokémon with you.\p"
-	.string "You will need at least two Pokémon\n"
-	.string "to enter this event.$"
+	.string "Oh, je suis désolée, mais vous\n"
+	.string "semblez n'avoir qu'un seul Pokémon.\p"
+	.string "Il vous faut au moins deux Pokémon\n"
+	.string "pour participer.$"
 
 TrainerHill_Roof_Text_YouFinallyCameBravo:
 	.string "Hum! Hum!\p"
@@ -424,15 +426,15 @@ TrainerHill_Roof_Text_YouFinallyCameBravo:
 	.string "combats pour arriver ici! Bravo!$"
 
 TrainerHill_Roof_Text_HaveTheMostMarvelousGift:
-	.string "For a marvelous someone like you,\n"
-	.string "I have the most marvelous gift,\l"
-	.string "20 Battle Points, and some money\l"
-	.string "for your effort!$"
+	.string "Pour quelqu'un d'aussi formidable\n"
+	.string "que toi, j'ai un cadeau formidable:\l"
+	.string "20 Points de Combat, et un peu\l"
+	.string "d'argent pour tes efforts!$"
 
 TrainerHill_Roof_Text_HaveTheMostMarvelousGift_NoBP:
-	.string "For a marvelous someone like you,\n"
-	.string "I have the most marvelous gift,\l"
-	.string "plus some money for your effort!$"
+	.string "Pour quelqu'un d'aussi formidable\n"
+	.string "que toi, j'ai un cadeau formidable,\l"
+	.string "et un peu d'argent pour tes efforts!$"
 
 TrainerHill_Roof_Text_FullUpBeBackLaterForThis:
 	.string "Oh? Ton Sac est carrément plein.\n"
@@ -459,10 +461,11 @@ TrainerHill_Roof_Text_ArriveZippierNextTime:
 
 @ Unused
 TrainerHill_Roof_Text_BuiltTrainerHillToFindPartner:
-	.string "I had the Trainer Hill built for but\n"
-	.string "one reason and one only!\p"
-	.string "To find the most suitable partner\n"
-	.string "with whom I may form a tag team!$"
+	.string "J'ai fait construire la Tour\n"
+	.string "Dresseurs pour une seule et\l"
+	.string "unique raison!\p"
+	.string "Trouver le partenaire idéal avec\n"
+	.string "qui faire équipe!$"
 
 TrainerHill_Entrance_Text_ChallengeTime:
 	.string "{STR_VAR_1} min {STR_VAR_2},{STR_VAR_3} s$"

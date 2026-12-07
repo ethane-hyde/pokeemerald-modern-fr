@@ -105,9 +105,9 @@ Route123_BerryMastersHouse_Text_YoureDeservingOfBerry:
 	.string "Je te donne celle qui te revient!$"
 
 Route123_BerryMastersHouse_Text_YoureDeservingOfMulch:
-	.string "Growth Mulch can be used to grow any\n"
-	.string "Berry tree instantly. Try using it\l"
-	.string "on today's Berry!$"
+	.string "Le Fertipousse fait pousser\n"
+	.string "instantanément n'importe quelle\l"
+	.string "Baie. Essaie-le sur la Baie du jour!$"
 
 Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother:
 	.string "Pourquoi être radin?\n"

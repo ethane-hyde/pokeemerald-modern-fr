@@ -25,13 +25,13 @@ EventScript_PkmnCenterNurse_WTHasBeenEnabledExplain::
 	end
 
 EventScript_PkmnCenterNurse_WTHasBeenEnabledExplain_Text:
-	.string "Hello, and welcome to\n"
-	.string "the Pokémon Center.\p"
-	.string "We are proud to announce that\n"
-	.string "the Wondertrade System is now\l"
-	.string "operational.\p"
-	.string "Please be sure to visit the\n"
-	.string "basement floor of the Pokécenter!$"
+	.string "Bonjour, et bienvenue au\n"
+	.string "Centre Pokémon.\p"
+	.string "Nous avons le plaisir de vous\n"
+	.string "annoncer que le système d'Échange\l"
+	.string "Miracle est désormais opérationnel.\p"
+	.string "Rendez-vous au sous-sol du\n"
+	.string "Centre Pokémon!$"
 
 EventScript_PkmnCenterNurse_Goodbye::
 	message gText_WeHopeToSeeYouAgain

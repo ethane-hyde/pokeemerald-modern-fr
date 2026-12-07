@@ -306,20 +306,21 @@ BattleFrontier_BattlePikeLobby_Text_LookForwardToSeeingYou:
 	.string "avec impatience.$"
 
 BattleFrontier_BattlePikeLobby_Text_WhichChallengeMode:
-	.string "You have the choice of two courses,\n"
-	.string "Normal and Hard.\l"
-	.string "Which will you challenge?$"
+	.string "Vous avez le choix entre deux\n"
+	.string "niveaux: Normal et Difficile.\l"
+	.string "Lequel choisissez-vous?$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50:
-	.string "I beg your pardon, but…\p"
-	.string "You do not have three eligible\n"
-	.string "Pokémon for the Battle Choice event.\p"
-	.string "You must have three different Pokémon.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1} ineligible.\p"
-	.string "Please come see me when\n"
-	.string "you are ready…$"
+	.string "Je regrette…\p"
+	.string "Vous n'avez pas trois Pokémon\n"
+	.string "aptes à participer au Combat Hasard.\p"
+	.string "Il vous faut trois Pokémon\n"
+	.string "différents.\p"
+	.string "Ils doivent aussi tenir des objets\n"
+	.string "différents.\p"
+	.string "Les Œufs{STR_VAR_1} inaptes au combat.\p"
+	.string "Revenez me voir quand vous aurez\n"
+	.string "ce qu'il faut…$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen:
 	.string "Je regrette…\p"
@@ -361,16 +362,16 @@ BattleFrontier_BattlePikeLobby_Text_ShallRecordResults:
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints2:
-	.string "To commemorate your completion of\n"
-	.string "the Battle Choice challenge, we award\l"
-	.string "you these Battle Point(s)…$"
+	.string "Pour célébrer la réussite de votre\n"
+	.string "défi Combat Hasard, voici ces\l"
+	.string "Points de Combat…$"
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_ReachedBattlePointLimit:
-	.string "You appear to have reached the limit\n"
-	.string "for Battle Points…\p"
-	.string "Please exchange some Battle Points\n"
-	.string "for prizes, then return…$"
+	.string "Vous semblez avoir atteint la limite\n"
+	.string "de Points de Combat…\p"
+	.string "Échangez quelques Points de Combat\n"
+	.string "contre des lots, puis revenez…$"
 
 BattleFrontier_BattlePikeLobby_Text_FailedToSaveBeforeQuitting:
 	.string "Je regrette…\p"
@@ -406,11 +407,11 @@ BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere:
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose:
-	.string "What is this weird place?\n"
-	.string "I can't figure it out at all!\p"
-	.string "I've taken the challenge a bunch\n"
-	.string "of times, but all I ever do is run into\l"
-	.string "Trainers whichever path I choose.$"
+	.string "C'est quoi, cet endroit bizarre?\n"
+	.string "Je n'y comprends rien!\p"
+	.string "J'ai tenté le défi plein de fois, mais\n"
+	.string "je tombe toujours sur des Dresseurs,\l"
+	.string "quel que soit le chemin choisi.$"
 
 BattleFrontier_BattlePikeLobby_Text_RulesAreListed:
 	.string "Règles du Combat Hasard.$"

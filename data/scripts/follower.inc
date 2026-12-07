@@ -1,14 +1,18 @@
 gText_FollowerLovesYou::
-  .string "{STR_VAR_1} is regarding you with\nadoration!$"
+	.string "{STR_VAR_1} vous regarde avec\n"
+	.string "adoration!$"
 
 gText_FollowerLostInThought::
-	.string "{STR_VAR_1} seems lost in thought.$"
+	.string "{STR_VAR_1} semble perdu dans\n"
+	.string "ses pensées.$"
 
 gText_FollowerDefault::
-	.string "ERROR 404: Script not found.$"
+	.string "Erreur 404: script introuvable.$"
 
 gText_WantsToFly::
-	.string "{STR_VAR_1} looks up at the\nsky restlessly.\pWould you like to use FLY?$"
+	.string "{STR_VAR_1} regarde le ciel,\n"
+	.string "impatient.\p"
+	.string "Voulez-vous utiliser Vol?$"
 
 .macro playfirstmoncry
 callfunc ScrFunc_playfirstmoncry

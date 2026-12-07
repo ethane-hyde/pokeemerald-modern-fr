@@ -60,7 +60,7 @@ Roulette_Text_BoardWillBeCleared::
 
 @ Unused
 Roulette_Text_YouDontHaveACoinCase::
-	.string "You don't have a Coin Case.$"
+	.string "Vous n'avez pas de Boîte Jetons.$"
 
 Roulette_Text_CoinCaseIsFull::
 	.string "Votre Boîte Jetons est pleine! On peut\n"

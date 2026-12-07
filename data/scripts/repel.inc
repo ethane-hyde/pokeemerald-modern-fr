@@ -27,5 +27,5 @@ Text_RepelWoreOff:
 	.string "L'effet de Repousse se dissipe…$"
 
 Text_RepelWoreOff_UseAnother:
-	.string "Repel's effect wore off…\n"
-	.string "Use another?$"
+	.string "L'effet du Repousse s'est dissipé…\n"
+	.string "En utiliser un autre?$"

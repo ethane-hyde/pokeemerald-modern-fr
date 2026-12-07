@@ -442,5 +442,5 @@ Route120_Text_RouteSign121:
 	.string "{LEFT_ARROW} Route 120$"
 
 Route120_Text_RegiDoorsOpened:
-	.string "That giant rock… Has an entrance!\n"
-	.string "But now I'm too scared to go in...$"
+	.string "Ce rocher géant… Il a une entrée!\n"
+	.string "Mais j'ai trop peur d'y aller…$"

@@ -449,7 +449,7 @@ BattleFrontier_ExchangeServiceCorner_EventScript_Girl::
 	end
 
 BattleFrontier_ExchangeServiceCorner_Text_YouAlreadyHaveThis:
-	.string "You already have this item.$"
+	.string "Vous avez déjà cet objet.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
 	.string "Bonjour! Vous êtes au Service\n"
@@ -460,7 +460,7 @@ BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
 
 @ Unused
 BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize:
-	.string "Please choose a prize from this list.$"
+	.string "Choisissez un prix dans cette liste.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmKissPoster:
 	.string "Vous avez choisi le prix Poster Baiser.\n"
@@ -523,28 +523,28 @@ BattleFrontier_ExchangeServiceCorner_Text_ConfirmBlastoiseDoll:
 	.string "Tortank. C'est bien cela?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmEonTicket:
-	.string "You've chosen the Eon Ticket.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi le Passe Éon.\n"
+	.string "C'est bien ça?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmMysticTicket:
-	.string "You've chosen the Mystic\n"
-	.string "Ticket. Is that correct?$"
+	.string "Vous avez choisi le Ticket Mystik.\n"
+	.string "C'est bien ça?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmAuroraTicket:
-	.string "You've chosen the Aurora\n"
-	.string "Ticket Is that correct?$"
+	.string "Vous avez choisi le Ticket Aurora.\n"
+	.string "C'est bien ça?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmOldMap:
-	.string "You've chosen the Old Map.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi la Vieillecarte.\n"
+	.string "C'est bien ça?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmBrace:
-	.string "You've chosen the Macho\n"
-	.string "Brace. Is that correct?$"
+	.string "Vous avez choisi le Bracelet Macho.\n"
+	.string "C'est bien ça?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmUpgrade:
-	.string "You've chosen the Up Grade.\n"
-	.string "Is that correct?$"
+	.string "Vous avez choisi l'Ameliorator.\n"
+	.string "C'est bien ça?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmBrightpowder:
 	.string "Vous avez choisi le prix Poudreclaire.\n"
@@ -683,27 +683,28 @@ BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
 	.string "A poser sur un support.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
-	.string "A strange ticket that will get\n"
-	.string "you to an abandoned island.$"
+	.string "Un étrange ticket qui mène\n"
+	.string "à une île abandonnée.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
-	.string "A strange ticket that will get\n"
-	.string "you to an abandoned island.$"
+	.string "Un étrange ticket qui mène\n"
+	.string "à une île abandonnée.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
-	.string "A strange ticket that will get\n"
-	.string "you to an abandoned island.$"
+	.string "Un étrange ticket qui mène\n"
+	.string "à une île abandonnée.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
-	.string "An… old map? Maybe\n"
-	.string "it will get you somewhere.$"
+	.string "Une… vieille carte? Elle mène\n"
+	.string "peut-être quelque part.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
-	.string "x5 EV gain, but halves speed.$"
+	.string "EV gagnés x5, mais Vitesse divisée\n"
+	.string "par deux.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "A peculiar box made\n"
-	.string "by Silph Co.$"
+	.string "Une étrange boîte conçue\n"
+	.string "par Sylphe SARL.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
 	.string "Objet tenu permettant de restaurer\n"

@@ -250,3 +250,25 @@ Colonnes très étroites : libellé à gauche ≤ ~90 px, choix à droite entre 
 | Sound Test | Test sonore | |
 | Tap / Hold (Select) | Bref / Long | Enregistrement d'objet sur Select |
 | Decimal metric (`1.5cm`) | `1,5cm` | Virgule décimale |
+
+---
+
+## 8. Dialogues propres à *Modern Emerald* (Lot 4 : `data/`)
+
+| Anglais | Français retenu | Remarque |
+|---|---|---|
+| Normal / Hard (niveaux Zone de Combat) | Normal / Difficile | Ex-`Level 50` / `Open Level` ; Tentes de Combat : `niveau 50` / `niveau libre` |
+| Options Menu | menu Options | |
+| Pokécenter challenge | défi Centres Pokémon | `Centres {PKMN}` dans les menus |
+| Outfit Box | Boîte Tenues | |
+| Hyper Training Gym | Arène d'Hyper Training | `BattleFrontier_Lounge9` |
+| EV-Man / IV-Man | EV-Man / IV-Man | Evan et Ivan, noms conservés |
+| Experience Nurse / Ability Expert | Infirmière Exp. / Expert Talents | |
+| Elemental Tutor | Maître Élémentaire | |
+| Self-Trader app | application Auto-Échange | Devon Sarl |
+| Wondertrade Station | Station d'Échange Miracle | |
+| Fishing strike | enchaînement (de pêche) | Chaînes de pêche chromatiques |
+| Forest Guardian | Gardien de la Forêt | Évènement Celebi |
+| Thunder / Volcano / Aurora Pokémon | Pokémon Tonnerre / Volcan / Aurore | Catégories officielles de Raikou, Entei, Suicune |
+| Rydel | Rodolphe | Vendeur de vélos (nom officiel) |
+

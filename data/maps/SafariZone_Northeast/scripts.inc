@@ -8,11 +8,12 @@ SafariZone_Northeast_AmbipomEvo::
 	end
 
 SafariZone_Northeast_AmbipomEvo_Text:
-	.string "I love the Pokémon Aipom! They\n"
-	.string "are really cute!\p"
-	.string "Did you know they can evolve?\p"
-	.string "Use a move that makes everyone\n"
-	.string "laugh, and they will evolve!\p"
-	.string "Aipom are just lovely!$"
+	.string "J'adore le Pokémon Capumain!\n"
+	.string "Il est trop mignon!\p"
+	.string "Tu savais qu'il peut évoluer?\p"
+	.string "Fais-lui utiliser une capacité qui\n"
+	.string "fait rire tout le monde, et il\l"
+	.string "évoluera!\p"
+	.string "Les Capumain sont adorables!$"
 
 @ Event scripts for SafariZone_Northeast are in SafariZone_South/scripts.inc

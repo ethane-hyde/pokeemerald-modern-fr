@@ -156,9 +156,9 @@ LilycoveCity_EventScript_GymSign::
 	end
 
 LilycoveCity_Text_GymSign:
-	.string "Hyper Training Gym.\p"
-	.string "Maximize the potential of your\n"
-	.string "Pokémon easily!$"
+	.string "Arène d'Hyper Training.\p"
+	.string "Maximisez facilement le potentiel\n"
+	.string "de vos Pokémon!$"
 
 LilycoveCity_EventScript_ContestHallSign::
 	msgbox LilycoveCity_Text_ContestHallSign, MSGBOX_SIGN

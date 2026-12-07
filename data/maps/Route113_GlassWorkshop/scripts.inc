@@ -300,14 +300,14 @@ Route113_GlassWorkshop_Text_GoCollectAshWithThis:
 	.string "Va ramasser des cendres, rheu-teu.$"
 
 Route113_GlassWorkshop_Text_ExplainSootSack:
-	.string "Just take that Soot Sack and walk\n"
-	.string "through piles of ash, huff-puff.\p"
-	.string "And it will fill up with the volcanic ash,\n"
-	.string "huff-puff.\p"
-	.string "You can check how much ash it\n"
-	.string "has from your Bag.\p"
-	.string "Once you you've collected a good\n"
-	.string "amount, come see me, huff-puff.$"
+	.string "Prends ce Sac à Suie et marche\n"
+	.string "dans les cendres, rheu-teu.\p"
+	.string "Il se remplira de cendres\n"
+	.string "volcaniques, rheu-teu.\p"
+	.string "Tu peux voir combien de cendres\n"
+	.string "il contient depuis ton Sac.\p"
+	.string "Quand tu en auras ramassé assez,\n"
+	.string "reviens me voir, rheu-teu.$"
 
 Route113_GlassWorkshop_Text_LetsSeeCollectedAshes:
 	.string "Tu as ramassé des cendres, rheu-teu?\n"

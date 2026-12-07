@@ -73,8 +73,8 @@ SSTidalRooms_EventScript_Naomi::
 	end
 
 SSTidalRooms_Text_TakeRestOnBed_PokecenterChallenge:
-	.string "Sorry, you are playing with\n"
-	.string "the Pokécenter challenge!$"
+	.string "Désolé, tu joues avec\n"
+	.string "le défi Centres Pokémon!$"
 
 SSTidalRooms_Text_TakeRestOnBed:
 	.string "Ah, un lit!\n"

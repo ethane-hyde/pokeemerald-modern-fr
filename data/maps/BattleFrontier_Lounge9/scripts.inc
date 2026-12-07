@@ -565,7 +565,7 @@ BattleFrontier_Lounge9_IV_Continue_Question_CustomOrMax::
 	end
 
 EventScript_IVSetter_Text_CustomizeIVs:
-	.string "Customize$"
+	.string "Personnaliser$"
 
 EventScript_IVSetter_Text_SetMax:
 	.string "Au maximum$"

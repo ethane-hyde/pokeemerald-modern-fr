@@ -1150,7 +1150,7 @@ SlateportCity_Text_BuyTooMuch:
 SlateportCity_Text_GetNameRaterToHelpYou:
 	.string "Si tu veux changer le surnom de l'un de\n"
 	.string "tes Pokémon, va voir le Spécialiste\l"
-	.string "Des Noms.$"
+	.string "des Noms.$"
 
 SlateportCity_Text_CantChangeTradeMonName:
 	.string "Tu ne peux pas donner de surnom à un\n"

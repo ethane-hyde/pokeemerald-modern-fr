@@ -351,7 +351,7 @@ LavaridgeTown_Gym_1F_Text_ExplainOverheat:
 	.string "Cette attaque inflige de sérieux\n"
 	.string "dégâts à l'adversaire.\p"
 	.string "En revanche, elle fait aussi baisser\n"
-	.string "l'Attaque Speciale du Pokémon\l"
+	.string "l'Attaque Spéciale du Pokémon\l"
 	.string "qui l'utilise. Il faut éviter de l'utiliser\l"
 	.string "lors des longs combats.$"
 

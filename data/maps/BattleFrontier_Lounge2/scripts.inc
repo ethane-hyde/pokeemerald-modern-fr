@@ -159,11 +159,11 @@ BattleFrontier_Lounge2_Text_SalonMaidenSilverMons::
 	.string "et un Pokémon Pionceur de type Normal.$"
 
 BattleFrontier_Lounge2_Text_SalonMaidenGoldMons::
-	.string "As-tu affonté l'As du Salon\n"
+	.string "As-tu affronté l'As du Salon\n"
 	.string "quand elle est sérieuse?\p"
 	.string "Quand elle se bat à fond, elle utilise\n"
 	.string "les Pokémon suivants:\p"
-	.string "Un Pokémon EON de type Dragon/Psy,\n"
+	.string "Un Pokémon Éon de type Dragon/Psy,\n"
 	.string "un Pokémon Foudre de type Électrik\l"
 	.string "et un Pokémon Pionceur de type Normal.$"
 
@@ -188,7 +188,7 @@ BattleFrontier_Lounge2_Text_DomeAceGoldMons::
 	.string "quand il se bat sérieusement?\p"
 	.string "Quand il veut faire preuve de stratégie,\n"
 	.string "il utilise ces trois Pokémon:\p"
-	.string "Un Pokémon EON de type Dragon/Psy,\n"
+	.string "Un Pokémon Éon de type Dragon/Psy,\n"
 	.string "un Pokémon Poissonboue de type\l"
 	.string "Eau/Sol et un Pokémon Pattefer\l"
 	.string "de type Acier/Psy.$"
@@ -286,7 +286,7 @@ BattleFrontier_Lounge2_Text_PalaceMavenGoldMons::
 	.string "Tu as déjà combattu le Capt. Palace?\p"
 	.string "Quand il se bat à fond, il utilise ces\n"
 	.string "Pokémon:\p"
-	.string "Un Pokémon Legendaire de type Feu,\n"
+	.string "Un Pokémon Légendaire de type Feu,\n"
 	.string "un Pokémon Fainéant de type Normal\l"
 	.string "et un Pokémon Aurore de type Eau.$"
 
@@ -301,7 +301,7 @@ BattleFrontier_Lounge2_Text_PyramidKingSilverMons::
 	.string "As-tu déjà affronté le Roi Pyramide?\p"
 	.string "Quand il veut évaluer l'adversaire,\n"
 	.string "il utilise ces Pokémon:\p"
-	.string "Un Pokémon PIC Rocheux de type Roche,\n"
+	.string "Un Pokémon Pic Rocheux de type Roche,\n"
 	.string "un Pokémon Iceberg de type Glace\l"
 	.string "et un Pokémon Fer de type Acier.$"
 

@@ -514,7 +514,7 @@ gText_WorkedAsMuchAsMonBefore::
 	.string "le Pokémon précédent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealDidNotGoWell::
-	.string "La démo du {STR_VAR_1} \n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était mauvaise.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_WorkedAsMuchAsPrecedingMon::
@@ -522,47 +522,47 @@ gText_WorkedAsMuchAsPrecedingMon::
 	.string "le Pokémon d'avant.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealDidNotGoWell2::
-	.string "La démo du {STR_VAR_1} \n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était mauvaise.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealDidNotGoWell3::
-	.string "La démo du {STR_VAR_1} \n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était mauvaise.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealWentSlightlyWell::
-	.string "La démo du {STR_VAR_1}\n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était à peu près bonne.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealWentPrettyWell::
-	.string "La démo du {STR_VAR_1}\n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était plutôt bonne.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealWentExcellently::
-	.string "La démo du {STR_VAR_1}\n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était excellente.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealWasDud::
-	.string "La démo du {STR_VAR_1}\n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était ratée.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealDidNotWorkVeryWell::
-	.string "La démo du {STR_VAR_1}\n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "s'est mal passée.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealWentSlightlyWell2::
-	.string "La démo du {STR_VAR_1}\n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était à peu près bonne.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealWentPrettyWell2::
-	.string "La démo du {STR_VAR_1}\n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était plutôt bonne.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealWentVeryWell::
-	.string "La démo du {STR_VAR_1}\n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était très bonne.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsAppealWentExcellently2::
-	.string "La démo du {STR_VAR_1}\n"
+	.string "La démo de {STR_VAR_1}\n"
 	.string "était excellente.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_SameTypeAsOneBeforeGood::
@@ -582,7 +582,7 @@ gText_DidntDoAsWellAsMonBefore::
 	.string "le Pokémon précédent.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsConditionRoseAboveUsual::
-	.string "La condition du\n"
+	.string "La condition de\n"
 	.string "{STR_VAR_1} a augmenté!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsHotStatusMadeGreatAppeal::
@@ -693,15 +693,15 @@ gText_RepeatedAppeal::
 
 gText_MonsXWentOverGreat::
 	.string "Succès pour {STR_VAR_3}\n"
-	.string "du {STR_VAR_1}.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "de {STR_VAR_1}.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsXDidntGoOverWell::
-	.string "{STR_VAR_3} du\n"
+	.string "{STR_VAR_3} de\n"
 	.string "{STR_VAR_1} ne plaît pas.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsXGotTheCrowdGoing::
 	.string "Ovation pour {STR_VAR_3}\n"
-	.string "du {STR_VAR_1}!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+	.string "de {STR_VAR_1}!{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonCantAppealNextTurn::
 	.string "{STR_VAR_1} ne peut par-\n"
@@ -715,7 +715,7 @@ gText_CrowdContinuesToWatchMon::
 	.string "regarder {STR_VAR_3}.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_MonsMoveIsIgnored::
-	.string "{STR_VAR_2} du\n"
+	.string "{STR_VAR_2} de\n"
 	.string "{STR_VAR_1} est ignoré.{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
 gText_Contest_Shyness::

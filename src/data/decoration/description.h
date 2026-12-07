@@ -159,7 +159,7 @@ const u8 DecorDesc_GOLD_SHIELD[] = _("Récompense pour\n"
 
 const u8 DecorDesc_GLASS_ORNAMENT[] = _("Une réplique en\n"
     "verre d'une\n"
-    "sculpture du Musee.");
+    "sculpture du Musée.");
 
 const u8 DecorDesc_TV[] = _("Une petite TV\n"
     "jouet grise.");

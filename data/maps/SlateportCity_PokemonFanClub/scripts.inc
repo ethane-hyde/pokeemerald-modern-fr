@@ -306,7 +306,7 @@ SlateportCity_PokemonFanClub_Text_GiveMonMorePokeblocks:
 	.string "Toi, le Dresseur, tu dois t'efforcer\n"
 	.string "de faire progresser tes Pokémon!\p"
 	.string "Tu devrais, par exemple, leur donner\n"
-	.string "plus de {POKEBLOCK}S.$"
+	.string "plus de Pokéblocs.$"
 
 SlateportCity_PokemonFanClub_Text_NoSpaceForReward:
 	.string "Oh, ça alors…\p"

@@ -254,7 +254,7 @@ BattleFrontier_Lounge3_Text_ChallengeBattleDomeSingle::
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeDouble::
 	.string "Je cherche un Dresseur qui va\n"
 	.string "participer au Tournoi de Combat\l"
-	.string "DUO du Dôme de Combat.\p"
+	.string "Duo du Dôme de Combat.\p"
 	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
@@ -268,7 +268,7 @@ BattleFrontier_Lounge3_Text_ChallengeBattleFactorySingle::
 BattleFrontier_Lounge3_Text_ChallengeBattleFactoryDouble::
 	.string "Je cherche un Dresseur qui va\n"
 	.string "participer au Tournoi Combat\l"
-	.string "Échange DUO de l'Usine de Combat.\p"
+	.string "Échange Duo de l'Usine de Combat.\p"
 	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 

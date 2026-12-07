@@ -44,7 +44,7 @@ gText_ConfirmLinkWhenPlayersReady::
 	.string "Bouton A: Confirmer   Bouton B: Annuler$"
 
 gText_ConfirmStartLinkWithXPlayers::
-	.string "Démarrer connexion entre les {STR_VAR_1} joueurs.\n"
+	.string "Démarrer connexion avec les {STR_VAR_1} joueurs.\n"
 	.string "Bouton A: Confirmer   Bouton B: Annuler$"
 
 gText_AwaitingLinkup::
@@ -363,7 +363,7 @@ CableClub_Text_PlayWhichBattleMode:
 
 CableClub_Text_AccessRecordCorner:
 	.string "Voulez-vous accéder au Centre\n"
-	.string "De Données?$"
+	.string "de Données?$"
 
 CableClub_Text_UseBerryCrush:
 	.string "Voulez-vous utiliser le\n"

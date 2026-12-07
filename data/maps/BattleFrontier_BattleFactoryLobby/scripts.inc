@@ -434,7 +434,7 @@ BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge:
 	.string "Combat Échange Duo?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge:
-	.string "Le Tournoi Combat Échange DUO\n"
+	.string "Le Tournoi Combat Échange Duo\n"
 	.string "se compose de Combats Duo. Vous\l"
 	.string "utilisez des Pokémon de location.\p"
 	.string "Vous devez choisir trois Pokémon parmi\n"
@@ -458,7 +458,7 @@ BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead:
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints:
 	.string "Votre savoir et votre intelligence vont\n"
 	.string "être récompensés par des Points\l"
-	.string "De Combat!$"
+	.string "de Combat!$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave:
 	.string "Je vous rends vos Pokémon et reprends\n"

@@ -313,7 +313,7 @@ const struct ApprenticeTrainer gApprentices[NUM_APPRENTICES] =
         .speechLost = {EC_WORD_OKAY, EC_WORD_I, EC_WORD_LOST, EC_WORD_YOU_RE, EC_WORD_A, EC_WORD_MASTER},
     },
     {
-        .name = {_("ケイジ"), _("Sonny"), _("Herve"), _("Fedro"), _("Wenzel"), _("Santi")},
+        .name = {_("ケイジ"), _("Sonny"), _("Hervé"), _("Fedro"), _("Wenzel"), _("Santi")},
         .otId = 0x2E34,
         .facilityClass = FACILITY_CLASS_SCHOOL_KID_M,
         .species = {SPECIES_LINOONE, SPECIES_MIGHTYENA, SPECIES_WHISCASH, SPECIES_ZANGOOSE, SPECIES_SEVIPER, SPECIES_NINETALES, SPECIES_KECLEON, SPECIES_SHUCKLE, SPECIES_MANECTRIC, SPECIES_MACHAMP},

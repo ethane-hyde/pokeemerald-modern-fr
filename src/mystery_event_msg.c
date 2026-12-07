@@ -1,6 +1,6 @@
 #include "global.h"
 
-const u8 gText_MysteryEventBerry[] = _("Tu as obtenu une Baie {STR_VAR_2}!\nPapa en a une à l'Arène de Clémenti.");
+const u8 gText_MysteryEventBerry[] = _("Tu as obtenu une Baie {STR_VAR_2}!\nPapa en a une à Clémenti-Ville.");
 const u8 gText_MysteryEventBerryTransform[] = _("La Baie {STR_VAR_1} s'est transformée en\nune Baie {STR_VAR_2}.");
 const u8 gText_MysteryEventBerryObtained[] = _("Tu avais déjà obtenu la Baie\n{STR_VAR_1}.");
 const u8 gText_MysteryEventSpecialRibbon[] = _("Un Ruban spécial a été remis au\nPokémon de ton équipe.");

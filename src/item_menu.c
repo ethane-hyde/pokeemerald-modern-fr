@@ -2800,7 +2800,7 @@ enum ItemSortType
 };
 static const u8 sText_SortItemsHow[] = _("Trier comment?");
 static const u8 sText_Name[] = _("nom");
-static const u8 sText_Type[] = _("type");
+static const u8 sText_Type[] = _("Type");
 static const u8 sText_Amount[] = _("quantité");
 static const u8 sText_ItemsSorted[] = _("Objets triés par {STR_VAR_1}!");
 static const u8 *const sSortTypeStrings[] =

@@ -1,5 +1,5 @@
 gText_FollowerLovesYou::
-	.string "{STR_VAR_1} vous regarde avec\n"
+	.string "{STR_VAR_1} te regarde avec\n"
 	.string "adoration!$"
 
 gText_FollowerLostInThought::
@@ -12,7 +12,7 @@ gText_FollowerDefault::
 gText_WantsToFly::
 	.string "{STR_VAR_1} regarde le ciel,\n"
 	.string "impatient.\p"
-	.string "Voulez-vous utiliser Vol?$"
+	.string "Veux-tu utiliser Vol?$"
 
 .macro playfirstmoncry
 callfunc ScrFunc_playfirstmoncry

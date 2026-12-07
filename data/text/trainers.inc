@@ -2303,7 +2303,7 @@ Route116_Text_JerryRegister2:
 
 Route116_Text_JerryRematchIntro:
 	.string "J'ai étudié sérieusement à l'École\n"
-	.string "De Dresseurs.\p"
+	.string "de Dresseurs.\p"
 	.string "Cette fois, je ne vais pas perdre.$"
 
 Route116_Text_JerryRematchDefeat:
@@ -2453,7 +2453,7 @@ Route117_Text_LydiaRematchDefeat:
 
 Route117_Text_LydiaPostRematch:
 	.string "Les Pokémon aiment différentes sortes\n"
-	.string "de {POKEBLOCK}S selon leur nature.$"
+	.string "de Pokéblocs selon leur nature.$"
 
 Route117_Text_DylanIntro:
 	.string "Je suis en plein milieu d'un triathlon,\n"

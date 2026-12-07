@@ -26,7 +26,7 @@ BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks:
 	.string "Bien sûr!\p"
 	.string "Au fait…\n"
 	.string "Tu sais comment mixer des Baies\l"
-	.string "pour faire des {POKEBLOCK}S?$"
+	.string "pour faire des Pokéblocs?$"
 
 BerryBlender_Text_BlendMasterExplainBerryBlending:
 	.string "Hum!\p"
@@ -48,15 +48,15 @@ BerryBlender_Text_BlendMasterLetsBerryBlender:
 BerryBlender_Text_BlendMasterNoPokeblockCase:
 	.string "Hum!\p"
 	.string "On dirait que tu n'as pas encore\n"
-	.string "de Boîte {POKEBLOCK}S!\p"
+	.string "de Boîte Pokéblocs!\p"
 	.string "Je ne bouge pas d'ici aujourd'hui!\n"
-	.string "Trouve vite une Boîte {POKEBLOCK}S!$"
+	.string "Trouve vite une Boîte Pokéblocs!$"
 
 BerryBlender_Text_BlendMasterPokeblockCaseFull:
 	.string "Hum!\p"
-	.string "Ta Boîte {POKEBLOCK}S est pleine!\p"
+	.string "Ta Boîte Pokéblocs est pleine!\p"
 	.string "Je ne bouge pas d'ici aujourd'hui!\n"
-	.string "Utilise quelques {POKEBLOCK}S et reviens!$"
+	.string "Utilise quelques Pokéblocs et reviens!$"
 
 BerryBlender_Text_WhoaAwesome:
 	.string "Waouh!\n"
@@ -70,7 +70,7 @@ BerryBlender_Text_WhatAnExpert:
 
 BerryBlender_Text_MadeAmazingPokeblocksWithMaster:
 	.string "J'ai mixé avec le Maître Mixeur et on\n"
-	.string "a fait de superbes {POKEBLOCK}S!$"
+	.string "a fait de superbes Pokéblocs!$"
 
 BerryBlender_Text_QualitiesOfBlendMaster:
 	.string "Des yeux de lynx qui suivent la\n"

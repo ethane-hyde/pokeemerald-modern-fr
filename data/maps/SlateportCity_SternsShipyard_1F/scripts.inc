@@ -106,7 +106,7 @@ SlateportCity_SternsShipyard_1F_Text_BrineyJoinedUs:
 
 SlateportCity_SternsShipyard_1F_Text_FerryIsReady:
 	.string "Archibald: Le ferry est enfin terminé!\p"
-	.string "Le nouveau Le Marina est une\n"
+	.string "Le nouveau Marina est une\n"
 	.string "merveille de technologie. Aucun doute!\p"
 	.string "Mais j'ai le sentiment que nous \n"
 	.string "pouvons encore l'améliorer.\p"

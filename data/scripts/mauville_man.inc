@@ -583,12 +583,12 @@ MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksTitle::
 	.string "Le Dresseur qui aime mixer$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksAction::
-	.string "fait des {POKEBLOCK}S$"
+	.string "fait des Pokéblocs$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksStory::
 	.string "Il était une fois un Dresseur du nom\n"
 	.string "de {STR_VAR_3}.\p"
-	.string "Ce Dresseur a fait des {POKEBLOCK}S\n"
+	.string "Ce Dresseur a fait des Pokéblocs\n"
 	.string "{STR_VAR_1} fois!\p"
 	.string "Personne n'utilise un Mixeur mieux\n"
 	.string "que {STR_VAR_3}!$"

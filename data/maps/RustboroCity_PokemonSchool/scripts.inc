@@ -302,7 +302,7 @@ RustboroCity_PokemonSchool_Text_StudentsNotes:
 	.string "progresser et se bat avec eux.\p"
 	.string "L'objectif du Dresseur est de battre\n"
 	.string "les puissants Champions qui attendent\l"
-	.string "les adversaires dans les Arènes Pokémon.$"
+	.string "les adversaires dans les Arènes.$"
 
 RustboroCity_PokemonSchool_Text_ScottMetAlreadyCut:
 	.string "Salut! On s'est déjà vus, non?\n"

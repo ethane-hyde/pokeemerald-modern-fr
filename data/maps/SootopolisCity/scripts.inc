@@ -1690,7 +1690,7 @@ SootopolisCity_Text_MaxieArchieLeft:
 	.string "Pierre: On dirait que Max et Arthur\n"
 	.string "sont partis quelque part.\p"
 	.string "Peut-être sont-ils allés au Mont\n"
-	.string "Memoria pour y déposer les Orbes…$"
+	.string "Mémoria pour y déposer les Orbes…$"
 
 SootopolisCity_Text_HaventYouScaledSkyPillar:
 	.string "Marc: Oh?\n"

@@ -435,7 +435,7 @@ EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
 	.string "… … … … … … … …\n"
 	.string "{PLAYER}{KUN}, tu as enfin réussi!\p"
 	.string "Quand j'ai su que tu avais battu ton\n"
-	.string "propre père à l'Arène de Clémenti,\l"
+	.string "père à l'Arène de Clémenti-Ville,\l"
 	.string "je me suis dit que tu avais une chance…\p"
 	.string "Mais réaliser que tu es maintenant\n"
 	.string "le Maître!\p"

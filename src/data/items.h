@@ -638,7 +638,7 @@ const struct Item gItems[] =
 
     [ITEM_SHOAL_SHELL] =
     {
-        .name = _("Co. Trefonds"),
+        .name = _("Co. Tréfonds"),
         .itemId = ITEM_SHOAL_SHELL,
         .price = 20,
         .description = sShoalShellDesc,
@@ -970,7 +970,7 @@ const struct Item gItems[] =
 
     [ITEM_X_DEFEND] =
     {
-        .name = _("Defense +"),
+        .name = _("Défense +"),
         .itemId = ITEM_X_DEFEND,
         .price = 550,
         .description = sXDefendDesc,
@@ -2189,7 +2189,7 @@ const struct Item gItems[] =
 
     [ITEM_UNUSED_BERRY_1] =
     {
-        .name = _("????????"),
+        .name = _("Baie Sitrus"),
         .itemId = ITEM_SITRUS_BERRY,
         .price = 20,
         .holdEffect = HOLD_EFFECT_RESTORE_HP,
@@ -3356,7 +3356,7 @@ const struct Item gItems[] =
 
     [ITEM_POKEBLOCK_CASE] =
     {
-        .name = _("Boîte {POKEBLOCK}"),
+        .name = _("BoîtePokébloc"),
         .itemId = ITEM_POKEBLOCK_CASE,
         .price = 0,
         .description = sPokeblockCaseDesc,
@@ -5498,7 +5498,7 @@ const struct Item gItems2[] =
 
     [ITEM_SHOAL_SHELL] =
     {
-        .name = _("Co. Trefonds"),
+        .name = _("Co. Tréfonds"),
         .itemId = ITEM_SHOAL_SHELL,
         .price = 20,
         .description = sShoalShellDesc,
@@ -5830,7 +5830,7 @@ const struct Item gItems2[] =
 
     [ITEM_X_DEFEND] =
     {
-        .name = _("Defense +"),
+        .name = _("Défense +"),
         .itemId = ITEM_X_DEFEND,
         .price = 550,
         .description = sXDefendDesc,
@@ -7049,7 +7049,7 @@ const struct Item gItems2[] =
 
     [ITEM_UNUSED_BERRY_1] =
     {
-        .name = _("????????"),
+        .name = _("Baie Sitrus"),
         .itemId = ITEM_SITRUS_BERRY,
         .price = 20,
         .holdEffect = HOLD_EFFECT_RESTORE_HP,
@@ -8215,7 +8215,7 @@ const struct Item gItems2[] =
 
     [ITEM_POKEBLOCK_CASE] =
     {
-        .name = _("Boîte {POKEBLOCK}"),
+        .name = _("BoîtePokébloc"),
         .itemId = ITEM_POKEBLOCK_CASE,
         .price = 0,
         .description = sPokeblockCaseDesc,

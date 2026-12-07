@@ -33,9 +33,9 @@ MossdeepCity_House1_Text_ItLikesXPokeblocks:
 
 MossdeepCity_House1_Text_DoesntLikeOrDislikePokeblocks:
 	.string "Il semble insensible aux différents\n"
-	.string "goûts des {POKEBLOCK}S.$"
+	.string "goûts des Pokéblocs.$"
 
 MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes:
 	.string "En un clin d'œil, mon mari peut dire\n"
-	.string "quels {POKEBLOCK}S un Pokémon aime.$"
+	.string "quels Pokéblocs un Pokémon aime.$"
 

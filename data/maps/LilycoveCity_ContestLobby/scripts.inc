@@ -985,12 +985,12 @@ LilycoveCity_ContestLobby_EventScript_LittleGirlHaveCase::
 LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
 	.string "Youpi!\p"
 	.string "La femme à la réception vient de\n"
-	.string "me donner une boîte pour {POKEBLOCK}S!$"
+	.string "me donner une boîte pour Pokéblocs!$"
 
 LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries:
-	.string "Fais des {POKEBLOCK}S et mets-les\n"
-	.string "dans la Boîte {POKEBLOCK}S.\p"
-	.string "Pour faire un {POKEBLOCK}, chacun\n"
+	.string "Fais des Pokéblocs et mets-les\n"
+	.string "dans la Boîte Pokéblocs.\p"
+	.string "Pour faire un Pokébloc, chacun\n"
 	.string "doit mettre une Baie différente.$"
 
 LilycoveCity_ContestLobby_Text_YourPokemonSpurredMeToPaint:
@@ -1081,8 +1081,8 @@ LilycoveCity_ContestLobby_Text_LavishedCareOnMon:
 	.string "Aujourd'hui, la victoire est à moi!$"
 
 LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
-	.string "J'ai fait des {POKEBLOCK}S avec ma maman, mon\n"
+	.string "J'ai fait des Pokéblocs avec maman,\n"
 	.string "papa et ma grande sœur. Ils sont super!\p"
-	.string "Si tu fais des {POKEBLOCK}S avec d'autres\n"
+	.string "Si tu fais des Pokéblocs avec d'autres\n"
 	.string "personnes, ils sont meilleurs.$"
 

@@ -4911,12 +4911,12 @@ static const struct WindowTemplate sStatsOverlayWindowTemplate = {
     .baseBlock = 680,
 };
 
-static const u8 sText_HP3[] = _("HP");
-static const u8 sText_Atk[] = _("ATK");
-static const u8 sText_Def[] = _("DEF");
-static const u8 sText_SpA[] = _("SpA");
-static const u8 sText_SpD[] = _("SpD");
-static const u8 sText_Spe[] = _("SPE");
+static const u8 sText_HP3[] = _("PV");
+static const u8 sText_Atk[] = _("ATQ");
+static const u8 sText_Def[] = _("DÉF");
+static const u8 sText_SpA[] = _("AtS");
+static const u8 sText_SpD[] = _("DéS");
+static const u8 sText_Spe[] = _("VIT");
 
 static void PrintStatWithNatureColor(u8 windowId, const u8 *label, u16 stat, s8 natureMod, u8 x, u8 y)
 {

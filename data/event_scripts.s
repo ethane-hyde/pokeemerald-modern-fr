@@ -927,7 +927,7 @@ gText_BigHoleInTheWall::
 
 gText_SorryWirelessClubAdjustments::
 	.string "Je suis vraiment désolée.\p"
-	.string "Le Club Sans FIL Pokémon\n"
+	.string "Le Club Sans Fil Pokémon\n"
 	.string "est encore en préparation.$"
 
 gText_UndergoingAdjustments::

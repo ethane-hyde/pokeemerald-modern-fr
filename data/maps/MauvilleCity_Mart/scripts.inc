@@ -45,7 +45,7 @@ MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats:
 	.string "Certains objets augmentent de façon\n"
 	.string "temporaire les stats d'un Pokémon.\p"
 	.string "Ceux qu'on utilise au combat sont\n"
-	.string "l'Attaque + et la Defense +.\p"
+	.string "l'Attaque + et la Défense +.\p"
 	.string "Je crois qu'il y en a encore \n"
 	.string "d'autres comme ça.$"
 

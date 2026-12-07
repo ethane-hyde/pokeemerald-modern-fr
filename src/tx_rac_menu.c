@@ -781,8 +781,8 @@ static const u8 sText_Description_Mode_Gamemode_Classic[]         = _("Prérégl
 static const u8 sText_Description_Mode_Gamemode_Modern[]          = _("Préréglage modernisé.\n{COLOR 7}{COLOR 8}Attention: choix définitifs.");
 static const u8 sText_Description_Mode_Gamemode_Custom[]          = _("Choisissez vos propres règles.\n{COLOR 7}{COLOR 8}Attention: choix définitifs.");
 static const u8 sText_Description_Mode_AlternateSpawns_Vanilla[]        = _("Rencontres sauvages d'origine.\nIdentiques à Émeraude.");
-static const u8 sText_Description_Mode_AlternateSpawns_Postgame[]       = _("D'origine, mais une fois Maître, les\n423 {PKMN} deviennent disponibles.");
-static const u8 sText_Description_Mode_AlternateSpawns_Modern[]         = _("Rencontres sauvages modernes.\nLes 423 {PKMN} sont disponibles.");
+static const u8 sText_Description_Mode_AlternateSpawns_Postgame[]       = _("D'origine, mais une fois Maître, les\n423 Pokémon deviennent disponibles.");
+static const u8 sText_Description_Mode_AlternateSpawns_Modern[]         = _("Rencontres sauvages modernes.\nLes 423 Pokémon sont disponibles.");
 static const u8 sText_Description_Mode_InfiniteTMs_On[]           = _("Les CT sont réutilisables.\nRecommandé pour Modern Emerald.");
 static const u8 sText_Description_Mode_InfiniteTMs_Off[]          = _("Les CT ne sont pas réutilisables.\nComme dans l'original.");
 static const u8 sText_Description_Mode_SurvivePoison_On[]         = _("Vos Pokémon survivent au poison\navec 1 PV.");
@@ -918,7 +918,7 @@ static const u8 *const sOptionMenuItemDescriptionsRandomizer[MENUITEM_RANDOM_COU
 };
 
 static const u8 sText_Description_Nuzlocke_Base[]               = _("Le mode Nuzlocke est désactivé.");
-static const u8 sText_Description_Nuzlocke_Easy[]               = _("Les {PKMN} K.O. ne sont plus utilisables!\nAucune autre règle imposée.");
+static const u8 sText_Description_Nuzlocke_Easy[]               = _("Les Pokémon K.O. sont inutilisables!\nAucune autre règle imposée.");
 static const u8 sText_Description_Nuzlocke_Normal[]             = _("Une capture par route! Les Pokémon\nK.O. ne sont plus utilisables.");
 static const u8 sText_Description_Nuzlocke_Hard[]               = _("Mêmes règles qu'en Normal, mais\n{COLOR 7}{COLOR 8}la sauvegarde est effacée si défaite!");
 static const u8 sText_Description_Nuzlocke_SpeciesClause_Off[]  = _("Le joueur doit toujours capturer le\npremier Pokémon de chaque route.");
@@ -971,8 +971,8 @@ static const u8 sText_Description_Difficulty_LessEscapes_Off[]          = _("Vou
 static const u8 sText_Description_Difficulty_LessEscapes_On[]           = _("Fuir les combats est plus difficile.\nUtilisez des Repousses!");
 static const u8 sText_Description_Difficulty_EscapeRopeDig_Off[]        = _("Corde Sortie et Tunnel ne servent\npas à sortir des donjons.");
 static const u8 sText_Description_Difficulty_EscapeRopeDig_On[]         = _("Corde Sortie et Tunnel servent\nà sortir des donjons.");
-static const u8 sText_Description_Difficulty_HardExp_Enabled[]          = _("{PKMN}: 60% de l'Exp. en Difficile.\n{COLOR 7}{COLOR 8}Recommandé, offre un bon défi.");
-static const u8 sText_Description_Difficulty_HardExp_Disabled[]         = _("{PKMN}: Exp. normale en Difficile.\n{COLOR 7}{COLOR 8}Déconseillé, rend le mode trop facile.");
+static const u8 sText_Description_Difficulty_HardExp_Enabled[]          = _("Pokémon: 60% de l'Exp. en Difficile.\n{COLOR 7}{COLOR 8}Recommandé, offre un bon défi.");
+static const u8 sText_Description_Difficulty_HardExp_Disabled[]         = _("Pokémon: Exp. normale en Difficile.\n{COLOR 7}{COLOR 8}Déconseillé, rend le mode trop facile.");
 static const u8 sText_Description_Difficulty_CatchRate_05x[]            = _("Les Pokémon sont plus durs à\ncapturer que d'habitude.");
 static const u8 sText_Description_Difficulty_CatchRate_1x[]             = _("Taux de capture inchangé.");
 static const u8 sText_Description_Difficulty_CatchRate_2x[]             = _("Les Pokémon sont plus faciles\nà capturer.");
@@ -1116,7 +1116,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledDifficulty[MENUITEM_DI
 };
 
 static const u8 sText_Description_Disabled_Challenges_MirrorThief[]    = _("Uniquement avec le Mode Miroir!");
-static const u8 sText_Description_Disabled_Features_PCHeal[]  = _("Toujours désactivé avec le défi\nCentres {PKMN}.");
+static const u8 sText_Description_Disabled_Features_PCHeal[]  = _("Toujours désactivé avec le défi\nCentres Pokémon.");
 static const u8 *const sOptionMenuItemDescriptionsDisabledChallenges[MENUITEM_CHALLENGES_COUNT] =
 {
     [MENUITEM_DIFFICULTY_POKECENTER]            = sText_Empty,

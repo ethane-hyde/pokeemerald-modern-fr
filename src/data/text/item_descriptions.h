@@ -270,11 +270,11 @@ static const u8 sFluffyTailDesc[] = _("Pour s'enfuir d'un\n"
 
 // Field items
 static const u8 sSuperRepelDesc[] = _("Repousse les {PKMN}\n"
-    "sauvages faibles \n"
+    "sauvages faibles\n"
     "durant 200 pas.");
 
 static const u8 sMaxRepelDesc[] = _("Repousse les {PKMN}\n"
-    "sauvages faibles \n"
+    "sauvages faibles\n"
     "durant 250 pas.");
 
 static const u8 sEscapeRopeDesc[] = _("Pour sortir rapide-\n"
@@ -282,7 +282,7 @@ static const u8 sEscapeRopeDesc[] = _("Pour sortir rapide-\n"
     "ou d'un souterrain.");
 
 static const u8 sRepelDesc[] = _("Repousse les {PKMN}\n"
-    "sauvages faibles \n"
+    "sauvages faibles\n"
     "durant 100 pas.");
 
 // Evolution stones
@@ -457,23 +457,23 @@ static const u8 sIapapaBerryDesc[] = _("Objet tenu qui res-\n"
     "taure les PV. Peut\n"
     "rendre confus.");
 
-static const u8 sRazzBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sRazzBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Framby.");
 
-static const u8 sBlukBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sBlukBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Remu.");
 
-static const u8 sNanabBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sNanabBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Nanab.");
 
-static const u8 sWepearBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sWepearBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Repoi.");
 
-static const u8 sPinapBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sPinapBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Nanana.");
 
@@ -501,39 +501,39 @@ static const u8 sTamatoBerryDesc[] = _("Rend un Pokémon\n"
     "amical, baisse la\n"
     "Vitesse de base.");
 
-static const u8 sCornnBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sCornnBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Siam.");
 
-static const u8 sMagostBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sMagostBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Mangou.");
 
-static const u8 sRabutaBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sRabutaBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Rabuta.");
 
-static const u8 sNomelBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sNomelBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Tronci.");
 
-static const u8 sSpelonBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sSpelonBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Kiwan.");
 
-static const u8 sPamtreBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sPamtreBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Palma.");
 
-static const u8 sWatmelBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sWatmelBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Stekpa.");
 
-static const u8 sDurinBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sDurinBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Durin.");
 
-static const u8 sBelueBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sBelueBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Myrte.");
 
@@ -565,7 +565,7 @@ static const u8 sStarfBerryDesc[] = _("Objet tenu qui\n"
     "booste une stat\n"
     "si nécessaire.");
 
-static const u8 sEnigmaBerryDesc[] = _("Ingrédient {POKEBLOCK}.\n"
+static const u8 sEnigmaBerryDesc[] = _("Ingrédient Pokébloc.\n"
     "Plantez-la pour\n"
     "avoir un Enigma.");
 
@@ -582,9 +582,9 @@ static const u8 sMachoBraceDesc[] = _("Objet tenu augmen-\n"
     "tant la croissance.\n"
     "Baisse la Vitesse.");
 
-static const u8 sExpShareDesc[] = _("Objet tenu pour\n"
-    "partager l'Exp.\n"
-    "après un combat.");
+static const u8 sExpShareDesc[] = _("Activé, partage\n"
+    "l'Exp. avec tous\n"
+    "les Pokémon.");
 
 static const u8 sExpShareSmallDesc[] = _("Objet tenu qui\nreçoit des pts Exp.\naprès un combat.");
 
@@ -621,7 +621,7 @@ static const u8 sCleanseTagDesc[] = _("Objet tenu pour\n"
     "Pokémon sauvages.");
 
 static const u8 sSoulDewDesc[] = _("Objet tenu montant\n"
-    "ATQ SP et DEF SP de\n"
+    "Atq Sp et Déf Sp de\n"
     "Latios & Latias.");
 
 static const u8 sDeepSeaToothDesc[] = _("Objet tenu montant\n"
@@ -836,7 +836,7 @@ static const u8 sAcroBikeDesc[] = _("Un vélo pliable\n"
     "sauts.");
 
 static const u8 sPokeblockCaseDesc[] = _("Boîte pour ranger\n"
-    "les {POKEBLOCK}S créés\n"
+    "les Pokéblocs créés\n"
     "avec le Mixeur.");
 
 static const u8 sLetterDesc[] = _("Lettre pour Pierre\n"

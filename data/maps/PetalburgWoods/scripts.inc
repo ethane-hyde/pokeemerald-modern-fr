@@ -139,38 +139,38 @@ PetalburgWoods_EventScript_CelebiMoves2:
 	step_end
 
 Text_PetalburgWoods_Celebi0:
-	.string "The tree shakes softly.\p"
-	.string "You sense a presence. Someone or\n"
-	.string "something is watching you…\p"
-	.string "Yet, no Pokémon is in sight.$"
+	.string "L'arbre bruisse doucement.\p"
+	.string "Vous sentez une présence. Quelqu'un\n"
+	.string "ou quelque chose vous observe…\p"
+	.string "Pourtant, aucun Pokémon en vue.$"
 
 Text_PetalburgWoods_Celebi1:
-	.string ". . . \p"
-	.string ". . . \p"
-	.string "You can hear a dim voice.\p"
-	.string "S..w .. ..e . . .er . k. on\p"
-	.string ". . . \p"
-	.string "S..w me the Thund.r Po..mon…$"
+	.string "…\p"
+	.string "…\p"
+	.string "Vous entendez une voix lointaine.\p"
+	.string "M..t.e-m.i .e . . .k. m.n\p"
+	.string "…\p"
+	.string "M..tre-m.i le Po..mon T.nn.rre…$"
 
 Text_PetalburgWoods_Celebi2:
-	.string ". . . \p"
-	.string ". . . \p"
-	.string "Sh.. me .he .olcano . ..mon$"
+	.string "…\p"
+	.string "…\p"
+	.string "Mo..re-m.i .e P.k..on .olc.n$"
 
 Text_PetalburgWoods_Celebi3:
-	.string ". . . \p"
-	.string ". . . \p"
-	.string "Sho.. me t.. Au.ora …émon.$"
+	.string "…\p"
+	.string "…\p"
+	.string "Mon..e-moi l. P.k..on A.ro.e.$"
 
 Text_PetalburgWoods_Celebi4:
-	.string ". . . \p"
-	.string "Something is approaching…\p"
-	.string ". . . $"
+	.string "…\p"
+	.string "Quelque chose approche…\p"
+	.string "…$"
 
 Text_PetalburgWoods_Celebi_Donthave:
-	.string ". . . \p"
-	.string "..u d..'t h… i….\p"
-	.string "You don't have it…$"
+	.string "…\p"
+	.string "T. ..e l'.s p…\p"
+	.string "Tu ne l'as pas…$"
 
 Movement_PetalburgWoods_Celebi1:
 	emote_exclamation_mark
@@ -191,7 +191,7 @@ PetalburgWoods_Dusclops::
 	end
 
 PetalburgWoods_Text_Dusclops:
-	.string "Dusky: Dusk, dusk!$"
+	.string "Ténébro: Téra, téra!$"
 
 PetalburgWoods_Celebi_Sign::
 	faceplayer
@@ -218,64 +218,64 @@ PetalburgWoods_Celebi_SignChampion::
 	end
 
 Text_PetalburgWoods_Celebi_Sign:
-	.string "Hi, {PLAYER}.\p"
-	.string "Dangerous? No, no. Don’t worry.\l"
-	.string "I always have Dusky with me.$"
+	.string "Bonjour, {PLAYER}.\p"
+	.string "Dangereux? Non, non. Ne t'inquiète\l"
+	.string "pas, j'ai toujours Ténébro avec moi.$"
 
 Text_PetalburgWoods_Celebi_SignFirstTime:
-	.string "Oh, a trainer…\p"
-	.string "What are you doing here in these\n"
-	.string "dark, shady woods?\p"
-	.string ". . .\p"
-	.string "Oh, I see - you’re just passing by.\p"
-	.string "What? Ah, me?\p"
-	.string "I’m simply tending to the shrine,\n"
-	.string "as I always have.\p"
-	.string "You’re wondering why I take care of\n"
-	.string "an old shrine in the middle of\l"
-	.string "Petalburg Woods, aren’t you?\p"
-	.string "Well, this shrine is special.\n"
-	.string "In these woods lives a Mythical\l"
-	.string "Pokémon - the Forest Guardian.\p"
-	.string "I’ve been watching over it for\n"
-	.string "more than twenty years.\p"
-	.string "And I can assure you, this story\n"
-	.string "is as real as the air we breathe.\p"
-	.string "The Forest Guardian is small, green,\n"
-	.string "and gazing at it feels…\p"
-	.string "Like seeing the spirit of the forest.\p"
-	.string "Sadly, I last saw it many, many\n"
-	.string "years ago…\p"
-	.string "Where could the Guardian be now?\p"
-	.string "Anyway, I’ll continue my duties.\n"
-	.string "See you soon!$"
+	.string "Oh, un Dresseur…\p"
+	.string "Que fais-tu ici, dans ces bois\n"
+	.string "sombres et ombragés?\p"
+	.string "…\p"
+	.string "Ah, je vois, tu es juste de passage.\p"
+	.string "Quoi? Ah, moi?\p"
+	.string "Je m'occupe simplement du sanctuaire,\n"
+	.string "comme je l'ai toujours fait.\p"
+	.string "Tu te demandes pourquoi je veille\n"
+	.string "sur un vieux sanctuaire au milieu\l"
+	.string "du Bois Clémenti, n'est-ce pas?\p"
+	.string "Eh bien, ce sanctuaire est spécial.\n"
+	.string "Dans ces bois vit un Pokémon\l"
+	.string "fabuleux: le Gardien de la Forêt.\p"
+	.string "Je veille sur lui depuis plus\n"
+	.string "de vingt ans.\p"
+	.string "Et je te l'assure, cette histoire\n"
+	.string "est aussi vraie que l'air qu'on respire.\p"
+	.string "Le Gardien de la Forêt est petit,\n"
+	.string "vert, et le contempler, c'est…\p"
+	.string "Comme voir l'esprit de la forêt.\p"
+	.string "Hélas, la dernière fois que je l'ai\n"
+	.string "vu, c'était il y a bien longtemps…\p"
+	.string "Où peut bien être le Gardien?\p"
+	.string "Enfin, je retourne à mes tâches.\n"
+	.string "À bientôt!$"
 
 Text_PetalburgWoods_Celebi_SignEventFinished:
-	.string ". . .\p"
-	.string "I can hardly believe my eyes!\n"
-	.string "You actually battled the Guardian!?\p"
-	.string "I’ll never forget this moment.\p"
-	.string "I’ll keep tending to the shrine\l"
-	.string "until the Guardian returns!$"
+	.string "…\p"
+	.string "Je n'en crois pas mes yeux!\n"
+	.string "Tu as affronté le Gardien!?\p"
+	.string "Je n'oublierai jamais ce moment.\p"
+	.string "Je continuerai de veiller sur le\l"
+	.string "sanctuaire jusqu'à son retour!$"
 
 Text_PetalburgWoods_Celebi_SignEventChampion:
-	.string "Hello again, young Trainer.\p"
-	.string "Something strange is happening\n"
-	.string "with the Guardian shrine.\p"
-	.string "I’ve been hearing faint muttering\n"
-	.string "around the large tree.\p"
-	.string "It’s hard to make out, but it speaks\n"
-	.string "of a Thunder, Volcano,\l"
-	.string "and Aurora Pokémon…\p"
-	.string "Wait… I know those descriptions…\n"
-	.string "Three beasts… but…\p"
-	.string "Not from this region…?\n"
-	.string "Where could they be from?\p"
-	.string "And if they’re here, could they be\n"
-	.string "hiding in places tied to their\l"
-	.string "elements?\p"
-	.string "If you have time, perhaps you should\n"
-	.string "investigate. What do you think?$"
+	.string "Rebonjour, jeune Dresseur.\p"
+	.string "Il se passe quelque chose d'étrange\n"
+	.string "au sanctuaire du Gardien.\p"
+	.string "J'entends de faibles murmures\n"
+	.string "autour du grand arbre.\p"
+	.string "C'est difficile à comprendre, mais\n"
+	.string "on y parle d'un Pokémon Tonnerre,\l"
+	.string "d'un Pokémon Volcan et d'un\l"
+	.string "Pokémon Aurore…\p"
+	.string "Attends… Ces descriptions me\n"
+	.string "disent quelque chose… Trois bêtes…\p"
+	.string "Mais pas de cette région…?\n"
+	.string "D'où pourraient-elles venir?\p"
+	.string "Et si elles sont ici, se cachent-elles\n"
+	.string "dans des lieux liés à leur élément?\p"
+	.string "Si tu as le temps, tu devrais peut-être\n"
+	.string "enquêter. Qu'en dis-tu?$"
 
 PetalburgWoods_EventScript_DevonResearcherLeft::
 	lockall
@@ -733,14 +733,14 @@ PetalburgWoods_Text_MiracleSeedExplanation:
 	.string "peuvent porter.$"
 
 PetalburgWoods_Text_TrainerTipsExperience:
-	.string "Trainer Tips\p"
-	.string "Any Pokémon that appears even once\n"
-	.string "in a battle is awarded Exp. Points.\p"
-	.string "To raise a weak Pokémon, put it at the\n"
-	.string "left of the team list.\p"
-	.string "As soon as a battle starts, switch it\n"
-	.string "out. It will earn Exp. Points without\l"
-	.string "being exposed to any harm.$"
+	.string "Conseils aux Dresseurs\p"
+	.string "Tout Pokémon apparaissant au combat,\n"
+	.string "même une fois, reçoit des points Exp.\p"
+	.string "Pour faire progresser un Pokémon\n"
+	.string "faible, placez-le en tête d'équipe.\p"
+	.string "Dès le début du combat, échangez-le.\n"
+	.string "Il recevra ainsi des points Exp. sans\l"
+	.string "prendre le moindre risque.$"
 
 PetalburgWoods_Text_TrainerTipsPP:
 	.string "Conseils aux Dresseurs\p"

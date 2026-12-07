@@ -21,7 +21,7 @@
 | **Phase 3 — Import vanille FR (casse mixte)** | Import complet depuis `kleeenexfeu/pokeemerald-french` (rejet de tout texte EN + normalisation casse mixte) : **7 679** dialogues `data/` (361 fichiers) + **4 059** chaînes `src/` (53 fichiers) + **1 485** noms (Dresseurs, Zone de Combat, Tente, Concours, Baies, Décorations) | `traduit, à valider en jeu` |
 | **Phase 4 — Données Pokémon FR** | Espèces (462), capacités (375 + desc.), talents (81 + desc.), natures (25), types (19), classes Dresseurs (Meneurs de Zone vérifiés VF), objets + desc., Pokédex (435), carte Hoenn + 4 lieux ME | `traduit, à valider en jeu` |
 | **Phase 5 — Delta inédit Modern Emerald** | Chaînes inédites/modifiées `src/` (Lots 1 à 3) + **591** labels `data/` (Lot 4, mesurés par `--audit-en`) | `traduit, à valider en jeu` (Lots 1 à 4) |
-| **Phase 6 — Graphismes & Playtest** | Badges types/concours FR + badge `FÉE`, écran titre, écran de nom, outillage patch `.bps` (Lot 5) ; reste : écrans Résumé/Équipe/Sac, playtest final | `en cours` |
+| **Phase 6 — Graphismes & Playtest** | Badges types/concours FR + badge `FÉE`, écran titre, écran de nom, écran Résumé, invites Équipe/Sac, outillage patch `.bps` (Lot 5) ; reste : playtest final | `traduit, à valider en jeu` (graphismes validés en jeu) |
 
 ---
 
@@ -29,7 +29,7 @@
 
 - **Charmap, macros & buffers C (`--strict`)** : **0 erreur**
 - **Incohérences MAJUSCULES 3G (`--check-caps`)** : **1 occurrence** restante : `ABCDEFG` du mini-jeu Dodrio (volontaire) ; **0** dans les fichiers des Lots 1 à 4
-- **Chaînes anglaises restantes détectées (`--audit-en`)** : **1** multi-mots (`1` dans `src/` : `src/data/easy_chat/easy_chat_group_trendy_saying.h`, `0` dans `data/`, hors fichiers ignorés) — plafond CI abaissé à `--max-en 1` après le Lot 3
+- **Chaînes anglaises restantes détectées (`--audit-en`)** : **0** (« Has Been », terme de la VF officielle de l'Easy Chat, est reconnu comme français) — la CI échoue désormais dès la première chaîne anglaise (`--fail-on-en`)
 
 ---
 
@@ -135,8 +135,8 @@ Choix à signaler :
 | Écran titre (`press_start.png`) | « APPUYEZ SUR START » (tuiles FR officielles), version `v3.6.1` conservée | `validé en jeu` |
 | Écran titre (`emerald_version.png`) | Logo « Modern Emerald » conservé (nom du projet) | `ignoré (choix projet)` |
 | Écran de nom (`graphics/naming_screen/`) | `MAJ.` / `min.` / `autres`, `RET.` + `BOUTON B`, `OK` + `START` | `validé en jeu` |
-| Écran Résumé (`graphics/summary_screen/tiles.png`) | `PROFILE`, `ABILITY`, `TRAINER MEMO`, `ITEM`, `RIBBON`, `STATS`, `EXP`, `MOVES`, `EFFECT`, `DESCRIPTION`, `IVS`/`EVS` : jeu de tuiles modifié par Modern Emerald, à redessiner (termes modernes : `TALENT`, `MÉMO DRESSEUR`…) | `à traduire` |
-| Équipe (`graphics/party_menu/bg.png`) et Sac (`graphics/bag/menu.png`) | Invites `SEL◆ORDER` et `STA◆Sort` ajoutées par Modern Emerald | `à traduire` |
+| Écran Résumé (`graphics/summary_screen/tiles.png`, `page_info*.bin`) | `PROFIL`, `TALENT`, `MEMO DRESSEUR`, `ETAT` (œuf), `OBJET`, `RUBAN`, `CAPACITES`, `EFFET` ; `STATS`, `EXP.`, `DESCRIPTION`, `IVS`/`EVS` identiques en FR. Glyphes de la VF officielle, sans accent sur les capitales comme en 3G ; `MEMO DRESSEUR` déborde sur la tuile 233 (tilemap ajusté) | `validé en jeu` |
+| Équipe (`graphics/party_menu/bg.png`) et Sac (`graphics/bag/menu.png`) | `SEL◆ORDRE` et `STA◆Trier` | `validé en jeu` |
 | Patch `.bps` | `tools/fr_translation/make_patch.sh` + `bps.py`, workflow `patch.yml` ; patch vérifié à l'octet près (`bps.py` et moteur BPS de mGBA). Voir [PATCH.md](PATCH.md) | `terminé` |
-| Validation finale (`--strict --audit-en --fail-on-en --check-caps`) | 0 erreur, 0 anglais restant, 0 CAPS 3G | `à faire après Lots 1, 3, 4` |
+| Validation finale (`--strict --audit-en --fail-on-en --check-caps`) | 0 erreur, 0 anglais restant ; 1 faux positif CAPS (`ABCDEFG`, `dodrio_berry_picking.c`) | `terminé` (CI : `--fail-on-en`) |
 | Playtest complet mGBA | Méthode et parcours dans [PATCH.md §4](PATCH.md) | `à faire après Lots 1, 3, 4` |

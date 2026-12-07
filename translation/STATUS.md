@@ -137,6 +137,6 @@ Choix à signaler :
 | Écran de nom (`graphics/naming_screen/`) | `MAJ.` / `min.` / `autres`, `RET.` + `BOUTON B`, `OK` + `START` | `validé en jeu` |
 | Écran Résumé (`graphics/summary_screen/tiles.png`, `page_info*.bin`) | `PROFIL`, `TALENT`, `MEMO DRESSEUR`, `ETAT` (œuf), `OBJET`, `RUBAN`, `CAPACITES`, `EFFET` ; `STATS`, `EXP.`, `DESCRIPTION`, `IVS`/`EVS` identiques en FR. Glyphes de la VF officielle, sans accent sur les capitales comme en 3G ; `MEMO DRESSEUR` déborde sur la tuile 233 (tilemap ajusté) | `validé en jeu` |
 | Équipe (`graphics/party_menu/bg.png`) et Sac (`graphics/bag/menu.png`) | `SEL◆ORDRE` et `STA◆Trier` | `validé en jeu` |
-| Patch `.bps` | `tools/fr_translation/make_patch.sh` + `bps.py`, workflow `patch.yml` ; patch vérifié à l'octet près (`bps.py` et moteur BPS de mGBA). Voir [PATCH.md](PATCH.md) | `terminé` |
+| Patch `.bps` | `tools/fr_translation/make_patch.sh` + `bps.py`, base = Pokémon Version Émeraude (France) officielle, SHA-1 vérifié, patch produit en local ; patch vérifié à l'octet près (`bps.py` et moteur BPS de mGBA). Voir [PATCH.md](PATCH.md) | `terminé` |
 | Validation finale (`--strict --audit-en --fail-on-en --check-caps`) | 0 erreur, 0 anglais restant ; 1 faux positif CAPS (`ABCDEFG`, `dodrio_berry_picking.c`) | `terminé` (CI : `--fail-on-en`) |
 | Playtest complet mGBA | Méthode et parcours dans [PATCH.md §4](PATCH.md) | `à faire après Lots 1, 3, 4` |

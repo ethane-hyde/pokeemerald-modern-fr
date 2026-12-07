@@ -88,9 +88,10 @@ int Intl_GetListMenuWidth(const struct ListMenuTemplate *listMenu)
 
 void CopyMonCategoryText(int dexNum, u8 *dest)
 {
-    u8 *str = StringCopy(dest, gPokedexEntries[dexNum].categoryName);
+    // FR : « Pokémon Bois Gecko » (VF) et non « Bois Gecko Pokémon »
+    u8 *str = StringCopy(dest, gText_Pokemon);
     *str = CHAR_SPACE;
-    StringCopy(str + 1, gText_Pokemon);
+    StringCopy(str + 1, gPokedexEntries[dexNum].categoryName);
 }
 
 u8 *GetStringClearToWidth(u8 *dest, int fontId, const u8 *str, int totalStringWidth)

@@ -106,7 +106,7 @@ FallarborTown_PokemonCenter_1F_Text_LanetteGreeting:
 FallarborTown_PokemonCenter_1F_Text_FossilManiacEdgeOfTown:
 	.string "Je me demande à quoi ressemblaient les\n"
 	.string "Pokémon durant la préhistoire.\p"
-	.string "Le Maniaque DES Fossiles qui vit\n"
+	.string "Le Maniaque des Fossiles qui vit\n"
 	.string "en bordure de la ville doit le savoir.$"
 
 FallarborTown_PokemonCenter_1F_Text_PlantHardyTrees:

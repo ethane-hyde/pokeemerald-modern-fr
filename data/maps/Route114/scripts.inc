@@ -196,9 +196,9 @@ Route114_Text_MeteorFallsSign:
 	.string "Vers Mérouville$"
 
 Route114_Text_FossilManiacsHouseSign:
-	.string "Maison DU Maniaque DES Fossiles\n"
+	.string "Maison du Maniaque des Fossiles\n"
 	.string "“Les fossiles sont les bienvenus!”$"
 
 Route114_Text_LanettesHouse:
-	.string "Maison D'Annette$"
+	.string "Maison d'Annette$"
 

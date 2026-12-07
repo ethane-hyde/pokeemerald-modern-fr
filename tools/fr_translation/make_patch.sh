@@ -1,54 +1,66 @@
 #!/usr/bin/env bash
-# Produit le patch BPS de la traduction française.
+# Produit le patch BPS de Modern Emerald FR à partir de la ROM officielle Pokémon Version Émeraude (France).
 #
-#   ROM de base  = `make modern` sur la branche master (Modern Emerald anglais, identique à upstream)
+#   ROM de base  = Pokémon Version Émeraude (France), code AGB-BPEF, ROM propre (No-Intro)
+#                  16 777 216 octets, CRC32 A3FDCCB1, SHA-1 ca666651374d89ca439007bed54d839eb7bd14d0
 #   ROM cible    = `make modern` sur l'arbre courant (branche fr)
-#   Sortie       = dist/modern-emerald-fr.bps (+ dist/modern-emerald-fr.txt avec les CRC32)
+#   Sortie       = dist/modern-emerald-fr.bps (+ dist/modern-emerald-fr.txt avec CRC32 et SHA-1)
 #
-# Usage : tools/fr_translation/make_patch.sh [référence_de_base]   (défaut : origin/master)
-# Variables : JOBS (parallélisme de make, défaut nproc), KEEP_WORKTREE=1 pour garder l'arbre de base.
-# Seul le patch se distribue : aucune ROM ne doit être publiée ni commitée.
+# Usage : tools/fr_translation/make_patch.sh chemin/vers/emeraude_fr.gba
+#         (ou BASE_ROM=chemin/vers/emeraude_fr.gba tools/fr_translation/make_patch.sh)
+# Variables : JOBS (parallélisme de make, défaut nproc).
+#
+# La ROM de base doit venir de la cartouche du joueur : elle n'est jamais commitée ni publiée,
+# et le script refuse toute autre ROM (SHA-1 différent : ROM US, ROM déjà patchée, en-tête modifié…).
+# Seul le patch se distribue.
 set -euo pipefail
 
-BASE_REF="${1:-origin/master}"
+EXPECTED_SHA1="ca666651374d89ca439007bed54d839eb7bd14d0"
+EXPECTED_SIZE=16777216
+BASE_ROM="${1:-${BASE_ROM:-}}"
 JOBS="${JOBS:-$(nproc)}"
 ROOT="$(git rev-parse --show-toplevel)"
 DIST="$ROOT/dist"
-WT="$(mktemp -d "${TMPDIR:-/tmp}/mefr-base.XXXXXX")"
 
-cleanup() {
-    if [ "${KEEP_WORKTREE:-0}" != "1" ]; then
-        git -C "$ROOT" worktree remove --force "$WT" >/dev/null 2>&1 || rm -rf "$WT"
-    fi
-}
-trap cleanup EXIT
+if [ -z "$BASE_ROM" ]; then
+    echo "Usage : $0 chemin/vers/emeraude_fr.gba" >&2
+    echo "ROM attendue : Pokémon Version Émeraude (France), SHA-1 $EXPECTED_SHA1" >&2
+    exit 2
+fi
+if [ ! -f "$BASE_ROM" ]; then
+    echo "ROM de base introuvable : $BASE_ROM" >&2
+    exit 2
+fi
+
+SIZE="$(wc -c < "$BASE_ROM" | tr -d ' ')"
+SHA1="$(sha1sum "$BASE_ROM" | cut -d' ' -f1)"
+if [ "$SHA1" != "$EXPECTED_SHA1" ]; then
+    echo "ROM de base refusée : SHA-1 $SHA1 ($SIZE octets)." >&2
+    echo "Attendu : Pokémon Version Émeraude (France) propre, SHA-1 $EXPECTED_SHA1 ($EXPECTED_SIZE octets)." >&2
+    echo "Vérifiez qu'il s'agit bien de la VF (et non de la ROM US/EU), sans patch ni en-tête modifié." >&2
+    exit 1
+fi
 
 cd "$ROOT"
-git rev-parse --verify --quiet "$BASE_REF^{commit}" >/dev/null || git fetch origin master
-BASE_SHA="$(git rev-parse --short "$BASE_REF")"
 FR_SHA="$(git rev-parse --short HEAD)"
 DIRTY=""
 git diff --quiet HEAD -- . ':!dist' || DIRTY="-modifié"
 
-echo "==> ROM de base : $BASE_REF ($BASE_SHA)"
-git worktree add --detach --force "$WT" "$BASE_REF" >/dev/null
-make -C "$WT" tools -j"$JOBS" >/dev/null
-make -C "$WT" modern -j"$JOBS" >/dev/null
-
+echo "==> ROM de base : Pokémon Version Émeraude (France), SHA-1 vérifié"
 echo "==> ROM française : HEAD ($FR_SHA$DIRTY)"
 make -C "$ROOT" tools -j"$JOBS" >/dev/null
 make -C "$ROOT" modern -j"$JOBS" >/dev/null
 
 mkdir -p "$DIST"
-META="Modern Emerald FR $FR_SHA$DIRTY (base master $BASE_SHA)"
+META="Modern Emerald FR $FR_SHA$DIRTY (base Pokémon Version Émeraude France, SHA-1 $EXPECTED_SHA1)"
 python3 "$ROOT/tools/fr_translation/bps.py" create \
-    "$WT/pokeemerald_modern.gba" "$ROOT/pokeemerald_modern.gba" \
+    "$BASE_ROM" "$ROOT/pokeemerald_modern.gba" \
     "$DIST/modern-emerald-fr.bps" --meta "$META"
 
 {
     echo "$META"
     python3 "$ROOT/tools/fr_translation/bps.py" info "$DIST/modern-emerald-fr.bps"
-    echo "sha1 base  : $(sha1sum "$WT/pokeemerald_modern.gba" | cut -d' ' -f1)"
+    echo "sha1 base  : $SHA1 (Pokémon Version Émeraude, France)"
     echo "sha1 cible : $(sha1sum "$ROOT/pokeemerald_modern.gba" | cut -d' ' -f1)"
 } > "$DIST/modern-emerald-fr.txt"
 cat "$DIST/modern-emerald-fr.txt"

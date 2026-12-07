@@ -1041,7 +1041,7 @@ RustboroCity_Text_HaveYouChallengedGym:
 
 RustboroCity_Text_HeyThatsRustborosGymBadge:
 	.string "Hé, c'est le Badge de Mérouville!\p"
-	.string "De tous les Badges D'Arènes, c'est celui\n"
+	.string "De tous les Badges d'Arènes, c'est celui\n"
 	.string "de Mérouville que je préfère!$"
 
 RustboroCity_Text_YoureNewAroundHere:
@@ -1077,7 +1077,7 @@ RustboroCity_Text_WowYouHavePokemon:
 	.string "de place en place avec mes Pokémon.$"
 
 RustboroCity_Text_CatchRarePokemonIfIGoToSchool:
-	.string "Ecole DE Dresseurs Pokémon.\p"
+	.string "École de Dresseurs Pokémon.\p"
 	.string "Si j'allais dans cette école, je pourrais\n"
 	.string "facilement attraper des Pokémon rares?$"
 
@@ -1257,7 +1257,7 @@ RustboroCity_Text_CitySign:
 	.string "nature et de la science.”$"
 
 RustboroCity_Text_TrainersSchoolSign:
-	.string "Ecole DE Dresseurs Pokémon\p"
+	.string "École de Dresseurs Pokémon\p"
 	.string "“Ici, vous apprendrez tout sur\n"
 	.string "les Pokémon!”$"
 

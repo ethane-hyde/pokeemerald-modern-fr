@@ -382,14 +382,14 @@ SlateportCity_OceanicMuseum_2F_Text_WantToRideSubmarine:
 	.string "Je veux faire un tour!$"
 
 SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample1:
-	.string "L'étiquette indique: “Echantillon\n"
-	.string "Pour Test DE LA Qualite DE L'Eau”.\p"
+	.string "L'étiquette indique: “Échantillon\n"
+	.string "pour test de la qualité de l'eau”.\p"
 	.string "La mer forme un seul ensemble, mais\n"
 	.string "l'eau est différente selon les régions.$"
 
 SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample2:
-	.string "L'étiquette indique: “Echantillon\n"
-	.string "Pour Test DE LA Qualite DE L'Eau”.\p"
+	.string "L'étiquette indique: “Échantillon\n"
+	.string "pour test de la qualité de l'eau”.\p"
 	.string "La salinité de l'eau diffère peut-être\n"
 	.string "d'une région à l'autre…$"
 
@@ -405,7 +405,7 @@ SlateportCity_OceanicMuseum_2F_Text_PressureExperiment:
 	.string "de tonnes sur une petite surface.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_HoennModel:
-	.string "Maquette DE LA Region DE Hoenn\p"
+	.string "Maquette de la région de Hoenn\p"
 	.string "C'est un diorama de la région de Hoenn.\p"
 	.string "Où est représenté Bourg-en-Vol?$"
 
@@ -424,13 +424,13 @@ SlateportCity_OceanicMuseum_2F_Text_SurfaceSeawaterDisplay:
 	.string "des courants poussés par le vent.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SSTidalReplica:
-	.string "Le ferry LE Marina\p"
+	.string "Le ferry le Marina\p"
 	.string "Réplique à l'échelle du bateau en\n"
 	.string "construction au Chantier Naval\l"
-	.string "DE Poupe.$"
+	.string "de Poupe.$"
 
 SlateportCity_OceanicMuseum_2F_Text_SubmarineReplica:
-	.string "Sous-Marin D'Exploration 1\p"
+	.string "Sous-Marin d'Exploration 1\p"
 	.string "Réplique du performant sous-marin\n"
 	.string "d'exploration des fonds marins.$"
 

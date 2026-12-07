@@ -437,7 +437,7 @@ gTVFanClubText00::
 	.string "C'est Nous, Le Fan Club Pokémon!\p"
 	.string "Et nous sommes en direct!\p"
 	.string "Aujourd'hui, nous allons commencer par\n"
-	.string "le Quart D'Heure des Sondages.\p"
+	.string "le Quart d'Heure des Sondages.\p"
 	.string "Parmi les histoires de Pokémon et de\n"
 	.string "Dresseurs, quel récit va attirer\l"
 	.string "notre attention aujourd'hui?\p"
@@ -584,7 +584,7 @@ gTVMassOutbreakText00::
 
 gTV3CheersForPokeblocksText00::
 	.string "Animatrice: C'est l'heure de retrouver\n"
-	.string "“Vive LES {POKEBLOCK}S”!\p"
+	.string "“Vive les {POKEBLOCK}S”!\p"
 	.string "Aujourd'hui, nous allons tester le\n"
 	.string "{POKEBLOCK} créé avec l'aide de {STR_VAR_1}.\p"
 	.string "Sans attendre, je vais le faire goûter\n"
@@ -620,9 +620,9 @@ gTV3CheersForPokeblocksText04::
 	.string "la prochaine fois!$"
 
 gTV3CheersForPokeblocksText05::
-	.string "A la prochaine!\n"
+	.string "À la prochaine!\n"
 	.string "Et n'oubliez pas:\l"
-	.string "“Vive LES {POKEBLOCK}S”!$"
+	.string "“Vive les {POKEBLOCK}S”!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer::
 	.string "Salut!\p"
@@ -672,8 +672,8 @@ LilycoveCity_PokemonTrainerFanClub_HopeYouCatchTVSpecial::
 	.string "J'espère que tu pourras le voir!$"
 
 gTVTrainerFanClubSpecialText00::
-	.string "FAN Club DES Dresseurs\n"
-	.string "Reportage Special SUR {STR_VAR_1}!\p"
+	.string "Fan Club des Dresseurs\n"
+	.string "Reportage Spécial sur {STR_VAR_1}!\p"
 	.string "Ceci est une émission spéciale pour\n"
 	.string "tous les fans de {STR_VAR_1}\l"
 	.string "à travers Hoenn!\p"
@@ -895,7 +895,7 @@ gTVPokemonAnglerText01::
 
 gTVPokemonTodayFailedText00::
 	.string "Bonjour!\p"
-	.string "C'est l'heure de Pokémon D'un Jour!\p"
+	.string "C'est l'heure de Pokémon d'un Jour!\p"
 	.string "Frangine: Salut à tous! Est-ce que\n"
 	.string "tout le monde a la pêche aujourd'hui?\p"
 	.string "Dans cette émission, nous allons voir\n"
@@ -967,7 +967,7 @@ gTVPokemonTodayFailedText06::
 
 gTVPokemonTodaySuccessfulText00::
 	.string "Bonjour!\p"
-	.string "C'est l'heure de Pokémon D'un Jour!\p"
+	.string "C'est l'heure de Pokémon d'un Jour!\p"
 	.string "Frangine: Salut à tous! Est-ce que\n"
 	.string "tout le monde a la pêche aujourd'hui?\p"
 	.string "Dans cette émission, nous allons voir\n"
@@ -1258,7 +1258,7 @@ gTVTodaysRivalTrainerText06::
 	.string "surtout aller au devant de ses rivaux!$"
 
 TrendWatcher_Text_Intro::
-	.string "Chaine “IN” DE Myokara!\p"
+	.string "Chaîne “IN” de Myokara!\p"
 	.string "Animateur: Quoi d'neuf chez vous?\n"
 	.string "Nous vous tenons au courant des\l"
 	.string "dernières modes à Myokara.\p"
@@ -1325,7 +1325,7 @@ TrendWatcher_Text_Outro::
 	.string "{STR_VAR_2}!$"
 
 gTVHoennTreasureInvestigatorsText00::
-	.string "Chasse AU Tresor A Hoenn!\p"
+	.string "Chasse au trésor à Hoenn!\p"
 	.string "Salut, vous… De nouveaux objets\n"
 	.string "secrets ont-il été trouvés?\p"
 	.string "Nous sommes avides de témoignages\n"
@@ -1840,7 +1840,7 @@ TVSpotTheCuties_Text_RibbonSmart::
 	.string "Le Ruban Intelligence est\n"
 	.string "particulièrement seyant.\p"
 	.string "{STR_VAR_2} l'a obtenu en remportant\n"
-	.string "un Concours D'Intelligence.\p"
+	.string "un Concours d'Intelligence.\p"
 	.string "Il témoigne de l'intelligence\n"
 	.string "de {STR_VAR_2}.\p"
 	.string "{STR_VAR_2} avec le Ruban Intelli-\n"

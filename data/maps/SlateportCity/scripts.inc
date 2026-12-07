@@ -1264,21 +1264,21 @@ SlateportCity_Text_BattleTentSign:
 	.string "“Pour les meilleurs Pokémon!”$"
 
 SlateportCity_Text_SternsShipyardWantedSign:
-	.string "Chantier Naval DE Poupe\p"
+	.string "Chantier Naval de Poupe\p"
 	.string "“Recherche marin capable de\n"
 	.string "naviguer sur tous les courants.”$"
 
 SlateportCity_Text_SternsShipyardNearsCompletion:
-	.string "Chantier Naval DE Poupe\p"
-	.string "“Le ferry LE Marina desservant les\n"
+	.string "Chantier Naval de Poupe\p"
+	.string "“Le ferry le Marina desservant les\n"
 	.string "embarcadères de Poivressel et\l"
 	.string "Nénucrique sera bientôt terminé.”$"
 
 SlateportCity_Text_SternsShipyardFerryComplete:
-	.string "Chantier Naval DE Poupe\p"
+	.string "Chantier Naval de Poupe\p"
 	.string "“L'embarquement sur le ferry\n"
-	.string "LE Marina entre Poivressel et\l"
-	.string "Nénucrique se fait a l'Embarcadere.”$"
+	.string "le Marina entre Poivressel et\l"
+	.string "Nénucrique se fait à l'Embarcadère.”$"
 
 SlateportCity_Text_PokemonFanClubSign:
 	.string "Fan Club Pokémon\n"
@@ -1295,24 +1295,24 @@ SlateportCity_Text_CitySign:
 	.string "et celui des Pokémon se croisent.”$"
 
 SlateportCity_Text_MarketSign:
-	.string "Marche DE Poivressel\n"
+	.string "Marché de Poivressel\n"
 	.string "“Des objets uniques introuvables\l"
 	.string "ailleurs!”$"
 
 SlateportCity_Text_HarborFerryUnderConstruction:
-	.string "Embarcadere DE Poivressel\p"
-	.string "“Le ferry LE Marina est\n"
+	.string "Embarcadère de Poivressel\p"
+	.string "“Le ferry le Marina est\n"
 	.string "en construction au Chantier Naval.”\p"
 	.string "“Il devrait entrer en service\n"
 	.string "sous peu.”$"
 
 SlateportCity_Text_HarborSign:
-	.string "Embarcadere DE Poivressel\p"
+	.string "Embarcadère de Poivressel\p"
 	.string "“Profitez d'une merveilleuse croisière\n"
-	.string "sur LE Marina.”$"
+	.string "sur le Marina.”$"
 
 SlateportCity_Text_NameRatersHouseSign:
-	.string "Maison DU Specialiste DES Noms\n"
+	.string "Maison du Spécialiste des Noms\n"
 	.string "“Conseil en surnoms de Pokémon.”$"
 
 SlateportCity_Text_ExplainBerries:
@@ -1336,7 +1336,7 @@ SlateportCity_Text_ExplainBerryPowder:
 	.string "J'ai récemment fait installer des\n"
 	.string "machines pour broyer les Baies\l"
 	.string "dans les Centres Pokémon.\p"
-	.string "Les Broyeurs DE Baies se\n"
+	.string "Les Broyeurs de Baies se\n"
 	.string "trouvent dans la Salle Link Direct.\p"
 	.string "Tu le savais?\p"
 	.string "Pourrais-tu aller faire de la\n"

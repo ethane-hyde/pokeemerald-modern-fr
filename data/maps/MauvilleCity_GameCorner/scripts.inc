@@ -935,7 +935,7 @@ MauvilleCity_GameCorner_EventScript_NoCoinCase::
 	end
 
 MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner:
-	.string "C'est le Casino DE Lavandia.$"
+	.string "C'est le Casino de Lavandia.$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:
 	.string "Oui, vous vouliez quelques Jetons\n"

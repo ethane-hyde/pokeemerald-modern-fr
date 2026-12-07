@@ -553,7 +553,7 @@ Route109_Text_ZigzagoonCry:
 	.string "Zigzaton: Ziiiig?$"
 
 Route109_Text_SeashoreHouseSign:
-	.string "Maison DU Bord DE MER\p"
+	.string "Maison du Bord de mer\p"
 	.string "“Combats ardents sur sable ardent. Ici\n"
 	.string "se trouve le repaire des Dresseurs\l"
 	.string "ardents!”$"

@@ -441,7 +441,7 @@ BattleFrontier_BattleDomeLobby_Text_WelcomeSingleBattle:
 	.string "Ici, nous mettons à l'épreuve\n"
 	.string "la tactique des Dresseurs!\p"
 	.string "Je serai votre guide pour le\n"
-	.string "Tournoi DE Combat Solo.$"
+	.string "Tournoi de Combat Solo.$"
 
 BattleFrontier_BattleDomeLobby_Text_TakeSinglesChallenge:
 	.string "Voulez-vous participer à un Tournoi\n"
@@ -557,7 +557,7 @@ BattleFrontier_BattleDomeLobby_Text_WelcomeDoubleBattle:
 	.string "Ici, nous mettons à l'épreuve\n"
 	.string "la tactique des Dresseurs!\p"
 	.string "Je serai votre guide pour le\n"
-	.string "Tournoi DE Combat DUO.$"
+	.string "Tournoi de Combat Duo.$"
 
 BattleFrontier_BattleDomeLobby_Text_TakeDoublesChallenge:
 	.string "Voulez-vous participer à un Tournoi de\n"

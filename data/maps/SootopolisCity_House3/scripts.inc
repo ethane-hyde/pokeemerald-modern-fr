@@ -38,5 +38,5 @@ SootopolisCity_House3_Text_TrainerFanClubWasWild:
 	.string "Les fans dévoués viennent même\n"
 	.string "d'en dehors de Hoenn.\p"
 	.string "C'était la folie quand je suis allée au\n"
-	.string "FAN Club DES Dresseurs à Nénucrique.$"
+	.string "Fan Club des Dresseurs à Nénucrique.$"
 

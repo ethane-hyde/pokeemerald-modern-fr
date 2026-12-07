@@ -26,7 +26,7 @@ MossdeepCity_PokemonCenter_1F_EventScript_Girl::
 	end
 
 MossdeepCity_PokemonCenter_1F_Text_GymLeaderDuoFormidable:
-	.string "Les Champions D'Arène de cette ville\n"
+	.string "Les Champions d'Arène de cette ville\n"
 	.string "font la paire.\p"
 	.string "La combinaison de leurs attaques est\n"
 	.string "excellente. Waouh!$"

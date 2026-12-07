@@ -12,7 +12,7 @@ RustboroCity_House2_EventScript_LittleGirl::
 RustboroCity_House2_Text_TrainerSchoolExcellent:
 	.string "L'École de Dresseurs est excellente.\p"
 	.string "En y étudiant, tu pourrais même devenir\n"
-	.string "Champion D'Arène.$"
+	.string "Champion d'Arène.$"
 
 RustboroCity_House2_Text_RoxanneKnowsALot:
 	.string "Roxanne, notre Champion, en sait\n"

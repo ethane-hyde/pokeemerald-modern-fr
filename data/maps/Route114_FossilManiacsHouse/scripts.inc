@@ -48,8 +48,8 @@ Route114_FossilManiacsHouse_Text_RocksFillDisplayCase:
 	.string "sont disposées dans la vitrine.$"
 
 Route114_FossilManiacsHouse_Text_CrammedWithBooks:
-	.string "LA Composition DES Strates…\n"
-	.string "LA Pluie, L'Erosion ET LA Terre…\l"
-	.string "Pierres, Terre ET Autres Rochers…\p"
+	.string "La composition des strates…\n"
+	.string "La pluie, l'érosion et la terre…\l"
+	.string "Pierres, terre et autres rochers…\p"
 	.string "C'est rempli de livres.$"
 

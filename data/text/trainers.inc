@@ -1117,7 +1117,7 @@ Route110_Text_JasmineDefeated:
 	.string "J'ai peur d'avoir des crampes…$"
 
 Route110_Text_JasminePostBattle:
-	.string "Oh, tu as des Badges D'Arène?\n"
+	.string "Oh, tu as des Badges d'Arène?\n"
 	.string "Pas étonnant que tu aies un tel niveau!$"
 
 Route110_Text_EdwardIntro:
@@ -2199,7 +2199,7 @@ Route115_Text_HelenePostBattle:
 	.string "J'ai rarement vu quelqu'un d'aussi\n"
 	.string "fort que moi…\p"
 	.string "J'ai compris!\n"
-	.string "Tu dois être un Champion D'Arène,\l"
+	.string "Tu dois être un Champion d'Arène,\l"
 	.string "n'est-ce pas?$"
 
 Route115_Text_AlixIntro:
@@ -3428,7 +3428,7 @@ Route123_Text_WendyPostBattle:
 
 Route123_Text_BraxtonIntro:
 	.string "Tu sembles avoir une belle collection\n"
-	.string "de Badges D'Arènes.\p"
+	.string "de Badges d'Arènes.\p"
 	.string "Laisse-moi voir si tu es réellement\n"
 	.string "digne de tous ces Badges.$"
 

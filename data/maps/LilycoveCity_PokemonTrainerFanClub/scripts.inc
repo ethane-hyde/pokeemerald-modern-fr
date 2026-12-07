@@ -613,7 +613,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_HearingAboutToughNewTrainer:
 	.string "J'ai entendu parler d'un tout nouveau\n"
 	.string "Dresseur, très puissant.\p"
 	.string "Il paraît que ce Dresseur bat même\n"
-	.string "les Champions D'Arènes.\p"
+	.string "les Champions d'Arènes.\p"
 	.string "Tu as entendu parler de ce nouveau\n"
 	.string "Dresseur?$"
 
@@ -646,7 +646,7 @@ LilycoveCity_PokemonTrainerFanClub_Text_NobodyUnderstandsBrawly:
 LilycoveCity_PokemonTrainerFanClub_Text_MyFavoriteTrainerIsBrawly:
 	.string "Peu importe ce qu'en disent les autres,\n"
 	.string "mon Dresseur préféré, c'est le\l"
-	.string "Champion D'Arène de Myokara, Bastien!$"
+	.string "Champion d'Arène de Myokara, Bastien!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouveSurpassedYourFather:
 	.string "Tu surpasses ton propre père à tous\n"

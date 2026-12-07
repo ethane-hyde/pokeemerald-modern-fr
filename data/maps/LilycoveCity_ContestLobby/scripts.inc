@@ -1069,7 +1069,7 @@ LilycoveCity_ContestLobby_Text_ContestFeastForEyes:
 	.string "crient pour qu'on les peigne.$"
 
 LilycoveCity_ContestLobby_Text_ToughContestIsExtreme:
-	.string "Le Concours DE Robustesse,\n"
+	.string "Le Concours de Robustesse,\n"
 	.string "c'est quelque chose, tu sais!\p"
 	.string "Cet étalage de muscles… Toute cette\n"
 	.string "sueur… Simplement magnifique!$"

@@ -396,7 +396,7 @@ PlayersHouse_1F_Text_RunningShoesManual:
 	.string "C'est le manuel d'instructions des\n"
 	.string "Chaussures de Sport.\p"
 	.string "“Lorsque vous portez vos Chaussures\n"
-	.string "DE Sport, appuyez sur le bouton B\l"
+	.string "de Sport, appuyez sur le bouton B\l"
 	.string "pour courir.”\p"
 	.string "“Enfilez vos Chaussures de Sport\n"
 	.string "et foncez droit devant!”$"

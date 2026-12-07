@@ -20,5 +20,5 @@ SlateportCity_House_Text_NatureToDoWithStatGains:
 SlateportCity_House_Text_MustBeGoingToBattleTent:
 	.string "Tu es un Dresseur, n'est-ce pas?\p"
 	.string "Tu dois vouloir te rendre à la Tente\n"
-	.string "DE Combat de Poivressel, non?$"
+	.string "de Combat de Poivressel, non?$"
 

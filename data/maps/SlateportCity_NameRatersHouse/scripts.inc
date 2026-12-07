@@ -62,7 +62,7 @@ SlateportCity_NameRatersHouse_EventScript_NewNameDifferent::
 	end
 
 SlateportCity_NameRatersHouse_Text_PleasedToRateMonNickname:
-	.string "Je suis le Specialiste DES Noms!\n"
+	.string "Je suis le Spécialiste des Noms!\n"
 	.string "Je donne des conseils sur les surnoms\l"
 	.string "à choisir.\p"
 	.string "Et si j'examinais le surnom que tu as\n"

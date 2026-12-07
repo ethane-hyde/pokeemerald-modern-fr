@@ -321,7 +321,7 @@ BattleFrontier_OutsideEast_Text_PeopleCallMeBusybody:
 
 BattleFrontier_OutsideEast_Text_OnceBeatGymLeader:
 	.string "Je ne fais plus très peur, mais dans le\n"
-	.string "temps, j'ai battu un Champion D'Arène.\p"
+	.string "temps, j'ai battu un Champion d'Arène.\p"
 	.string "Qui sait, peut-être que je devrais m'y\n"
 	.string "remettre!?!$"
 

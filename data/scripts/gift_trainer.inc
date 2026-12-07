@@ -30,11 +30,11 @@ sText_MysteryGiftVisitingTrainerInstructions:
 	.string "des Dresseurs à Atalanopolis.\p"
 	.string "Laissez-moi vous donner un mot\n"
 	.string "de passe secret:\p"
-	.string "“Donne-MOI\n"
-	.string "UN Combat”\p"
-	.string "Ecrivez ça sur un sondage et\n"
-	.string "envoyez-le au Systeme DE\p"
-	.string "Communication Sans FIL.$"
+	.string "“Donne-moi\n"
+	.string "un combat”\p"
+	.string "Écrivez ça sur un sondage et\n"
+	.string "envoyez-le au Système de\p"
+	.string "Communication sans fil.$"
 
 sText_MysteryGiftVisitingTrainerArrived:
 	.string "Merci d'utiliser le système\n"

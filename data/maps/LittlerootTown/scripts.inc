@@ -1074,13 +1074,13 @@ LittlerootTown_Text_TownSign:
 	.string "“Une ville qui garde son éclat.”$"
 
 LittlerootTown_Text_ProfBirchsLab:
-	.string "Labo Pokémon DU Prof. Seko$"
+	.string "Labo Pokémon du Prof. Seko$"
 
 LittlerootTown_Text_PlayersHouse:
 	.string "Maison de {PLAYER}$"
 
 LittlerootTown_Text_ProfBirchsHouse:
-	.string "Maison DU Prof. Seko$"
+	.string "Maison du Prof. Seko$"
 
 LittlerootTown_Text_BirchSomethingToShowYouAtLab:
 	.string "Prof. Seko: Tiens, {PLAYER}{KUN}!\n"

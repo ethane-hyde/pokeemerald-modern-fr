@@ -188,7 +188,7 @@ LavaridgeTown_Gym_1F_EventScript_GymStatue::
 LavaridgeTown_Gym_1F_Text_GymGuideAdvice:
 	.string "Hé, comment ça va, futur Maître\n"
 	.string "{PLAYER}?\p"
-	.string "Adriane, Champion D'Arène de\n"
+	.string "Adriane, Champion d'Arène de\n"
 	.string "Vermilava, utilise des Pokémon Feu.\p"
 	.string "Sa passion des Pokémon est plus\n"
 	.string "ardente qu'un volcan.\p"
@@ -324,7 +324,7 @@ LavaridgeTown_Gym_1F_Text_FlanneryDefeat:
 	.string "Oh non…\n"
 	.string "Je suppose que j'ai été prétentieuse…\p"
 	.string "Je… Je ne suis devenue Champion\n"
-	.string "D'Arène que très récemment.\p"
+	.string "d'Arène que très récemment.\p"
 	.string "J'ai essayé de devenir quelqu'un que\n"
 	.string "je ne suis pas.\p"
 	.string "Je dois agir plus spontanément.\n"
@@ -357,19 +357,19 @@ LavaridgeTown_Gym_1F_Text_ExplainOverheat:
 
 LavaridgeTown_Gym_1F_Text_RegisteredFlannery:
 	.string "Vous avez enregistré le Champion\n"
-	.string "D'Arène Adriane dans le PokéNav.$"
+	.string "d'Arène Adriane dans le PokéNav.$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostBattle:
 	.string "Ta technique me rappelle quelqu'un…\p"
 	.string "Oh, je sais! Tu te bats comme Norman,\n"
-	.string "le Champion D'Arène de Clémenti-Ville.$"
+	.string "le Champion d'Arène de Clémenti-Ville.$"
 
 LavaridgeTown_Gym_1F_Text_GymStatue:
 	.string "Arène Pokémon de Vermilava$"
 
 LavaridgeTown_Gym_1F_Text_GymStatueCertified:
 	.string "Arène Pokémon de Vermilava\p"
-	.string "Nouveau Dresseur Reconnu PAR Adriane:\n"
+	.string "Nouveau Dresseur Reconnu par Adriane:\n"
 	.string "{PLAYER}$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:

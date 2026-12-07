@@ -1739,9 +1739,14 @@ static void DrawNormalTextEntryBox(void)
 static void DrawMonTextEntryBox(void)
 {
     u8 buffer[32];
+    u8 savedStrVar1[POKEMON_NAME_BUFFER_SIZE];
 
-    StringCopy(buffer, gSpeciesNames[sNamingScreen->monSpecies]);
-    StringAppendN(buffer, sNamingScreen->template->title, 15);
+    // FR : « Surnom de {STR_VAR_1}? », le nom de l'espèce va dans le titre et non devant.
+    // gStringVar1 est restauré pour ne pas perturber le script appelant.
+    StringCopyN(savedStrVar1, gStringVar1, sizeof(savedStrVar1));
+    StringCopy(gStringVar1, gSpeciesNames[sNamingScreen->monSpecies]);
+    StringExpandPlaceholders(buffer, sNamingScreen->template->title);
+    StringCopyN(gStringVar1, savedStrVar1, sizeof(savedStrVar1));
     FillWindowPixelBuffer(sNamingScreen->windows[WIN_TEXT_ENTRY_BOX], PIXEL_FILL(1));
     AddTextPrinterParameterized(sNamingScreen->windows[WIN_TEXT_ENTRY_BOX], FONT_NORMAL, buffer, 8, 1, 0, 0);
     PutWindowTilemap(sNamingScreen->windows[WIN_TEXT_ENTRY_BOX]);

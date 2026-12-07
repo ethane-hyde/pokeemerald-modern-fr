@@ -295,7 +295,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner2:
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ThankYouForChoosingPartner::
 	.string "Merci d'avoir choisi un partenaire.\p"
 	.string "Je vais maintenant vous mener à votre\n"
-	.string "Salle DE Combat Multi.$"
+	.string "Salle de Combat Multi.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Intro::
 	.string "Je suis l'apprenti nº {STR_VAR_2}\n"

@@ -675,7 +675,7 @@ RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher:
 	.string "Chercheur de Devon.$"
 
 RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime:
-	.string "Le Regenerateur DE Fossile que\n"
+	.string "Le Régénérateur de Fossile que\n"
 	.string "j'ai créé est incroyable!\p"
 	.string "Mais il a un inconvénient: il est\n"
 	.string "lent dans son fonctionnement.\p"
@@ -690,7 +690,7 @@ RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife:
 
 RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher:
 	.string "{PLAYER} reçoit {STR_VAR_2} de la part\n"
-	.string "du Chercheur DE Devon.$"
+	.string "du Chercheur de Devon.$"
 
 @ Unused
 RustboroCity_DevonCorp_2F_Text_TooManyPokemon:

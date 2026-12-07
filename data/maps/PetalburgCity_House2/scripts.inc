@@ -11,7 +11,7 @@ PetalburgCity_House2_EventScript_SchoolKid::
 
 PetalburgCity_House2_Text_NormanBecameGymLeader:
 	.string "Norman est le nouveau Champion\n"
-	.string "D'Arène de notre ville.\p"
+	.string "d'Arène de notre ville.\p"
 	.string "Je crois qu'il a fait venir sa famille\n"
 	.string "d'une région lointaine.$"
 

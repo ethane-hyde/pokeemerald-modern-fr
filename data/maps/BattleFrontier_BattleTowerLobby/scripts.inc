@@ -1188,14 +1188,14 @@ BattleFrontier_BattleTowerLobby_Text_WelcomSingleBattle:
 	.string "Ici, nous mettons à l'épreuve\n"
 	.string "le talent des Dresseurs!\p"
 	.string "Je serai votre guide dans les\n"
-	.string "Salles DE Combat Solo!$"
+	.string "Salles de Combat Solo!$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeSinglesChallenge:
 	.string "Voulez-vous relever le défi d'une\n"
-	.string "Salle DE Combat Solo?$"
+	.string "Salle de Combat Solo?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainSinglesChallenge:
-	.string "Les Salles DE Combat Solo de la Tour\n"
+	.string "Les Salles de Combat Solo de la Tour\n"
 	.string "De Combat sont consacrées aux Combats\l"
 	.string "Solo avec trois Pokémon.\p"
 	.string "Il y a de nombreuses Salles de Combat\n"
@@ -1218,18 +1218,18 @@ BattleFrontier_BattleTowerLobby_Text_WelcomeDoubleBattle:
 	.string "Ici, nous mettons à l'épreuve\n"
 	.string "le talent des Dresseurs!\p"
 	.string "Je serai votre guide dans les\n"
-	.string "Salles DE Combat DUO!$"
+	.string "Salles de Combat Duo!$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeDoublesChallenge:
 	.string "Voulez-vous relever le défi d'une\n"
-	.string "Salle DE Combat DUO?$"
+	.string "Salle de Combat Duo?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainDoublesChallenge:
-	.string "Les Salles DE Combat DUO de la Tour\n"
+	.string "Les Salles de Combat Duo de la Tour\n"
 	.string "De Combat sont consacrées aux Combats\l"
 	.string "Duo avec quatre Pokémon.\p"
 	.string "Il y a de nombreuses Salles de Combat\n"
-	.string "DUO dans la Tour de Combat.\p"
+	.string "Duo dans la Tour de Combat.\p"
 	.string "Dans chaque Salle de Combat Duo, sept\n"
 	.string "Dresseurs sont prêts à vous défier.\p"
 	.string "Battez-les tous et vous recevrez des\n"
@@ -1248,14 +1248,14 @@ BattleFrontier_BattleTowerLobby_Text_WelcomeMultiBattle:
 	.string "Ici, nous mettons à l'épreuve\n"
 	.string "le talent des Dresseurs!\p"
 	.string "Je serai votre guide dans les\n"
-	.string "Salles DE Combat Multi!$"
+	.string "Salles de Combat Multi!$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeMultisChallenge:
 	.string "Voulez-vous relever le défi d'une\n"
-	.string "Salle DE Combat Multi?$"
+	.string "Salle de Combat Multi?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge:
-	.string "Les Salles DE Combat Multi de la Tour\n"
+	.string "Les Salles de Combat Multi de la Tour\n"
 	.string "De Combat sont consacrées aux Combats\l"
 	.string "Multi.\p"
 	.string "Pour les Combats Multi, vous devez\n"
@@ -1267,7 +1267,7 @@ BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge:
 	.string "Vous devez y trouver le Dresseur qui\n"
 	.string "sera votre partenaire de Combat Multi.\p"
 	.string "Vous devez ensuite vous rendre dans\n"
-	.string "une Salle DE Combat Multi.\p"
+	.string "une Salle de Combat Multi.\p"
 	.string "Dans chaque Salle de Combat Multi,\n"
 	.string "sept équipes sont prêtes à vous défier.\p"
 	.string "Battez-les toutes et vous recevrez\n"
@@ -1286,14 +1286,14 @@ BattleFrontier_BattleTowerLobby_Text_WelcomeLinkMultiBattle:
 	.string "Ici, nous mettons à l'épreuve\n"
 	.string "le talent des Dresseurs!\p"
 	.string "Je serai votre guide dans les\n"
-	.string "Salles DE Combat Multi LINK.$"
+	.string "Salles de Combat Multi Link.$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeLinkMultisChallenge:
 	.string "Voulez-vous relever le défi d'une\n"
-	.string "Salle DE Combat Multi LINK?$"
+	.string "Salle de Combat Multi Link?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainLinkMultisChallenge:
-	.string "Les Salles DE Combat Multi LINK de la\n"
+	.string "Les Salles de Combat Multi Link de la\n"
 	.string "Tour de Combat sont consacrées aux\l"
 	.string "Combats Multi Link avec un ami.\p"
 	.string "Vous devez vous connecter avec un ami\n"
@@ -1302,7 +1302,7 @@ BattleFrontier_BattleTowerLobby_Text_ExplainLinkMultisChallenge:
 	.string "Vous devez faire équipe avec votre ami\n"
 	.string "et inscrire deux Pokémon différents.\p"
 	.string "Il y a de nombreuses Salles de Combat\n"
-	.string "Multi LINK dans la Tour de Combat.\p"
+	.string "Multi Link dans la Tour de Combat.\p"
 	.string "Dans chaque Salle de Combat Multi\n"
 	.string "Link, sept équipes sont prêtes à vous\l"
 	.string "défier.\p"
@@ -1310,7 +1310,7 @@ BattleFrontier_BattleTowerLobby_Text_ExplainLinkMultisChallenge:
 	.string "des Points de Combat.\p"
 	.string "Contrairement aux autres Salles, vous\n"
 	.string "ne pouvez pas faire de pause dans une\l"
-	.string "Salle DE Combat Multi LINK.\p"
+	.string "Salle de Combat Multi Link.\p"
 	.string "Une fois le défi commencé, vous devez\n"
 	.string "faire sept Combats Multi Link à la\l"
 	.string "suite sans vous arrêter.$"
@@ -1328,7 +1328,7 @@ BattleFrontier_BattleTowerLobby_Text_ChoseSameMonAsFriend:
 	.string "puis réinscrivez-vous.$"
 
 BattleFrontier_BattleTowerLobby_Text_LinkMultiOnlyForTwoPlayers:
-	.string "Les Salles DE Combat Multi LINK sont\n"
+	.string "Les Salles de Combat Multi Link sont\n"
 	.string "prévues pour deux joueurs connectés.$"
 
 BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMon:
@@ -1376,7 +1376,7 @@ BattleFrontier_BattleTowerLobby_Text_AwardYouTheseBattlePoints:
 	.string "récompensé par des Points de Combats.$"
 
 BattleFrontier_Text_ObtainedXBattlePoints:
-	.string "{PLAYER} reçoit {STR_VAR_1} Point(S) DE Combat.$"
+	.string "{PLAYER} reçoit {STR_VAR_1} Point(s) de Combat.$"
 
 BattleFrontier_BattleTowerLobby_Text_RulesAreListed:
 	.string "Règles de la Tour de Combat.$"
@@ -1425,4 +1425,4 @@ BattleFrontier_BattleTowerLobby_Text_ExplainMultiLinkRules:
 	.string "ceux de votre partenaire.\p"
 	.string "Contrairement aux autres Salles, vous\n"
 	.string "ne pouvez pas faire de pause dans une\l"
-	.string "Salle DE Combat Multi LINK.$"
+	.string "Salle de Combat Multi Link.$"

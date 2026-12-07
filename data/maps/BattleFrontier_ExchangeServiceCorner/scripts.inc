@@ -453,7 +453,7 @@ BattleFrontier_ExchangeServiceCorner_Text_YouAlreadyHaveThis:
 
 BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
 	.string "Bonjour! Vous êtes au Service\n"
-	.string "D'Échange.\p"
+	.string "d'Échange.\p"
 	.string "Nous échangeons vos Points de Combat\n"
 	.string "contre de magnifiques prix.\p"
 	.string "Veuillez choisir un objet.$"

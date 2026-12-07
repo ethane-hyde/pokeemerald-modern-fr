@@ -123,14 +123,14 @@ RustboroCity_Gym_Text_GymGuideAdvice:
 	.string "Champions sont très forts.\p"
 	.string "Alors c'est là que j'interviens! Je suis\n"
 	.string "là pour te donner de bons conseils!\p"
-	.string "Roxanne, Champion D'Arène\n"
+	.string "Roxanne, Champion d'Arène\n"
 	.string "de cette ville, utilise des Pokémon\l"
 	.string "du type Roche.\p"
 	.string "Le type Roche se caractérise par sa\n"
 	.string "résistance, mais il supporte mal les\l"
 	.string "capacités des types Eau et Plante.\p"
 	.string "Reviens me voir si tu arrives à battre\n"
-	.string "le Champion D'Arène.\p"
+	.string "le Champion d'Arène.\p"
 	.string "Allez, vas-y!$"
 
 RustboroCity_Gym_Text_GymGuidePostVictory:
@@ -147,7 +147,7 @@ RustboroCity_Gym_Text_GymGuidePostVictory:
 
 RustboroCity_Gym_Text_JoshIntro:
 	.string "Ne prends pas les Dresseurs\n"
-	.string "D'Arène à la légère!\l"
+	.string "d'Arène à la légère!\l"
 	.string "Tu vas voir pourquoi on est meilleurs!$"
 
 RustboroCity_Gym_Text_JoshDefeat:
@@ -246,7 +246,7 @@ RustboroCity_Gym_Text_GymStatue:
 
 RustboroCity_Gym_Text_GymStatueCertified:
 	.string "Arène Pokémon de Mérouville\p"
-	.string "Nouveau Dresseur Reconnu PAR Roxanne:\n"
+	.string "Nouveau Dresseur Reconnu par Roxanne:\n"
 	.string "{PLAYER}$"
 
 RustboroCity_Gym_Text_RoxanneRegisterCall:
@@ -268,7 +268,7 @@ RustboroCity_Gym_Text_RoxanneRegisterCall:
 
 RustboroCity_Gym_Text_RegisteredRoxanne:
 	.string "Vous avez enregistré le Champion\n"
-	.string "D'Arène Roxanne dans le PokéNav.$"
+	.string "d'Arène Roxanne dans le PokéNav.$"
 
 RustboroCity_Gym_Text_RoxannePreRematch:
 	.string "Roxanne: Je suis ravie de te revoir!\p"

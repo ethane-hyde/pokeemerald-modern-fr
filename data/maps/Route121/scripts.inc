@@ -184,7 +184,7 @@ Route121_Text_AheadLoomsMtPyre:
 	.string "des âmes des Pokémon défunts…$"
 
 Route121_Text_MtPyrePierSign:
-	.string "Digue DU Mont Mémoria\p"
+	.string "Digue du Mont Mémoria\p"
 	.string "… Le panneau est vieux et usé.\n"
 	.string "L'inscription est à peine lisible…$"
 

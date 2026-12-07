@@ -278,7 +278,7 @@ SootopolisCity_Gym_1F_Text_ExplainWaterPulse:
 
 SootopolisCity_Gym_1F_Text_RegisteredJuan:
 	.string "Vous avez enregistré le Champion\n"
-	.string "D'Arène Juan dans le PokéNav.$"
+	.string "d'Arène Juan dans le PokéNav.$"
 
 SootopolisCity_Gym_1F_Text_JuanPostBattle:
 	.string "Les Dresseurs qui ont rassemblé tous\n"
@@ -294,14 +294,14 @@ SootopolisCity_Gym_1F_Text_GoGetFortreeBadge:
 	.string "obtenir à Hoenn.\p"
 	.string "Si tu veux affronter la Ligue Pokémon,\n"
 	.string "il te faut obtenir ce dernier Badge du\l"
-	.string "Champion D'Arène de Cimetronelle.$"
+	.string "Champion d'Arène de Cimetronelle.$"
 
 SootopolisCity_Gym_1F_Text_GymStatue:
 	.string "Arène Pokémon d'Atalanopolis$"
 
 SootopolisCity_Gym_1F_Text_GymStatueCertified:
 	.string "Arène Pokémon d'Atalanopolis\p"
-	.string "Nouveau Dresseur Reconnu PAR Juan:\n"
+	.string "Nouveau Dresseur Reconnu par Juan:\n"
 	.string "{PLAYER}$"
 
 SootopolisCity_Gym_1F_Text_JuanPreRematch:

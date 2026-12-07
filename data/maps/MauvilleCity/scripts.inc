@@ -675,7 +675,7 @@ MauvilleCity_Text_BikeShopSign:
 
 MauvilleCity_Text_GameCornerSign:
 	.string "“La salle de jeux pour tous!”\n"
-	.string "Casino DE Lavandia$"
+	.string "Casino de Lavandia$"
 
 MauvilleCity_Text_ExplainTV:
 	.string "Salut, ça t'arrive de regarder\n"

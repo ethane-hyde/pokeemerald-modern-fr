@@ -102,5 +102,5 @@ Route124_EventScript_Isabella::
 	end
 
 Route124_Text_HuntersHouse:
-	.string "Maison DU Chercheur DE Tresors$"
+	.string "Maison du Chercheur de Trésors$"
 

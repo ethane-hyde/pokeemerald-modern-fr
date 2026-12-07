@@ -139,5 +139,5 @@ Route110_TrickHousePuzzle2_Text_GeorgiaDefeat:
 
 Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle:
 	.string "Pfffiou! Quelle force! Tu pourrais\n"
-	.string "peut-être devenir Champion D'Arène!$"
+	.string "peut-être devenir Champion d'Arène!$"
 

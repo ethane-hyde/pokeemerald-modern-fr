@@ -198,7 +198,7 @@ MoveTutor_Text_DynamicPunchTaught:
 
 MoveTutor_Text_DoubleEdgeTeach:
 	.string "Bouh…\p"
-	.string "Le Champion D'Arène d'Atalanopolis\n"
+	.string "Le Champion d'Arène d'Atalanopolis\n"
 	.string "est vraiment admirable.\p"
 	.string "Ce qui veut dire que beaucoup de\n"
 	.string "gens veulent le défier.\p"

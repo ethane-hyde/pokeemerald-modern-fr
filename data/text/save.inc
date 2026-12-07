@@ -7,8 +7,8 @@ gText_AlreadySavedFile::
 	.string "Voulez-vous la remplacer?$"
 
 gText_SavingDontTurnOff::
-	.string "Sauvegarde EN Cours…\n"
-	.string "N'Eteignez PAS LA Console.$"
+	.string "Sauvegarde en cours…\n"
+	.string "N'éteignez pas la console.$"
 
 gText_PlayerSavedGame::
 	.string "{PLAYER} a sauvegardé la partie.$"
@@ -23,5 +23,5 @@ gText_SaveError::
 	.string "Changer la mémoire de sauvegarde.$"
 
 gText_SavingDontTurnOffPower::
-	.string "Sauvegarde EN Cours…\n"
-	.string "NE PAS Eteindre.$"
+	.string "Sauvegarde en cours…\n"
+	.string "Ne pas éteindre.$"

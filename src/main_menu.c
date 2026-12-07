@@ -2092,21 +2092,21 @@ static void Task_NewGameBirchSpeech_ChooseDifficulty(u8 taskId)
             PlaySE(SE_SELECT);
             gSaveBlock2Ptr->optionsDifficulty = 0; //easy
             FlagClear(FLAG_DIFFICULTY_HARD);
-            NewGameBirchSpeech_ClearDifficultyWindow(1, 1);
+            NewGameBirchSpeech_ClearDifficultyWindow(3, 1); // FR : fenêtre 3 (7 tuiles), pas la 1 (6 tuiles)
             gTasks[taskId].func = Task_NewGameBirchSpeech_ChallengeEasy;
             break;
         case 1:
             PlaySE(SE_SELECT);
             gSaveBlock2Ptr->optionsDifficulty = 1; //normal
             FlagClear(FLAG_DIFFICULTY_HARD);
-            NewGameBirchSpeech_ClearDifficultyWindow(1, 1);
+            NewGameBirchSpeech_ClearDifficultyWindow(3, 1); // FR : fenêtre 3 (7 tuiles), pas la 1 (6 tuiles)
             gTasks[taskId].func = Task_NewGameBirchSpeech_ChallengeNormal;
             break;
         case 2:
             PlaySE(SE_SELECT);
             gSaveBlock2Ptr->optionsDifficulty = 2; //hard
             FlagSet(FLAG_DIFFICULTY_HARD);
-            NewGameBirchSpeech_ClearDifficultyWindow(1, 1);
+            NewGameBirchSpeech_ClearDifficultyWindow(3, 1); // FR : fenêtre 3 (7 tuiles), pas la 1 (6 tuiles)
             gTasks[taskId].func = Task_NewGameBirchSpeech_ChallengeHard;
             break;
     }
@@ -2934,7 +2934,8 @@ static void NewGameBirchSpeech_ClearGenderWindow(u8 windowId, bool8 copyToVram)
 
 static void NewGameBirchSpeech_ClearDifficultyWindowTilemap(u8 bg, u8 x, u8 y, u8 width, u8 height, u8 unused)
 {
-    FillBgTilemapBufferRect(bg, 0, x + 255, y + 255, width + 2, height + 4, 2);
+    // Fenêtre + cadre d'une tuile de chaque côté
+    FillBgTilemapBufferRect(bg, 0, x + 255, y + 255, width + 2, height + 2, 2);
 }
 
 static void NewGameBirchSpeech_ClearDifficultyWindow(u8 windowId, bool8 copyToVram)

@@ -56,7 +56,7 @@ Route114_FossilManiacsTunnel_EventScript_PlayerRevivedFossil::
 	end
 
 Route114_FossilManiacsTunnel_Text_LookInDesertForFossils:
-	.string "Je suis le Maniaque DES Fossiles…\n"
+	.string "Je suis le Maniaque des Fossiles…\n"
 	.string "Je suis un bon garçon, passionné de\l"
 	.string "Fossiles…\p"
 	.string "Tu veux un Fossile?\p"

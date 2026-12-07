@@ -909,11 +909,11 @@ Route110_TrickHousePuzzle5_Text_WroteSecretCodeLockOpened:
 	.string "La porte s'ouvre!$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Intro:
-	.string "Clink-CLIC-Clank-Clac…\n"
-	.string "Mécapoupée 1 Je Suis!\p"
-	.string "SI TU Reponds Correctement A CES\n"
-	.string "Questions, TU Pourras Parler A\l"
-	.string "Mecapoupee 5 ET Avoir LE Code Secret.$"
+	.string "Clink-Clic-Clank-Clac…\n"
+	.string "Mécapoupée 1 je suis!\p"
+	.string "Si tu réponds correctement à ces\n"
+	.string "questions, tu pourras parler à\l"
+	.string "Mécapoupée 5 et avoir le code secret.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz1:
 	.string "Quiz Mécapoupée 1.\p"
@@ -931,25 +931,25 @@ Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz3:
 	.string "utiliser Vampirisme. Lequel?$"
 
 Route110_TrickHousePuzzle5_Text_CorrectGoThrough:
-	.string "Félicitations. Bien Répondu.\n"
-	.string "Avance, S'IL TE Plait.$"
+	.string "Félicitations. Bien répondu.\n"
+	.string "Avance, s'il te plaît.$"
 
 Route110_TrickHousePuzzle5_Text_DisappointmentError:
 	.string "Bzzzt. Déception.\n"
-	.string "Erreur Fatale.$"
+	.string "Erreur fatale.$"
 
 Route110_TrickHousePuzzle5_Text_Wahahahaha:
 	.string "Ouahahahaha! Ouahahahaha!\n"
 	.string "Clink-Clac!$"
 
 Route110_TrickHousePuzzle5_Text_WaitForNextChallenge:
-	.string "TON Prochain Defi Nous Attendons.$"
+	.string "Ton prochain défi nous attendons.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Intro:
 	.string "Clink-Clac…\n"
-	.string "Mécapoupée 2 Je Suis!\p"
-	.string "Parametre DE Difficulte DU Quiz\n"
-	.string "DE Mecapoupee 1 Trop BAS.$"
+	.string "Mécapoupée 2 je suis!\p"
+	.string "Paramètre de difficulté du quiz\n"
+	.string "de Mécapoupée 1 trop bas.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz1:
 	.string "Quiz Mécapoupée 2.\p"
@@ -968,8 +968,8 @@ Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz3:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Intro:
 	.string "Clink-Clac…\n"
-	.string "Mécapoupée 3 Je Suis!\p"
-	.string "L'Argent EST MON Seul Interet.$"
+	.string "Mécapoupée 3 je suis!\p"
+	.string "L'argent est mon seul intérêt.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz1:
 	.string "Quiz Mécapoupée 3.\p"
@@ -989,29 +989,29 @@ Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz3:
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Intro:
 	.string "Clink-Clac…\n"
-	.string "Mécapoupée 4 Je Suis!\p"
-	.string "MON Quiz Porte SUR LA Beauté.$"
+	.string "Mécapoupée 4 je suis!\p"
+	.string "Mon quiz porte sur la beauté.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1:
 	.string "Quiz Mécapoupée 4.\p"
-	.string "Dans la Maison DU Bord DE MER, y\n"
+	.string "Dans la Maison du Bord de mer, y\n"
 	.string "avait-il plus d'hommes ou de femmes?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2:
 	.string "Quiz Mécapoupée 4.\p"
-	.string "A Vermilava, y avait-il plus de vieux\n"
+	.string "À Vermilava, y avait-il plus de vieux\n"
 	.string "monsieurs ou de vieilles dames?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3:
 	.string "Quiz Mécapoupée 4.\p"
-	.string "Dans l'Ecole DE Dresseurs,\n"
+	.string "Dans l'École de Dresseurs,\n"
 	.string "combien y avait-il d'élèves filles?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Intro:
 	.string "Clink-Clac…\n"
-	.string "Mécapoupée 5 Je Suis!\p"
-	.string "LA Plus Grande Reussite DE MON\n"
-	.string "Maître, Je Suis.$"
+	.string "Mécapoupée 5 je suis!\p"
+	.string "La plus grande réussite de mon\n"
+	.string "maître, je suis.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz1:
 	.string "Quiz Mécapoupée 5.\p"

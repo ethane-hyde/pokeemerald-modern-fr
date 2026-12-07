@@ -207,48 +207,48 @@ SCRIPT_SelfTrade_DeclineTrade::
 	end
 
 SCRIPT_SelfTrade_Text_IllTradeIfYouWant:
-	.string "Welcome to the Devon Corporation\n"
-	.string "Self-Trader app.\p"
-	.string "One of your Pokémon will be self-traded.\n"
-	.string "A single operation costs 10.000¥.\p"
-	.string "Do you want to continue to\n"
-	.string "the Pokémon selection?$"
+	.string "Bienvenue sur l'application\n"
+	.string "Auto-Échange de la Devon Sarl.\p"
+	.string "Un de vos Pokémon va être échangé\n"
+	.string "avec vous-même. Coût: 10.000¥.\p"
+	.string "Passer à la sélection du Pokémon?$"
 
 SCRIPT_SelfTrade_Text_ComeBack:
-	.string "Thank you using\n"
-	.string "Devon Corp. products.$"
+	.string "Merci d'utiliser les produits\n"
+	.string "de la Devon Sarl.$"
 
 SCRIPT_SelfTrade_Text_YouDontWantToThatsOkay:
-	.string "Thank you for using\n"
-	.string "Devon Corp. products.$"
+	.string "Merci d'utiliser les produits\n"
+	.string "de la Devon Sarl.$"
 
 LilycoveCity_DepartmentStore_1F_Machine_NoMoney_Text:
-	.string "Sorry, you don't have enough money.\n"
-	.string "10.000¥ are required for one use.\p"
-	.string "Thank you for using\n"
-	.string "Devon Corp. products.$"
+	.string "Désolé, vous n'avez pas assez\n"
+	.string "d'argent. Chaque utilisation coûte\l"
+	.string "10.000¥.\p"
+	.string "Merci d'utiliser les produits\n"
+	.string "de la Devon Sarl.$"
 
 LilycoveCity_DepartmentStore_1F_TraderWoman_Text:
-	.string "Welcome to Lilycove Department Store!\p"
-	.string "Would you like to know about the new\n"
-	.string "technology developed by Devon Corp.?\p"
-	.string "It's a Self-Trader app!\p"
-	.string "With the help of a simple computer\n"
-	.string "program, you can send one Pokémon to\l"
-	.string "a Devon Corp. server and get it back\l"
-	.string "in just a few seconds!\p"
-	.string "This can trigger the Evolution\n"
-	.string "conditions of certain species.\p"
-	.string "However, maintaining such a complex\n"
-	.string "system can be expensive.\p"
-	.string "You have the option to pay for a\n"
-	.string "lifetime license for 1.000.000¥,\l"
-	.string "or you can use it by paying every\l"
-	.string "usage, which costs 10.000¥.\p"
-	.string "If you want to try it out, just use\n"
-	.string "the computer on your right!\p"
-	.string "Thank you for using Devon\n"
-	.string "Corp. products!$"
+	.string "Bienvenue au Centre Commercial\n"
+	.string "de Nénucrique!\p"
+	.string "Voulez-vous découvrir la nouvelle\n"
+	.string "technologie de la Devon Sarl?\p"
+	.string "C'est l'application Auto-Échange!\p"
+	.string "Grâce à un simple programme, vous\n"
+	.string "envoyez un Pokémon sur un serveur\l"
+	.string "de la Devon Sarl et il vous revient\l"
+	.string "en quelques secondes!\p"
+	.string "Cela peut déclencher l'évolution\n"
+	.string "de certaines espèces.\p"
+	.string "Mais entretenir un système aussi\n"
+	.string "complexe coûte cher.\p"
+	.string "Vous pouvez acheter une licence\n"
+	.string "à vie pour 1.000.000¥, ou payer\l"
+	.string "10.000¥ à chaque utilisation.\p"
+	.string "Pour l'essayer, utilisez\n"
+	.string "l'ordinateur à votre droite!\p"
+	.string "Merci d'utiliser les produits\n"
+	.string "de la Devon Sarl!$"
 
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:
 	.string "Bienvenue au Centre Commercial\n"
@@ -282,16 +282,16 @@ LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
-	.string "Wireless Communication is a\n"
-	.string "lot of fun, isn't it?\p"
-	.string "I think it lets you do things that\n"
-	.string "weren't possible before.\p"
-	.string "For instance, you can now trade\n"
-	.string "with people you couldn't before.\p"
-	.string "I think it's going to be exciting!$"
+	.string "La communication sans fil, c'est\n"
+	.string "vraiment amusant, non?\p"
+	.string "On peut faire des choses qui\n"
+	.string "étaient impossibles avant.\p"
+	.string "Par exemple, on peut échanger avec\n"
+	.string "des gens inaccessibles jusque-là.\p"
+	.string "Ça va être passionnant!$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
-	.string "I want to spread the word about how\n"
-	.string "fun Wireless Communication can be.$"
+	.string "Je veux faire savoir à tout le monde\n"
+	.string "à quel point le sans fil est amusant.$"
 

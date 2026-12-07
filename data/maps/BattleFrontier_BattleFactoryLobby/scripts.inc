@@ -392,7 +392,7 @@ BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins:
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak:
 	.string "Pour vos 7 victoires d'affilée,\n"
-	.string "nous vous offrons ces Points de Combat.$"
+	.string "voici ces Points de Combat.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints:

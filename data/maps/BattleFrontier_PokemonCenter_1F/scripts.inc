@@ -46,7 +46,7 @@ BattleFrontier_PokemonCenter_1F_Text_DisableChallenges:
 	.string "rien du tout.$"
 
 BattleFrontier_PokemonCenter_1F_Text_Done:
-	.string "Done!$"
+	.string "C'est fait!$"
 
 @evo limit
 BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_EvoLimit_Ask:

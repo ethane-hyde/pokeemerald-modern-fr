@@ -1437,7 +1437,7 @@ MatchCall_BattleFrontierStreakText6::
 	.string "Ici {STR_VAR_1}. Comment vas-tu?\p"
 	.string "Je sais que tu as obtenu {STR_VAR_3}\n"
 	.string "victoires à la suite dans la Zone\l"
-	.string "de Combat. Où exactement? {STR_VAR_3}!\p"
+	.string "de Combat. Où exactement? {STR_VAR_2}!\p"
 	.string "Je devrais en prendre de la graine\n"
 	.string "et élever mon équipe mieux que ça.$"
 

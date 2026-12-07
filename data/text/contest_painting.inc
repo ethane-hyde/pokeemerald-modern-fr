@@ -4,7 +4,7 @@ gContestHallPaintingCaption::
 
 @ Unused
 gContestPaintingContest::
-	.string "Contest$"
+	.string "Concours$"
 
 gContestRankNormal::
 	.string "Catégorie Normal$"

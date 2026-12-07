@@ -469,4 +469,4 @@ OldaleTown_Text_InfiniteItems4:
 	.string "Triche à tes risques et périls!$"
 
 OldaleTown_Text_InfiniteItemsNo:
-	.string "Okay!$"
+	.string "D'accord!$"

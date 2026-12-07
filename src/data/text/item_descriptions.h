@@ -582,9 +582,9 @@ static const u8 sMachoBraceDesc[] = _("Objet tenu augmen-\n"
     "tant la croissance.\n"
     "Baisse la Vitesse.");
 
-static const u8 sExpShareDesc[] = _("Objet tenu pour\n"
-    "partager l'Exp.\n"
-    "après un combat.");
+static const u8 sExpShareDesc[] = _("Activé, partage\n"
+    "l'Exp. avec tous\n"
+    "les Pokémon.");
 
 static const u8 sExpShareSmallDesc[] = _("Objet tenu qui\nreçoit des pts Exp.\naprès un combat.");
 

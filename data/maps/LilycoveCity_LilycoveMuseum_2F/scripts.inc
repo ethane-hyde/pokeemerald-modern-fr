@@ -269,7 +269,7 @@ LilycoveCity_LilycoveMuseum_2F_Text_PaintingsAttractedMoreGuests:
 	.string "Tous parfaits! Il n'y en a pas un\n"
 	.string "meilleur que les autres!\p"
 	.string "Ces tableaux ont fait augmenter le\n"
-	.string "nombre de visiteurs dans notre Musee.\p"
+	.string "nombre de visiteurs dans notre Musée.\p"
 	.string "Merci vraiment, {PLAYER}.\n"
 	.string "Mon rêve est devenu réalité!$"
 

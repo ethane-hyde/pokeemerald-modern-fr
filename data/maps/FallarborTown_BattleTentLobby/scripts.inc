@@ -311,7 +311,7 @@ FallarborTown_BattleTentLobby_Text_MakeThinkImJustKid:
 	.string "le titre!$"
 
 FallarborTown_BattleTentLobby_Text_FallarborTentMyFavorite:
-	.string "Tu sais que les Tentes DE Combat ne\n"
+	.string "Tu sais que les Tentes de Combat ne\n"
 	.string "proposent pas la même chose partout?\p"
 	.string "Ma préférée est de loin celle\n"
 	.string "d'Autéquia.\p"

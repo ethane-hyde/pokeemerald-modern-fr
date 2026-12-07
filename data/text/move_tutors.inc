@@ -10,7 +10,7 @@ MoveTutor_Text_SwaggerTeach:
 	.string "Hé! Mon Pokémon, c'est de la balle!\n"
 	.string "C'est le plus cool de tous les Pokémon!\p"
 	.string "L'autre jour, j'ai dit ça devant le\n"
-	.string "President et je me suis fait\l"
+	.string "Président et je me suis fait\l"
 	.string "remonter les bretelles.\p"
 	.string "Du coup, j'essaie de me vanter un peu\n"
 	.string "moins.\p"
@@ -124,7 +124,7 @@ MoveTutor_Text_MetronomeTaught:
 
 MoveTutor_Text_SleepTalkTeach:
 	.string "Tu sais, mon p'tit, ma femme a besoin de\n"
-	.string "Puissance Cachee pour rester éveillée.\p"
+	.string "Puissance Cachée pour rester éveillée.\p"
 	.string "Pour moi, c'est Blabla Dodo!\n"
 	.string "Je dors, un point c'est tout!\p"
 	.string "Si tu veux, je peux enseigner Blabla\n"
@@ -132,7 +132,7 @@ MoveTutor_Text_SleepTalkTeach:
 
 MoveTutor_Text_SleepTalkDeclined:
 	.string "Toi aussi, tu préfères lutter contre\n"
-	.string "le sommeil avec Puissance Cachee…$"
+	.string "le sommeil avec Puissance Cachée…$"
 
 MoveTutor_Text_SleepTalkWhichMon:
 	.string "Ah, voilà qui est bien répondu!\n"
@@ -226,7 +226,7 @@ MoveTutor_Text_ExplosionTeach:
 	.string "pas rester longtemps ici.\p"
 	.string "On va entendre parler de moi!\n"
 	.string "Ce sera une vraie Explosion!\p"
-	.string "A propos d'Explosion… J'enseigne\n"
+	.string "À propos d'Explosion… J'enseigne\n"
 	.string "cette capacité à un de tes Pokémon?$"
 
 MoveTutor_Text_ExplosionDeclined:

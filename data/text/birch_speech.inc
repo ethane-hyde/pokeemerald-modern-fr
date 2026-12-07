@@ -8,7 +8,7 @@ gText_Birch_Welcome::
 	.string "$"
 
 gText_Birch_Pokemon::
-	.string "This is what we call a “Pokémon.”\p"
+	.string "Voici ce qu'on appelle un «Pokémon».\p"
 	.string "\n"
 	.string "$"
 

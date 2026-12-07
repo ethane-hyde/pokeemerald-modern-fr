@@ -253,9 +253,9 @@ SlateportCity_PokemonFanClub_EventScript_Azumarill::
 	end
 
 SlateportCity_PokemonFanClub_Text_MeetChairman:
-	.string "Heu! Je suis le President du\n"
+	.string "Heu! Je suis le Président du\n"
 	.string "Fan Club Pokémon!\p"
-	.string "En tant que President, je suis bien sûr\n"
+	.string "En tant que Président, je suis bien sûr\n"
 	.string "la personne la plus importante!\p"
 	.string "Personne ne sait mieux que moi comment\n"
 	.string "dresser un Pokémon. Personne!\p"
@@ -366,7 +366,7 @@ SlateportCity_PokemonFanClub_Text_ShowMePokemonThatLoveYou:
 
 SlateportCity_PokemonFanClub_Text_PokemonAdoresYou:
 	.string "Ton Pokémon t'adore vraiment.\p"
-	.string "Voilà un cadeau de la part du FAN Club\n"
+	.string "Voilà un cadeau de la part du Fan Club\n"
 	.string "pour toi, le Dresseur attentionné!$"
 
 SlateportCity_PokemonFanClub_Text_TreatPokemonWithLove:
@@ -388,7 +388,7 @@ SlateportCity_PokemonFanClub_Text_MonEnjoyedProtein:
 	.string "Les Pokémon aiment-ils recevoir\n"
 	.string "des objets?\p"
 	.string "Les miens sont ravis quand je leur\n"
-	.string "donne des Proteines.$"
+	.string "donne des Protéines.$"
 
 SlateportCity_PokemonFanClub_Text_Skitty:
 	.string "Skitty: Skiiittyyy…$"

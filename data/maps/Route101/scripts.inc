@@ -263,7 +263,7 @@ Route101_Movement_BirchApproachPlayer:
 	step_end
 
 Route101_Text_HelpMe:
-	.string "A… A l'aide!$"
+	.string "A… À l'aide!$"
 
 Route101_Text_PleaseHelp:
 	.string "Hé! Toi, là-bas!\n"

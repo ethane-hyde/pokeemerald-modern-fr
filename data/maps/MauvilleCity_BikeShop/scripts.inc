@@ -191,7 +191,7 @@ MauvilleCity_BikeShop_Text_DidYouComeFromFarAway:
 MauvilleCity_BikeShop_Text_GuessYouDontNeedBike:
 	.string "Rodolphe: C'est vrai?\p"
 	.string "Alors je suppose que tu n'as pas\n"
-	.string "besoin de mes Velos.$"
+	.string "besoin de mes Vélos.$"
 
 MauvilleCity_BikeShop_Text_GuessYouDontNeedBike2:
 	.string "Rydel: Is that right?\p"
@@ -241,7 +241,7 @@ MauvilleCity_BikeShop_Text_WantToSwitchBikes:
 
 MauvilleCity_BikeShop_Text_IllSwitchBikes:
 	.string "Rodolphe: D'accord, pas de problème!\n"
-	.string "Je t'échange ton Velo contre l'autre.$"
+	.string "Je t'échange ton Vélo contre l'autre.$"
 
 MauvilleCity_BikeShop_Text_ExchangedMachForAcro:
 	.string "{PLAYER} reçoit le Vélo Cross en\n"
@@ -256,7 +256,7 @@ MauvilleCity_BikeShop_Text_HappyYouLikeIt:
 	.string "Content qu'il te convienne!$"
 
 MauvilleCity_BikeShop_Text_OhYourBikeIsInPC:
-	.string "Oh? Qu'est-ce qui est arrivé au Velo\n"
+	.string "Oh? Qu'est-ce qui est arrivé au Vélo\n"
 	.string "que je t'avais donné?\p"
 	.string "Ah, je vois! Tu l'as stocké sur ton PC.\p"
 	.string "Bon, sors-le du PC et je te l'échangerai!\p"
@@ -264,7 +264,7 @@ MauvilleCity_BikeShop_Text_OhYourBikeIsInPC:
 
 MauvilleCity_BikeShop_Text_HandbooksAreInBack:
 	.string "J'apprends beaucoup de choses sur les\n"
-	.string "Velos depuis que je travaille ici.\p"
+	.string "Vélos depuis que je travaille ici.\p"
 	.string "Si tu as besoin de conseils pour\n"
 	.string "conduire ton vélo, il y a deux ou\l"
 	.string "trois manuels derrière.$"
@@ -274,11 +274,11 @@ MauvilleCity_BikeShop_Text_MachHandbookWhichPage:
 	.string "Lire quelle page?$"
 
 MauvilleCity_BikeShop_Text_HowToRideMachBike:
-	.string "Le Velo prend la direction indiquée\n"
+	.string "Le Vélo prend la direction indiquée\n"
 	.string "sur la manette +.\p"
 	.string "Il accélère dès qu'il commence à rouler.\p"
 	.string "Quand la manette + n'est plus utilisée,\n"
-	.string "le Velo ralentit et s'arrête.\p"
+	.string "le Vélo ralentit et s'arrête.\p"
 	.string "Lire une autre page?$"
 
 MauvilleCity_BikeShop_Text_HowToTurnMachBike:

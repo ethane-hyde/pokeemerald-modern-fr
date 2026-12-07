@@ -88,7 +88,7 @@ EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions:
 	.string "C'est là que les performances des\n"
 	.string "Pokémon qui remportent les combats\l"
 	.string "les plus difficiles sont conservées.\p"
-	.string "C'est ici que les Maitres de la Ligue\n"
+	.string "C'est ici que les Maîtres de la Ligue\n"
 	.string "Pokémon sont honorés.$"
 
 EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames:

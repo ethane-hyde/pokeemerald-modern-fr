@@ -507,7 +507,7 @@ SlateportCity_Harbor_Text_WontBeLongBeforeWeFinishFerry:
 
 SlateportCity_Harbor_Text_FinishedMakingFerry:
 	.string "Capt. Poupe: {PLAYER}{KUN}!\p"
-	.string "On a enfin fini le ferry LE Marina!\p"
+	.string "On a enfin fini le ferry Le Marina!\p"
 	.string "On n'aurait jamais pu l'achever\n"
 	.string "sans ton ami M. Marco. \p"
 	.string "Va donc faire une petite croisière!$"

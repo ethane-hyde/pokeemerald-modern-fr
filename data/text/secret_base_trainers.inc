@@ -19,7 +19,7 @@ SecretBase_Text_Trainer0Defeated::
 
 SecretBase_Text_Trainer0PostBattle:
 	.string "Qu'est-ce que tu penses de ma Base\n"
-	.string "Secrete? Reviens me voir demain.$"
+	.string "Secrète? Reviens me voir demain.$"
 
 SecretBase_Text_Trainer0PreChampion:
 	.string "Tu as déjà créé une Base Secrète?\p"
@@ -117,7 +117,7 @@ SecretBase_Text_Trainer2Intro:
 	.string "mais je préfère cet endroit.\p"
 	.string "Je l'aime bien, car des gens de tous\n"
 	.string "les horizons viennent me rendre visite.\p"
-	.string "A part ça, que dirais-tu d'un combat?$"
+	.string "À part ça, que dirais-tu d'un combat?$"
 
 SecretBase_Text_Trainer2AcceptBattle:
 	.string "Excellent!$"
@@ -172,7 +172,7 @@ SecretBase_Text_Trainer7PreChampion:
 
 SecretBase_Text_Trainer3Intro:
 	.string "Certaines personnes font leur Base\n"
-	.string "Secrete dans des endroits bien cachés.\l"
+	.string "Secrète dans des endroits bien cachés.\l"
 	.string "Est-ce qu'ils veulent éviter de se\l"
 	.string "faire remarquer?\p"
 	.string "Bon, puisque tu m'as trouvé, qu'est-ce\n"
@@ -194,7 +194,7 @@ SecretBase_Text_Trainer3PostBattle:
 
 SecretBase_Text_Trainer3PreChampion:
 	.string "Certaines personnes font leur Base\n"
-	.string "Secrete dans des endroits bien cachés.\p"
+	.string "Secrète dans des endroits bien cachés.\p"
 	.string "Est-ce qu'ils veulent éviter de se\n"
 	.string "faire remarquer?$"
 

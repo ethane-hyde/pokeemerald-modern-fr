@@ -53,7 +53,7 @@ EWRAM_DATA struct BattleMsgData *gBattleMsgDataPtr = NULL;
 // todo: make some of those names less vague: attacker/target vs pkmn, etc.
 
 static const u8 sText_Trainer1LoseText[] = _("{B_TRAINER1_LOSE_TEXT}");
-static const u8 sText_PkmnGainedEXP[] = _("{B_BUFF1} a gagné{B_BUFF2}\n{B_BUFF3} points EXP.!\p");
+static const u8 sText_PkmnGainedEXP[] = _("{B_BUFF1} a gagné{B_BUFF2}\n{B_BUFF3} points Exp.!\p");
 static const u8 sText_PkmnGainedEXPAll[] = _("The rest of your team gained Exp.\nPoints thanks to the Exp. Share.\p");
 static const u8 sText_EmptyString4[] = _("");
 static const u8 sText_ABoosted[] = _(" un bonus de");
@@ -233,8 +233,8 @@ static const u8 sText_PkmnObtainedX[] = _("{B_ATK_NAME_WITH_PREFIX} obtient\n{B_
 static const u8 sText_PkmnObtainedX2[] = _("{B_DEF_NAME_WITH_PREFIX} obtient\n{B_BUFF2}!");
 static const u8 sText_PkmnObtainedXYObtainedZ[] = _("{B_ATK_NAME_WITH_PREFIX} obtient\n{B_BUFF1}!\p{B_DEF_NAME_WITH_PREFIX} obtient\n{B_BUFF2}!");
 static const u8 sText_PkmnCopiedFoe[] = _("{B_ATK_NAME_WITH_PREFIX} copie\n{B_DEF_ABILITY}\ldu {B_DEF_NAME_WITH_PREFIX}!");
-static const u8 sText_PkmnMadeWish[] = _("{B_ATK_NAME_WITH_PREFIX} fait un Voeu!");
-static const u8 sText_PkmnWishCameTrue[] = _("Le Voeu du {B_BUFF1}\nse réalise!");
+static const u8 sText_PkmnMadeWish[] = _("{B_ATK_NAME_WITH_PREFIX} fait un Vœu!");
+static const u8 sText_PkmnWishCameTrue[] = _("Le Vœu du {B_BUFF1}\nse réalise!");
 static const u8 sText_PkmnPlantedRoots[] = _("{B_ATK_NAME_WITH_PREFIX} plante ses\nracines!");
 static const u8 sText_PkmnAbsorbedNutrients[] = _("{B_ATK_NAME_WITH_PREFIX} absorbe des\nnutriments avec ses racines!");
 static const u8 sText_PkmnAnchoredItself[] = _("{B_DEF_NAME_WITH_PREFIX} s'accroche\navec ses racines!");
@@ -433,8 +433,8 @@ static const u8 sText_HP2[] = _("PV");
 static const u8 sText_Attack2[] = _("Attaque");
 static const u8 sText_Defense2[] = _("Defense");
 static const u8 sText_Speed[] = _("Vitesse");
-static const u8 sText_SpAtk2[] = _("ATQ SP");
-static const u8 sText_SpDef2[] = _("DEF SP");
+static const u8 sText_SpAtk2[] = _("Atq SP");
+static const u8 sText_SpDef2[] = _("Déf SP");
 static const u8 sText_Accuracy[] = _("précision");
 static const u8 sText_Evasiveness[] = _("esquive");
 
@@ -1317,8 +1317,8 @@ const u8 gText_BattleSwitchWhich5[] = _("-");
 static const u8 sText_HP[] = _("PV");
 static const u8 sText_Attack[] = _("Attaque");
 static const u8 sText_Defense[] = _("Défense");
-static const u8 sText_SpAtk[] = _("ATQ SP");
-static const u8 sText_SpDef[] = _("DEF SP");
+static const u8 sText_SpAtk[] = _("Atq SP");
+static const u8 sText_SpDef[] = _("Déf SP");
 
 // Unused
 static const u8 * const sStatNamesTable2[] =
@@ -1375,7 +1375,7 @@ static const u8 sATypeMove_Table[NUMBER_OF_MON_TYPES][17] =
     [TYPE_DARK]     = _("a Dark move")
 };
 
-const u8 gText_BattleTourney[] = _("Tournoi DE Combat");
+const u8 gText_BattleTourney[] = _("Tournoi de Combat");
 static const u8 sText_Round1[] = _("Premier tour");
 static const u8 sText_Round2[] = _("Deuxième tour");
 static const u8 sText_Semifinal[] = _("Demi-finale");
@@ -1395,7 +1395,7 @@ const u8 gText_AFormerChampion[] = _("A former Champion!\p");
 const u8 gText_ThePreviousChampion[] = _("The previous Champion!\p");
 const u8 gText_TheUnbeatenChampion[] = _("The unbeaten Champion!\p");
 const u8 gText_PlayerMon1Name[] = _("{B_PLAYER_MON1_NAME}");
-const u8 gText_Vs[] = _("VS");
+const u8 gText_Vs[] = _("Vs");
 const u8 gText_OpponentMon1Name[] = _("{B_OPPONENT_MON1_NAME}");
 const u8 gText_Mind[] = _("Mental");
 const u8 gText_Skill[] = _("Technique");
@@ -1432,7 +1432,7 @@ static const u8 sText_RefDraw[] = _("Arbitre: Jugement: 3 à 3!\nC'est un match 
 static const u8 sText_DefeatedOpponentByReferee[] = _("{B_PLAYER_MON1_NAME} bat {B_OPPONENT_MON1_NAME} sur\ndécision de l'Arbitre!");
 static const u8 sText_LostToOpponentByReferee[] = _("{B_PLAYER_MON1_NAME} perd contre {B_OPPONENT_MON1_NAME}\nsur décision de l'Arbitre!");
 static const u8 sText_TiedOpponentByReferee[] = _("{B_PLAYER_MON1_NAME} est à égalité avec\n{B_OPPONENT_MON1_NAME} sur décision de l'Arbitre!");
-static const u8 sText_RefCommenceBattle[] = _("Arbitre: {B_PLAYER_MON1_NAME} VS {B_OPPONENT_MON1_NAME}!\nCommencez le combat!");
+static const u8 sText_RefCommenceBattle[] = _("Arbitre: {B_PLAYER_MON1_NAME} Vs {B_OPPONENT_MON1_NAME}!\nCommencez le combat!");
 
 const u8 * const gRefereeStringsTable[] =
 {

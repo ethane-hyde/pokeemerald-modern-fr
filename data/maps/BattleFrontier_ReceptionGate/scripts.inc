@@ -318,7 +318,7 @@ BattleFrontier_ReceptionGate_Text_ObtainedFrontierPass:
 	.string "le Passe Zone.$"
 
 BattleFrontier_ReceptionGate_Text_PlacedTrainerCardInFrontierPass:
-	.string "{PLAYER} place la Carte DE Dresseur\n"
+	.string "{PLAYER} place la Carte de Dresseur\n"
 	.string "dans le Passe Zone.$"
 
 BattleFrontier_ReceptionGate_Text_EnjoyBattleFrontier:
@@ -354,22 +354,22 @@ BattleFrontier_ReceptionGate_Text_LearnAboutWhich2:
 BattleFrontier_ReceptionGate_Text_BattleTowerInfo:
 	.string "C'est la tour gigantesque considérée\n"
 	.string "comme le symbole de la Zone de Combat.\p"
-	.string "Il y a quatre types de Salles DE\n"
+	.string "Il y a quatre types de Salles de\n"
 	.string "Combat, pour les Combats Solo, DUO,\l"
 	.string "Multi et Multi LINK.$"
 
 BattleFrontier_ReceptionGate_Text_BattleDomeInfo:
 	.string "Le Dôme de Combat est un grand\n"
 	.string "bâtiment en forme d'œuf.\p"
-	.string "Des Tournois DE Combat y ont lieu.\p"
-	.string "Les Tournois DE Combat se jouent en\n"
+	.string "Des Tournois de Combat y ont lieu.\p"
+	.string "Les Tournois de Combat se jouent en\n"
 	.string "Combats Solo ou DUO.$"
 
 BattleFrontier_ReceptionGate_Text_BattlePalaceInfo:
 	.string "Le Palace de Combat est le bâtiment\n"
 	.string "rouge à droite dans la Zone de Combat.\p"
-	.string "Il contient deux types de Halls DE\n"
-	.string "Combat, pour les Combats Solo et DUO.$"
+	.string "Il contient deux types de Halls de\n"
+	.string "Combat, pour les Combats Solo et Duo.$"
 
 BattleFrontier_ReceptionGate_Text_BattleArenaInfo:
 	.string "Le Dojo de Combat se trouve à la\n"
@@ -393,11 +393,11 @@ BattleFrontier_ReceptionGate_Text_BattlePikeInfo:
 BattleFrontier_ReceptionGate_Text_BattlePyramidInfo:
 	.string "La Pyramide de Combat est l'énorme\n"
 	.string "pyramide.\p"
-	.string "L'évènement appelé Combat Quete\n"
+	.string "L'évènement appelé Combat Quête\n"
 	.string "y a lieu.$"
 
 BattleFrontier_ReceptionGate_Text_RankingHallInfo:
-	.string "Le Hall DE Classement se trouve près\n"
+	.string "Le Hall de Classement se trouve près\n"
 	.string "de la Tour de Combat.\p"
 	.string "On peut y consulter les records des\n"
 	.string "meilleurs Dresseurs s'étant battus\l"
@@ -406,8 +406,8 @@ BattleFrontier_ReceptionGate_Text_RankingHallInfo:
 BattleFrontier_ReceptionGate_Text_ExchangeCornerInfo:
 	.string "Le Service D'Échange se trouve près\n"
 	.string "de la Tour de Combat.\p"
-	.string "Vous pouvez y échanger les Points DE\n"
-	.string "Combat obtenus dans la Zone DE\l"
+	.string "Vous pouvez y échanger les Points de\n"
+	.string "Combat obtenus dans la Zone de\l"
 	.string "Combat contre des prix fabuleux.$"
 
 BattleFrontier_ReceptionGate_Text_YourGuideToRules:
@@ -452,7 +452,7 @@ BattleFrontier_ReceptionGate_Text_MonEntryInfo:
 
 BattleFrontier_ReceptionGate_Text_HoldItemsInfo:
 	.string "Lorsque vous relevez un défi de la Zone\n"
-	.string "DE Combat, il ne faut pas que deux de\l"
+	.string "De Combat, il ne faut pas que deux de\l"
 	.string "vos Pokémon portent le même objet.\p"
 	.string "Assurez-vous que les Pokémon que vous\n"
 	.string "voulez inscrire à un défi portent tous\l"
@@ -467,7 +467,7 @@ BattleFrontier_ReceptionGate_Text_LearnAboutWhich1:
 	.string "des informations?$"
 
 BattleFrontier_ReceptionGate_Text_SymbolsInfo:
-	.string "Il y a sept bâtiments dans la Zone DE\n"
+	.string "Il y a sept bâtiments dans la Zone de\n"
 	.string "Combat où gagner des symboles.\p"
 	.string "Les Dresseurs qui ont du succès\n"
 	.string "peuvent se voir récompensés par des\l"
@@ -485,7 +485,7 @@ BattleFrontier_ReceptionGate_Text_RecordedBattleInfo:
 	.string "Vous pouvez par exemple enregistrer\n"
 	.string "un combat contre un ou plusieurs amis.\p"
 	.string "Vous pouvez également enregistrer un\n"
-	.string "combat ayant eu lieu dans la Zone DE\l"
+	.string "combat ayant eu lieu dans la Zone de\l"
 	.string "Combat, sauf au Reptile DE\l"
 	.string "Combat et dans la Pyramide de Combat.\p"
 	.string "Vous pouvez décider d'enregistrer ou\n"
@@ -495,7 +495,7 @@ BattleFrontier_ReceptionGate_Text_BattlePointsInfo:
 	.string "Les Points de Combat récompensent\n"
 	.string "les Dresseurs qui font de beaux\l"
 	.string "combats dans la Zone de Combat.\p"
-	.string "Vous pouvez échanger vos Points DE\n"
+	.string "Vous pouvez échanger vos Points de\n"
 	.string "Combat contre des prix au Service\l"
 	.string "D'Échange.$"
 

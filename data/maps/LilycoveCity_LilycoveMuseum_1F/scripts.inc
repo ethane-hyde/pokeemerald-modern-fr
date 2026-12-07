@@ -162,15 +162,15 @@ LilycoveCity_LilycoveMuseum_1F_EventScript_FatMan::
 	end
 
 LilycoveCity_LilycoveMuseum_1F_Text_WelcomeToLilycoveMuseum:
-	.string "Bienvenue au Musee Nénucrique.\p"
+	.string "Bienvenue au Musée Nénucrique.\p"
 	.string "Prenez le temps d'apprécier notre\n"
 	.string "superbe collection sur les Pokémon.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings:
 	.string "Je suis le Conservateur de ce\n"
-	.string "Musee des beaux-arts.\p"
+	.string "Musée des beaux-arts.\p"
 	.string "C'est encourageant de voir quelqu'un\n"
-	.string "d'aussi jeune dans notre Musee.\p"
+	.string "d'aussi jeune dans notre Musée.\p"
 	.string "As-tu déjà vu notre collection de\n"
 	.string "tableaux?$"
 
@@ -250,10 +250,10 @@ LilycoveCity_LilycoveMuseum_1F_Text_MustntForgetLoveForFineArts:
 	.string "pour les beaux-arts.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisMuseumIsInspiration:
-	.string "Ce Musee D'ART… Eh bien, tu peux y\n"
+	.string "Ce Musée D'Art… Eh bien, tu peux y\n"
 	.string "voir beaucoup de fabuleux tableaux.\p"
 	.string "Et le Conservateur est extraordinaire.\p"
-	.string "Pour les artistes tels que moi, ce Musee\n"
+	.string "Pour les artistes tels que moi, ce Musée\n"
 	.string "est une véritable source d'inspiration.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty:
@@ -265,7 +265,7 @@ LilycoveCity_LilycoveMuseum_1F_Text_ThisPokemonIsAdorable:
 	.string "Tout comme notre petit fiston!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HeardMuseumGotNewPaintings:
-	.string "J'ai entendu dire que ce Musee D'ART\n"
+	.string "J'ai entendu dire que ce Musée D'Art\n"
 	.string "avait acquis de nouveaux tableaux.\p"
 	.string "Alors évidemment, je m'y suis\n"
 	.string "précipitée.\p"
@@ -285,7 +285,7 @@ LilycoveCity_LilycoveMuseum_1F_Text_AimToSeeGreatPaintings:
 	.string "exposées ici.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination:
-	.string "Le Musee D'ART est devenu très\n"
+	.string "Le Musée D'Art est devenu très\n"
 	.string "prisé par les touristes.\p"
 	.string "C'est super pour Nénucrique.\n"
 	.string "Non, super pour la région de Hoenn!\p"

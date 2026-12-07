@@ -107,7 +107,7 @@ MauvilleCity_PokemonCenter_1F_Text_YouDontWantAnything:
 	.string "Bouh, je n'intéresse personne…$"
 
 MauvilleCity_PokemonCenter_1F_Text_OnceBelongedToPlayerDoYouWantIt:
-	.string "A l'époque, cette décoration\n"
+	.string "À l'époque, cette décoration\n"
 	.string "appartenait à {STR_VAR_1}.\p"
 	.string "Tu la veux?$"
 
@@ -332,14 +332,14 @@ MauvilleCity_PokemonCenter_1F_Text_BikeTradesTitle::
 	.string "Le Dresseur fan de Velos$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesAction::
-	.string "changé de Velo$"
+	.string "changé de Vélo$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesStory::
 	.string "Il était une fois un Dresseur du nom\n"
 	.string "de {STR_VAR_3}.\p"
-	.string "Ce Dresseur a changé de Velo\n"
+	.string "Ce Dresseur a changé de Vélo\n"
 	.string "{STR_VAR_1} fois!\p"
-	.string "{STR_VAR_3} doit aimer les Velos à\n"
+	.string "{STR_VAR_3} doit aimer les Vélos à\n"
 	.string "la folie!$"
 
 MauvilleCity_PokemonCenter_1F_Text_InterviewsTitle::
@@ -505,7 +505,7 @@ MauvilleCity_PokemonCenter_1F_Text_MovedBasesStory::
 	.string "Il était une fois un Dresseur du nom\n"
 	.string "de {STR_VAR_3}.\p"
 	.string "Ce Dresseur a déplacé sa Base\n"
-	.string "Secrete {STR_VAR_1} fois!\p"
+	.string "Secrète {STR_VAR_1} fois!\p"
 	.string "{STR_VAR_3} est un Dresseur qui adore\n"
 	.string "déménager!$"
 
@@ -765,12 +765,12 @@ MauvilleCity_PokemonCenter_1F_Text_RodeCableCarTitle::
 	.string "Le Dresseur fan du Telepherique$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarAction::
-	.string "fait le trajet en Telepherique$"
+	.string "fait le trajet en Téléphérique$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarStory::
 	.string "Il était une fois un Dresseur du nom\n"
 	.string "de {STR_VAR_3}.\p"
-	.string "Ce Dresseur a pris le Telepherique\n"
+	.string "Ce Dresseur a pris le Téléphérique\n"
 	.string "{STR_VAR_1} fois!\p"
 	.string "{STR_VAR_3} doit être un Dresseur\n"
 	.string "surmené qui passe son temps à voyager!$"

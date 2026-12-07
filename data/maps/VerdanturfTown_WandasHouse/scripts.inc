@@ -160,6 +160,6 @@ VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally:
 
 VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande:
 	.string "Timmy était à Éternara?\p"
-	.string "Ses parents, qui sont à Clementi,\n"
+	.string "Ses parents, qui sont à Clémenti,\n"
 	.string "seraient stupéfaits d'entendre ça!$"
 

@@ -28,14 +28,14 @@ BattleFrontier_Lounge8_Text_WhatATrainerNeeds:
 	.string "C'est quoi ça?$"
 
 BattleFrontier_Lounge8_Text_KnowAboutFrontierBrains:
-	.string "Tu as entendu parler des Meneurs DE\n"
+	.string "Tu as entendu parler des Meneurs de\n"
 	.string "Zone?\p"
 	.string "C'est ainsi que Scott appelle les sept\n"
 	.string "Dresseurs responsables de chaque\l"
 	.string "bâtiment de la Zone de Combat.$"
 
 BattleFrontier_Lounge8_Text_ToldMeIHaveTalentForBattling:
-	.string "A la Tour de Combat, une fille m'a dit\n"
+	.string "À la Tour de Combat, une fille m'a dit\n"
 	.string "que j'avais beaucoup de talent!\p"
 	.string "Moi, je préfère les Concours Pokémon!\n"
 	.string "Mais je ne suis pas fort!\p"

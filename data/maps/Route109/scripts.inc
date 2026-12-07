@@ -559,7 +559,7 @@ Route109_Text_SeashoreHouseSign:
 	.string "ardents!”$"
 
 Route109_Text_TrainerTipsSign:
-	.string "Conseils AUX Dresseurs\p"
+	.string "Conseils aux Dresseurs\p"
 	.string "Des Pokémon ayant le même niveau n'ont\n"
 	.string "pas forcément les mêmes statistiques.\p"
 	.string "Les Pokémon élevés par des Dresseurs\n"

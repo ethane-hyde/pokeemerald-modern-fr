@@ -43,12 +43,12 @@ MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
 
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
 	.string "Quand j'ai échangé des données au\n"
-	.string "Centre DE Donnees, il y a eu une mise à\l"
+	.string "Centre de Données, il y a eu une mise à\l"
 	.string "jour de ce qui est à la mode à Myokara.\p"
 	.string "Maintenant, j'ai les mêmes que mes amis!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
-	.string "Un Centre DE Donnees a ouvert à l'étage\n"
+	.string "Un Centre de Données a ouvert à l'étage\n"
 	.string "du Centre Pokémon.\p"
 	.string "Je ne sais pas de quoi il s'agit au juste,\n"
 	.string "mais ça a l'air sympa. Je passerai voir!$"

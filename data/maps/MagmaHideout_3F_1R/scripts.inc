@@ -55,7 +55,7 @@ MagmaHideout_3F_1R_Text_Grunt16Defeat:
 	.string "Je n'ai rien pu faire.$"
 
 MagmaHideout_3F_1R_Text_Grunt16PostBattle:
-	.string "Ecoute-moi bien.\n"
+	.string "Écoute-moi bien.\n"
 	.string "Ne te trompe pas d'ennemi.\p"
 	.string "N'écoute pas la Team Aqua.\n"
 	.string "Ne crois pas leurs mensonges!$"

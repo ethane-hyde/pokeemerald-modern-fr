@@ -38,10 +38,10 @@ const u8 gText_MatchCallCooltrainer_Brooke_Pokemon[] = _("L'équilibre est essen
 const u8 gText_MatchCallCooltrainer_Brooke_Intro1[] = _("Je veux devenir le");
 const u8 gText_MatchCallCooltrainer_Brooke_Intro2[] = _("Maître PKMN.");
 
-const u8 gText_MatchCallCooltrainer_Wilton_Strategy[] = _("Enerver l'ennemi.");
+const u8 gText_MatchCallCooltrainer_Wilton_Strategy[] = _("Énerver l'ennemi.");
 const u8 gText_MatchCallCooltrainer_Wilton_Pokemon[] = _("Le type importe peu.");
-const u8 gText_MatchCallCooltrainer_Wilton_Intro1[] = _("J'étudie à l'Ecole");
-const u8 gText_MatchCallCooltrainer_Wilton_Intro2[] = _("DE Dresseurs.");
+const u8 gText_MatchCallCooltrainer_Wilton_Intro1[] = _("J'étudie à l'École");
+const u8 gText_MatchCallCooltrainer_Wilton_Intro2[] = _("De Dresseurs.");
 
 const u8 gText_MatchCallHexManiac_Valerie_Strategy[] = _("Faire souffrir l'ennemi.");
 const u8 gText_MatchCallHexManiac_Valerie_Pokemon[] = _("Ceux qui font peur la nuit.");
@@ -128,7 +128,7 @@ const u8 gText_MatchCallPsychic_Jacki_Pokemon[] = _("Les PKMN mystérieux.");
 const u8 gText_MatchCallPsychic_Jacki_Intro1[] = _("Pendant notre discussion,");
 const u8 gText_MatchCallPsychic_Jacki_Intro2[] = _("je faisais de la télépathie.");
 
-const u8 gText_MatchCallGentleman_Walter_Strategy[] = _("Etre calme et serein.");
+const u8 gText_MatchCallGentleman_Walter_Strategy[] = _("Être calme et serein.");
 const u8 gText_MatchCallGentleman_Walter_Pokemon[] = _("Les PKMN distingués.");
 const u8 gText_MatchCallGentleman_Walter_Intro1[] = _("Nous buvons au moins une");
 const u8 gText_MatchCallGentleman_Walter_Intro2[] = _("tasse de thé par jour.");
@@ -273,7 +273,7 @@ const u8 gText_MatchCallPkmnBreeder_Lydia_Pokemon[] = _("Ce sont tous mes enfant
 const u8 gText_MatchCallPkmnBreeder_Lydia_Intro1[] = _("Il faut des connaissances");
 const u8 gText_MatchCallPkmnBreeder_Lydia_Intro2[] = _("et de l'amour.");
 
-const u8 gText_MatchCallPkmnBreeder_Isaac_Strategy[] = _("A l'attaque!");
+const u8 gText_MatchCallPkmnBreeder_Isaac_Strategy[] = _("À l'attaque!");
 const u8 gText_MatchCallPkmnBreeder_Isaac_Pokemon[] = _("N'importe quel PKMN.");
 const u8 gText_MatchCallPkmnBreeder_Isaac_Intro1[] = _("Je leur donne des {POKEBLOCK}S");
 const u8 gText_MatchCallPkmnBreeder_Isaac_Intro2[] = _("et ils font des Concours.");
@@ -383,7 +383,7 @@ const u8 gText_MatchCallEliteFour_Drake_Pokemon[] = _("La force brute du Dragon!
 const u8 gText_MatchCallEliteFour_Drake_Intro1[] = _("Je me dévoue aux PKMN");
 const u8 gText_MatchCallEliteFour_Drake_Intro2[] = _("qui m'ont sauvé la vie!");
 
-const u8 gText_MatchCallChampion_Wallace_Strategy[] = _("Etre digne et respectueux.");
+const u8 gText_MatchCallChampion_Wallace_Strategy[] = _("Être digne et respectueux.");
 const u8 gText_MatchCallChampion_Wallace_Pokemon[] = _("Les PKMN gracieux.");
 const u8 gText_MatchCallChampion_Wallace_Intro1[] = _("Je représente aussi bien la");
 const u8 gText_MatchCallChampion_Wallace_Intro2[] = _("beauté que l'intelligence.");

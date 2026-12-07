@@ -43,14 +43,14 @@ FortreeCity_PokemonCenter_1F_EventScript_Boy::
 	end
 
 FortreeCity_PokemonCenter_1F_Text_GoToSafariZone:
-	.string "Ecoute, mon petit, est-ce que tu\n"
+	.string "Écoute, mon petit, est-ce que tu\n"
 	.string "travailles sur un Pokédex?\p"
 	.string "Hum… Va au Parc Safari, sur la\n"
 	.string "Route 121! C'est mon conseil.$"
 
 FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat:
 	.string "Tu as déjà fait quelque chose au\n"
-	.string "Centre DE Donnees?\p"
+	.string "Centre de Données?\p"
 	.string "C'est ingénieux. Ça permet d'échanger\n"
 	.string "des données entre Dresseurs.\p"
 	.string "Je sais pas trop comment ça marche,\n"

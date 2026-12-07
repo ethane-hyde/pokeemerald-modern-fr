@@ -175,7 +175,7 @@ JaggedPass_Text_DianaDefeat:
 
 JaggedPass_Text_DianaPostBattle:
 	.string "Tu savais ça?\p"
-	.string "Les plus habiles utilisent leur Velo\n"
+	.string "Les plus habiles utilisent leur Vélo\n"
 	.string "pour passer ce col très accidenté.$"
 
 JaggedPass_Text_DianaRegister:

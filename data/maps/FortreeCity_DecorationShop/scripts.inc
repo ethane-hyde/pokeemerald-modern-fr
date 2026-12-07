@@ -65,8 +65,8 @@ FortreeCity_DecorationShop_Text_MerchandiseSentToPC:
 
 FortreeCity_DecorationShop_Text_BuyingDeskForDolls:
 	.string "Je vais acheter un beau bureau et\n"
-	.string "mettre mes jolies Poupees dessus.\p"
+	.string "mettre mes jolies Poupées dessus.\p"
 	.string "Sinon, quand je vais décorer ma Base\n"
-	.string "Secrete, mes Poupees vont être salies\l"
+	.string "Secrète, mes Poupées vont être salies\l"
 	.string "et couvertes d'échardes.$"
 

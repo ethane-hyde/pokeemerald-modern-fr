@@ -1480,7 +1480,7 @@ LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway:
 	.string "ce Concours?$"
 
 LilycoveCity_ContestLobby_Text_ConfirmContestMon:
-	.string "Est-ce votre Pokémon DE Concours?$"
+	.string "Est-ce votre Pokémon de Concours?$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNum4:
 	.string "D'accord, je vais inscrire votre Pokémon\n"
@@ -1717,12 +1717,12 @@ LilycoveCity_ContestLobby_Text_ExplainLinkContest:
 	.string "choisir le mode auquel ils\l"
 	.string "veulent jouer.\p"
 	.string "Il y a deux modes différents.\p"
-	.string "Le Mode-E (Mode Emeraude) est pour\n"
+	.string "Le Mode-E (Mode Émeraude) est pour\n"
 	.string "deux à quatre joueurs ayant chacun une\l"
-	.string "cartouche de jeu Pokémon Emeraude.\p"
+	.string "cartouche de jeu Pokémon Émeraude.\p"
 	.string "Le Mode-G (Mode Global) est seulement\n"
 	.string "pour quatre joueurs ayant chacun une\p"
-	.string "cartouche de jeu Pokémon Emeraude,\n"
+	.string "cartouche de jeu Pokémon Émeraude,\n"
 	.string "Rubis ou Saphir.\p"
 	.string "Les joueurs doivent discuter ensemble\n"
 	.string "du mode qu'ils veulent utiliser et\l"
@@ -1734,10 +1734,10 @@ LilycoveCity_ContestLobby_Text_ExplainLinkContest:
 	.string "normalement.$"
 
 LilycoveCity_ContestLobby_Text_ExplainEMode:
-	.string "Dans le Mode-E (Mode Emeraude),\n"
-	.string "un Concours LINK prend place avec\l"
+	.string "Dans le Mode-E (Mode Émeraude),\n"
+	.string "un Concours Link prend place avec\l"
 	.string "deux à quatre joueurs ayant chacun\l"
-	.string "une cartouche de jeu Pokémon Emeraude.\p"
+	.string "une cartouche de jeu Pokémon Émeraude.\p"
 	.string "Les joueurs doivent être connectés en\n"
 	.string "utilisant des câbles GBA Game Link ou\l"
 	.string "des adaptateurs sans fil.\p"
@@ -1754,11 +1754,11 @@ LilycoveCity_ContestLobby_Text_ExplainGMode:
 	.string "joueurs connectés avec des\n"
 	.string "câbles GBA Game Link.\p"
 	.string "Chaque joueur doit utiliser une\n"
-	.string "cartouche de jeu Pokémon Emeraude,\l"
+	.string "cartouche de jeu Pokémon Émeraude,\l"
 	.string "Rubis ou Saphir.\p"
 	.string "Le Concours commence dès que\n"
 	.string "tous les joueurs ont choisi Mode-G\l"
-	.string "(Pokémon Emeraude) ou sont\l"
+	.string "(Pokémon Émeraude) ou sont\l"
 	.string "entrés en passant par la réception\l"
 	.string "4-joueurs (Pokémon Rubis ou Saphir).$"
 

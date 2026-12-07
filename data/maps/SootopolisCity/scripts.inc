@@ -1655,7 +1655,7 @@ SootopolisCity_Text_InvolvedWithCrisisComeWithMe:
 	.string "Viens avec moi, s'il te plaît.$"
 
 SootopolisCity_Text_DoesThisMakeYourFearPokemon:
-	.string "Pierre: Ecoute, {PLAYER}{KUN}.\p"
+	.string "Pierre: Écoute, {PLAYER}{KUN}.\p"
 	.string "Est-ce que voir Groudon et Kyogre\n"
 	.string "se battre ainsi te fait penser que\l"
 	.string "les Pokémon doivent être craints?\p"
@@ -1667,7 +1667,7 @@ SootopolisCity_Text_DoesThisMakeYourFearPokemon:
 SootopolisCity_Text_HereWereAreHelpWallace:
 	.string "Pierre: Très bien, nous sommes\n"
 	.string "arrivés!\p"
-	.string "A l'intérieur, tu trouveras quelqu'un\n"
+	.string "À l'intérieur, tu trouveras quelqu'un\n"
 	.string "qui se prénomme Marc.\p"
 	.string "Je crois que tu seras en mesure\n"
 	.string "de l'aider…$"

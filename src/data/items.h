@@ -1356,7 +1356,7 @@ const struct Item gItems[] =
 
     [ITEM_STARDUST] =
     {
-        .name = _("Pouss.Etoile"),
+        .name = _("Pouss.Étoile"),
         .itemId = ITEM_STARDUST,
         .price = 2000,
         .description = sStardustDesc,
@@ -1367,7 +1367,7 @@ const struct Item gItems[] =
 
     [ITEM_STAR_PIECE] =
     {
-        .name = _("Morc. Etoile"),
+        .name = _("Morc. Étoile"),
         .itemId = ITEM_STAR_PIECE,
         .price = 9800,
         .description = sStarPieceDesc,
@@ -3454,7 +3454,7 @@ const struct Item gItems[] =
 
     [ITEM_ROOM_1_KEY] =
     {
-        .name = _("Cle Salle 1"),
+        .name = _("Clé Salle 1"),
         .itemId = ITEM_ROOM_1_KEY,
         .price = 0,
         .description = sRoom1KeyDesc,
@@ -3466,7 +3466,7 @@ const struct Item gItems[] =
 
     [ITEM_ROOM_2_KEY] =
     {
-        .name = _("Cle Salle 2"),
+        .name = _("Clé Salle 2"),
         .itemId = ITEM_ROOM_2_KEY,
         .price = 0,
         .description = sRoom2KeyDesc,
@@ -3478,7 +3478,7 @@ const struct Item gItems[] =
 
     [ITEM_ROOM_4_KEY] =
     {
-        .name = _("Cle Salle 4"),
+        .name = _("Clé Salle 4"),
         .itemId = ITEM_ROOM_4_KEY,
         .price = 0,
         .description = sRoom4KeyDesc,
@@ -3490,7 +3490,7 @@ const struct Item gItems[] =
 
     [ITEM_ROOM_6_KEY] =
     {
-        .name = _("Cle Salle 6"),
+        .name = _("Clé Salle 6"),
         .itemId = ITEM_ROOM_6_KEY,
         .price = 0,
         .description = sRoom6KeyDesc,
@@ -4482,7 +4482,7 @@ const struct Item gItems[] =
 
     [ITEM_TEACHY_TV] =
     {
-        .name = _("TV ABC"),
+        .name = _("TV Abc"),
         .itemId = ITEM_TEACHY_TV,
         .price = 0,
         .description = sTeachyTVDesc,
@@ -6216,7 +6216,7 @@ const struct Item gItems2[] =
 
     [ITEM_STARDUST] =
     {
-        .name = _("Pouss.Etoile"),
+        .name = _("Pouss.Étoile"),
         .itemId = ITEM_STARDUST,
         .price = 2000,
         .description = sStardustDesc,
@@ -6227,7 +6227,7 @@ const struct Item gItems2[] =
 
     [ITEM_STAR_PIECE] =
     {
-        .name = _("Morc. Etoile"),
+        .name = _("Morc. Étoile"),
         .itemId = ITEM_STAR_PIECE,
         .price = 9800,
         .description = sStarPieceDesc,
@@ -8313,7 +8313,7 @@ const struct Item gItems2[] =
 
     [ITEM_ROOM_1_KEY] =
     {
-        .name = _("Cle Salle 1"),
+        .name = _("Clé Salle 1"),
         .itemId = ITEM_ROOM_1_KEY,
         .price = 0,
         .description = sRoom1KeyDesc,
@@ -8325,7 +8325,7 @@ const struct Item gItems2[] =
 
     [ITEM_ROOM_2_KEY] =
     {
-        .name = _("Cle Salle 2"),
+        .name = _("Clé Salle 2"),
         .itemId = ITEM_ROOM_2_KEY,
         .price = 0,
         .description = sRoom2KeyDesc,
@@ -8337,7 +8337,7 @@ const struct Item gItems2[] =
 
     [ITEM_ROOM_4_KEY] =
     {
-        .name = _("Cle Salle 4"),
+        .name = _("Clé Salle 4"),
         .itemId = ITEM_ROOM_4_KEY,
         .price = 0,
         .description = sRoom4KeyDesc,
@@ -8349,7 +8349,7 @@ const struct Item gItems2[] =
 
     [ITEM_ROOM_6_KEY] =
     {
-        .name = _("Cle Salle 6"),
+        .name = _("Clé Salle 6"),
         .itemId = ITEM_ROOM_6_KEY,
         .price = 0,
         .description = sRoom6KeyDesc,
@@ -9291,7 +9291,7 @@ const struct Item gItems2[] =
 
     [ITEM_TEACHY_TV] =
     {
-        .name = _("TV ABC"),
+        .name = _("TV Abc"),
         .itemId = ITEM_TEACHY_TV,
         .price = 0,
         .description = sTeachyTVDesc,

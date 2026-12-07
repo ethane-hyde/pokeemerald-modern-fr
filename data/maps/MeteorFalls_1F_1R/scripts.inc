@@ -264,12 +264,12 @@ MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua:
 	.string "Hé, c'est pas grave!\p"
 	.string "On a le Météorite, alors on va au\n"
 	.string "Mont Chimnée!\p"
-	.string "Hé, hé, hé! A plus, les crétins de\n"
+	.string "Hé, hé, hé! À plus, les crétins de\n"
 	.string "la Team Aqua!$"
 
 MeteorFalls_1F_1R_Text_ArchieSeenYouBefore:
 	.string "Arthur: Ne nous sommes-nous pas déjà\n"
-	.string "rencontrés au Musee de Poivressel?\p"
+	.string "rencontrés au Musée de Poivressel?\p"
 	.string "Ah, donc tu t'appelles {PLAYER}.\p"
 	.string "Cette fois-là, j'avais pensé que tu\n"
 	.string "appartenais à la Team Magma.\p"

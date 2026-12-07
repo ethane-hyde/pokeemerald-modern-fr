@@ -154,13 +154,13 @@ LilycoveCity_DepartmentStore_5F_EventScript_LittleGirl::
 	end
 
 LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
-	.string "Ce lieu regorge d'adorables Poupees.\p"
+	.string "Ce lieu regorge d'adorables Poupées.\p"
 	.string "Je devrais aussi en acheter pour moi\n"
 	.string "et pas que pour les enfants.$"
 
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
 	.string "J'suis trop petite pour un Pokémon,\n"
-	.string "alors je prends une adorable Poupee.$"
+	.string "alors je prends une adorable Poupée.$"
 
 LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere:
 	.string "Ils vendent plein de super Tapis ici.\p"

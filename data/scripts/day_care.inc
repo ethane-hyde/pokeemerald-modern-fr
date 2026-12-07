@@ -276,7 +276,7 @@ EventScript_EggHatch::
 	end
 
 Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon:
-	.string "Je suis l'Hote DE LA Pension.\p"
+	.string "Je suis l'Hôte de la Pension.\p"
 	.string "Je m'occupe des précieux Pokémon\n"
 	.string "des Dresseurs.\p"
 	.string "Si tu veux que je m'occupe d'un de\n"
@@ -305,13 +305,13 @@ Route117_Text_YouHaveNoRoomForIt:
 
 Route117_Text_ReceivedEgg:
 	.string "{PLAYER} reçoit l'Œuf de la part\n"
-	.string "de l'Hote DE LA Pension.$"
+	.string "de l'Hôte de la Pension.$"
 
 Route117_Text_TakeGoodCareOfIt:
 	.string "Prends-en bien soin.$"
 
 Route117_Text_FriendlyWithOtherTrainersMon:
-	.string "A propos, ton {STR_VAR_1} a l'air de bien\n"
+	.string "À propos, ton {STR_VAR_1} a l'air de bien\n"
 	.string "s'entendre avec le {STR_VAR_3} de\l"
 	.string "{STR_VAR_2}.\p"
 	.string "Je crois même qu'il a reçu\n"
@@ -331,7 +331,7 @@ Route117_Text_IWillKeepDoYouWantIt:
 	.string "Tu le veux, ou pas?$"
 
 Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon:
-	.string "Je suis l'Hotesse DE LA Pension.\p"
+	.string "Je suis l'Hôtesse de la Pension.\p"
 	.string "Nous pouvons élever des Pokémon\n"
 	.string "pour toi.\p"
 	.string "Tu veux qu'on en élève un?$"
@@ -391,7 +391,7 @@ Route117_PokemonDayCare_Text_HeresYourMon:
 
 Route117_PokemonDayCare_Text_TookBackMon:
 	.string "{PLAYER} reprend le {STR_VAR_1} à\n"
-	.string "l'Hotesse DE LA Pension.$"
+	.string "l'Hôtesse de la Pension.$"
 
 Route117_PokemonDayCare_Text_YouHaveJustOneMon:
 	.string "Oh! Mais tu n'as qu'un seul Pokémon.\p"

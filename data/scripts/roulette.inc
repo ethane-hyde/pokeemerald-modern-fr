@@ -24,7 +24,7 @@ Roulette_EventScript_Play::
 	end
 
 Roulette_Text_PlayMinimumWagerIsX::
-	.string "A cette table, la mise minimum est\n"
+	.string "À cette table, la mise minimum est\n"
 	.string "de {STR_VAR_1}. Voulez-vous jouer?$"
 
 Roulette_Text_NotEnoughCoins::

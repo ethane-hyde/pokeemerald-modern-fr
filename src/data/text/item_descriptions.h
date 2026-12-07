@@ -215,7 +215,7 @@ static const u8 sIronDesc[] = _("Monte la Défense\n"
 static const u8 sCarbosDesc[] = _("Monte la Vitesse\n"
     "d'un Pokémon.");
 
-static const u8 sCalciumDesc[] = _("Monte l'ATQ. SPE.\n"
+static const u8 sCalciumDesc[] = _("Monte l'Atq. Spé.\n"
     "d'un Pokémon.");
 
 static const u8 sRareCandyDesc[] = _("Fait progresser un\n"
@@ -226,7 +226,7 @@ static const u8 sPPUpDesc[] = _("Monte les PP max.\n"
     "d'une attaque\n"
     "sélectionnée.");
 
-static const u8 sZincDesc[] = _("Monte la DEF. SPE.\n"
+static const u8 sZincDesc[] = _("Monte la Déf. Spé.\n"
     "d'un Pokémon.");
 
 static const u8 sPPMaxDesc[] = _("Monte les PP d'une\n"
@@ -255,7 +255,7 @@ static const u8 sXAccuracyDesc[] = _("Monte la précision\n"
     "des attaques\n"
     "pendant un combat.");
 
-static const u8 sXSpecialDesc[] = _("Monte l'ATQ. SPE.\n"
+static const u8 sXSpecialDesc[] = _("Monte l'Atq. Spé.\n"
     "pendant un combat.");
 
 static const u8 sXSpDefDesc[] = _("Monte la Déf. Spé.\npendant un\ncombat.");
@@ -487,15 +487,15 @@ static const u8 sKelpsyBerryDesc[] = _("Rend un Pokémon\n"
 
 static const u8 sQualotBerryDesc[] = _("Rend un Pokémon\n"
     "amical, baisse la\n"
-    "DEF. de base.");
+    "Déf. de base.");
 
 static const u8 sHondewBerryDesc[] = _("Rend un Pokémon\n"
     "amical, baisse\n"
-    "l'ATQ. SPE. de base.");
+    "l'Atq. Spé. de base.");
 
 static const u8 sGrepaBerryDesc[] = _("Rend un Pokémon\n"
     "amical, baisse la\n"
-    "DEF. SPE. de base.");
+    "Déf. Spé. de base.");
 
 static const u8 sTamatoBerryDesc[] = _("Rend un Pokémon\n"
     "amical, baisse la\n"
@@ -550,11 +550,11 @@ static const u8 sSalacBerryDesc[] = _("Objet tenu qui\n"
     "si nécessaire.");
 
 static const u8 sPetayaBerryDesc[] = _("Objet tenu qui\n"
-    "monte l'ATQ. SPE.\n"
+    "monte l'Atq. Spé.\n"
     "si nécessaire.");
 
 static const u8 sApicotBerryDesc[] = _("Objet tenu qui\n"
-    "monte la DEF. SPE.\n"
+    "monte la Déf. Spé.\n"
     "si nécessaire.");
 
 static const u8 sLansatBerryDesc[] = _("Objet tenu qui mon-\n"
@@ -583,7 +583,7 @@ static const u8 sMachoBraceDesc[] = _("Objet tenu augmen-\n"
     "Baisse la Vitesse.");
 
 static const u8 sExpShareDesc[] = _("Objet tenu pour\n"
-    "partager l'EXP.\n"
+    "partager l'Exp.\n"
     "après un combat.");
 
 static const u8 sExpShareSmallDesc[] = _("Objet tenu qui\nreçoit des pts Exp.\naprès un combat.");
@@ -625,11 +625,11 @@ static const u8 sSoulDewDesc[] = _("Objet tenu montant\n"
     "Latios & Latias.");
 
 static const u8 sDeepSeaToothDesc[] = _("Objet tenu montant\n"
-    "l'ATQ. SPE. de\n"
+    "l'Atq. Spé. de\n"
     "Coquiperl.");
 
 static const u8 sDeepSeaScaleDesc[] = _("Objet tenu montant\n"
-    "la DEF. SPE. de\n"
+    "la Déf. Spé. de\n"
     "Coquiperl.");
 
 static const u8 sSmokeBallDesc[] = _("Objet tenu, utilisé\n"
@@ -645,7 +645,7 @@ static const u8 sFocusBandDesc[] = _("Objet tenu pouvant\n"
     "d'être mis K.O.");
 
 static const u8 sLuckyEggDesc[] = _("Objet tenu pour\n"
-    "augmenter l'EXP.\n"
+    "augmenter l'Exp.\n"
     "gagnée au combat.");
 
 static const u8 sScopeLensDesc[] = _("Objet tenu pour\n"
@@ -665,7 +665,7 @@ static const u8 sDragonScaleDesc[] = _("Une étrange écaille\n"
     "Pokémon Dragon.");
 
 static const u8 sLightBallDesc[] = _("Objet tenu pour\n"
-    "monter l'ATQ. SPE.\n"
+    "monter l'Atq. Spé.\n"
     "de Pikachu.");
 
 static const u8 sSoftSandDesc[] = _("Objet tenu montant\n"
@@ -827,7 +827,7 @@ static const u8 sSootSackDesc[] = _("Un sac utilisé pour\n"
     "ramasser des cen-\n"
     "dres volcaniques.");
 
-static const u8 sBasementKeyDesc[] = _("La clé de NEW\n"
+static const u8 sBasementKeyDesc[] = _("La clé de New\n"
     "Lavandia, située\n"
     "sous Lavandia.");
 
@@ -840,7 +840,7 @@ static const u8 sPokeblockCaseDesc[] = _("Boîte pour ranger\n"
     "avec le Mixeur.");
 
 static const u8 sLetterDesc[] = _("Lettre pour Pierre\n"
-    "du President de la\n"
+    "du Président de la\n"
     "Devon Sarl.");
 
 static const u8 sEonTicketDesc[] = _("Un ticket de ferry\n"
@@ -913,8 +913,8 @@ static const u8 sTM03Desc[] = _("Génère des ultra-\n"
     "confus.");
 
 static const u8 sTM04Desc[] = _("Concentration pour\n"
-    "monter l'ATQ. SPE.\n"
-    "et la DEF. SPE.");
+    "monter l'Atq. Spé.\n"
+    "et la Déf. Spé.");
 
 static const u8 sTM05Desc[] = _("Un horrible hurle-\n"
     "ment. Fait fuir pour\n"
@@ -962,7 +962,7 @@ static const u8 sTM15Desc[] = _("Puissant. Oblige le\n"
 
 static const u8 sTM16Desc[] = _("Crée un mur lumi-\n"
     "neux. Baisse les\n"
-    "dégâts d'ATQ. SPE.");
+    "dégâts d'Atq. Spé.");
 
 static const u8 sTM17Desc[] = _("Ignore les dégâts,\n"
     "mais peut échouer\n"
@@ -1014,15 +1014,15 @@ static const u8 sTM28Desc[] = _("Creuse sous terre\n"
 
 static const u8 sTM29Desc[] = _("Puissante attaque\n"
     "Psy pouvant\n"
-    "baisser la DEF. SPE.");
+    "baisser la Déf. Spé.");
 
 static const u8 sTM30Desc[] = _("Projette une gran-\n"
     "de tache qui peut\n"
-    "baisser la DEF. SPE.");
+    "baisser la Déf. Spé.");
 
 static const u8 sTM31Desc[] = _("Détruit les barriè-\n"
-    "res comme MUR\n"
-    "Lumiere et blesse.");
+    "res comme Mur\n"
+    "Lumière et blesse.");
 
 static const u8 sTM32Desc[] = _("Crée de fausses\n"
     "copies pour aug-\n"
@@ -1098,7 +1098,7 @@ static const u8 sTM49Desc[] = _("Vole les effets de\n"
 
 static const u8 sTM50Desc[] = _("Attaque à pleine\n"
     "puissance, mais\n"
-    "baisse ATQ. SPE.");
+    "baisse Atq. Spé.");
 
 
 static const u8 sHM01Desc[] = _("Coupe l'ennemi avec\n"
@@ -1144,7 +1144,7 @@ static const u8 sPokeFluteDesc[] = _("Une flûte pouvant\n"
 
 static const u8 sSecretKeyDesc[] = _("La clé de l'entrée\n"
     "de l'Arène de\n"
-    "Cramois'Ile.");
+    "Cramois'Île.");
 
 static const u8 sBikeVoucherDesc[] = _("Bon à échanger\n"
     "contre un vélo aux\n"
@@ -1216,7 +1216,7 @@ static const u8 sRainbowPassDesc[] = _("Passe pour le ferry\n"
 
 static const u8 sTeaDesc[] = _("Un thé préparé par\n"
     "une vieille femme.\n"
-    "Etanche la soif.");
+    "Étanche la soif.");
 
 static const u8 sMysticTicketDesc[] = _("Le ticket requis\n"
     "pour aller au\n"

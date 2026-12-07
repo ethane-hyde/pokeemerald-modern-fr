@@ -399,7 +399,7 @@ BattleFrontier_BattlePikeLobby_Text_NeverHadToBattleTrainer:
 	.string "Dresseur.$"
 
 BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere:
-	.string "Ecoute! Ecoute!\p"
+	.string "Écoute! Écoute!\p"
 	.string "Tu ne penses pas que les capacités\n"
 	.string "spéciales des Pokémon risquent\l"
 	.string "d'être utiles ici?$"

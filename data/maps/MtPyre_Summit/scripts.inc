@@ -476,7 +476,7 @@ MtPyre_Summit_Text_Grunt3Defeat:
 MtPyre_Summit_Text_Grunt3PostBattle:
 	.string "Hé, c'est pas grave!\n"
 	.string "On a gagné du temps!\p"
-	.string "A l'heure qu'il est, le Chef a dû réussir\n"
+	.string "À l'heure qu'il est, le Chef a dû réussir\n"
 	.string "à obtenir ce qu'il voulait!$"
 
 MtPyre_Summit_Text_Grunt4Intro:

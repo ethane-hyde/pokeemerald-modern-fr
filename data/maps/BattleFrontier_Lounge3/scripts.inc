@@ -225,35 +225,35 @@ BattleFrontier_Lounge3_Text_YouLookToughExplainGambling::
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerSingle::
 	.string "Je cherche un Dresseur qui va relever\n"
-	.string "le défi des Salles DE Combat Solo\l"
+	.string "le défi des Salles de Combat Solo\l"
 	.string "de la Tour de Combat.\p"
 	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerDouble::
 	.string "Je cherche un Dresseur qui va relever\n"
-	.string "le défi des Salles DE Combat DUO\l"
+	.string "le défi des Salles de Combat Duo\l"
 	.string "de la Tour de Combat.\p"
 	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerMulti::
 	.string "Je cherche un Dresseur qui va relever\n"
-	.string "le défi des Salles DE Combat Multi\l"
+	.string "le défi des Salles de Combat Multi\l"
 	.string "de la Tour de Combat.\p"
 	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeSingle::
 	.string "Je cherche un Dresseur qui va\n"
-	.string "participer au Tournoi DE Combat\l"
+	.string "participer au Tournoi de Combat\l"
 	.string "Solo du Dôme de Combat.\p"
 	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeDouble::
 	.string "Je cherche un Dresseur qui va\n"
-	.string "participer au Tournoi DE Combat\l"
+	.string "participer au Tournoi de Combat\l"
 	.string "DUO du Dôme de Combat.\p"
 	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
@@ -274,14 +274,14 @@ BattleFrontier_Lounge3_Text_ChallengeBattleFactoryDouble::
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceSingle::
 	.string "Je cherche un Dresseur qui va relever\n"
-	.string "le défi des Halls DE Combat Solo\l"
+	.string "le défi des Halls de Combat Solo\l"
 	.string "du Palace de Combat.\p"
 	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceDouble::
 	.string "Je cherche un Dresseur qui va relever\n"
-	.string "le défi des Halls DE Combat DUO\l"
+	.string "le défi des Halls de Combat Duo\l"
 	.string "du Palace de Combat.\p"
 	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
@@ -302,7 +302,7 @@ BattleFrontier_Lounge3_Text_ChallengeBattlePike::
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePyramid::
 	.string "Je cherche un Dresseur qui va\n"
-	.string "relever le défi du Combat Quete\l"
+	.string "relever le défi du Combat Quête\l"
 	.string "dans la Pyramide de Combat.\p"
 	.string "Mais je n'ai pas vu un seul Dresseur\n"
 	.string "à la hauteur.$"
@@ -377,7 +377,7 @@ BattleFrontier_Lounge3_Text_GetToBattleFactorySingle::
 
 BattleFrontier_Lounge3_Text_GetToBattleFactoryDouble::
 	.string "Vite, le Tournoi Combat Échange\n"
-	.string "DUO de l'Usine de Combat t'attend!\p"
+	.string "Duo de l'Usine de Combat t'attend!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
@@ -397,7 +397,7 @@ BattleFrontier_Lounge3_Text_GetToBattlePalaceDouble::
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleArena::
-	.string "Vite, le Tournoi K.O. du Dojo DE\n"
+	.string "Vite, le Tournoi K.O. du Dojo de\n"
 	.string "Combat t'attend!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
@@ -411,7 +411,7 @@ BattleFrontier_Lounge3_Text_GetToBattlePike::
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePyramid::
-	.string "Vite, le défi du Combat Quete\n"
+	.string "Vite, le défi du Combat Quête\n"
 	.string "t'attend dans la Pyramide de Combat!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"

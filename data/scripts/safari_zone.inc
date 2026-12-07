@@ -102,7 +102,7 @@ Route121_SafariZoneEntrance_Text_WelcomeToSafariZone:
 	.string "espèces de Pokémon rares à Hoenn.\p"
 	.string "Et vous pourrez les voir à l'état\n"
 	.string "sauvage, dans leur habitat naturel.\p"
-	.string "De plus, les Dresseurs DE Pokémon\n"
+	.string "De plus, les Dresseurs de Pokémon\n"
 	.string "sont les bienvenus dans ce parc.\p"
 	.string "Vous êtes encouragés à attraper des\n"
 	.string "Pokémon et à les garder!\p"
@@ -164,7 +164,7 @@ Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase:
 	.string "Revenez nous voir avec une\n"
 	.string "Boîte {POKEBLOCK}S.\p"
 	.string "On vous en fournira peut-être une dans\n"
-	.string "la Salle DE Concours de Nénucrique.$"
+	.string "la Salle de Concours de Nénucrique.$"
 
 SafariZone_South_Text_StillHaveTimeExit:
 	.string "Votre temps n'est pas encore écoulé.\n"
@@ -193,7 +193,7 @@ SafariZone_South_Text_Boy:
 
 SafariZone_South_Text_Man:
 	.string "J'aimerais bien continuer plus loin, mais\n"
-	.string "j'ai oublié d'apporter un Velo.\p"
+	.string "j'ai oublié d'apporter un Vélo.\p"
 	.string "Quelque chose me dit que des Pokémon\n"
 	.string "rares vivent dans les zones reculées.$"
 
@@ -225,7 +225,7 @@ SafariZone_South_Text_Youngster:
 	.string "pendant que je ne regardais pas.$"
 
 Route121_SafariZoneEntrance_Text_TrainerTip:
-	.string "Parc Safari - Conseil AUX Dresseurs!\p"
+	.string "Parc Safari - Conseil aux Dresseurs!\p"
 	.string "Lancez des {POKEBLOCK}S aux Pokémon\n"
 	.string "sauvages pour éviter qu'ils s'enfuient.$"
 

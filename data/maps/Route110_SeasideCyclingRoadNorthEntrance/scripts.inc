@@ -46,5 +46,5 @@ Route110_SeasideCyclingRoadNorthEntrance_Text_TooDangerousToWalk:
 	.string "Désolé, mais vous ne pouvez pas vous\n"
 	.string "déplacer à pied sur la Piste Cyclable.\l"
 	.string "C'est trop dangereux.\p"
-	.string "Revenez avec un Velo.$"
+	.string "Revenez avec un Vélo.$"
 

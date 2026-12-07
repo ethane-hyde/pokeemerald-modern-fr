@@ -1,10 +1,10 @@
 const u8 gRibbonDescriptionPart1_Champion[] = _("Ruban d'appartenance");
-const u8 gRibbonDescriptionPart2_Champion[] = _("au Pantheon");
+const u8 gRibbonDescriptionPart2_Champion[] = _("au Panthéon");
 const u8 gRibbonDescriptionPart1_CoolContest[] = _("Concours DE Sang-Froid");
-const u8 gRibbonDescriptionPart1_BeautyContest[] = _("Concours DE Beauté");
-const u8 gRibbonDescriptionPart1_CuteContest[] = _("Concours DE Grâce");
+const u8 gRibbonDescriptionPart1_BeautyContest[] = _("Concours de Beauté");
+const u8 gRibbonDescriptionPart1_CuteContest[] = _("Concours de Grâce");
 const u8 gRibbonDescriptionPart1_SmartContest[] = _("Concours D'Intel.");
-const u8 gRibbonDescriptionPart1_ToughContest[] = _("Concours DE Robus.");
+const u8 gRibbonDescriptionPart1_ToughContest[] = _("Concours de Robus.");
 const u8 gRibbonDescriptionPart2_NormalRank[] = _("Gagnant catég. Normal!");
 const u8 gRibbonDescriptionPart2_SuperRank[] = _("Gagnant catég. Super!");
 const u8 gRibbonDescriptionPart2_HyperRank[] = _("Gagnant catég. Hyper!");

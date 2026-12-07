@@ -375,7 +375,7 @@ SlateportCity_OceanicMuseum_2F_Text_RemindsMeOfAbandonedShip:
 
 SlateportCity_OceanicMuseum_2F_Text_DontRunInMuseum:
 	.string "N'essaie même pas de courir\n"
-	.string "dans le Musee!$"
+	.string "dans le Musée!$"
 
 SlateportCity_OceanicMuseum_2F_Text_WantToRideSubmarine:
 	.string "Waouh, quel sous-marin imposant!\n"

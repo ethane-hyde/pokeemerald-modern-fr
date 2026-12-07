@@ -668,7 +668,7 @@ Route104_Text_LandedInDewfordDeliverLetter:
 
 DewfordTown_Text_SetSailBackToPetalburg:
 	.string "M. Marco: As-tu donné ta Lettre?\p"
-	.string "Ou comptes-tu retourner à Clementi?$"
+	.string "Ou comptes-tu retourner à Clémenti?$"
 
 DewfordTown_Text_PetalburgWereSettingSail2:
 	.string "M. Marco: Allons-y pour\n"

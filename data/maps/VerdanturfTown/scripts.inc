@@ -124,7 +124,7 @@ VerdanturfTown_Text_TownSign:
 	.string "où le doux parfum de l'herbe se dégage.”$"
 
 VerdanturfTown_Text_WandasHouse:
-	.string "Maison DE Sylvie$"
+	.string "Maison de Sylvie$"
 
 VerdanturfTown_Text_BattleTentSign:
 	.string "Tente de Combat de Vergazon\n"

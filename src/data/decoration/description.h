@@ -95,15 +95,15 @@ const u8 DecorDesc_BLUE_BRICK[] = _("Une brique bleue\n"
     "décorations.");
 
 const u8 DecorDesc_RED_BALLOON[] = _("Un ballon rouge\n"
-    "plein d'eau. Eclate\n"
+    "plein d'eau. Éclate\n"
     "si on le piétine.");
 
 const u8 DecorDesc_BLUE_BALLOON[] = _("Un ballon bleu\n"
-    "plein d'eau. Eclate\n"
+    "plein d'eau. Éclate\n"
     "si on le piétine.");
 
 const u8 DecorDesc_YELLOW_BALLOON[] = _("Un ballon jaune\n"
-    "plein d'eau. Eclate\n"
+    "plein d'eau. Éclate\n"
     "si on le piétine.");
 
 const u8 DecorDesc_RED_TENT[] = _("Une grande tente\n"

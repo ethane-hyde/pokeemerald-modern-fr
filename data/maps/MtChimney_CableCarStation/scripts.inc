@@ -86,7 +86,7 @@ MtChimney_CableCarStation_Movement_ExitCableCar:
 	step_end
 
 MtChimney_CableCarStation_Text_CableCarReadyGetOn:
-	.string "Le Telepherique est sur le point\n"
+	.string "Le Téléphérique est sur le point\n"
 	.string "de descendre. Voulez-vous l'emprunter?$"
 
 MtChimney_CableCarStation_Text_StepThisWay:

@@ -445,13 +445,13 @@ BattleFrontier_BattleDomeLobby_Text_WelcomeSingleBattle:
 
 BattleFrontier_BattleDomeLobby_Text_TakeSinglesChallenge:
 	.string "Voulez-vous participer à un Tournoi\n"
-	.string "DE Combat Solo?$"
+	.string "De Combat Solo?$"
 
 BattleFrontier_BattleDomeLobby_Text_HopeToSeeYouAgain:
-	.string "A une prochaine fois peut-être!$"
+	.string "À une prochaine fois peut-être!$"
 
 BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge:
-	.string "Le Tournoi DE Combat Solo est, comme\n"
+	.string "Le Tournoi de Combat Solo est, comme\n"
 	.string "son nom l'indique, un tournoi constitué\l"
 	.string "de Combats Solo.\p"
 	.string "Tous les Dresseurs qui y participent\n"
@@ -460,7 +460,7 @@ BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge:
 	.string "Pokémon est gardé en réserve.\p"
 	.string "Les deux autres Pokémon peuvent se\n"
 	.string "battrent l'un après l'autre.\p"
-	.string "Etudiez les trois Pokémon de\n"
+	.string "Étudiez les trois Pokémon de\n"
 	.string "l'adversaire avant de choisir les deux\l"
 	.string "Pokémon que vous envoyez au combat.\p"
 	.string "Vous devez vaincre quatre Dresseurs\n"
@@ -473,8 +473,8 @@ BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge:
 	.string "vous ne pourrez pas reprendre le défi.$"
 
 BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge:
-	.string "Avant de pouvoir me suivre dans le Dome\n"
-	.string "DE Combat, vous devez sauvegarder. OK?$"
+	.string "Avant de pouvoir me suivre dans le Dôme\n"
+	.string "De Combat, vous devez sauvegarder. OK?$"
 
 BattleFrontier_BattleDomeLobby_Text_WhichLevelMode:
 	.string "The tournament offers two levels\n"
@@ -517,7 +517,7 @@ BattleFrontier_BattleDomeLobby_Text_DidntSaveBeforeQuitting:
 
 BattleFrontier_BattleDomeLobby_Text_CongratsForWinningTourney:
 	.string "Félicitations pour avoir remporté ce\n"
-	.string "Tournoi DE Combat!$"
+	.string "Tournoi de Combat!$"
 
 @ Unused
 BattleFrontier_BattleDomeLobby_Text_HereIsYourPrize:
@@ -557,20 +557,20 @@ BattleFrontier_BattleDomeLobby_Text_WelcomeDoubleBattle:
 	.string "Tournoi DE Combat DUO.$"
 
 BattleFrontier_BattleDomeLobby_Text_TakeDoublesChallenge:
-	.string "Voulez-vous participer à un Tournoi DE\n"
-	.string "Combat DUO?$"
+	.string "Voulez-vous participer à un Tournoi de\n"
+	.string "Combat Duo?$"
 
 BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge:
-	.string "Le Tournoi DE Combat DUO est, comme\n"
+	.string "Le Tournoi de Combat Duo est, comme\n"
 	.string "son nom l'indique, un tournoi constitué\l"
-	.string "de Combats DUO.\p"
+	.string "de Combats Duo.\p"
 	.string "Tous les Dresseurs qui y participent\n"
 	.string "doivent avoir trois Pokémon.\p"
 	.string "Lors des combats, l'un des trois\n"
 	.string "Pokémon est gardé en réserve.\p"
 	.string "Les deux autres Pokémon doivent faire\n"
-	.string "un Combat DUO.\p"
-	.string "Etudiez les trois Pokémon de\n"
+	.string "un Combat Duo.\p"
+	.string "Étudiez les trois Pokémon de\n"
 	.string "l'adversaire avant de choisir les deux\l"
 	.string "Pokémon que vous envoyez au combat.\p"
 	.string "Vous devez vaincre quatre Dresseurs\n"
@@ -600,7 +600,7 @@ BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLvOpen:
 
 BattleFrontier_BattleDomeLobby_Text_LastWinnerWasTough:
 	.string "Tu as assisté au dernier\n"
-	.string "Tournoi DE Combat?\p"
+	.string "Tournoi de Combat?\p"
 	.string "{STR_VAR_1}, le vainqueur,\n"
 	.string "était vraiment balèze!\p"
 	.string "Tu devrais consulter les résultats\n"
@@ -622,7 +622,7 @@ BattleFrontier_OutsideWest_Text_QuestionMarkUnderConstruction:
 
 BattleFrontier_BattleDomeLobby_Text_WinnersGainReputation:
 	.string "Quand un Dresseur remporte\n"
-	.string "plusieurs tournois au Dome DE\l"
+	.string "plusieurs tournois au Dôme de\l"
 	.string "Combat, il devient une vraie star.\p"
 	.string "C'est ce qui attire les Dresseurs au\n"
 	.string "Dôme de Combat.\p"
@@ -644,7 +644,7 @@ BattleFrontier_BattleDomeLobby_Text_NeedToCheckOpponentCarefully:
 BattleFrontier_BattleDomeLobby_Text_CongratsDefeatedTucker:
 	.string "Félicitations!\p"
 	.string "Vous avez battu la Star du Dôme et\n"
-	.string "remporté le Tournoi DE Combat!$"
+	.string "remporté le Tournoi de Combat!$"
 
 BattleFrontier_BattleDomeLobby_Text_AwardTheseBattlePoints:
 	.string "Votre excellente tactique va être\n"
@@ -656,7 +656,7 @@ BattleFrontier_BattleDomeLobby_Text_RecordLastMatch:
 	.string "Passe Zone?$"
 
 BattleFrontier_BattleDomeLobby_Text_RulesAreListed:
-	.string "Règles du Tournoi DE Combat.$"
+	.string "Règles du Tournoi de Combat.$"
 
 BattleFrontier_BattleDomeLobby_Text_ReadWhichHeading:
 	.string "Quel chapitre voulez-vous lire?$"

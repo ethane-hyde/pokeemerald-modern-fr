@@ -16,7 +16,7 @@ Route104_Text_TrainersOftenMakeMonHoldBerries:
 	.string "n'est-ce pas?\p"
 	.string "Les Dresseurs font souvent tenir\n"
 	.string "des Baies à leurs Pokémon.\p"
-	.string "A toi de voir si tu préfères faire\n"
+	.string "À toi de voir si tu préfères faire\n"
 	.string "pousser des Baies ou les utiliser!$"
 
 Route111_Text_WateredPlantsEveryDayTakeBerry:
@@ -38,13 +38,13 @@ Route111_Text_WhatColorBerriesToLookForToday:
 	.string "couleur aujourd'hui?$"
 
 Route114_Text_LoveUsingBerryCrushShareBerry:
-	.string "J'adore utiliser le Broyeur DE Baies,\n"
+	.string "J'adore utiliser le Broyeur de Baies,\n"
 	.string "alors je ramasse plein de Baies!\p"
 	.string "Je suis d'accord pour t'en donner\n"
 	.string "une si tu veux!$"
 
 Route114_Text_TryBerryCrushWithFriends:
-	.string "Tu devrais essayer le Broyeur DE\n"
+	.string "Tu devrais essayer le Broyeur de\n"
 	.string "Baies avec tes amis.$"
 
 Route114_Text_FunToThinkAboutBerries:
@@ -217,7 +217,7 @@ SootopolisCity_Text_NameIsKiriHaveOneOfThese:
 	.string "Salut, comment tu t'appelles?\p"
 	.string "… … …  … … … … … …\n"
 	.string "C'est un beau nom!\p"
-	.string "Moi c'est JOY.\p"
+	.string "Moi c'est Joy.\p"
 	.string "Mon papa et ma maman m'ont appelée\n"
 	.string "comme ça pour que je sois tout le temps\l"
 	.string "joyeuse.\p"
@@ -226,7 +226,7 @@ SootopolisCity_Text_NameIsKiriHaveOneOfThese:
 
 SootopolisCity_Text_GiveYouThisBerryToo:
 	.string "Je vais aussi te donner cette Baie,\n"
-	.string "la baie préférée de JOY!$"
+	.string "la baie préférée de Joy!$"
 
 SootopolisCity_Text_WhatKindOfWishInYourName:
 	.string "Et toi, je me demande pourquoi\n"
@@ -239,7 +239,7 @@ SootopolisCity_Text_LikeSeasonBornIn:
 	.string "aime l'été?$"
 
 SootopolisCity_Text_ThenILoveAutumn:
-	.string "JOY est née en automne,\n"
+	.string "Joy est née en automne,\n"
 	.string "alors j'adore l'automne!\p"
 	.string "Et toi, quelle est ta saison préférée?$"
 

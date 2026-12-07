@@ -928,7 +928,7 @@ BattleFrontier_BattleDomeBattleRoom_Movement_RefereeExit:
 	step_end
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerHasEnteredDome:
-	.string "{PLAYER} se trouve dans le Dome DE\n"
+	.string "{PLAYER} se trouve dans le Dôme de\n"
 	.string "Combat!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTrainer:
@@ -1089,8 +1089,8 @@ BattleFrontier_BattleDomeBattleRoom_Text_IncredibleVictorIsPlayer:
 	.string "La victoire revient à {PLAYER}!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WinnerIsTucker:
-	.string "La victoire revient à Takim! La Star DU\n"
-	.string "Dome a bien défendu son titre!\p"
+	.string "La victoire revient à Takim! La Star du\n"
+	.string "Dôme a bien défendu son titre!\p"
 	.string "Félicitations, Takim!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_SeeYourFrontierPass:

@@ -13,7 +13,7 @@ gText_RestoredPkmnToFullHealth::
 	.string "forme.$"
 
 gText_WeHopeToSeeYouAgain::
-	.string "A une prochaine fois peut-être!$"
+	.string "À une prochaine fois peut-être!$"
 
 gText_WelcomeCutShort::
 	.string "Bonjour! Bienvenue au Centre\n"
@@ -23,13 +23,13 @@ gText_WelcomeCutShort::
 
 gText_NoticesGoldCard::
 	.string "Ce… Cette carte…\n"
-	.string "Serait-ce la Carte OR?!\p"
+	.string "Serait-ce la Carte Or?!\p"
 	.string "Oh, ce jaune or est si brillant!\n"
 	.string "Les quatre étoiles étincellent presque!\p"
 	.string "J'ai déjà vu des Dresseurs avec\n"
 	.string "des Cartes Argent, mais…\p"
 	.string "Vous êtes le premier Dresseur que je\n"
-	.string "vois avec une Carte OR!\p"
+	.string "vois avec une Carte Or!\p"
 	.string "Accordez-moi l'honneur de soigner\n"
 	.string "vos Pokémon un instant!$"
 

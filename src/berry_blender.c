@@ -256,7 +256,7 @@ static const u16 sUnused_Pal[] = INCBIN_U16("graphics/berry_blender/unused.gbapa
 static const u16 sEmpty_Pal[16 * 14] = {0};
 
 // unused text
-static const u8 sUnusedText_YesNo[] = _("OUI\nNON");
+static const u8 sUnusedText_YesNo[] = _("Oui\nNon");
 static const u8 sUnusedText_2[] = _("▶");
 static const u8 sUnusedText_Space[] = _(" ");
 static const u8 sUnusedText_Terminating[] = _("Fin.");
@@ -290,11 +290,11 @@ static const u8 sText_RunOutOfBerriesForBlending[] = _("Vous n'avez plus de Baie
 static const u8 sText_YourPokeblockCaseIsFull[] = _("Votre Boîte {POKEBLOCK}S est pleine.\p");
 static const u8 sText_HasNoBerriesToPut[] = _("{STR_VAR_1} n'a pas de Baies à mettre\ndans le Mixeur.");
 static const u8 sText_ApostropheSPokeblockCaseIsFull[] = _("La Boîte {POKEBLOCK}S de\n{STR_VAR_1} est pleine.\p");
-static const u8 sText_BlendingResults[] = _("Resultats DU Mixage");
+static const u8 sText_BlendingResults[] = _("Résultats du Mixage");
 static const u8 sText_BerryUsed[] = _("Baie Util.");
 static const u8 sText_SpaceBerry[] = _("Baie {STR_VAR_1}");
 static const u8 sText_Time[] = _("Temps");
-static const u8 sText_Min[] = _(" MIN ");
+static const u8 sText_Min[] = _(" Min ");
 static const u8 sText_Sec[] = _(" S");
 static const u8 sText_MaximumSpeed[] = _("Vitesse Maxi.");
 static const u8 sText_RPM[] = _(" RPM");

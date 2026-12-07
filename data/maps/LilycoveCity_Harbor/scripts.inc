@@ -585,7 +585,7 @@ LilycoveCity_Harbor_Text_SailorFerryUnavailable:
 	.string "du Chantier Naval de Poivressel.$"
 
 LilycoveCity_Harbor_Text_SailorFerryAvailable:
-	.string "Le ferry LE Marina est enfin\n"
+	.string "Le ferry Le Marina est enfin\n"
 	.string "opérationnel.\p"
 	.string "Les gens du Chantier Naval de\n"
 	.string "Poivressel ont dû travailler dur.\p"

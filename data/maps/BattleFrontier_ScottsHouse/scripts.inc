@@ -243,9 +243,9 @@ BattleFrontier_ScottsHouse_Text_ObtainedXBattlePoints:
 BattleFrontier_ScottsHouse_Text_ExplainBattlePoints:
 	.string "Scott: Ton nombre de Points de Combat\n"
 	.string "est inscrit sur ton Passe Zone.\p"
-	.string "Plus tu auras de succès dans la Zone DE\n"
+	.string "Plus tu auras de succès dans la Zone de\n"
 	.string "Combat, plus tu accumuleras de Points\l"
-	.string "DE Combat.\p"
+	.string "De Combat.\p"
 	.string "Utilise-les comme bon te semble.\n"
 	.string "Tu peux les échanger contre des objets.$"
 

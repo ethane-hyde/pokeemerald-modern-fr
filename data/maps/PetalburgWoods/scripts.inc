@@ -743,8 +743,8 @@ PetalburgWoods_Text_TrainerTipsExperience:
 	.string "being exposed to any harm.$"
 
 PetalburgWoods_Text_TrainerTipsPP:
-	.string "Conseils AUX Dresseurs\p"
-	.string "En plus des Points DE VIE (PV), les\n"
+	.string "Conseils aux Dresseurs\p"
+	.string "En plus des Points de Vie (PV), les\n"
 	.string "Pokémon ont des Points DE Pouvoir (PP)\l"
 	.string "pour utiliser les capacités au combat.\p"
 	.string "Si un Pokémon n'a plus de PP, il faut\n"

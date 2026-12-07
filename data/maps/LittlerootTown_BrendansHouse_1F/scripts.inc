@@ -384,7 +384,7 @@ PlayersHouse_1F_Text_Vigoroth2:
 
 PlayersHouse_1F_Text_ReportFromPetalburgGym:
 	.string "Journaliste: … Ce reportage vous a été\n"
-	.string "présenté devant l'Arène de Clementi.$"
+	.string "présenté devant l'Arène de Clémenti.$"
 
 PlayersHouse_1F_Text_TheresAMovieOnTV:
 	.string "Il y a un film à la télé.\p"

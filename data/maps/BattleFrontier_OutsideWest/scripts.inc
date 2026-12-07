@@ -437,7 +437,7 @@ BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol:
 	.string "que quand j'aurai un symbole!$"
 
 BattleFrontier_OutsideWest_Text_YoureOffToChallengeDome:
-	.string "Tu veux relever le défi du Dome DE\n"
+	.string "Tu veux relever le défi du Dôme de\n"
 	.string "Combat?\p"
 	.string "Je te souhaite bonne chance.\n"
 	.string "Ce serait amusant, si l'on se retrouvait\l"
@@ -460,7 +460,7 @@ BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo:
 	.string "Il faut que j'emmène ma mère ici.$"
 
 BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier:
-	.string "Je suis enfin arrivée à la Zone DE\n"
+	.string "Je suis enfin arrivée à la Zone de\n"
 	.string "Combat!\p"
 	.string "Mon physique avantageux et ma\n"
 	.string "technique me feront sûrement gagner!$"

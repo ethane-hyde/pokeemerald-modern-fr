@@ -272,7 +272,7 @@ BattleFrontier_PokemonCenter_1F_Text_NeverSeenPokemon:
 	.string "J'ai vu quelqu'un utiliser un Pokémon\n"
 	.string "que je ne connaissais pas!\p"
 	.string "En tout cas, je n'en avais jamais\n"
-	.string "entendu parler à l'Ecole DE Dresseurs.\p"
+	.string "entendu parler à l'École de Dresseurs.\p"
 	.string "Je me demande bien où tu peux\n"
 	.string "attraper ce genre de Pokémon.$"
 

@@ -152,7 +152,7 @@ BattleFrontier_Lounge1_EventScript_Boy2::
 
 BattleFrontier_Lounge1_Text_PokemonBreederIntro:
 	.string "Ça fait 70 ans que j'élève des Pokémon!\n"
-	.string "On m'appelle l'Eleveur DE Pokémon\l"
+	.string "On m'appelle l'Eleveur de Pokémon\l"
 	.string "légendaire!\p"
 	.string "Quand tu auras pris autant de bouteille\n"
 	.string "que moi, tu reconnaîtras les capacités\l"
@@ -193,11 +193,11 @@ BattleFrontier_Lounge1_Text_BestAspectDef:
 
 BattleFrontier_Lounge1_Text_BestAspectSpAtk:
 	.string "Son point fort, c'est son Attaque\n"
-	.string "Speciale…$"
+	.string "Spéciale…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpDef:
 	.string "Son point fort, c'est sa Défense\n"
-	.string "Speciale…$"
+	.string "Spéciale…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpeed:
 	.string "Son point fort, c'est sa Vitesse…$"

@@ -611,10 +611,10 @@ MauvilleCity_Text_WattsonNeedFavorTakeKey:
 	.string "Lavandia comprend une partie\n"
 	.string "souterraine appelée New Lavandia.\p"
 	.string "{PLAYER}{KUN}, j'aimerais que tu t'y rendes et\n"
-	.string "que tu éteignes le Generateur.\p"
-	.string "Le Generateur fonctionne un peu\n"
+	.string "que tu éteignes le Générateur.\p"
+	.string "Le Générateur fonctionne un peu\n"
 	.string "bizarrement. Ça devient dangereux.\p"
-	.string "Tiens, voilà la CLE pour pouvoir\n"
+	.string "Tiens, voilà la Clé pour pouvoir\n"
 	.string "entrer dans New Lavandia.$"
 
 MauvilleCity_Text_WattsonWontBeChallenge:
@@ -655,7 +655,7 @@ MauvilleCity_Text_RydelVeryGenerous:
 	.string "très généreux.$"
 
 MauvilleCity_Text_PokemonCanJumpYouOnBike:
-	.string "Même si tu es sur ton Velo, les\n"
+	.string "Même si tu es sur ton Vélo, les\n"
 	.string "Pokémon peuvent te sauter dessus.$"
 
 MauvilleCity_Text_CitySign:

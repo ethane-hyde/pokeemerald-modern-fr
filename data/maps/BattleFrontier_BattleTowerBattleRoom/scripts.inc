@@ -487,7 +487,7 @@ BattleFrontier_BattleTowerBattleRoom_Text_SavingPleaseWait:
 
 BattleFrontier_BattleTowerBattleRoom_Text_CancelYourChallenge:
 	.string "Voulez-vous annuler le défi de la\n"
-	.string "Salle DE Combat?$"
+	.string "Salle de Combat?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved::
 	.string "Une erreur est survenue.\n"

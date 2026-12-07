@@ -60,10 +60,10 @@ LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon:
 LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels:
 	.string "J'ai entendu parler d'une bande de\n"
 	.string "sales vauriens qui volent les Pokémon\l"
-	.string "et qui piquent les Meteorites.$"
+	.string "et qui piquent les Météorites.$"
 
 LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels:
 	.string "Ces sales vauriens qui volent les\n"
-	.string "Pokémon et piquent les Meteorites…\p"
+	.string "Pokémon et piquent les Météorites…\p"
 	.string "Je ne les ai pas vus dans les parages.$"
 

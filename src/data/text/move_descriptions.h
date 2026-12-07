@@ -1,6 +1,6 @@
 static const u8 sNullDescription[] = _("");
 
-static const u8 sPoundDescription[] = _("Ecrase l'ennemi avec les\npattes avant ou la queue.");
+static const u8 sPoundDescription[] = _("Écrase l'ennemi avec les\npattes avant ou la queue.");
 
 static const u8 sKarateChopDescription[] = _("Une attaque tranchante à\ntaux de critiques élevé.");
 
@@ -44,7 +44,7 @@ static const u8 sSlamDescription[] = _("Fouette l'ennemi avec une\nqueue, une li
 
 static const u8 sVineWhipDescription[] = _("Fouette l'ennemi avec de\nfines lianes.");
 
-static const u8 sStompDescription[] = _("Ecrase avec un énorme pied.\nPeut apeurer l'ennemi.");
+static const u8 sStompDescription[] = _("Écrase avec un énorme pied.\nPeut apeurer l'ennemi.");
 
 static const u8 sDoubleKickDescription[] = _("Un double coup de pied qui\nfrappe l'ennemi deux fois.");
 
@@ -94,7 +94,7 @@ static const u8 sRoarDescription[] = _("Fait fuir l'ennemi pour\nmettre fin au c
 
 static const u8 sSingDescription[] = _("Berceuse plongeant l'ennemi\ndans un profond sommeil.");
 
-static const u8 sSupersonicDescription[] = _("Etranges ondes sonores\npouvant rendre confus.");
+static const u8 sSupersonicDescription[] = _("Étranges ondes sonores\npouvant rendre confus.");
 
 static const u8 sSonicBoomDescription[] = _("Envoie des ondes de choc\ninfligeant 20 PV de dégâts.");
 
@@ -118,7 +118,7 @@ static const u8 sIceBeamDescription[] = _("Envoie un rayon de glace\npouvant gel
 
 static const u8 sBlizzardDescription[] = _("Déclenche une tempête\npouvant geler l'ennemi.");
 
-static const u8 sPsybeamDescription[] = _("Etrange rayon pouvant\nrendre l'ennemi confus.");
+static const u8 sPsybeamDescription[] = _("Étrange rayon pouvant\nrendre l'ennemi confus.");
 
 static const u8 sBubbleBeamDescription[] = _("Envoie des bulles pouvant\nbaisser la Vitesse.");
 
@@ -146,7 +146,7 @@ static const u8 sMegaDrainDescription[] = _("Une attaque absorbant la\nmoitié d
 
 static const u8 sLeechSeedDescription[] = _("Plante des graines pour\nvoler des PV à chaque tour.");
 
-static const u8 sGrowthDescription[] = _("Développe le corps et\naugmente l'ATQ. SPE.");
+static const u8 sGrowthDescription[] = _("Développe le corps et\naugmente l'Atq. Spé.");
 
 static const u8 sRazorLeafDescription[] = _("Tranche avec des feuilles.\nTaux de critiques élevé.");
 
@@ -186,7 +186,7 @@ static const u8 sToxicDescription[] = _("Empoisonne l'ennemi avec\nune puissante
 
 static const u8 sConfusionDescription[] = _("Une attaque Psy pouvant\nrendre l'ennemi confus.");
 
-static const u8 sPsychicDescription[] = _("Une puissante attaque Psy\npouvant baisser la DEF. SPE.");
+static const u8 sPsychicDescription[] = _("Une puissante attaque Psy\npouvant baisser la Déf. Spé.");
 
 static const u8 sHypnosisDescription[] = _("Une attaque hypnotique\npouvant endormir l'ennemi.");
 
@@ -224,7 +224,7 @@ static const u8 sDefenseCurlDescription[] = _("S'enroule, cache ses points\nfaib
 
 static const u8 sBarrierDescription[] = _("Crée une barrière pour\nbooster la Défense.");
 
-static const u8 sLightScreenDescription[] = _("Crée un mur lumineux et\nréduit les dégâts d'ATQ. SP.");
+static const u8 sLightScreenDescription[] = _("Crée un mur lumineux et\nréduit les dégâts d'Atq. SP.");
 
 static const u8 sHazeDescription[] = _("Crée un nuage noir annulant\ntout changement d'état.");
 
@@ -262,9 +262,9 @@ static const u8 sSkullBashDescription[] = _("Rentre la tête et attaque\nau tour
 
 static const u8 sSpikeCannonDescription[] = _("Lance des pointes qui\nfrappent 2 à 5 fois.");
 
-static const u8 sConstrictDescription[] = _("Etrangle pour blesser.\nPeut baisser la Vitesse.");
+static const u8 sConstrictDescription[] = _("Étrangle pour blesser.\nPeut baisser la Vitesse.");
 
-static const u8 sAmnesiaDescription[] = _("Oublie quelque chose et\nbooste la DEF. SPE.");
+static const u8 sAmnesiaDescription[] = _("Oublie quelque chose et\nbooste la Déf. Spé.");
 
 static const u8 sKinesisDescription[] = _("Distrait l'ennemi.\nPeut baisser la précision.");
 
@@ -298,7 +298,7 @@ static const u8 sFlashDescription[] = _("Explosion lumineuse qui\nfait baisser l
 
 static const u8 sPsywaveDescription[] = _("Envoie une onde Psy\nd'intensité variable.");
 
-static const u8 sSplashDescription[] = _("Eclabousse l'ennemi...\nN'a aucun effet.");
+static const u8 sSplashDescription[] = _("Éclabousse l'ennemi...\nN'a aucun effet.");
 
 static const u8 sAcidArmorDescription[] = _("Liquéfie le corps du lanceur\net booste sa Défense.");
 
@@ -306,7 +306,7 @@ static const u8 sCrabhammerDescription[] = _("Cogne avec une pince.\nTaux de cri
 
 static const u8 sExplosionDescription[] = _("Inflige de sérieux dégâts,\nmais met le lanceur K.O.");
 
-static const u8 sFurySwipesDescription[] = _("Ecorche l'ennemi avec des\ngriffes, etc., de 2 à 5 fois.");
+static const u8 sFurySwipesDescription[] = _("Écorche l'ennemi avec des\ngriffes, etc., de 2 à 5 fois.");
 
 static const u8 sBonemerangDescription[] = _("Lance un boomerang en os\nqui frappe deux fois.");
 
@@ -482,7 +482,7 @@ static const u8 sRainDanceDescription[] = _("Améliore les attaques Eau\npendant
 
 static const u8 sSunnyDayDescription[] = _("Améliore les attaques Feu\npendant 5 tours.");
 
-static const u8 sCrunchDescription[] = _("Utilise des crocs pointus.\nPeut baisser la DEF. SPE.");
+static const u8 sCrunchDescription[] = _("Utilise des crocs pointus.\nPeut baisser la Déf. Spé.");
 
 static const u8 sMirrorCoatDescription[] = _("Renvoie l'attaque spéciale\nennemie 2 fois plus fort.");
 
@@ -492,7 +492,7 @@ static const u8 sExtremeSpeedDescription[] = _("Une attaque extrêmement\nrapide
 
 static const u8 sAncientPowerDescription[] = _("Une attaque pouvant aug-\nmenter toutes les stats.");
 
-static const u8 sShadowBallDescription[] = _("Projette une grande tache\nqui peut baisser la DEF. SPE.");
+static const u8 sShadowBallDescription[] = _("Projette une grande tache\nqui peut baisser la Déf. Spé.");
 
 static const u8 sFutureSightDescription[] = _("Accumule de l'énergie pour\nfrapper 2 tours plus tard.");
 
@@ -518,7 +518,7 @@ static const u8 sHailDescription[] = _("Tempête de grêle qui\nfrappe à chaque
 
 static const u8 sTormentDescription[] = _("Perturbe l'ennemi. Empêche\nla réutilisation d'une att.");
 
-static const u8 sFlatterDescription[] = _("Rend l'ennemi confus, mais\naugmente son ATQ. SPE.");
+static const u8 sFlatterDescription[] = _("Rend l'ennemi confus, mais\naugmente son Atq. Spé.");
 
 static const u8 sWillOWispDescription[] = _("Inflige une douloureuse \nbrûlure à l'ennemi.");
 
@@ -586,9 +586,9 @@ static const u8 sArmThrustDescription[] = _("Coups de poing arrêtés qui\nfrapp
 
 static const u8 sCamouflageDescription[] = _("Change le type du Pokémon\nselon le lieu.");
 
-static const u8 sTailGlowDescription[] = _("Flash lumineux qui booste\nl'ATQ. SPE.");
+static const u8 sTailGlowDescription[] = _("Flash lumineux qui booste\nl'Atq. Spé.");
 
-static const u8 sLusterPurgeDescription[] = _("Envoie une lueur intense.\nPeut baisser DEF. SPE.");
+static const u8 sLusterPurgeDescription[] = _("Envoie une lueur intense.\nPeut baisser Déf. Spé.");
 
 static const u8 sMistBallDescription[] = _("Attaque de duvet brumeux.\nPeut baisser l'Atq. Spé.");
 
@@ -624,11 +624,11 @@ static const u8 sWeatherBallDescription[] = _("Type et puissance de\nl'attaque s
 
 static const u8 sAromatherapyDescription[] = _("Parfum apaisant soignant\nles changements de statut.");
 
-static const u8 sFakeTearsDescription[] = _("Fait semblant de pleurer\npour baisser la DEF. SPE.");
+static const u8 sFakeTearsDescription[] = _("Fait semblant de pleurer\npour baisser la Déf. Spé.");
 
 static const u8 sAirCutterDescription[] = _("Un vent tranchant.\nTaux de critiques élevé.");
 
-static const u8 sOverheatDescription[] = _("Attaque à pleine puissance,\nmais baisse ATQ. SPE.");
+static const u8 sOverheatDescription[] = _("Attaque à pleine puissance,\nmais baisse Atq. Spé.");
 
 static const u8 sOdorSleuthDescription[] = _("Empêche l'ennemi\nd'augmenter son esquive.");
 
@@ -636,13 +636,13 @@ static const u8 sRockTombDescription[] = _("Immobilise l'ennemi avec des\nrocher
 
 static const u8 sSilverWindDescription[] = _("Attaque poudreuse qui peut\naugmenter les capacités.");
 
-static const u8 sMetalSoundDescription[] = _("Cri horrible qui baisse la\nDEF. SPE. énormément.");
+static const u8 sMetalSoundDescription[] = _("Cri horrible qui baisse la\nDéf. Spé. énormément.");
 
 static const u8 sGrassWhistleDescription[] = _("Endort l'ennemi en sifflant\nune douce mélodie.");
 
 static const u8 sTickleDescription[] = _("Fait rire l'ennemi et baisse\nson Attaque et sa Défense.");
 
-static const u8 sCosmicPowerDescription[] = _("Pouvoir mystique qui monte\nla Défense et la DEF. SPE.");
+static const u8 sCosmicPowerDescription[] = _("Pouvoir mystique qui monte\nla Défense et la Déf. Spé.");
 
 static const u8 sWaterSpoutDescription[] = _("Inflige plus de dégâts si le\nlanceur a beaucoup de PV.");
 
@@ -692,7 +692,7 @@ static const u8 sMagicalLeafDescription[] = _("Envoie des feuilles ne\npouvant �
 
 static const u8 sWaterSportDescription[] = _("Mouille le lanceur et aug-\nmente sa résistance au feu.");
 
-static const u8 sCalmMindDescription[] = _("Méditation pour augmenter\nl'ATQ. SPE. et la DEF. SPE.");
+static const u8 sCalmMindDescription[] = _("Méditation pour augmenter\nl'Atq. Spé. et la Déf. Spé.");
 
 static const u8 sLeafBladeDescription[] = _("Tranche avec une feuille.\nTaux de critiques élevé.");
 
@@ -706,7 +706,7 @@ static const u8 sWaterPulseDescription[] = _("Envoi d'ondes aquatiques.\nPeut re
 
 static const u8 sDoomDesireDescription[] = _("Récupère la lumière pour\nfrapper 2 tours plus tard.");
 
-static const u8 sPsychoBoostDescription[] = _("Attaque à pleine puissance,\nmais baisse ATQ. SPE.");
+static const u8 sPsychoBoostDescription[] = _("Attaque à pleine puissance,\nmais baisse Atq. Spé.");
 
 static const u8 sDarkPulseDescription[] = _("Envoie une aura maléfique.\nPeut apeurer l'ennemi.");
 

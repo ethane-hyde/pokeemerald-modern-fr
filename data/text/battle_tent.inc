@@ -34,7 +34,7 @@ FallarborTown_BattleTentLobby_Text_ExplainFallarborTent:
 	.string "suite, nous vous remettons un prix.$"
 
 FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "Avant de me suivre dans la Tente DE\n"
+	.string "Avant de me suivre dans la Tente de\n"
 	.string "Combat, vous devez sauvegarder. OK?$"
 
 @ Unused
@@ -332,7 +332,7 @@ SlateportCity_BattleTentLobby_Text_ExplainSwapPartnerRules:
 	.string "se trouvant dans son équipe.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules:
-	.string "A chaque fois que vous gagnez, vous\n"
+	.string "À chaque fois que vous gagnez, vous\n"
 	.string "pouvez échanger l'un de vos Pokémon\l"
 	.string "avec l'un de ceux de votre adversaire.\p"
 	.string "Vous ne pouvez pas faire d'échange\n"

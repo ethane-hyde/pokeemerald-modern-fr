@@ -43,7 +43,7 @@ PacifidlogTown_House4_Text_WhereDidYouComeFrom:
 
 PacifidlogTown_House4_Text_YesTown:
 	.string "Oui?\n"
-	.string "OUI Ville?\p"
+	.string "Oui Ville?\p"
 	.string "Je n'ai jamais entendu parler de\n"
 	.string "cet endroit.$"
 

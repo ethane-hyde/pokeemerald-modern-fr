@@ -823,7 +823,7 @@ LittlerootTown_ProfessorBirchsLab_Text_DontBeThatWay:
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchRivalGoneHome:
 	.string "Prof. Seko: Où est {RIVAL}?\n"
-	.string "A la maison, je pense.\p"
+	.string "À la maison, je pense.\p"
 	.string "Ou alors quelque part dans les herbes\n"
 	.string "hautes à chercher des Pokémon…\p"
 	.string "Si tes Pokémon sont fatigués, tu\n"
@@ -852,7 +852,7 @@ LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex:
 	.string "automatiquement les informations sur\l"
 	.string "les Pokémon rencontrés ou attrapés.\p"
 	.string "{RIVAL} emmène le sien partout.\p"
-	.string "A chaque fois qu'un nouveau Pokémon\n"
+	.string "À chaque fois qu'un nouveau Pokémon\n"
 	.string "est enregistré dans son Pokédex,\l"
 	.string "{RIVAL} vient me chercher sur le\l"
 	.string "terrain pour me le montrer.$"
@@ -969,7 +969,7 @@ LittlerootTown_ProfessorBirchsLab_Text_PokedexUpgradedToNational:
 	.string "en Mode National!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting2:
-	.string "Prof. Seko: Ecoute-moi. Tu as le titre\n"
+	.string "Prof. Seko: Écoute-moi. Tu as le titre\n"
 	.string "de Maître de la Ligue, mais ton périple\l"
 	.string "n'en est pas pour autant terminé.\p"
 	.string "Le chemin qui mène aux Pokémon est\n"
@@ -1052,7 +1052,7 @@ LittlerootTown_ProfessorBirchsLab_Text_NicknameJohtoStarter:
 	.string "the {STR_VAR_1} you received?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting:
-	.string "Prof. Seko: Ecoute-moi, {PLAYER}{KUN}.\n"
+	.string "Prof. Seko: Écoute-moi, {PLAYER}{KUN}.\n"
 	.string "Tu as rempli le Pokédex de Hoenn,\l"
 	.string "mais ton périple n'est pas terminé.\p"
 	.string "Le chemin qui mène aux Pokémon\n"

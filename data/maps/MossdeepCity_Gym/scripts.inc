@@ -510,7 +510,7 @@ MossdeepCity_Gym_Text_KathleenDefeat:
 
 MossdeepCity_Gym_Text_KathleenPostBattle:
 	.string "Ta vitalité est contagieuse!\n"
-	.string "Eloigne-toi vite de moi!$"
+	.string "Éloigne-toi vite de moi!$"
 
 MossdeepCity_Gym_Text_CliffordIntro:
 	.string "Je ne suis peut-être plus tout jeune,\n"
@@ -575,7 +575,7 @@ MossdeepCity_Gym_Text_ReceivedMindBadge:
 
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
 	.string "Lévy: Le Badge Esprit augmente\n"
-	.string "l'ATQ. SPE. et la DEF. SPE. des Pokémon.\p"
+	.string "l'Atq. Spé. et la Déf. Spé. des Pokémon.\p"
 	.string "Tatia: Il permet aussi d'utiliser la CS\n"
 	.string "Plongée hors combat.\p"
 	.string "Lévy: Tu devrais prendre ça, aussi.$"
@@ -583,8 +583,8 @@ MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
 MossdeepCity_Gym_Text_ExplainCalmMind:
 	.string "Lévy: Cette CT04 contient…\n"
 	.string "Tatia: Plénitude!\p"
-	.string "Lévy: Elle accroît l'ATQ. SPE. et…\n"
-	.string "Tatia: elle accroît la DEF. SPE.!\p"
+	.string "Lévy: Elle accroît l'Atq. Spé. et…\n"
+	.string "Tatia: elle accroît la Déf. Spé.!\p"
 	.string "Lévy: C'est l'attaque parfaite…\n"
 	.string "Tatia: pour les Pokémon du type Psy!\p"
 	.string "… … … … … …$"

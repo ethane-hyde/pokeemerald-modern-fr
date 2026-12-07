@@ -128,7 +128,7 @@ BattleFrontier_Mart_Text_ChaperonGrandson:
 BattleFrontier_Mart_Text_ProteinMakeNiceGift:
 	.string "Que penses-tu de ça, chéri?\n"
 	.string "Ça ferait un joli cadeau, non?\p"
-	.string "PRO… TE… INE?\n"
+	.string "Pro… Te… Ine?\n"
 	.string "Ça m'a l'air d'être délicieux!$"
 
 BattleFrontier_Mart_Text_FacilitiesDontAllowItems:

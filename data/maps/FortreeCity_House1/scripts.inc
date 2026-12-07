@@ -83,13 +83,13 @@ FortreeCity_House1_Text_YouWontTradeMe:
 	.string "Même après que je t'ai ouvert mon cœur?$"
 
 FortreeCity_House1_Text_GoingToMakeVolbeatStrong:
-	.string "A partir de maintenant, je vais rendre\n"
+	.string "À partir de maintenant, je vais rendre\n"
 	.string "ce Muciole très fort!\p"
 	.string "J'espère que tu feras la même chose\n"
 	.string "avec Posipi!$"
 
 FortreeCity_House1_Text_TradingMemoriesWithOthers:
-	.string "Echanger des Pokémon avec d'autres…\p"
+	.string "Échanger des Pokémon avec d'autres…\p"
 	.string "C'est comme échanger ses propres\n"
 	.string "souvenirs avec quelqu'un d'autre.$"
 

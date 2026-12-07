@@ -135,7 +135,7 @@ PacifidlogTown_House2_Text_ChairmansYoungerBrotherOnVacation:
 	.string "Hum-hum!\p"
 	.string "Je suis la personne la plus influente\n"
 	.string "du Fan Club Pokémon. Je suis\l"
-	.string "le petit frère du President.\p"
+	.string "le petit frère du Président.\p"
 	.string "Je suis ici en vacances, avec mes\n"
 	.string "Pokémon, bien entendu.$"
 

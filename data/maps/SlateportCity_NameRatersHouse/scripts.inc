@@ -83,7 +83,7 @@ SlateportCity_NameRatersHouse_Text_WhatShallNewNameBe:
 	.string "nouveau surnom?$"
 
 SlateportCity_NameRatersHouse_Text_MonShallBeKnownAsName:
-	.string "Très bien! A partir de maintenant, ce\n"
+	.string "Très bien! À partir de maintenant, ce\n"
 	.string "Pokémon sera surnommé {STR_VAR_1}!\p"
 	.string "C'est mieux qu'avant!\n"
 	.string "Tu en as de la chance!$"
@@ -93,7 +93,7 @@ SlateportCity_NameRatersHouse_Text_DoVisitAgain:
 	.string "Reviens me voir.$"
 
 SlateportCity_NameRatersHouse_Text_NameNoDifferentYetSuperior:
-	.string "Ça y est! A partir de maintenant, ce\n"
+	.string "Ça y est! À partir de maintenant, ce\n"
 	.string "Pokémon sera surnommé {STR_VAR_1}!\p"
 	.string "Ce surnom ne semble pas très différent\n"
 	.string "de l'autre et pourtant, il sonne mieux!\p"

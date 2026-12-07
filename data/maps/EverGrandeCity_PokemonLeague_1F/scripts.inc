@@ -138,7 +138,7 @@ EverGrandeCity_PokemonLeague_1F_Movement_RightGuardOutOfWay:
 	step_end
 
 EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges:
-	.string "A partir d'ici, seuls les Dresseurs\n"
+	.string "À partir d'ici, seuls les Dresseurs\n"
 	.string "ayant obtenu les Badges de toutes les\l"
 	.string "Arènes sont autorisés à entrer.\p"
 	.string "Dresseur, voyons si tu as bien tous\n"

@@ -465,10 +465,10 @@ Route116_Text_RusturfTunnelSign:
 	.string "a été annulé.”$"
 
 Route116_Text_TunnelersRestHouse:
-	.string "Refuge DES Foreurs$"
+	.string "Refuge des Foreurs$"
 
 Route116_Text_TrainerTipsBToStopEvolution:
-	.string "Conseils AUX Dresseurs\p"
+	.string "Conseils aux Dresseurs\p"
 	.string "Si vous voulez empêcher un Pokémon\n"
 	.string "d'évoluer, appuyez sur le bouton B au\l"
 	.string "moment où il commence à évoluer. Le\l"
@@ -476,7 +476,7 @@ Route116_Text_TrainerTipsBToStopEvolution:
 	.string "C'est une cessation d'évolution.$"
 
 Route116_Text_TrainerTipsBagHasPockets:
-	.string "Conseils AUX Dresseurs\p"
+	.string "Conseils aux Dresseurs\p"
 	.string "Votre Sac a plusieurs Poches.\p"
 	.string "Les objets obtenus sont directement\n"
 	.string "placés dans la Poche appropriée.\p"

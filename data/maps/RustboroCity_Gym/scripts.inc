@@ -111,7 +111,7 @@ RustboroCity_Gym_EventScript_RegisterRoxanne::
 
 RustboroCity_Gym_Text_GymGuideAdvice:
 	.string "Hé, ça va?\p"
-	.string "Ecoute!\n"
+	.string "Écoute!\n"
 	.string "Tu veux devenir le Maître?\p"
 	.string "Je n'suis pas Dresseur moi, mais je peux\n"
 	.string "te donner des conseils pour gagner.\p"
@@ -190,7 +190,7 @@ RustboroCity_Gym_Text_RoxanneIntro:
 	.string "de l'Arène Pokémon de Mérouville.\p"
 	.string "Je suis devenue Champion pour\n"
 	.string "appliquer dans les combats ce que\l"
-	.string "j'ai appris à l'Ecole DE Dresseurs.\p"
+	.string "j'ai appris à l'École de Dresseurs.\p"
 	.string "Tu voudrais bien me montrer comment\n"
 	.string "tu te bats, et avec quels Pokémon?$"
 

@@ -52,6 +52,6 @@ sText_AuroraTicketThankYou:
 
 sText_AuroraTicketBagFull:
 	.string "Oh, je regrette, {PLAYER}. La Poche\n"
-	.string "OBJ. Rares du Sac est pleine.\p"
+	.string "Obj. Rares du Sac est pleine.\p"
 	.string "Faites de la place dans votre Sac\n"
 	.string "et revenez me voir.$"

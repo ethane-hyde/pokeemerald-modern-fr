@@ -554,7 +554,7 @@ MtChimney_Text_MaxieIntro:
 	.string "Il devait parler de toi, je pense.\p"
 	.string "Humpf! Alors tu veux également te\n"
 	.string "mêler des affaires de la Team Magma?\p"
-	.string "Ecoute-moi bien! Les êtres vivants ont\n"
+	.string "Écoute-moi bien! Les êtres vivants ont\n"
 	.string "besoin de la terre pour se développer.\p"
 	.string "La terre représente tout! C'est le\n"
 	.string "berceau de toute vie!\p"
@@ -630,7 +630,7 @@ MtChimney_Text_Grunt1Defeat:
 	.string "Mon rêve de grande maison…$"
 
 MtChimney_Text_Grunt1PostBattle:
-	.string "A ton âge, tu devrais être en\n"
+	.string "À ton âge, tu devrais être en\n"
 	.string "train de jouer dans le sable!$"
 
 MtChimney_Text_TeamAquaAlwaysMessingWithPlans:
@@ -638,7 +638,7 @@ MtChimney_Text_TeamAquaAlwaysMessingWithPlans:
 	.string "Ils font toujours échouer nos plans!$"
 
 MtChimney_Text_MeteoritesPackAmazingPower:
-	.string "Les Meteorites contiennent une\n"
+	.string "Les Météorites contiennent une\n"
 	.string "puissance stupéfiante!$"
 
 MtChimney_Text_YouBetterNotMessWithUs:

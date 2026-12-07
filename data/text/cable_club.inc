@@ -1,5 +1,5 @@
 CableClub_Text_WelcomeWhichCableClubService:
-	.string "Bienvenue au Club LINK Pokémon.\p"
+	.string "Bienvenue au Club Link Pokémon.\p"
 	.string "Lequel de nos services\n"
 	.string "souhaiteriez-vous utiliser?$"
 
@@ -8,7 +8,7 @@ CableClub_Text_WhichService:
 	.string "souhaiteriez-vous utiliser?$"
 
 CableClub_Text_TradeUsingLinkCable::
-	.string "Echanger ses Pokémon avec un\n"
+	.string "Échanger ses Pokémon avec un\n"
 	.string "câble GBA Game Link.$"
 
 CableClub_Text_BattleUsingLinkCable::
@@ -16,7 +16,7 @@ CableClub_Text_BattleUsingLinkCable::
 	.string "joueur avec un câble GBA Game Link.$"
 
 CableClub_Text_RecordCornerUsingLinkCable::
-	.string "Le Centre DE Donnees est ouvert aux\n"
+	.string "Le Centre de Données est ouvert aux\n"
 	.string "personnes ayant un câble GBA Game Link.$"
 
 @ Unused
@@ -24,7 +24,7 @@ CableClub_Text_CloseThisMenu:
 	.string "Close this menu.$"
 
 CableClub_Text_NeedTwoMonsForDoubleBattle:
-	.string "Pour jouer en Combat DUO, il faut\n"
+	.string "Pour jouer en Combat Duo, il faut\n"
 	.string "avoir au moins deux Pokémon.$"
 
 CableClub_Text_NeedTwoMonsToTrade:
@@ -90,7 +90,7 @@ CableClub_Text_CantSingleBattleWithXPlayers:
 
 CableClub_Text_CantDoubleBattleWithXPlayers:
 	.string "Il est impossible de jouer avec {STR_VAR_1}\n"
-	.string "joueur(s) en mode Combat DUO.$"
+	.string "joueur(s) en mode Combat Duo.$"
 
 CableClub_Text_NeedFourPlayers:
 	.string "Il faut être quatre joueurs pour jouer\n"
@@ -137,7 +137,7 @@ CableClub_Text_TrainerCardDataOverwritten:
 	.string "vont être écrasées.$"
 
 CableClub_Text_HopeToSeeYouAgain:
-	.string "A une prochaine fois!$"
+	.string "À une prochaine fois!$"
 
 CableClub_Text_NotSetUpForFarAwayRegion:
 	.string "Je suis terriblement désolée.\p"
@@ -178,7 +178,7 @@ CableClub_Text_CantMixWithJapaneseGame:
 	.string "données avec des jeux\l"
 	.string "Rubis ou Saphir japonais.\p"
 	.string "De même, vous ne pouvez pas échanger\n"
-	.string "vos données avec un jeu Emeraude\p"
+	.string "vos données avec un jeu Émeraude\p"
 	.string "japonais et des jeux Rubis et Saphir\n"
 	.string "non japonais en même temps.$"
 
@@ -230,7 +230,7 @@ CableClub_Text_ReturnsToPreviousStep:
 	.string "Returns to the previous step.$"
 
 CableClub_Text_NeedBerryForBerryCrush:
-	.string "Pour utiliser le Broyeur DE Baies,\n"
+	.string "Pour utiliser le Broyeur de Baies,\n"
 	.string "il faut avoir au moins une Baie.$"
 
 CableClub_Text_NeedTwoMonsForUnionRoom:
@@ -243,7 +243,7 @@ CableClub_Text_NoEnigmaBerryInUnionRoom:
 
 CableClub_Text_UnionRoomAdapterNotConnected:
 	.string "C'est la Salle Union du\n"
-	.string "Club Sans FIL Pokémon.\p"
+	.string "Club Sans Fil Pokémon.\p"
 	.string "Votre adaptateur sans fil GBA\n"
 	.string "n'est pas connecté correctement.\p"
 	.string "Revenez plus tard.$"
@@ -347,7 +347,7 @@ MossdeepCity_GameCorner_1F_Text_RetryPlease:
 	.string "again, please?$"
 
 CableClub_Text_WelcomeWhichDirectCornerRoom:
-	.string "Bienvenue au Club Sans FIL\n"
+	.string "Bienvenue au Club Sans Fil\n"
 	.string "Pokémon.\p"
 	.string "Vous pouvez communiquer avec\n"
 	.string "vos amis à partir d'ici.\p"
@@ -363,11 +363,11 @@ CableClub_Text_PlayWhichBattleMode:
 
 CableClub_Text_AccessRecordCorner:
 	.string "Voulez-vous accéder au Centre\n"
-	.string "DE Donnees?$"
+	.string "De Données?$"
 
 CableClub_Text_UseBerryCrush:
 	.string "Voulez-vous utiliser le\n"
-	.string "Broyeur DE Baies?$"
+	.string "Broyeur de Baies?$"
 
 CableClub_Text_ExplainBattleModes:
 	.string "Il existe trois modes de combat.\p"
@@ -377,7 +377,7 @@ CableClub_Text_ExplainBattleModes:
 	.string "Chaque Dresseur ne peut envoyer\n"
 	.string "qu'un seul Pokémon à la fois au\l"
 	.string "combat. \p"
-	.string "En Combat DUO, deux Dresseurs\n"
+	.string "En Combat Duo, deux Dresseurs\n"
 	.string "avec au moins deux Pokémon chacun\l"
 	.string "combattent.\p"
 	.string "Chaque Dresseur envoie au combat\n"
@@ -409,7 +409,7 @@ CableClub_Text_ChooseGroupLeader:
 
 CableClub_Text_WelcomeUnionRoomEnter:
 	.string "Bienvenue à la Salle Union du\n"
-	.string "Club Sans FIL Pokémon.\p"
+	.string "Club Sans Fil Pokémon.\p"
 	.string "Vous pouvez y communiquer avec\n"
 	.string "d'autres Dresseurs. Même avec\l"
 	.string "ceux que vous ne connaissez pas.$"
@@ -455,14 +455,14 @@ CableClub_Text_ExplainWirelessClubFirstTime:
 	.string "Vous pouvez parler, faire des\n"
 	.string "échanges ou combattre avec eux.\p"
 	.string "Ensuite, la salle à droite\n"
-	.string "est la Salle LINK Direct. \p"
+	.string "est la Salle Link Direct. \p"
 	.string "Vous pouvez combattre ou faire\n"
 	.string "des échanges avec vos amis.\p"
 	.string "Si l'adaptateur sans fil n'est pas\n"
 	.string "utilisé, vous pouvez toujours vous\l"
 	.string "connecter avec un câble Game Link.\p"
 	.string "Si c'est le cas, allez directement\n"
-	.string "dans la Salle LINK Direct.\p"
+	.string "dans la Salle Link Direct.\p"
 	.string "J'espère que vous apprécierez\n"
 	.string "le système sans fil.$"
 
@@ -475,7 +475,7 @@ CableClub_Text_AskAboutLinking:
 
 CableClub_Text_ExplainWirelessClub:
 	.string "Laissez-moi vous décrire le\n"
-	.string "Club Sans FIL Pokémon.\p"
+	.string "Club Sans Fil Pokémon.\p"
 	.string "Au niveau supérieur, il y a\n"
 	.string "deux salles.\p"
 	.string "Tout d'abord, la salle à gauche\n"
@@ -486,7 +486,7 @@ CableClub_Text_ExplainWirelessClub:
 	.string "Vous pouvez parler, faire des\n"
 	.string "échanges ou combattre avec eux.\p"
 	.string "Ensuite, la salle à droite\n"
-	.string "est la Salle LINK Direct. \p"
+	.string "est la Salle Link Direct. \p"
 	.string "Vous pouvez combattre ou faire\n"
 	.string "des échanges avec vos amis.\p"
 	.string "Dans certains cas, vous ne\n"
@@ -498,7 +498,7 @@ CableClub_Text_ExplainWirelessClub:
 	.string "utilisé, vous pouvez toujours vous\l"
 	.string "connecter avec un câble Game Link.\p"
 	.string "Si c'est le cas, allez directement\n"
-	.string "dans la Salle LINK Direct.\p"
+	.string "dans la Salle Link Direct.\p"
 	.string "J'espère que vous apprécierez\n"
 	.string "le système sans fil.$"
 

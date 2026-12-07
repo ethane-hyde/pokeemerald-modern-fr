@@ -115,8 +115,8 @@ BattleFrontier_Lounge2_EventScript_TriathleteF::
 BattleFrontier_Lounge2_Text_FrontierManiacIntro::
 	.string "Bonjour! Si tu veux des infos sur la\n"
 	.string "Zone de Combat, tu es au bon endroit.\p"
-	.string "Je suis en quelque sorte le Mordu DE\n"
-	.string "LA Zone!\p"
+	.string "Je suis en quelque sorte le Mordu de\n"
+	.string "La Zone!\p"
 	.string "Toi, tu es un Dresseur,\n"
 	.string "n'est-ce pas?\p"
 	.string "Je serais ravi de partager mes infos sur\n"
@@ -148,7 +148,7 @@ BattleFrontier_Lounge2_Text_SalonMaidenIsThere::
 	.string "Un des super Dresseurs que Scott\n"
 	.string "appelle les Meneurs de Zone est ici.\p"
 	.string "C'est un mystérieux Dresseur surnommé\n"
-	.string "l'As du Salon.$"
+	.string "l'as du Salon.$"
 
 BattleFrontier_Lounge2_Text_SalonMaidenSilverMons::
 	.string "As-tu affronté l'As du Salon?\p"
@@ -278,7 +278,7 @@ BattleFrontier_Lounge2_Text_PalaceMavenSilverMons::
 	.string "S'il veut tester l'adversaire, il utilise\n"
 	.string "ces Pokémon:\p"
 	.string "Un Pokémon Chovsouris de type Poison/\n"
-	.string "Vol, un Pokémon Faineant de type\l"
+	.string "Vol, un Pokémon Fainéant de type\l"
 	.string "Normal et un Pokémon Transport\l"
 	.string "de type Eau/Glace.$"
 
@@ -287,7 +287,7 @@ BattleFrontier_Lounge2_Text_PalaceMavenGoldMons::
 	.string "Quand il se bat à fond, il utilise ces\n"
 	.string "Pokémon:\p"
 	.string "Un Pokémon Legendaire de type Feu,\n"
-	.string "un Pokémon Faineant de type Normal\l"
+	.string "un Pokémon Fainéant de type Normal\l"
 	.string "et un Pokémon Aurore de type Eau.$"
 
 BattleFrontier_Lounge2_Text_PyramidKingIsThere::
@@ -317,7 +317,7 @@ BattleFrontier_Lounge2_Text_PyramidKingGoldMons::
 
 BattleFrontier_Lounge2_Text_DoubleBattleAdvice1::
 	.string "Oui, il y a plein d'endroits où faire des\n"
-	.string "Combats DUO.\p"
+	.string "Combats Duo.\p"
 	.string "Mais il vaut mieux commencer par les\n"
 	.string "Salles DE Combat DUO de la\l"
 	.string "Tour de Combat!\p"
@@ -328,15 +328,15 @@ BattleFrontier_Lounge2_Text_DoubleBattleAdvice2::
 	.string "Fais bien attention à toi.\p"
 	.string "Il paraît que certains Dresseurs\n"
 	.string "développent des stratégies spéciales\l"
-	.string "pour les Combats DUO.$"
+	.string "pour les Combats Duo.$"
 
 BattleFrontier_Lounge2_Text_DoubleBattleAdvice3::
-	.string "Quand tu y maîtriseras les Combats DUO,\n"
+	.string "Quand tu y maîtriseras les Combats Duo,\n"
 	.string "tu pourrais essayer d'en faire ailleurs.$"
 
 BattleFrontier_Lounge2_Text_MultiBattleAdvice::
 	.string "Toutes sortes de Dresseurs se\n"
-	.string "trouvent dans le Salon DE Combat.\p"
+	.string "trouvent dans le Salon de Combat.\p"
 	.string "Il se peut que tu rencontres des amis\n"
 	.string "ou encore des fans! Ouvre les yeux!$"
 

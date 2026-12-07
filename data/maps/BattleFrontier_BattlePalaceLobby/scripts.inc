@@ -391,7 +391,7 @@ BattleFrontier_BattlePalaceLobby_Text_TakeSingleBattleChallenge:
 BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge:
 	.string "Au Palace de Combat, il y a plusieurs\n"
 	.string "salles réservées aux Combats Solo, que\l"
-	.string "l'on appelle les Halls DE Combat Solo.\p"
+	.string "l'on appelle les Halls de Combat Solo.\p"
 	.string "Les Combats Solo qui y ont lieu sont\n"
 	.string "un peu particuliers. Une importante\l"
 	.string "règle y est ajoutée.\p"
@@ -449,7 +449,7 @@ BattleFrontier_BattlePalaceLobby_Text_NowSelectThreeMons:
 	.string "vos trois Pokémon.$"
 
 BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge2:
-	.string "Avant d'accéder à un Hall DE Combat,\n"
+	.string "Avant d'accéder à un Hall de Combat,\n"
 	.string "votre partie doit être sauvegardée. OK?$"
 
 BattleFrontier_BattlePalaceLobby_Text_FollowMe:
@@ -486,7 +486,7 @@ BattleFrontier_BattlePalaceLobby_Text_WeHaveBeenWaiting:
 	.string "Nous vous attendions…$"
 
 BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge:
-	.string "Avant d'accéder à un Hall DE Combat,\n"
+	.string "Avant d'accéder à un Hall de Combat,\n"
 	.string "votre partie doit être sauvegardée. OK?$"
 
 BattleFrontier_BattlePalaceLobby_Text_FailedToSaveBeforeEndingChallenge:
@@ -533,7 +533,7 @@ BattleFrontier_BattlePalaceLobby_Text_NatureAndMovesKeyHere:
 BattleFrontier_BattlePalaceLobby_Text_MonDocileButTransforms:
 	.string "Mon Pokémon est très docile,\n"
 	.string "en temps normal.\p"
-	.string "Mais dès qu'il est dans un Hall DE\n"
+	.string "Mais dès qu'il est dans un Hall de\n"
 	.string "Combat, il n'est plus le même.\l"
 	.string "Il devient méchant!\p"
 	.string "Je t'assure, il me fait peur!$"
@@ -559,9 +559,9 @@ BattleFrontier_BattlePalaceLobby_Text_TakeDoubleBattleChallenge:
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainDoubleBattleChallenge:
 	.string "Au Palace de Combat, il y a plusieurs\n"
-	.string "salles réservées aux Combats DUO, que\l"
-	.string "l'on appelle les Halls DE Combat DUO.\p"
-	.string "Les Combats DUO qui y ont lieu sont\n"
+	.string "salles réservées aux Combats Duo, que\l"
+	.string "l'on appelle les Halls de Combat Duo.\p"
+	.string "Les Combats Duo qui y ont lieu sont\n"
 	.string "un peu particuliers. Une importante\l"
 	.string "règle y est ajoutée.\p"
 	.string "Les Dresseurs peuvent seulement\n"
@@ -595,7 +595,7 @@ BattleFrontier_BattlePalaceLobby_Text_LikeToRecordMatch:
 	.string "votre Passe Zone?$"
 
 BattleFrontier_BattlePalaceLobby_Text_RulesAreListed:
-	.string "Règles des Halls DE Combat.$"
+	.string "Règles des Halls de Combat.$"
 
 BattleFrontier_BattlePalaceLobby_Text_ReadWhichHeading:
 	.string "Quel chapitre voulez-vous lire?$"
@@ -603,7 +603,7 @@ BattleFrontier_BattlePalaceLobby_Text_ReadWhichHeading:
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesBasics:
 	.string "Ici, les Pokémon doivent penser et se\n"
 	.string "battre par eux-mêmes.\p"
-	.string "A la différence des Pokémon sauvages,\n"
+	.string "À la différence des Pokémon sauvages,\n"
 	.string "ceux qui vivent avec des humains ont un\l"
 	.string "comportement spécifique à leur nature.$"
 

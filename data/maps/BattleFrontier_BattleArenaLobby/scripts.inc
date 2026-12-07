@@ -393,7 +393,7 @@ BattleFrontier_BattleArenaLobby_Text_ExplainChallenge:
 	.string "Points de Combat.$"
 
 BattleFrontier_BattleArenaLobby_Text_OkayToSave:
-	.string "Avant de me suivre dans le Dojo DE\n"
+	.string "Avant de me suivre dans le Dojo de\n"
 	.string "Combat, vous devez sauvegarder. OK?$"
 
 BattleFrontier_BattleArenaLobby_Text_WhichLevelMode:
@@ -472,7 +472,7 @@ BattleFrontier_BattleArenaLobby_Text_ThankYouWaitWhileSave:
 	.string "Veuillez patienter.$"
 
 BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge2:
-	.string "J'espère vous revoir bientôt au Dojo DE\n"
+	.string "J'espère vous revoir bientôt au Dojo de\n"
 	.string "Combat.$"
 
 BattleFrontier_BattleArenaLobby_Text_LookingForwardToArrivalSaveGame:

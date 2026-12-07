@@ -607,7 +607,7 @@ Route119_Text_ScottWayToGoBeSeeingYou:
 	.string "Scott: Hahahah!\n"
 	.string "Bien joué, {PLAYER}{KUN}!\p"
 	.string "Je viens de croiser un Dresseur sur\n"
-	.string "un Velo.\p"
+	.string "un Vélo.\p"
 	.string "Tu viens de le battre, n'est-ce pas?\n"
 	.string "Ne dis rien, je suis sûr que c'est toi!\p"
 	.string "Il était tout rouge de colère. Tu as\n"
@@ -617,7 +617,7 @@ Route119_Text_ScottWayToGoBeSeeingYou:
 	.string "Cimetronelle?\p"
 	.string "Je suis sûr que tu vas y faire des\n"
 	.string "merveilles.\p"
-	.string "A la prochaine!$"
+	.string "À la prochaine!$"
 
 
 Route119_Text_ScottYouWonAtFortreeGym:
@@ -657,7 +657,7 @@ Route119_Text_ThoughtFlyByCatchingBirdMons:
 Route119_Text_TallGrassSnaresBikeTires:
 	.string "Pff… C'est une zone de non-droit…\p"
 	.string "Les herbes hautes se coincent dans les\n"
-	.string "roues des Velos.$"
+	.string "roues des Vélos.$"
 
 Route119_Text_CanYourMonMakeSecretBase:
 	.string "Ton Pokémon peut-il utiliser sa\n"
@@ -672,10 +672,10 @@ Route119_Text_WeatherInstitute:
 	.string "Centre Météo$"
 
 Route119_Text_TrainerTipsDecoration:
-	.string "Conseils AUX Dresseurs\p"
+	.string "Conseils aux Dresseurs\p"
 	.string "Vous pouvez mettre jusqu'à seize\n"
 	.string "objets de décoration et meubles dans\l"
 	.string "votre Base Secrète.\p"
-	.string "A vous de choisir vos objets préférés\n"
+	.string "À vous de choisir vos objets préférés\n"
 	.string "pour aménager votre Base Secrète\l"
 	.string "personnelle à votre guise.$"

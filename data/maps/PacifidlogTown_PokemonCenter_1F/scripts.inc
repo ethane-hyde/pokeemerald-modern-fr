@@ -30,7 +30,7 @@ PacifidlogTown_PokemonCenter_1F_EventScript_OldMan::
 	end
 
 PacifidlogTown_PokemonCenter_1F_Text_WhatColorTrainerCard:
-	.string "De quelle couleur est ta Carte DE\n"
+	.string "De quelle couleur est ta Carte de\n"
 	.string "Dresseur? La mienne est cuivrée!$"
 
 PacifidlogTown_PokemonCenter_1F_Text_OnColonyOfCorsola:

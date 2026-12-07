@@ -272,12 +272,12 @@ LilycoveCity_DepartmentStore_1F_Text_Azumarill:
 	.string "Azumarill: Mamarill!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
-	.string "RC: Accueil   \n"
+	.string "Rc: Accueil   \n"
 	.string "      Loterie\p"
 	.string "1{SUPER_ER} E: Espace Dresseurs\p"
 	.string "2{SUPER_E} E: Fournitures DE Combat\p"
 	.string "3{SUPER_E} E: Centre CT\p"
-	.string "4{SUPER_E} E: Etage Poképoupée\p"
+	.string "4{SUPER_E} E: Étage Poképoupée\p"
 	.string "Toit: Terrasse$"
 
 @ Unused

@@ -828,7 +828,7 @@ Route110_Text_HairStreamsBehindMe:
 	.string "pour ça.$"
 
 Route110_Text_YouGotBikeFromRydel:
-	.string "Oh, hé, tu as eu ce Velo chez Rodolphe!\p"
+	.string "Oh, hé, tu as eu ce Vélo chez Rodolphe!\p"
 	.string "Oh, ça saute aux yeux!\n"
 	.string "C'est écrit dessus…\p"
 	.string "Rodolphe, Rodolphe, Rodolphe,\n"
@@ -851,11 +851,11 @@ Route110_Text_TwoRoads:
 	.string "humains. C'est peut-être juste.$"
 
 Route110_Text_WalkOnTheLowRoad:
-	.string "Je n'ai pas de Velo, alors je me balade\n"
+	.string "Je n'ai pas de Vélo, alors je me balade\n"
 	.string "sur la route du dessous.$"
 
 Route110_Text_BikeTechniques:
-	.string "C'est plus sympa de faire du Velo\n"
+	.string "C'est plus sympa de faire du Vélo\n"
 	.string "quand on connaît certaines techniques.\p"
 	.string "Certains endroits ne sont accessibles\n"
 	.string "qu'en utilisant une technique en vélo.$"
@@ -896,10 +896,10 @@ Route110_Text_ChallengeReactionBad:
 
 Route110_Text_ChallengeReactionWorst:
 	.string "… Je suis horrifié…\p"
-	.string "C'est peut-être pas ton truc le Velo,\n"
+	.string "C'est peut-être pas ton truc le Vélo,\n"
 	.string "après tout.\p"
 	.string "Tu devrais sérieusement penser à \n"
-	.string "rapporter ce Velo chez Rodolphe.$"
+	.string "rapporter ce Vélo chez Rodolphe.$"
 
 Route110_Text_RatedForNumberOfCollisions:
 	.string "C'est la Piste Cyclable.\p"
@@ -917,7 +917,7 @@ Route110_Text_AcroBikesDoNotQualify:
 	.string "Sur la Piste Cyclable, on enregistre\n"
 	.string "le nombre de collisions et le temps\l"
 	.string "total de chaque Vélo Course.\p"
-	.string "Mais les Velos Cross ne peuvent pas\n"
+	.string "Mais les Vélos Cross ne peuvent pas\n"
 	.string "participer car ils tournent trop\l"
 	.string "facilement. C'est pas juste!$"
 
@@ -948,16 +948,16 @@ Route110_Text_MauvilleCitySign:
 	.string "{UP_ARROW} Lavandia$"
 
 Route110_Text_TrainerTipsPrlzSleep:
-	.string "Conseils AUX Dresseurs\p"
+	.string "Conseils aux Dresseurs\p"
 	.string "Vous pouvez rendre l'ennemi impuissant\n"
 	.string "en le paralysant ou en l'endormant.\p"
 	.string "C'est une technique importante pour\n"
 	.string "les combats de Pokémon.$"
 
 Route110_Text_TrainerTipsRegisterItems:
-	.string "Conseils AUX Dresseurs\p"
+	.string "Conseils aux Dresseurs\p"
 	.string "Vous pouvez réorganiser les objets\n"
-	.string "dans le Sac en appuyant sur SELECT.$"
+	.string "dans le Sac en appuyant sur Select.$"
 
 Route110_Text_TrickHouseSign:
 	.string "“Trois pas {RIGHT_ARROW} et deux pas {UP_ARROW} pour\n"
@@ -999,5 +999,5 @@ Route110_Text_KeepAnEyeOutForRival:
 	.string "S'il te plaît, garde un œil sur {RIVAL}.\n"
 	.string "… … … … … …\p"
 	.string "Bon, je ferais bien d'y aller.\n"
-	.string "A bientôt, {PLAYER}{KUN}!$"
+	.string "À bientôt, {PLAYER}{KUN}!$"
 

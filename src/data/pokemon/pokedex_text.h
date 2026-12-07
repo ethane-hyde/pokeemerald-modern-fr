@@ -604,8 +604,9 @@ const u8 gStarmiePokedexText[] = _("Autrefois, les gens pensaient que les\n"
     "Staross provenaient du reflet des étoiles\n"
     "sur les vagues lors d'une nuit paisible.$\n");
 
-const u8 gMrMimePokedexText[] = _("De nombreux savants pensent que ses mains se\n"
-            "sont développées pour faire de la pantomime.");
+const u8 gMrMimePokedexText[] = _("De nombreux savants pensent que ses\n"
+    "mains se sont développées pour faire de la\n"
+    "pantomime.");
 
 const u8 gScytherPokedexText[] = _("Il est incroyablement rapide. Sa vitesse\n"
     "améliore l'efficacité des deux lames sur\n"
@@ -1922,145 +1923,166 @@ const u8 gDeoxysPokedexText[] = _("Il est le résultat de la mutation d'un virus
     "Sa structure corporelle lui confère une\n"
     "agilité et une vitesse supérieures.$\n");
 
-const u8 gAmbipomPokedexText[] = _("Ses queues jumelles sont si agiles et efficaces\n"
-            "qu'il ne se sert que très rarement de ses bras.");
+const u8 gAmbipomPokedexText[] = _("Ses queues jumelles sont si agiles et\n"
+    "efficaces qu'il ne se sert que très\n"
+    "rarement de ses bras.");
 
 const u8 gArceusPokedexText[] = _("Selon la mythologie, ce Pokémon serait\n"
     "né avant même l'univers. Il aurait façonné\n"
     "le monde entier à l'aide de ses mille\n"
     "bras.");
 
-const u8 gBonslyPokedexText[] = _("Il préfère les sols arides. Il évacue l'eau par ses\n"
-            "yeux pour réguler ses fluides corporels.");
+const u8 gBonslyPokedexText[] = _("Il préfère les sols arides. Il évacue l'eau\n"
+    "par ses yeux pour réguler ses fluides\n"
+    "corporels.");
 
-const u8 gBudewPokedexText[] = _("Plus l'eau dont il se nourrit est pure, plus le\n"
-            "niveau de toxicité du pollen qu'il répand est élevé.");
+const u8 gBudewPokedexText[] = _("Plus l'eau dont il se nourrit est pure, plus\n"
+    "le niveau de toxicité du pollen qu'il répand\n"
+    "est élevé.");
 
-const u8 gChinglingPokedexText[] = _("Quand il sautille, l'orbe qu'il a dans la bouche\n"
-            "s'agite et tinte comme une cloche.");
+const u8 gChinglingPokedexText[] = _("Quand il sautille, l'orbe qu'il a dans la\n"
+    "bouche s'agite et tinte comme une cloche.");
 
-const u8 gDusknoirPokedexText[] = _("Son corps se replie sur lui-même pour emprisonner\n"
-            "les esprits perdus et les ramener chez eux.");
+const u8 gDusknoirPokedexText[] = _("Son corps se replie sur lui-même pour\n"
+    "emprisonner les esprits perdus et les\n"
+    "ramener chez eux.");
 
 const u8 gElectivirePokedexText[] = _("Il place le bout de ses deux queues sur son\n"
             "ennemi et libère une décharge de 20 000 V.");
 
-const u8 gFroslassPokedexText[] = _("Momartik gèle ses ennemis grâce à son souffle à\n"
-            "-50 ºC. Ça ne se voit pas, mais son corps est\n"
-            "creux.");
+const u8 gFroslassPokedexText[] = _("Momartik gèle ses ennemis grâce à son\n"
+    "souffle à -50 ºC. Ça ne se voit pas, mais\n"
+    "son corps est creux.");
 
-const u8 gGalladePokedexText[] = _("Comme il peut lire les pensées de ses adversaires,\n"
-            "il frappe toujours en premier.");
+const u8 gGalladePokedexText[] = _("Comme il peut lire les pensées de ses\n"
+    "adversaires, il frappe toujours en premier.");
 
-const u8 gGlaceonPokedexText[] = _("Il ajuste la température de son corps pour créer\n"
-            "un vent de glace en gelant l'air qui l'entoure.");
+const u8 gGlaceonPokedexText[] = _("Il ajuste la température de son corps pour\n"
+    "créer un vent de glace en gelant l'air qui\n"
+    "l'entoure.");
 
-const u8 gGliscorPokedexText[] = _("Il guette sa proie, pendu à une branche la tête\n"
-            "en bas, et s'en saisit à la première occasion.");
+const u8 gGliscorPokedexText[] = _("Il guette sa proie, pendu à une branche la\n"
+    "tête en bas, et s'en saisit à la première\n"
+    "occasion.");
 
-const u8 gHappinyPokedexText[] = _("Il prend soin de ses bouclettes et couve son\n"
-            "caillou comme si c'était son Œuf.");
+const u8 gHappinyPokedexText[] = _("Il prend soin de ses bouclettes et couve\n"
+    "son caillou comme si c'était son Œuf.");
 
-const u8 gHonchkrowPokedexText[] = _("Ce Pokémon nocturne évolue en grandes volées\n"
-            "escortées par des Cornèbre.");
+const u8 gHonchkrowPokedexText[] = _("Ce Pokémon nocturne évolue en grandes\n"
+    "volées escortées par des Cornèbre.");
 
-const u8 gLeafeonPokedexText[] = _("Un Phyllali qui dort par beau temps produit un air\n"
-            "frais et pur par photosynthèse.");
+const u8 gLeafeonPokedexText[] = _("Un Phyllali qui dort par beau temps produit\n"
+    "un air frais et pur par photosynthèse.");
 
-const u8 gLickilickyPokedexText[] = _("Sa longue langue est couverte en permanence\n"
-            "d'une épaisse couche de bave anesthésiante.");
+const u8 gLickilickyPokedexText[] = _("Sa longue langue est couverte en\n"
+    "permanence d'une épaisse couche de bave\n"
+    "anesthésiante.");
 
-const u8 gMagmortarPokedexText[] = _("Quand il lance des boules de feu à plus de 2 000\n"
-            "ºC, son corps est comme chauffé à blanc.");
+const u8 gMagmortarPokedexText[] = _("Quand il lance des boules de feu à plus de 2\n"
+    "000 ºC, son corps est comme chauffé à\n"
+    "blanc.");
 
-const u8 gMagnezonePokedexText[] = _("Il vole dans le ciel en émettant et en recevant\n"
-            "des ondes bien mystérieuses.");
+const u8 gMagnezonePokedexText[] = _("Il vole dans le ciel en émettant et en\n"
+    "recevant des ondes bien mystérieuses.");
 
-const u8 gMamoswinePokedexText[] = _("Un Pokémon si vieux qu'on l'a découvert sous des\n"
-            "glaces vieilles de 10 000 ans.");
+const u8 gMamoswinePokedexText[] = _("Un Pokémon si vieux qu'on l'a découvert\n"
+    "sous des glaces vieilles de 10 000 ans.");
 
-const u8 gMantykePokedexText[] = _("On organise des excursions pour le voir surfer\n"
-            "sur les vagues au côté des Rémoraid.");
+const u8 gMantykePokedexText[] = _("On organise des excursions pour le voir\n"
+    "surfer sur les vagues au côté des\n"
+    "Rémoraid.");
 
-const u8 gMismagiusPokedexText[] = _("Pareil à une incantation magique, son cri n'est que\n"
-            "très rarement source de joie.");
+const u8 gMismagiusPokedexText[] = _("Pareil à une incantation magique, son cri\n"
+    "n'est que très rarement source de joie.");
 
-const u8 gMimeJrPokedexText[] = _("Il imite les mouvements et les expressions des\n"
-            "autres pour comprendre leurs sentiments.");
+const u8 gMimeJrPokedexText[] = _("Il imite les mouvements et les expressions\n"
+    "des autres pour comprendre leurs\n"
+    "sentiments.");
 
-const u8 gMunchlaxPokedexText[] = _("Goinfrex cache de la nourriture dans sa fourrure\n"
-            "en pagaille. Il avale tout en une bouchée.");
+const u8 gMunchlaxPokedexText[] = _("Goinfrex cache de la nourriture dans sa\n"
+    "fourrure en pagaille. Il avale tout en une\n"
+    "bouchée.");
 
-const u8 gPorygonZPokedexText[] = _("On a modifié son programme pour qu'il puisse\n"
-            "parcourir les dimensions, mais ce fut un échec.");
+const u8 gPorygonZPokedexText[] = _("On a modifié son programme pour qu'il\n"
+    "puisse parcourir les dimensions, mais ce\n"
+    "fut un échec.");
 
-const u8 gProbopassPokedexText[] = _("Il utilise sa force magnétique pour diriger trois\n"
-            "petites unités appelées Mini-nez.");
+const u8 gProbopassPokedexText[] = _("Il utilise sa force magnétique pour diriger\n"
+    "trois petites unités appelées Mini-nez.");
 
-const u8 gRegidragoPokedexText[] = _("Son corps est entièrement composé de cristaux\n"
-            "d'énergie draconique. Il possèderait les pouvoirs\n"
-            "de tous les Pokémon Dragon.");
+const u8 gRegidragoPokedexText[] = _("Son corps est entièrement composé de\n"
+    "cristaux d'énergie draconique. Il\n"
+    "possèderait les pouvoirs de tous les\n"
+    "Pokémon Dragon.");
 
-const u8 gRegielekiPokedexText[] = _("Son corps est entièrement composé d'organes\n"
-            "générant de l'électricité. Il peut produire assez\n"
-            "d'énergie pour alimenter tout Galar.");
+const u8 gRegielekiPokedexText[] = _("Son corps est entièrement composé\n"
+    "d'organes générant de l'électricité. Il\n"
+    "peut produire assez d'énergie pour\n"
+    "alimenter tout Galar.");
 
-const u8 gRegigigasPokedexText[] = _("On dit qu'il a créé des Pokémon à son image à\n"
-            "partir de glace, de roche et de magma.");
+const u8 gRegigigasPokedexText[] = _("On dit qu'il a créé des Pokémon à son image\n"
+    "à partir de glace, de roche et de magma.");
 
-const u8 gRhyperiorPokedexText[] = _("Il bande ses muscles pour projeter des pierres\n"
-            "ou des Racaillou depuis le creux de ses paumes.");
+const u8 gRhyperiorPokedexText[] = _("Il bande ses muscles pour projeter des\n"
+    "pierres ou des Racaillou depuis le creux de\n"
+    "ses paumes.");
 
-const u8 gRoseradePokedexText[] = _("Gracieux comme un danseur, il abat ses fouets\n"
-            "ornés d'épines empoisonnées.");
+const u8 gRoseradePokedexText[] = _("Gracieux comme un danseur, il abat ses\n"
+    "fouets ornés d'épines empoisonnées.");
 
 const u8 gSylveonPokedexText[] = _("Pour arrêter le combat, il émet des ondes\n"
             "apaisantes avec ses rubans.");
 
-const u8 gTangrowthPokedexText[] = _("Lorsque vient la belle saison, ses lianes sont si\n"
-            "luxuriantes qu'elles cachent ses yeux.");
+const u8 gTangrowthPokedexText[] = _("Lorsque vient la belle saison, ses lianes\n"
+    "sont si luxuriantes qu'elles cachent ses\n"
+    "yeux.");
 
-const u8 gTogekissPokedexText[] = _("On dit qu'il apparaît dans les contrées paisibles\n"
-            "pour dispenser mille bienfaits.");
+const u8 gTogekissPokedexText[] = _("On dit qu'il apparaît dans les contrées\n"
+    "paisibles pour dispenser mille bienfaits.");
 
-const u8 gWeavilePokedexText[] = _("Ils vivent par groupe de 4 ou 5 en région froide\n"
-            "et chassent de façon très organisée.");
+const u8 gWeavilePokedexText[] = _("Ils vivent par groupe de 4 ou 5 en région\n"
+    "froide et chassent de façon très\n"
+    "organisée.");
 
-const u8 gYanmegaPokedexText[] = _("Il excelle dans l'art de mordre ses ennemis en\n"
-            "plein vol, et à grande vitesse.");
+const u8 gYanmegaPokedexText[] = _("Il excelle dans l'art de mordre ses ennemis\n"
+    "en plein vol, et à grande vitesse.");
 
-const u8 gAnnihilapePokedexText[] = _("Les toxines de la chaîne empoisonnée autour de\n"
-            "son cou ont stimulé tous ses muscles et son\n"
-            "corps est devenu massif.");
+const u8 gAnnihilapePokedexText[] = _("Lorsque sa colère a dépassé un seuil\n"
+    "critique, ce Pokémon a acquis une\n"
+    "puissance affranchie des limites de son\n"
+    "corps physique.");
 
-const u8 gFarigirafPokedexText[] = _("Pour aiguiser son esprit et renforcer ses\n"
-            "pouvoirs psychiques, il se défait de sa chair en\n"
-            "trop. Celle-ci a un goût léger, mais exquis.");
+const u8 gFarigirafPokedexText[] = _("La tête durcie de sa queue protège celle\n"
+    "de son corps principal quand Farigiraf fait\n"
+    "tournoyer son long cou pour charger\n"
+    "l'ennemi.");
 
-const u8 gDudunsparcePokedexText[] = _("Quand les choses deviennent sérieuses, il passe\n"
-            "en mode assaut et se tient sur son autre paire\n"
-            "de pattes. Il neutralise ses ennemis en un clin\n"
-            "d'œil.");
+const u8 gDudunsparcePokedexText[] = _("Il chasse ses ennemis de son nid en\n"
+    "aspirant assez d'air pour remplir ses longs\n"
+    "poumons étroits, avant de tout relâcher\n"
+    "d'un souffle violent.");
 
-const u8 gWyrdeerPokedexText[] = _("Ses haches de pierre s'ébrèchent à mesure qu'il\n"
-            "mène des combats violents, mais cela contribue à\n"
-            "les rendre de plus en plus tranchantes.");
+const u8 gWyrdeerPokedexText[] = _("Ses orbes noirs brillent d'une lueur\n"
+    "étrange lorsqu'il érige des barrières\n"
+    "invisibles. Les poils de sa barbe tiennent\n"
+    "très chaud en hiver.");
 
-const u8 gUrsalunaPokedexText[] = _("Même quand il dort, ses épines empoisonnées\n"
-            "réagissent par réflexe à tout ce qui bouge et\n"
-            "transpercent quiconque s'approche de trop près.");
+const u8 gUrsalunaPokedexText[] = _("Les terres marécageuses ont forgé le\n"
+    "physique massif d'Ursaking et lui ont\n"
+    "conféré le pouvoir de manipuler la tourbe à\n"
+    "volonté.");
 
 const u8 gUrsaluna_BloodMoonPokedexText[] = _("Il a traversé les mers jusqu'à une terre\n"
     "nouvelle. Sa survie dans ce milieu rude\n"
     "a altéré son apparence et lui a conféré\n"
     "des pouvoirs uniques.");
 
-const u8 gKleavorPokedexText[] = _("Son corps est enveloppé des âmes de ses\n"
-            "congénères qui ont perdu la vie sur le périlleux\n"
-            "chemin menant à la rivière où ils sont nés.");
+const u8 gKleavorPokedexText[] = _("Une créature violente qui abat des arbres\n"
+    "de ses haches rustiques et se protège de\n"
+    "roche dure. Mieux vaut fuir si on la croise.");
 
-const u8 gVictiniPokedexText[] = _("Son corps produit une énergie sans limites qu'il\n"
-            "peut partager avec ceux qu'il touche.");
+const u8 gVictiniPokedexText[] = _("Son corps produit une énergie sans limites\n"
+    "qu'il peut partager avec ceux qu'il touche.");
 
 const u8 gArticunoGalarPokedexText[] = _("Il tire des rayons psychiques des yeux\n"
     "qui glacent ses adversaires comme s'ils\n"

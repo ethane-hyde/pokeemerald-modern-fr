@@ -487,7 +487,7 @@ static const u8 sText_ItIsRaining[] = _("Il pleut.");
 static const u8 sText_SandstormIsRaging[] = _("La tempête de sable\nfait rage.");
 static const u8 sText_BoxIsFull[] = _("La Boîte est pleine!\nVous ne pouvez plus rien attraper!\p");
 static const u8 sText_EnigmaBerry[] = _("Baie Enigma");
-static const u8 sText_BerrySuffix[] = _("Baie {B_COPY_VAR_3}");
+static const u8 sText_BerryPrefix[] = _("Baie ");
 static const u8 sText_PkmnsItemCuredParalysis[] = _("{B_LAST_ITEM} de {B_SCR_ACTIVE_NAME_WITH_PREFIX}\nle sort de sa paralysie!");
 static const u8 sText_PkmnsItemCuredPoison[] = _("{B_LAST_ITEM} de {B_SCR_ACTIVE_NAME_WITH_PREFIX}\nle guérit de son empoisonnement!");
 static const u8 sText_PkmnsItemHealedBurn[] = _("{B_LAST_ITEM} de {B_SCR_ACTIVE_NAME_WITH_PREFIX}\nle guérit de sa brûlure!");
@@ -3014,7 +3014,7 @@ static const u8 *TryGetStatusString(u8 *src)
 
 // Ensure the defined length for an item name can contain the full defined length of a berry name.
 // This ensures that custom Enigma Berry names will fit in the text buffer at the top of BattleStringExpandPlaceholders.
-STATIC_ASSERT(BERRY_NAME_LENGTH + ARRAY_COUNT(sText_BerrySuffix) <= ITEM_NAME_LENGTH, BerryNameTooLong);
+STATIC_ASSERT(BERRY_NAME_LENGTH + ARRAY_COUNT(sText_BerryPrefix) <= ITEM_NAME_LENGTH, BerryNameTooLong);
 
 u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst)
 {
@@ -3175,8 +3175,8 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst)
                             if ((gBattleScripting.multiplayerId != 0 && (gPotentialItemEffectBattler & BIT_SIDE))
                                 || (gBattleScripting.multiplayerId == 0 && !(gPotentialItemEffectBattler & BIT_SIDE)))
                             {
-                                StringCopy(text, gEnigmaBerries[gPotentialItemEffectBattler].name);
-                                StringAppend(text, sText_BerrySuffix);
+                                StringCopy(text, sText_BerryPrefix);
+                                StringAppend(text, gEnigmaBerries[gPotentialItemEffectBattler].name);
                                 toCpy = text;
                             }
                             else
@@ -3188,8 +3188,8 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst)
                         {
                             if (gLinkPlayers[gBattleScripting.multiplayerId].id == gPotentialItemEffectBattler)
                             {
-                                StringCopy(text, gEnigmaBerries[gPotentialItemEffectBattler].name);
-                                StringAppend(text, sText_BerrySuffix);
+                                StringCopy(text, sText_BerryPrefix);
+                                StringAppend(text, gEnigmaBerries[gPotentialItemEffectBattler].name);
                                 toCpy = text;
                             }
                             else
@@ -3561,8 +3561,8 @@ static void ExpandBattleTextBuffPlaceholders(const u8 *src, u8 *dst)
                 {
                     if (gLinkPlayers[gBattleScripting.multiplayerId].id == gPotentialItemEffectBattler)
                     {
-                        StringCopy(dst, gEnigmaBerries[gPotentialItemEffectBattler].name);
-                        StringAppend(dst, sText_BerrySuffix);
+                        StringCopy(dst, sText_BerryPrefix);
+                        StringAppend(dst, gEnigmaBerries[gPotentialItemEffectBattler].name);
                     }
                     else
                     {

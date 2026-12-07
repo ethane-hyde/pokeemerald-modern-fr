@@ -264,7 +264,7 @@ static const u8 sUnusedText_LinkPartnerNotFound[] = _("Partenaire(s) de jeu non 
 
 static const u8 sText_BerryBlenderStart[] = _("Démarrage du Mixeur.\pChoisissez une Baie dans le Sac\nà mettre dans le Mixeur.\p");
 static const u8 sText_NewParagraph[] = _("\p");
-static const u8 sText_WasMade[] = _("{STR_VAR_1} a été fait!");
+static const u8 sText_WasMade[] = _(" a été fait!");
 static const u8 sText_Mister[] = _("Papy");
 static const u8 sText_Laddie[] = _("Gamin");
 static const u8 sText_Lassie[] = _("Gamine");
@@ -283,7 +283,7 @@ static const u8 *const sBlenderOpponentsNames[] =
 };
 
 static const u8 sText_PressAToStart[] = _("Appuyez sur le bouton A pour démarrer.");
-static const u8 sText_PleaseWaitAWhile[] = _("Veuillez patientez.");
+static const u8 sText_PleaseWaitAWhile[] = _("Veuillez patienter.");
 static const u8 sText_CommunicationStandby[] = _("Connexion en cours…");
 static const u8 sText_WouldLikeToBlendAnotherBerry[] = _("Voulez-vous mixer une autre Baie?");
 static const u8 sText_RunOutOfBerriesForBlending[] = _("Vous n'avez plus de Baies à mettre\ndans le Mixeur.\p");
@@ -292,7 +292,7 @@ static const u8 sText_HasNoBerriesToPut[] = _("{STR_VAR_1} n'a pas de Baies à m
 static const u8 sText_ApostropheSPokeblockCaseIsFull[] = _("La Boîte Pokéblocs de\n{STR_VAR_1} est pleine.\p");
 static const u8 sText_BlendingResults[] = _("Résultats du Mixage");
 static const u8 sText_BerryUsed[] = _("Baie Util.");
-static const u8 sText_SpaceBerry[] = _("Baie {STR_VAR_1}");
+static const u8 sText_SpaceBerry[] = _("Baie ");
 static const u8 sText_Time[] = _("Temps");
 static const u8 sText_Min[] = _(" Min ");
 static const u8 sText_Sec[] = _(" S");
@@ -2855,13 +2855,13 @@ static void CB2_CheckPlayAgainLink(void)
         break;
     case 1:
         sBerryBlender->gameEndState = 3;
-        StringCopy(gStringVar4, gLinkPlayers[sBerryBlender->canceledPlayerId].name);
-        StringAppend(gStringVar4, sText_ApostropheSPokeblockCaseIsFull);
+        StringCopy(gStringVar1, gLinkPlayers[sBerryBlender->canceledPlayerId].name);
+        StringExpandPlaceholders(gStringVar4, sText_ApostropheSPokeblockCaseIsFull);
         break;
     case 2:
         sBerryBlender->gameEndState++;
-        StringCopy(gStringVar4, gLinkPlayers[sBerryBlender->canceledPlayerId].name);
-        StringAppend(gStringVar4, sText_HasNoBerriesToPut);
+        StringCopy(gStringVar1, gLinkPlayers[sBerryBlender->canceledPlayerId].name);
+        StringExpandPlaceholders(gStringVar4, sText_HasNoBerriesToPut);
         break;
     case 3:
         if (PrintMessage(&sBerryBlender->textState, gStringVar4, GetPlayerTextSpeedDelay()))
@@ -3518,9 +3518,14 @@ static bool8 PrintBlendingResults(void)
                 StringAppend(sBerryBlender->stringVar, gLinkPlayers[place].name);
                 Blender_AddTextPrinter(WIN_RESULTS, sBerryBlender->stringVar, 8, yPos, TEXT_SKIP_DRAW, 3);
 
-                StringCopy(sBerryBlender->stringVar, sBerryBlender->blendedBerries[place].name);
-                ConvertInternationalString(sBerryBlender->stringVar, gLinkPlayers[place].language);
-                StringAppend(sBerryBlender->stringVar, sText_SpaceBerry);
+                {
+                    u8 berryName[BERRY_NAME_LENGTH + 1];
+
+                    StringCopy(berryName, sBerryBlender->blendedBerries[place].name);
+                    ConvertInternationalString(berryName, gLinkPlayers[place].language);
+                    StringCopy(sBerryBlender->stringVar, sText_SpaceBerry);
+                    StringAppend(sBerryBlender->stringVar, berryName);
+                }
                 Blender_AddTextPrinter(WIN_RESULTS, sBerryBlender->stringVar, 0x54, yPos, TEXT_SKIP_DRAW, 3);
             }
 

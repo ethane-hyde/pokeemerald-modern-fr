@@ -11,11 +11,13 @@ jobs:
   build_rom:
     name: Build ROM (make modern)
     runs-on: ubuntu-24.04
-    # Un build normal prend ~4 min : au-delà de 20 min, l'étape est gelée (build n° 26 sur fr).
-    timeout-minutes: 20
+    # Normalement ~4 min. Le build n° 26 sur fr a passé 15 min dans apt-get (miroir lent) :
+    # on coupe au-delà de 30 min plutôt que d'attendre les 6 h par défaut de GitHub.
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Install dependencies
+        timeout-minutes: 20
         run: |
           sudo apt-get update
           sudo apt-get install -y binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev
@@ -27,7 +29,7 @@ jobs:
           # Fails on any untranslated English (ceiling 0 since all lots are merged).
           python3 tools/fr_translation/validate_fr.py --audit-en --fail-on-en
       - name: Build ROM
-        timeout-minutes: 12
+        timeout-minutes: 15
         run: |
           make modern -j$(nproc)
       - name: Upload ROM artifact

@@ -181,3 +181,43 @@ Ne pas modifier les constantes de taille dans `include/constants/global.h`. Les 
 | Talent (`12`) | Peau Féérique | `Peau Féériq.` |
 | Objet (`14`) | Aromate Prudent / Modeste / Mauvais / Discret / Malpoli / Sérieux | `Arom. Prudent`, `Arom. Modeste`, `Arom. Mauvais`, `Arom. Discret`, `Arom. Malpoli`, `Arom. Sérieux` |
 | Type (`6`) | Insecte / Spectre / Électrik / Ténèbres | `Insect`, `Spectr`, `Électr`, `Ténèbr` |
+
+---
+
+## 6. Menus Options & Défis (Lot 2 : `options_plus_menu.c`, `tx_rac_menu.c`, `tx_rac_viewer.c`)
+
+Colonnes très étroites : libellé à gauche ≤ ~90 px, choix à droite entre x = 104 et 198 px (2 ou 3 choix visibles), description ≤ 200 px par ligne. Abréviations ci-dessous à réutiliser telles quelles.
+
+| Anglais | Français retenu | Remarque |
+|---|---|---|
+| On / Off, Yes / No | Oui / Non | Comme les options vanilles d'Émeraude FR |
+| Easy / Normal / Hard | Facile / Normal / Diff. | `Difficile` en toutes lettres seulement s'il y a la place (récap, menu principal) |
+| Scale / Extreme | Progr. / Extr. | `Progressif` / `Extrême` dans le récap (une seule valeur affichée) |
+| Shift / Set | Choix / Défini | Style de combat, vanille FR |
+| Slow / Mid / Fast / Faster | Lente / Moy. / Rapide / Turbo | Vitesse du texte |
+| Classic / Modern / Custom | Classique / Moderne / Perso | Mode de jeu |
+| Gamemode / Features / Randomizer / Nuzlocke / Difficulty / Challenges | Mode de jeu / Fonctions / Randomizer / Nuzlocke / Difficulté / Défis | Pages du menu de début de partie |
+| Challenge Viewer | Récap des défis | |
+| STAB | STAB | « bonus de même type » dans les descriptions |
+| Reusable TMs | CT infinies | |
+| Nature Mints | Aromates | |
+| Sturdy / Synchronize / Pressure | Fermeté / Synchro / Pression | Noms officiels des talents |
+| Feebas | Barpau | |
+| Wonder Trade (WT) | Échange Miracle (ÉM) | `ÉM illimités` |
+| Frontier Bans | Interdits Zone | Zone de Combat |
+| Static Pokémon | Pokémon fixes | |
+| Dupes Clause / Shiny Clause | Clause doublons / Clause Chromat. | |
+| Cemetery / Release | Cimetière / Libérer | Choix Nuzlocke (« relâchés » dans la description) |
+| Level Cap / Exp. Multiplier | Plafond de Niv. / Multi. Exp. | |
+| Hard Mode Exp. | Exp. Difficile | |
+| Escape Rope / Dig | Corde S./Tunnel | `Corde Sortie` en toutes lettres dans les descriptions |
+| Pokécenter (défi) | Centres {PKMN} | |
+| BST Equalizer | Égaliseur stats | |
+| Mirror Mode / Mirror Thief | Mode Miroir / Voleur Miroir | |
+| One Type Only | Monotype | |
+| RTC / Fake RTC | Réelle / Virtuelle | Libellé `Horloge` |
+| No (HP) | 30-31 | IV à 30-31 pour varier Puissance Cachée |
+| FRLG / HGSS / DPPL | RFVF / HGSS / DPPL | Sigles autorisés par `--check-caps` |
+| Nurse Joy | Joëlle | `Joëlle express` |
+| Unova | Unys | |
+| Decimal point | Virgule (`x1,5`, `0,5x`) | |

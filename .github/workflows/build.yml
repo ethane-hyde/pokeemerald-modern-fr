@@ -22,6 +22,9 @@ jobs:
         if: hashFiles('tools/fr_translation/validate_fr.py') != ''
         run: |
           python3 tools/fr_translation/validate_fr.py --strict
+          # Fails if untranslated (English-looking) strings grow. Lower the
+          # ceiling each time a lot is translated.
+          python3 tools/fr_translation/validate_fr.py --english --english-max 1064
       - name: Build ROM
         run: |
           make modern -j$(nproc)

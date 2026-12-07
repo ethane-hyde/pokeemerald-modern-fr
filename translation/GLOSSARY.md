@@ -112,12 +112,14 @@ Ce glossaire fige les choix terminologiques récurrents du projet afin d'assurer
 | Frontier Brains | Meneurs de Zone |
 | Battle Tower / Salon Maiden Anabel | Tour de Combat / As du Salon Cathy |
 | Battle Dome / Dome Ace Tucker | Dôme de Combat / Star du Dôme Takim |
-| Battle Palace / Palace Maven Spenser | Palace de Combat / Capitaine Palace Estaban |
-| Battle Arena / Arena Tycoon Greta | Dojo de Combat / Boss de Dojo Carole |
-| Battle Factory / Factory Head Noland | Usine de Combat / Chef d'Usine Savino |
-| Battle Pike / Pike Queen Lucy | Reptile de Combat / Reine Reptile Charline |
+| Battle Palace / Palace Maven Spenser | Palace de Combat / Capt. Palace Esteban |
+| Battle Arena / Arena Tycoon Greta | Dojo de Combat / Pro du Dojo Carole |
+| Battle Factory / Factory Head Noland | Usine de Combat / Chef d'Usine Sam |
+| Battle Pike / Pike Queen Lucy | Reptile de Combat / Reine Venin Charline |
 | Battle Pyramid / Pyramid King Brandon | Pyramide de Combat / Roi Pyramide Bayar |
-| Battle Points (BP) | Points de Combat (PCo) |
+| Battle Points (BP) | Points de Combat (`Pco`) |
+
+> Vérifié au Lot 0 dans `qigast/pokeemeraude` (classes de `trainer_class_names.h`, noms dans les dialogues de chaque salle, `gText_BP`).
 
 ### Nouveaux lieux propres à *Modern Emerald*
 

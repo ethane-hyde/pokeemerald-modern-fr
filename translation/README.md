@@ -6,6 +6,7 @@ Ce dossier regroupe les règles, le glossaire, les sources de référence et le 
 
 - **Projet source (upstream)** : [`resetes12/pokeemerald`](https://github.com/resetes12/pokeemerald)
 - **Commit de départ** : `cbeb4f25` (v3.6.x)
+- **Texte FR officiel de référence** : [`qigast/pokeemeraude`](https://github.com/qigast/pokeemeraude) (voir [SOURCES.md](SOURCES.md))
 - **Branche de synchronisation** : `master` (strictement identique à `upstream/master`)
 - **Branche de traduction** : `fr`
 - **Convention de casse** : casse mixte moderne (`Arcko`, `Vibrobscur`, `Bourg-en-Vol`), fidèle à *Modern Emerald*.
@@ -24,7 +25,7 @@ Ce dossier regroupe les règles, le glossaire, les sources de référence et le 
 ## Organisation du travail (Phase 5 & 6)
 
 - Le travail se fait par lots thématiques définis dans [STATUS.md](STATUS.md).
-- Pour chaque lot, valider avec `python3 tools/fr_translation/validate_fr.py --strict` (et `--file <fichier> --max-px 208` pour les boîtes de dialogue) avant commit.
+- Pour chaque lot, valider avec `python3 tools/fr_translation/validate_fr.py --strict` (et `--file <fichier> --max-px 208` pour les boîtes de dialogue, `--english --file <fichier>` pour l'anglais restant) avant commit.
 - Mettre à jour [STATUS.md](STATUS.md) à la fin de chaque lot.
 - États employés dans le suivi :
   - `à traduire` : chaînes EN restantes ;

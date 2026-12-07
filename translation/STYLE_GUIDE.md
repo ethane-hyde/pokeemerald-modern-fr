@@ -12,7 +12,11 @@ La traduction doit donner l'impression d'un jeu Pokémon officiellement localis�
 - Employer les noms français officiels des Pokémon, capacités, talents, objets, types et lieux lorsqu'ils existent.
 - Ne pas inventer ni traduire un nom propre sans décision documentée dans le glossaire.
 - Distinguer **capacité** (employée en combat) de **Attaque** (statistique) et **talent** (terme moderne remplaçant « Cap. Spé. » dans les nouveaux textes).
-- Respecter la **casse mixte moderne** choisie pour le projet (`Arcko`, `Vibrobscur`, `Bourg-en-Vol`, `Pokémon`).
+- Respecter la **casse mixte moderne** choisie pour le projet (`Arcko`, `Vibrobscur`, `Bourg-en-Vol`, `Pokémon`), **dans les dialogues comme dans les données**. Les majuscules 3G (`POKéMON`, `PROF. SEKO`, `ARENE`) ont été converties au Lot 0 ; ne pas en réintroduire.
+- Noms propres, lieux, objets, capacités, types et classes prennent une majuscule initiale (`Arène`, `Baie`, `Team Aqua`, `Zone de Combat`) ; les mots-outils restent en minuscules (`Bourg-en-Vol`, `Tour de Combat`).
+- Acronymes inchangés : `PC`, `PV`, `PP`, `CT`, `CS`, `K.O.`, `EV`, `IV`, `OK`.
+- Garder les accents sur les capitales en tête de phrase : `À bientôt`, `Écoute`, `Équipe`, `Être`.
+- Seules exceptions en majuscules : les répliques qui crient ou parlent comme un robot (quiz des Mécapoupées).
 
 ## Ton
 
@@ -31,13 +35,13 @@ La traduction doit donner l'impression d'un jeu Pokémon officiellement localis�
   - Contrôler avec `python3 tools/fr_translation/validate_fr.py --file <fichier> --max-px 208`.
 - **Limites de buffers C** : ne jamais modifier les constantes `POKEMON_NAME_LENGTH` (10), `MOVE_NAME_LENGTH` (12), `ABILITY_NAME_LENGTH` (12), `ITEM_NAME_LENGTH` (14), `TYPE_NAME_LENGTH` (6) ni les structs de sauvegarde.
 - **Caractères autorisés (`charmap.txt`)** : `À Â Ç È É Ê Ë Î Ï Ô Œ Ù Û` et minuscules (`à â ç è é ê ë î ï ô œ ù û`), `…`, `♂`, `♀`, `É`, `’`, `'`.
-- **Nouveaux textes** : utiliser l'apostrophe droite `'` (encodée `0xB4`, identique à `’` dans `charmap.txt`) et éviter `«` / `»` dans les nouvelles traductions (privilégier `“...”` uniquement si nécessaire).
+- **Nouveaux textes** : utiliser l'apostrophe droite `'` (encodée `0xB4`, identique à `’` dans `charmap.txt`). Les guillemets `« »` et `“ ”` partagent les mêmes octets (`0xB1`/`0xB2`) : écrire `« »` comme la vanille FR, le rendu dépend de la police.
 
 ## Typographie
 
 - Conserver les accents sur les majuscules : `É`, `À`, `Ç`, `È`, `Ê`, `Î`, `Ô`, `Œ`.
 - Écrire `Pokémon`, `Pokédex`, `PokéNav`, `Poké Ball`, `Centre Pokémon`, `Boutique Pokémon`, `Baie` et `Œuf` avec leur graphie officielle.
-- **Ponctuation haute (`:`, `;`, `?`, `!`)** : dans l'espace contraint d'une boîte GBA (et par cohérence avec les dialogues vanilles FR de *Pokémon Émeraude*), ne pas ajouter d'espace insécable avant `?`, `!`, `:` ou `;` si cela provoque un débordement ou un retour à la ligne isolé.
+- **Ponctuation haute (`:`, `;`, `?`, `!`)** : **pas d'espace avant `?`, `!`, `:` ou `;`**, comme la vanille FR de *Pokémon Émeraude* (`Salut!`, `Tu viens?`). Règle ferme, pas d'exception.
 
 ## Grammaire de combat (`src/battle_message.c`)
 
@@ -51,6 +55,6 @@ Avant de valider un fichier ou un lot :
 1. Vérifier le sens par rapport au texte anglais original.
 2. Vérifier la conformité au [glossaire](GLOSSARY.md).
 3. Vérifier l'intégrité des variables `{...}` et codes `\n`, `\l`, `\p`, `$`.
-4. Exécuter `python3 tools/fr_translation/validate_fr.py --strict` et le contrôle de largeur `--max-px`.
+4. Exécuter `python3 tools/fr_translation/validate_fr.py --strict`, le contrôle de largeur `--max-px` et `--english --file <fichier>` (doit tomber à 0 pour un fichier marqué traduit).
 5. Relire le `git diff` complet.
 6. Valider visuellement sur émulateur **mGBA** avant de passer le statut à `validé en jeu`.

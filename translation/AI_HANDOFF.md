@@ -16,7 +16,7 @@ DÉMARRAGE
 
 MÉTHODE PAR LOT
 Travaille lot par lot selon l'ordre défini dans `translation/STATUS.md`
-(Lot 1 → Lot 2 → Lot 3 → Lot 4 → Lot 5).
+(Lot 2 → Lot 1 → Lot 3 → Lot 4 → Lot 5 ; le Lot 0 est terminé).
 Dans un lot, traduis intégralement chaque fichier avant de passer au suivant,
 avec des commits propres par fichier ou sous-lot thématique :
   fr(<zone>): translate <fichier>
@@ -29,12 +29,19 @@ CONTRAINTES TECHNIQUES
   `{B_...}`, `{COLOR ...}`, `{PAUSE ...}` ainsi que `\n`, `\l`, `\p` et `$`.
 - Ne modifie jamais les constantes de taille de buffer (`global.h`),
   les identifiants, labels, flags ou mécaniques de jeu.
+- Casse mixte partout, y compris dans les dialogues (voir STYLE_GUIDE.md).
+- Pour un texte vanille modifié par Modern Emerald, pars du texte FR officiel
+  du même label dans `qigast/pokeemeraude` et n'adapte que ce qui a changé.
 - Ne traduis pas les fichiers ignorés (`debug.c`, `debug_pokemon_creator.c`,
   `wonder_trade_OT_names.h`, `data/scripts/test.inc`, `data/scripts/debug.inc`).
 - Exécute impérativement avant chaque commit :
     python3 tools/fr_translation/validate_fr.py --strict
   Et sur les fichiers modifiés :
     python3 tools/fr_translation/validate_fr.py --file <fichier> --max-px 208
+  Vérifie qu'il ne reste plus d'anglais dans le fichier traduit :
+    python3 tools/fr_translation/validate_fr.py --english --verbose --file <fichier>
+  et baisse la valeur `--english-max` de `.github/workflows/build.yml`
+  au nouveau total (`--english` sans argument).
   Si des fichiers `data/**/*.inc` ont été modifiés, vérifie aussi :
     ./tools/preproc/preproc data/event_scripts.s charmap.txt > /dev/null
 - Ne marque jamais un fichier `validé en jeu` sans test visuel sur mGBA :

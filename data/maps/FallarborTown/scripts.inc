@@ -92,7 +92,7 @@ FallarborTown_Text_TownSign:
 	.string "petits jardins.”$"
 
 FallarborTown_Text_MoveTutorSign:
-	.string "Maison DU Maître DES capacités\n"
+	.string "Maison du Maître des capacités\n"
 	.string "“Venez apprendre de nouvelles\l"
 	.string "capacités à vos Pokémon!”$"
 

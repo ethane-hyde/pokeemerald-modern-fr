@@ -238,7 +238,7 @@ BattleFrontier_ScottsHouse_Text_HaveThisAsMementoOfOurPathsCrossing:
 
 BattleFrontier_ScottsHouse_Text_ObtainedXBattlePoints:
 	.string "{PLAYER} obtient {STR_VAR_1}\n"
-	.string "Point(S) DE Combat.$"
+	.string "Point(s) de Combat.$"
 
 BattleFrontier_ScottsHouse_Text_ExplainBattlePoints:
 	.string "Scott: Ton nombre de Points de Combat\n"

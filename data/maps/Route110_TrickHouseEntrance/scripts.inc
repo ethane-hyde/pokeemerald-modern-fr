@@ -767,7 +767,7 @@ Route110_TrickHouseEntrance_Text_GoInHoleBehindScroll:
 Route110_TrickHouseEntrance_Text_LeavingOnJourneyNote:
 	.string "Un mot est accroché au parchemin…\p"
 	.string "“Je suis parti en voyage. Inutile de\n"
-	.string "me chercher. LE Maître des Pièges”$"
+	.string "me chercher. Le Maître des Pièges”$"
 
 Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick:
 	.string "La prochaine fois, j'utiliserai ce truc,\n"
@@ -797,18 +797,18 @@ Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward:
 	.string "ta récompense?$"
 
 Route110_TrickHouseEntrance_Text_MechadollWhichTent:
-	.string "Mécapoupée 5 Je Suis!\n"
-	.string "SI Recompense PAS Prise PAR TOI, Alors\l"
-	.string "Maître des Pièges PAS Pouvoir Suivre.\p"
-	.string "Tente Rouge OU Tente Bleue,\n"
-	.string "Laquelle Toi Préférer?$"
+	.string "Mécapoupée 5 je suis!\n"
+	.string "Si récompense pas prise par toi, alors\l"
+	.string "Maître des Pièges pas pouvoir suivre.\p"
+	.string "Tente rouge ou tente bleue,\n"
+	.string "laquelle toi préférer?$"
 
 Route110_TrickHouseEntrance_Text_ThenFarewell:
-	.string "Au Revoir Donc.$"
+	.string "Au revoir donc.$"
 
 Route110_TrickHouseEntrance_Text_PCFullAgain:
-	.string "Etat DU PC: Encore Plein.\n"
-	.string "C'EST PAS Sympa.$"
+	.string "État du PC: encore plein.\n"
+	.string "C'est pas sympa.$"
 
 Route110_TrickHousePuzzle_Text_FoundAScroll:
 	.string "{PLAYER} a trouvé un parchemin.$"

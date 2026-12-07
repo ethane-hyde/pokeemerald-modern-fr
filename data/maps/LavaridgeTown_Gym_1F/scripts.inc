@@ -369,7 +369,7 @@ LavaridgeTown_Gym_1F_Text_GymStatue:
 
 LavaridgeTown_Gym_1F_Text_GymStatueCertified:
 	.string "Arène Pokémon de Vermilava\p"
-	.string "Nouveau Dresseur Reconnu PAR Adriane:\n"
+	.string "Nouveau Dresseur Reconnu par Adriane:\n"
 	.string "{PLAYER}$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:

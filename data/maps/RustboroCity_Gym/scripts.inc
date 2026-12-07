@@ -246,7 +246,7 @@ RustboroCity_Gym_Text_GymStatue:
 
 RustboroCity_Gym_Text_GymStatueCertified:
 	.string "Arène Pokémon de Mérouville\p"
-	.string "Nouveau Dresseur Reconnu PAR Roxanne:\n"
+	.string "Nouveau Dresseur Reconnu par Roxanne:\n"
 	.string "{PLAYER}$"
 
 RustboroCity_Gym_Text_RoxanneRegisterCall:

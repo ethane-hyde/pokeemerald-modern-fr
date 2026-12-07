@@ -616,7 +616,7 @@ MossdeepCity_Gym_Text_GymStatue:
 MossdeepCity_Gym_Text_GymStatueCertified:
 	.string "Arène Pokémon d'Algatia\p"
 	.string "Nouveau Dresseur Reconnu\n"
-	.string "PAR Tatia ET Lévy: {PLAYER}$"
+	.string "par Tatia et Lévy: {PLAYER}$"
 
 MossdeepCity_Gym_Text_TateAndLizaPreRematch:
 	.string "Lévy: Pokémon…\n"

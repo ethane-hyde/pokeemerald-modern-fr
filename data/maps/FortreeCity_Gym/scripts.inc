@@ -287,7 +287,7 @@ FortreeCity_Gym_Text_GymStatue:
 
 FortreeCity_Gym_Text_GymStatueCertified:
 	.string "Arène Pokémon de Cimetronelle\p"
-	.string "Nouveau Dresseur Reconnu PAR Alizée:\n"
+	.string "Nouveau Dresseur Reconnu par Alizée:\n"
 	.string "{PLAYER}$"
 
 FortreeCity_Gym_Text_WinonaPreRematch:

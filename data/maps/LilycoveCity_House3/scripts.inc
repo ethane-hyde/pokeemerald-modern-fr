@@ -157,7 +157,7 @@ LilycoveCity_House3_Text_GoingToWinMultiBattles:
 
 LilycoveCity_House3_Text_LikeMixingAtRecordCorner:
 	.string "On aime bien échanger des données\n"
-	.string "au Centre DE Donnees.\p"
+	.string "au Centre de Données.\p"
 	.string "Mais qu'est-ce qu'on va échanger\n"
 	.string "au juste?$"
 

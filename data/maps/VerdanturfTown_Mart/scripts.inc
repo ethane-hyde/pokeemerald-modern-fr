@@ -51,7 +51,7 @@ VerdanturfTown_Mart_Text_XSpecialIsCrucial:
 
 VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent:
 	.string "Je ne trouve aucun livre de stratégie\n"
-	.string "sur les Tentes DE Combat…\p"
+	.string "sur les Tentes de Combat…\p"
 	.string "Peut-être qu'il faut simplement suivre\n"
 	.string "son instinct, après tout…$"
 

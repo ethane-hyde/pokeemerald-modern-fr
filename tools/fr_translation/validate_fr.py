@@ -11,8 +11,9 @@ Checks:
      plus English stopword heuristics (excludes intentionally ignored Debug/OT files).
   6. Optional 3G ALL-CAPS casing inconsistency audit (--check-caps), including function words
      left in capitals inside mixed-case text ("Sauvegarde EN Cours") and missing É ("Eteignez").
-  7. Strict: item names <= 13 bytes (ITEM_NAME_LENGTH = 14 includes the terminator) and no
-     mid-sentence "D'" ("le Champion D'Arène" -> "d'Arène").
+  7. Strict: item names <= 13 bytes (ITEM_NAME_LENGTH = 14 includes the terminator), no
+     mid-sentence "D'" ("le Champion D'Arène" -> "d'Arène"), no function word left in capitals
+     and no missing É in mixed-case text ("Sauvegarde EN Cours", "N'Eteignez").
 """
 
 import argparse
@@ -495,6 +496,21 @@ FUNCTION_WORDS_CAPS_RE = re.compile(
 MISSING_E_ACUTE_RE = re.compile(r"(?<![A-Za-zÀ-ÖØ-öø-ÿ])E(?=teign|cran|tat|quipe|change|volu|lectri|nergi|toile|crit)")
 
 
+def find_case_issues(rel: str, body: str):
+    """Mots-outils en majuscules et É manquant dans un texte en casse mixte (erreurs strictes)."""
+    if rel in IGNORED_ENGLISH_FILES:
+        return []
+    plain = re.sub(r'\{[^{}]*\}|\\x[0-9A-Fa-f]{2}|\\[nlp"\\$]', ' ', body)
+    if not re.search(r'[a-zà-öø-ÿ]', plain):
+        return []
+    issues = []
+    for m in FUNCTION_WORDS_CAPS_RE.finditer(plain):
+        issues.append(f"mot-outil en majuscules « {m.group(1)} »")
+    for m in MISSING_E_ACUTE_RE.finditer(plain):
+        issues.append(f"É manquant « {plain[m.start():m.start() + 10].split()[0]} »")
+    return issues
+
+
 def find_mid_sentence_d(rel: str, body: str):
     if rel.startswith(MID_SENTENCE_D_SKIP_PREFIXES) or rel in IGNORED_ENGLISH_FILES:
         return []
@@ -517,6 +533,8 @@ def validate_file(filepath: Path, char_to_bytes, valid_macros, valid_escapes, fo
                 errors.append(f"{rel}:{line_no}: {err} | {body[:60]!r}")
             for pos in find_mid_sentence_d(rel, body):
                 errors.append(f"{rel}:{line_no}: D' majuscule en milieu de phrase (d') | {body[max(0, pos - 25):pos + 20]!r}")
+            for issue in find_case_issues(rel, body):
+                errors.append(f"{rel}:{line_no}: {issue} | {body[:60]!r}")
             if max_px and line_px > max_px:
                 warnings.append(f"{rel}:{line_no}: {line_px}px > {max_px}px | {widest[:60]!r}")
     elif filepath.suffix in (".inc", ".s"):
@@ -526,6 +544,8 @@ def validate_file(filepath: Path, char_to_bytes, valid_macros, valid_escapes, fo
                 errors.append(f"{rel}:{start_line}: {err} | {body[:60]!r}")
             for pos in find_mid_sentence_d(rel, body):
                 errors.append(f"{rel}:{start_line}: D' majuscule en milieu de phrase (d') | {body[max(0, pos - 25):pos + 20]!r}")
+            for issue in find_case_issues(rel, body):
+                errors.append(f"{rel}:{start_line}: {issue} | {body[:60]!r}")
             if max_px and line_px > max_px:
                 warnings.append(f"{rel}:{start_line}: {line_px}px > {max_px}px | {widest[:60]!r}")
 

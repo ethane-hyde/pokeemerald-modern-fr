@@ -584,7 +584,7 @@ gTVMassOutbreakText00::
 
 gTV3CheersForPokeblocksText00::
 	.string "Animatrice: C'est l'heure de retrouver\n"
-	.string "“Vive LES {POKEBLOCK}S”!\p"
+	.string "“Vive les {POKEBLOCK}S”!\p"
 	.string "Aujourd'hui, nous allons tester le\n"
 	.string "{POKEBLOCK} créé avec l'aide de {STR_VAR_1}.\p"
 	.string "Sans attendre, je vais le faire goûter\n"
@@ -620,9 +620,9 @@ gTV3CheersForPokeblocksText04::
 	.string "la prochaine fois!$"
 
 gTV3CheersForPokeblocksText05::
-	.string "A la prochaine!\n"
+	.string "À la prochaine!\n"
 	.string "Et n'oubliez pas:\l"
-	.string "“Vive LES {POKEBLOCK}S”!$"
+	.string "“Vive les {POKEBLOCK}S”!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer::
 	.string "Salut!\p"
@@ -672,8 +672,8 @@ LilycoveCity_PokemonTrainerFanClub_HopeYouCatchTVSpecial::
 	.string "J'espère que tu pourras le voir!$"
 
 gTVTrainerFanClubSpecialText00::
-	.string "FAN Club DES Dresseurs\n"
-	.string "Reportage Special SUR {STR_VAR_1}!\p"
+	.string "Fan Club des Dresseurs\n"
+	.string "Reportage Spécial sur {STR_VAR_1}!\p"
 	.string "Ceci est une émission spéciale pour\n"
 	.string "tous les fans de {STR_VAR_1}\l"
 	.string "à travers Hoenn!\p"
@@ -1258,7 +1258,7 @@ gTVTodaysRivalTrainerText06::
 	.string "surtout aller au devant de ses rivaux!$"
 
 TrendWatcher_Text_Intro::
-	.string "Chaine “IN” DE Myokara!\p"
+	.string "Chaîne “IN” de Myokara!\p"
 	.string "Animateur: Quoi d'neuf chez vous?\n"
 	.string "Nous vous tenons au courant des\l"
 	.string "dernières modes à Myokara.\p"
@@ -1325,7 +1325,7 @@ TrendWatcher_Text_Outro::
 	.string "{STR_VAR_2}!$"
 
 gTVHoennTreasureInvestigatorsText00::
-	.string "Chasse AU Tresor A Hoenn!\p"
+	.string "Chasse au trésor à Hoenn!\p"
 	.string "Salut, vous… De nouveaux objets\n"
 	.string "secrets ont-il été trouvés?\p"
 	.string "Nous sommes avides de témoignages\n"

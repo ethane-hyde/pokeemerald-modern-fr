@@ -926,22 +926,22 @@ Route110_Text_SlateportCitySign:
 	.string "{DOWN_ARROW} Poivressel$"
 
 Route110_Text_CyclingRoadSign:
-	.string "Piste Cyclable DU Bord DE MER$"
+	.string "Piste Cyclable du Bord de mer$"
 
 Route110_Text_AquaWasHere:
-	.string "“Vive LA Team Aqua!”\p"
+	.string "“Vive la Team Aqua!”\p"
 	.string "C'est ce qui était écrit sur le panneau,\n"
 	.string "mais quelqu'un a rajouté un nouveau\l"
 	.string "texte par dessus.\p"
 	.string "On peut y lire:\n"
-	.string "“LA Team Magma est la meilleure!”$"
+	.string "“La Team Magma est la meilleure!”$"
 
 Route110_Text_Route103Sign:
 	.string "Route 110\n"
 	.string "{LEFT_ARROW} Route 103$"
 
 Route110_Text_SeasideParkingSign:
-	.string "Parking DU Bord DE MER$"
+	.string "Parking du Bord de mer$"
 
 Route110_Text_MauvilleCitySign:
 	.string "Route 110\n"
@@ -964,12 +964,12 @@ Route110_Text_TrickHouseSign:
 	.string "atteindre la Maison des Pièges.”$"
 
 Route110_Text_BestRecord:
-	.string "LE Record A Retenir…\p"
+	.string "Le record à retenir…\p"
 	.string "Nb de collisions: {STR_VAR_1}\p"
 	.string "Temps écoulé: {STR_VAR_2}$"
 
 Route110_Text_ThereIsNoRecord:
-	.string "LE Record A Retenir…\p"
+	.string "Le record à retenir…\p"
 	.string "Personne ne semble avoir relevé le défi.\n"
 	.string "Aucun record n'a été établi…$"
 

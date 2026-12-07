@@ -345,7 +345,7 @@ LilycoveCity_ContestHall_Text_TodayWonSmartnessContest:
 LilycoveCity_ContestHall_Text_EnteredBunchOfContests:
 	.string "J'ai fait pas mal de Concours,\n"
 	.string "donc je sais comment ça se passe.\p"
-	.string "Dans un Concours DE Sang-Froid, les\n"
+	.string "Dans un Concours de Sang-Froid, les\n"
 	.string "capacités Sang-Froid ont du succès.\p"
 	.string "Mais les capacités Intelligence et\n"
 	.string "Grâce, par exemple, n'ont pas trop\l"

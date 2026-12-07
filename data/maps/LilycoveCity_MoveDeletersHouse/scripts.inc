@@ -70,7 +70,7 @@ LilycoveCity_MoveDeletersHouse_EventScript_LastMonWithSurf::
 
 LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove:
 	.string "Hum… Ah, oui,\n"
-	.string "je suis l'Effaceur DE capacités.\p"
+	.string "je suis l'Effaceur de capacités.\p"
 	.string "Je fais oublier leurs capacités\n"
 	.string "aux Pokémon.\p"
 	.string "Tu veux que je le fasse?$"

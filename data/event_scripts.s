@@ -871,7 +871,7 @@ gText_SelectWithoutRegisteredLongItem::
 	.string "assigné à Select maintenu.$"
 
 gText_PokemonTrainerSchoolEmail::
-	.string "Il y a un e-mail de l'Ecole DE Dresseurs.\p"
+	.string "Il y a un e-mail de l'École de Dresseurs.\p"
 	.string "… … … … … …\p"
 	.string "Un Pokémon peut apprendre jusqu'à\n"
 	.string "quatre capacités.\p"

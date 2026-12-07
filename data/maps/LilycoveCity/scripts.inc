@@ -591,7 +591,7 @@ LilycoveCity_Text_GetLostMessingUpTraining:
 	.string "tu pourrais pas déguerpir, par hasard?$"
 
 LilycoveCity_Text_ContestHallInTown:
-	.string "Il y a une Salle DE Concours\n"
+	.string "Il y a une Salle de Concours\n"
 	.string "Pokémon dans cette ville.\p"
 	.string "Ça veut dire qu'on peut y voir des\n"
 	.string "Pokémon bien dressés venant\l"
@@ -706,18 +706,18 @@ LilycoveCity_Text_MuseumSignPlayersExhibit:
 	.string "Pokémon de {PLAYER}.”$"
 
 LilycoveCity_Text_HarborSignUnderConstruction:
-	.string "Embarcadere DE Nénucrique\p"
-	.string "“Le ferry LE Marina est\n"
+	.string "Embarcadère de Nénucrique\p"
+	.string "“Le ferry le Marina est\n"
 	.string "en construction à Poivressel.”\p"
 	.string "“Il entrera bientôt en service.”$"
 
 LilycoveCity_Text_HarborSign:
-	.string "Embarcadere DE Nénucrique\p"
+	.string "Embarcadère de Nénucrique\p"
 	.string "“Profitez d'une merveilleuse\n"
-	.string "croisière sur LE Marina.”$"
+	.string "croisière sur le Marina.”$"
 
 LilycoveCity_Text_TrainerFanClubSign:
-	.string "FAN Club DES Dresseurs Pokémon\p"
+	.string "Fan Club des Dresseurs Pokémon\p"
 	.string "Des noms de Dresseurs parsèment le\n"
 	.string "panneau…$"
 
@@ -729,7 +729,7 @@ LilycoveCity_Text_DepartmentStoreSign:
 	.string "ce qu'il vous faut!”$"
 
 LilycoveCity_Text_MoveDeletersHouseSign:
-	.string "Maison DE L'Effaceur DE capacités\p"
+	.string "Maison de l'Effaceur de capacités\p"
 	.string "“Toutes les capacités de Pokémon\n"
 	.string "non désirées sont oubliées!”$"
 

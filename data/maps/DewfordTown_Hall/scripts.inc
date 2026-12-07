@@ -323,32 +323,32 @@ DewfordTown_Hall_Text_CollectTrendMerchandise:
 	.string "Et je ne partagerai rien avec toi!$"
 
 DewfordTown_Hall_Text_BooksAboutTrend:
-	.string "Reconnaitre LES Bons\n"
+	.string "Reconnaître les bons\n"
 	.string "“{STR_VAR_1}”\l"
-	.string "ET LES Mauvais\l"
+	.string "et les mauvais\l"
 	.string "“{STR_VAR_1}”…\p"
-	.string "LE Lien Entre \n"
-	.string "“{STR_VAR_1}” ET LES\l"
+	.string "Le lien entre\n"
+	.string "“{STR_VAR_1}” et les\l"
 	.string "Pokémon…\p"
-	.string "L'Utilite DE\n"
+	.string "L'utilité de\n"
 	.string "“{STR_VAR_1}”…\p"
 	.string "C'est vraiment plein de livres sur\n"
 	.string "“{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_TrendsScream:
-	.string "Le titre est: “LE CRI DE\n"
+	.string "Le titre est: “Le cri de\n"
 	.string "{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_TrendsSmile:
-	.string "Le titre est: “LE Sourire DE\n"
+	.string "Le titre est: “Le sourire de\n"
 	.string "{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_LastTrend:
-	.string "Le titre est: “LE Dernier\n"
+	.string "Le titre est: “Le dernier\n"
 	.string "{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_BirthOfTrend:
-	.string "Le titre est: “LA Naissance DE\n"
+	.string "Le titre est: “La naissance de\n"
 	.string "{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_SawTrendCoolestThing:

@@ -311,7 +311,7 @@ BattleFrontier_Lounge2_Text_PyramidKingGoldMons::
 	.string "Quand il est gonflé à bloc, il utilise\n"
 	.string "ces Pokémon:\p"
 	.string "Un Pokémon Glaciaire de type\n"
-	.string "Glace/Vol, un Pokémon Electrique\l"
+	.string "Glace/Vol, un Pokémon Électrique\l"
 	.string "de type Électrik/Vol et un Pokémon\l"
 	.string "Flamme de type Feu/Vol.$"
 
@@ -319,10 +319,10 @@ BattleFrontier_Lounge2_Text_DoubleBattleAdvice1::
 	.string "Oui, il y a plein d'endroits où faire des\n"
 	.string "Combats Duo.\p"
 	.string "Mais il vaut mieux commencer par les\n"
-	.string "Salles DE Combat DUO de la\l"
+	.string "Salles de Combat Duo de la\l"
 	.string "Tour de Combat!\p"
 	.string "C'est là que tu apprendras ce qu'est un\n"
-	.string "Combat DUO dans la Zone de Combat.$"
+	.string "Combat Duo dans la Zone de Combat.$"
 
 BattleFrontier_Lounge2_Text_DoubleBattleAdvice2::
 	.string "Fais bien attention à toi.\p"
@@ -342,7 +342,7 @@ BattleFrontier_Lounge2_Text_MultiBattleAdvice::
 
 BattleFrontier_Lounge2_Text_LinkMultiBattleAdvice::
 	.string "Si tu es avec un ami, dirige-toi vers\n"
-	.string "la Salle DE Combat Multi LINK.\p"
+	.string "la Salle de Combat Multi Link.\p"
 	.string "Si ton ami est fort, les adversaires\n"
 	.string "seront certainement de taille!$"
 

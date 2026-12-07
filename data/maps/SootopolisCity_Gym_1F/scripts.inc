@@ -301,7 +301,7 @@ SootopolisCity_Gym_1F_Text_GymStatue:
 
 SootopolisCity_Gym_1F_Text_GymStatueCertified:
 	.string "Arène Pokémon d'Atalanopolis\p"
-	.string "Nouveau Dresseur Reconnu PAR Juan:\n"
+	.string "Nouveau Dresseur Reconnu par Juan:\n"
 	.string "{PLAYER}$"
 
 SootopolisCity_Gym_1F_Text_JuanPreRematch:

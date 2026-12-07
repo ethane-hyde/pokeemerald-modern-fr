@@ -386,7 +386,7 @@ MauvilleCity_Gym_Text_GymStatue:
 
 MauvilleCity_Gym_Text_GymStatueCertified:
 	.string "Arène Pokémon de Lavandia\p"
-	.string "Nouveau Dresseur Reconnu PAR Voltère:\n"
+	.string "Nouveau Dresseur Reconnu par Voltère:\n"
 	.string "{PLAYER}$"
 
 MauvilleCity_Gym_Text_WattsonPreRematch:

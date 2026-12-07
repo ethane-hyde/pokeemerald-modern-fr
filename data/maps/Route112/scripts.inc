@@ -134,7 +134,7 @@ Route112_Text_NotEasyToGetBackToLavaridge:
 	.string "être facile de revenir à Vermilava.$"
 
 Route112_Text_MtChimneyCableCarSign:
-	.string "Telepherique DU Mont Chimnée\n"
+	.string "Téléphérique du Mont Chimnée\n"
 	.string "“{UP_ARROW} Avancez de quelques pas!”$"
 
 Route112_Text_MtChimneySign:

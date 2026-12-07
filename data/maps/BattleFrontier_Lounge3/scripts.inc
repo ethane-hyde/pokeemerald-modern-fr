@@ -334,35 +334,35 @@ BattleFrontier_Lounge3_Text_ThanksOffYouGo::
 	.string "C'est parti!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerSingle::
-	.string "Vite, les Salles DE Combat Solo\n"
+	.string "Vite, les Salles de Combat Solo\n"
 	.string "de la Tour de Combat t'attendent!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerDouble::
-	.string "Vite, les Salles DE Combat DUO\n"
+	.string "Vite, les Salles de Combat Duo\n"
 	.string "de la Tour de Combat t'attendent!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerMulti::
-	.string "Vite, les Salles DE Combat Multi\n"
+	.string "Vite, les Salles de Combat Multi\n"
 	.string "de la Tour de Combat t'attendent!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleDomeSingle::
-	.string "Vite, le Tournoi DE Combat Solo\n"
+	.string "Vite, le Tournoi de Combat Solo\n"
 	.string "du Dôme de Combat t'attend!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattleDomeDouble::
-	.string "Vite, le Tournoi DE Combat DUO\n"
+	.string "Vite, le Tournoi de Combat Duo\n"
 	.string "du Dôme de Combat t'attend!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
@@ -383,14 +383,14 @@ BattleFrontier_Lounge3_Text_GetToBattleFactoryDouble::
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePalaceSingle::
-	.string "Vite, les Halls DE Combat Solo\n"
+	.string "Vite, les Halls de Combat Solo\n"
 	.string "du Palace de Combat t'attendent!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"
 	.string "Notre avenir à tous les deux en dépend!$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePalaceDouble::
-	.string "Vite, les Halls DE Combat DUO\n"
+	.string "Vite, les Halls de Combat Duo\n"
 	.string "du Palace de Combat t'attendent!\p"
 	.string "Tu dois gagner!\n"
 	.string "Je compte sur toi!\l"

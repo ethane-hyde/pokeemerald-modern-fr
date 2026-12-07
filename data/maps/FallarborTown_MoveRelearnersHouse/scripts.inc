@@ -59,7 +59,7 @@ FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale::
 	end
 
 FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor:
-	.string "Je suis le Maître DES capacités.\p"
+	.string "Je suis le Maître des capacités.\p"
 	.string "Je connais absolument toutes les\n"
 	.string "attaques que les Pokémon peuvent\l"
 	.string "apprendre. Et je peux enseigner ces\l"

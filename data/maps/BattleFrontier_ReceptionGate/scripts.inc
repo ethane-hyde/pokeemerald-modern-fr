@@ -486,7 +486,7 @@ BattleFrontier_ReceptionGate_Text_RecordedBattleInfo:
 	.string "un combat contre un ou plusieurs amis.\p"
 	.string "Vous pouvez également enregistrer un\n"
 	.string "combat ayant eu lieu dans la Zone de\l"
-	.string "Combat, sauf au Reptile DE\l"
+	.string "Combat, sauf au Reptile de\l"
 	.string "Combat et dans la Pyramide de Combat.\p"
 	.string "Vous pouvez décider d'enregistrer ou\n"
 	.string "non à la fin du combat.$"

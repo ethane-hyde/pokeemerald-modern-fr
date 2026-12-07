@@ -1675,7 +1675,7 @@ PetalburgCity_Gym_Text_GymStatue:
 
 PetalburgCity_Gym_Text_GymStatueCertified:
 	.string "Arène Pokémon de Clémenti-Ville\p"
-	.string "Nouveau Dresseur Reconnu PAR Norman:\n"
+	.string "Nouveau Dresseur Reconnu par Norman:\n"
 	.string "{PLAYER}$"
 
 PetalburgCity_Gym_Text_NormanPreRematch:

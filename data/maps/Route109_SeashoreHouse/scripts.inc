@@ -109,7 +109,7 @@ Route109_SeashoreHouse_Text_SeashoreHouseIntro:
 Route109_SeashoreHouse_Text_ShowMeSomeHotMatches:
 	.string "Montre-moi de beaux combats!\p"
 	.string "Après tout, c'est pour ça que je dirige\n"
-	.string "la Maison DU Bord DE MER!$"
+	.string "la Maison du Bord de mer!$"
 
 Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles:
 	.string "Bravo, ça c'était du combat qui tue!\n"

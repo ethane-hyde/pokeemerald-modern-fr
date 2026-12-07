@@ -294,7 +294,7 @@ Route124_DivingTreasureHuntersHouse_EventScript_ShardTradeBoard::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_Greeting:
-	.string "Je suis le Chercheur DE Tresors!\p"
+	.string "Je suis le Chercheur de Trésors!\p"
 	.string "C'est moi, le type incroyable qui plonge\n"
 	.string "dans les profondeurs océaniques pour\l"
 	.string "y trouver des trésors.$"

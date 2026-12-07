@@ -430,7 +430,7 @@ DewfordTown_Gym_Text_GymStatue:
 
 DewfordTown_Gym_Text_GymStatueCertified:
 	.string "Arène Pokémon du Village Myokara\p"
-	.string "Nouveau Dresseur Reconnu PAR Bastien:\n"
+	.string "Nouveau Dresseur Reconnu par Bastien:\n"
 	.string "{PLAYER}$"
 
 DewfordTown_Gym_Text_BrawlyPreRematch:

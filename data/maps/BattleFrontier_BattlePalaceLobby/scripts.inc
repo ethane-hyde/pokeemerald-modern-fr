@@ -382,11 +382,11 @@ BattleFrontier_BattlePalaceLobby_Text_WelcomeForSingleBattle:
 	.string "Ici, nous mettons à l'épreuve\n"
 	.string "l'esprit des Dresseurs!\p"
 	.string "Je serai votre guide dans les\n"
-	.string "Halls DE Combat Solo.$"
+	.string "Halls de Combat Solo.$"
 
 BattleFrontier_BattlePalaceLobby_Text_TakeSingleBattleChallenge:
 	.string "Voulez-vous relever le défi d'un\n"
-	.string "Hall DE Combat Solo?$"
+	.string "Hall de Combat Solo?$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge:
 	.string "Au Palace de Combat, il y a plusieurs\n"
@@ -551,11 +551,11 @@ BattleFrontier_BattlePalaceLobby_Text_WelcomeForDoubleBattle:
 	.string "Ici, nous mettons à l'épreuve\n"
 	.string "l'esprit des Dresseurs!\p"
 	.string "Je prends les inscriptions pour les\n"
-	.string "Halls DE Combat DUO.$"
+	.string "Halls de Combat Duo.$"
 
 BattleFrontier_BattlePalaceLobby_Text_TakeDoubleBattleChallenge:
 	.string "Voulez-vous relever le défi d'un\n"
-	.string "Hall DE Combat DUO?$"
+	.string "Hall de Combat Duo?$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainDoubleBattleChallenge:
 	.string "Au Palace de Combat, il y a plusieurs\n"

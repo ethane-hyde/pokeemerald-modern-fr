@@ -1077,7 +1077,7 @@ RustboroCity_Text_WowYouHavePokemon:
 	.string "de place en place avec mes Pokémon.$"
 
 RustboroCity_Text_CatchRarePokemonIfIGoToSchool:
-	.string "Ecole DE Dresseurs Pokémon.\p"
+	.string "École de Dresseurs Pokémon.\p"
 	.string "Si j'allais dans cette école, je pourrais\n"
 	.string "facilement attraper des Pokémon rares?$"
 
@@ -1257,7 +1257,7 @@ RustboroCity_Text_CitySign:
 	.string "nature et de la science.”$"
 
 RustboroCity_Text_TrainersSchoolSign:
-	.string "Ecole DE Dresseurs Pokémon\p"
+	.string "École de Dresseurs Pokémon\p"
 	.string "“Ici, vous apprendrez tout sur\n"
 	.string "les Pokémon!”$"
 

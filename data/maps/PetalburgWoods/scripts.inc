@@ -607,7 +607,7 @@ PetalburgWoods_Text_IWasGoingToAmbushYou:
 	.string "Ras l'bol d'attendre! Alors me voilà!$"
 
 PetalburgWoods_Text_HandOverThosePapers:
-	.string "Toi! Le Chercheur DE Devon!\p"
+	.string "Toi! Le Chercheur de Devon!\p"
 	.string "Donne-moi ces papiers!$"
 
 PetalburgWoods_Text_YouHaveToHelpMe:
@@ -745,7 +745,7 @@ PetalburgWoods_Text_TrainerTipsExperience:
 PetalburgWoods_Text_TrainerTipsPP:
 	.string "Conseils aux Dresseurs\p"
 	.string "En plus des Points de Vie (PV), les\n"
-	.string "Pokémon ont des Points DE Pouvoir (PP)\l"
+	.string "Pokémon ont des Points de Pouvoir (PP)\l"
 	.string "pour utiliser les capacités au combat.\p"
 	.string "Si un Pokémon n'a plus de PP, il faut\n"
 	.string "l'emmener dans un Centre Pokémon.$"

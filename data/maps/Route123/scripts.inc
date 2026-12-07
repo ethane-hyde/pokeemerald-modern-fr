@@ -197,5 +197,5 @@ Route123_Text_RouteSignMtPyre:
 	.string "“Interdit aux malades du cœur.”$"
 
 Route123_Text_BerryMastersHouse:
-	.string "Maison DU Maître des Baies$"
+	.string "Maison du Maître des Baies$"
 

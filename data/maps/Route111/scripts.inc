@@ -656,7 +656,7 @@ Route111_Text_RouteSignMauville:
 
 Route111_Text_WinstrateHouseSign:
 	.string "“Dans la famille, nous ne faisons\n"
-	.string "qu'un!” Maison DE LA Famille Stratege$"
+	.string "qu'un!” Maison de la Famille Stratège$"
 
 Route111_Text_RouteSign112:
 	.string "Route 111\n"
@@ -671,12 +671,12 @@ Route111_Text_OldLadysRestStopSign:
 	.string "“Entrez et reposez vos vieux os.”$"
 
 Route111_Text_TrainerTipsSpAtkSpDef:
-	.string "Conseils AUX Dresseurs\p"
+	.string "Conseils aux Dresseurs\p"
 	.string "L'indication ATQ. SPE. reflète \n"
 	.string "la puissance d'un Pokémon.\l"
-	.string "Cela signifie “Attaque Speciale”.\p"
+	.string "Cela signifie “Attaque Spéciale”.\p"
 	.string "De même DEF. SPE. signifie “Défense\n"
-	.string "Speciale”.$"
+	.string "Spéciale”.$"
 
 Route111_Text_ShouldBeMirageTowerAroundHere:
 	.string "Il devrait y avoir une tour de sable\n"
@@ -727,7 +727,7 @@ Route111_Text_MauvilleUncleToldMeToTakeRockSmash:
 	.string "marchand de vélo de Lavandia.$"
 
 Route111_Text_TrainerHillSign:
-	.string "{RIGHT_ARROW} Entree DU Mont Dresseurs\p"
+	.string "{RIGHT_ARROW} Entrée du Mont Dresseurs\p"
 	.string "“Atteignez les hauteurs, vous les\n"
 	.string "Dresseurs sans peur!”$"
 

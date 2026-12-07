@@ -164,7 +164,7 @@ Route113_Text_TrainerTipsRegisterKeyItems:
 	.string "utiliser l'objet enregistré à votre gré.$"
 
 Route113_Text_GlassWorkshopSign:
-	.string "Atelier DU Verre\n"
+	.string "Atelier du Verre\n"
 	.string "“Ici, on transforme les cendres\l"
 	.string "volcaniques en objets en verre!”$"
 

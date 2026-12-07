@@ -1075,7 +1075,7 @@ Route104_Text_FlowerShopSellingSaplings:
 	.string "Fou, non?$"
 
 Route104_Text_MrBrineysCottage:
-	.string "Cottage DE M. Marco$"
+	.string "Cottage de M. Marco$"
 
 Route104_Text_RouteSignPetalburg:
 	.string "Route 104\n"

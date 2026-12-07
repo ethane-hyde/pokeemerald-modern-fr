@@ -656,8 +656,8 @@ DewfordTown_Text_GymSign:
 	.string "“Une vraie déferlante au combat.”$"
 
 DewfordTown_Text_HallSign:
-	.string "Centre Culturel DE Myokara\n"
-	.string "“Echange de tous types\l"
+	.string "Centre Culturel de Myokara\n"
+	.string "“Échange de tous types\l"
 	.string "d'informations!”$"
 
 Route104_Text_LandedInDewfordDeliverLetter:

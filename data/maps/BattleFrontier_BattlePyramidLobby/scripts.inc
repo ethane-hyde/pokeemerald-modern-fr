@@ -544,7 +544,7 @@ BattleFrontier_BattlePyramidLobby_Text_AwaitFutureChallenge:
 	.string "avec impatience.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid:
-	.string "Lors du Combat Quete, vous devez\n"
+	.string "Lors du Combat Quête, vous devez\n"
 	.string "explorer la Pyramide et essayer d'en\l"
 	.string "atteindre le sommet.\p"
 	.string "Chacun des sept niveaux de la Pyramide\n"
@@ -552,10 +552,10 @@ BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid:
 	.string "Dresseurs et de Pokémon sauvages.\p"
 	.string "Vous devez y entrer avec trois Pokémon\n"
 	.string "ne portant aucun objet.\p"
-	.string "On vous fournira un Sac DE Combat\n"
+	.string "On vous fournira un Sac de Combat\n"
 	.string "pour y mettre les objets.\p"
 	.string "Si vous échouez, vous perdez les objets\n"
-	.string "placés dans le Sac DE Combat.\p"
+	.string "placés dans le Sac de Combat.\p"
 	.string "Si vous voulez interrompre le défi,\n"
 	.string "sélectionnez “Repos”\l"
 	.string "et sauvegardez la partie.\p"

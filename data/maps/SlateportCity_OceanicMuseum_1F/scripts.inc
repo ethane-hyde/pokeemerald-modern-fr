@@ -338,7 +338,7 @@ SlateportCity_OceanicMuseum_1F_Text_BeachSandDisplay:
 	.string "et deviennent le sable des plages.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1:
-	.string "Devinette SUR LA MER 1\n"
+	.string "Devinette sur la mer 1\n"
 	.string "Pourquoi l'eau de mer est-elle bleue?\p"
 	.string "Les rayons de lumière sont composés\n"
 	.string "de nombreuses couleurs.\p"
@@ -348,7 +348,7 @@ SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1:
 	.string "réfléchis, rendant la mer bleue.$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2:
-	.string "Devinette SUR LA MER 2\n"
+	.string "Devinette sur la mer 2\n"
 	.string "Pourquoi l'eau de mer est-elle salée?\p"
 	.string "L'eau de mer contient du sel dissous\n"
 	.string "sous forme d'ions sodium et chlorure.\p"
@@ -358,7 +358,7 @@ SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2:
 	.string "rend la mer salée.$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact3:
-	.string "Devinette SUR LA MER 3\n"
+	.string "Devinette sur la mer 3\n"
 	.string "Quelle est la plus vaste? La mer\l"
 	.string "ou la terre?\p"
 	.string "La mer couvre environ 70% de la\n"

@@ -7,9 +7,12 @@ Aucune source unique ne couvre simultanément les dialogues vanilles de *Pokémo
 1. **`pokehacking-fr/pokeemeraude-expansion`** *(priorité 1 pour les données structurées modernes)* :
    - Noms officiels en **casse mixte moderne** des espèces (Gen 1–9), capacités, talents, objets (dont les Aromates), catégories Pokédex et descriptions Pokédex récentes.
    - Base de référence pour les noms de lieux Hoenn/Kanto/Sevii.
-2. **`simsor/pokeemerald-fr`** *(priorité 1 pour les dialogues et scripts vanilles d'Émeraude FR)* :
-   - Décompilation française de *Pokémon Version Émeraude* (3G).
-   - Utilisée pour l'import des **7 781 chaînes** vanilles `data/**/*.inc` et **4 364 chaînes** vanilles `src/` (avec remplacement mécanique `FLORA`/`BRICE` → `{RIVAL}` et modernisation `POKéMON` → `Pokémon` dans les chaînes UI/descriptions).
+2. **`kleeenexfeu/pokeemerald-french`** *(priorité 1 pour les dialogues, scripts et tables vanilles d'Émeraude FR)* :
+   - Décompilation complète de la ROM officielle *Pokémon Version Émeraude* (FR) — remplace `simsor/pokeemerald-fr` qui était incomplet (~4 400 dialogues restés en anglais).
+   - Utilisée pour l'import des dialogues vanilles `data/**/*.inc`, chaînes `src/`, noms de Dresseurs, Zone de Combat, Baies, décorations et Easy Chat, avec :
+     - rejet systématique de toute chaîne encore identique à l'anglais (`pret/pokeemerald`),
+     - remplacement mécanique `Flora`/`Brice` → `{RIVAL}`,
+     - normalisation systématique des MAJUSCULES 3G en **casse mixte moderne** via `tools/fr_translation/decapitalize_fr.py`.
    - Source des **23 badges de types / concours FR** pour la Phase 6 (`graphics/types/*.png`).
 3. **Traduction manuelle guidée par `STYLE_GUIDE.md` + `GLOSSARY.md`** *(pour tout le delta inédit de Modern Emerald)* :
    - Menus et modes (`tx_rac_menu.c`, `tx_rac_viewer.c`, `options_plus_menu.c`, `ui_stat_editor.c`, `sound_check_menu.c`),

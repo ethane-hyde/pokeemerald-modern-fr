@@ -47,6 +47,10 @@ CONTRAINTES TECHNIQUES
 # Validation globale (charmap, macros, buffers C, region_map_sections.json)
 python3 tools/fr_translation/validate_fr.py --strict
 
+# Audit de l'anglais restant et des MAJUSCULES 3G (sur tout le dépôt ou un fichier)
+python3 tools/fr_translation/validate_fr.py --audit-en --check-caps
+python3 tools/fr_translation/validate_fr.py --file src/strings.c --audit-en --fail-on-en --max-px 208
+
 # Contrôle de largeur en pixels (police normale GBA, boîte standard = 208 px)
 python3 tools/fr_translation/validate_fr.py --file src/strings.c --max-px 208
 

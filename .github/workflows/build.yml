@@ -1,27 +1,33 @@
-name: Build ROM
+name: Build Modern Emerald FR
 
 on:
   push:
-    branches: [ followers ]
+    branches: [ fr, master ]
   pull_request:
+    branches: [ fr, master ]
+  workflow_dispatch:
 
 jobs:
   build_rom:
-    name: Build ROM
-    runs-on: ubuntu-latest
+    name: Build ROM (make modern)
+    runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev
-      - name: Build & install agbcc
+          sudo apt-get install -y binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev
+          arm-none-eabi-gcc --version
+      - name: Validate French translation
+        if: hashFiles('tools/fr_translation/validate_fr.py') != ''
         run: |
-          cd ..
-          git clone --depth 1 https://github.com/pret/agbcc
-          cd agbcc
-          ./build.sh
-          ./install.sh ../pokeemerald
+          python3 tools/fr_translation/validate_fr.py --strict
       - name: Build ROM
         run: |
-          make modern
+          make modern -j$(nproc)
+      - name: Upload ROM artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: pokeemerald_modern_fr
+          path: pokeemerald_modern.gba
+          retention-days: 30

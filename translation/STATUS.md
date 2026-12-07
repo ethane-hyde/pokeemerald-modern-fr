@@ -20,7 +20,7 @@
 | **Phase 2 — Socle technique FR** | `GAME_LANGUAGE (LANGUAGE_FRENCH)`, fix `region_map_sections.json.txt`, `charmap.txt`, `validate_fr.py` (charmap + buffers + largeurs px + `--audit-en` + `--check-caps`), `decapitalize_fr.py`, dossier `translation/` | `terminé` |
 | **Phase 3 — Import vanille FR (casse mixte)** | Import complet depuis `kleeenexfeu/pokeemerald-french` (rejet de tout texte EN + normalisation casse mixte) : **7 679** dialogues `data/` (361 fichiers) + **4 059** chaînes `src/` (53 fichiers) + **1 485** noms (Dresseurs, Zone de Combat, Tente, Concours, Baies, Décorations) | `traduit, à valider en jeu` |
 | **Phase 4 — Données Pokémon FR** | Espèces (462), capacités (375 + desc.), talents (81 + desc.), natures (25), types (19), classes Dresseurs (Meneurs de Zone vérifiés VF), objets + desc., Pokédex (435), carte Hoenn + 4 lieux ME | `traduit, à valider en jeu` |
-| **Phase 5 — Delta inédit Modern Emerald** | Chaînes inédites/modifiées `src/` (Lots 1 à 3) + **592** labels restants `data/` (Lot 4, mesurés par `--audit-en`) | `à traduire` |
+| **Phase 5 — Delta inédit Modern Emerald** | Chaînes inédites/modifiées `src/` (Lots 1 à 3) + **591** labels restants `data/` (Lot 4, mesurés par `--audit-en`) | `à traduire` (Lot 2 traduit, à valider en jeu) |
 | **Phase 6 — Graphismes & Playtest** | 23 badges types/concours FR + badge `FÉE`, écran titre, compilation finale, playtest mGBA & patch `.bps` (Lot 5) | `à traduire` |
 
 ---
@@ -28,8 +28,8 @@
 ## Contrôle qualité automatique actuel (`validate_fr.py`)
 
 - **Charmap, macros & buffers C (`--strict`)** : **0 erreur**
-- **Incohérences MAJUSCULES 3G dans les dialogues FR importés (`--check-caps`)** : **0 occurrence** *(les 198 occurrences restantes proviennent uniquement des menus EN non encore traduits des Lots 1–2)*
-- **Chaînes anglaises restantes détectées (`--audit-en`)** : **892** multi-mots (`300` dans `src/`, `592` dans `data/`, hors fichiers ignorés)
+- **Incohérences MAJUSCULES 3G (`--check-caps`)** : **19 occurrences** restantes, toutes dans des fichiers du Lot 1 (`pokemon.c`, `strings.c`, `wonder_trade.c`, `dodrio_berry_picking.c`) et du Lot 4 (`follower.inc`) ; **0** dans les menus du Lot 2
+- **Chaînes anglaises restantes détectées (`--audit-en`)** : **747** multi-mots (`156` dans `src/`, `591` dans `data/`, hors fichiers ignorés) — plafond CI abaissé à `--max-en 747` après le Lot 2
 
 ---
 
@@ -91,9 +91,12 @@
 
 | Fichier | Chaînes totales du fichier | Statut |
 |---|---:|---|
-| `src/options_plus_menu.c` | 145 | `à traduire` |
-| `src/tx_rac_menu.c` | 303 | `à traduire` |
-| `src/tx_rac_viewer.c` | 151 | `à traduire` |
+| `src/options_plus_menu.c` | 145 | `traduit, à valider en jeu` |
+| `src/tx_rac_menu.c` | 303 | `traduit, à valider en jeu` |
+| `src/tx_rac_viewer.c` | 151 | `traduit, à valider en jeu` |
+| `src/strings.c` (bloc options, bloc `gText_Option*` / `gText_TextSpeed*`) | 20 chaînes `gText_*` affichées dans le menu Options (vitesse du texte, Oui/Non, Choix/Défini, Facile/Difficile…) | `traduit, à valider en jeu` (le reste de `strings.c` reste dans le Lot 1) |
+
+Points à vérifier en priorité sur mGBA (colonnes de choix les plus serrées) : `Facile / Normal / Diff.` (Options › Difficulté et Nuzlocke), `Classique / Moderne` (Mode de jeu), `Cimetière / Libérer` (Nuzlocke › K.O.), `Progr. / Diff. / Extr.` (EV Dresseurs), et la police RFVF sur les descriptions de 197–200 px. Abréviations retenues : voir [GLOSSARY.md §6](GLOSSARY.md).
 
 ### Lot 3 — Pokémon suiveurs (`src/`)
 
@@ -102,7 +105,7 @@
 | `src/data/text/follower_messages.h` | 138 | `à traduire` |
 | `src/follower_helper.c` | 48 | `à traduire` |
 
-### Lot 4 — Dialogues et scripts restants (`data/`, 592 labels mesurés par `--audit-en`)
+### Lot 4 — Dialogues et scripts restants (`data/`, 591 labels mesurés par `--audit-en`)
 
 Principaux fichiers concernés :
 

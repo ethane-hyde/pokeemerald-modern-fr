@@ -326,25 +326,25 @@ struct // MENU_SOUND
 };
 
 // Menu left side option names text
-static const u8 sText_OptionTypeEffective[]       = _("STAB/EFFECTIVE");
-static const u8 sText_OptionFishing[]             = _("EASIER FISHING");
-static const u8 sText_OptionFastIntro[]           = _("FAST INTRO");
-static const u8 sText_OptionLargeFollower[]       = _("BIG FOLLOWERS");
-static const u8 sText_OptionFastBattles[]         = _("SKIP DELAYS");
-static const u8 sText_OptionBattleSpeed[]         = _("BATTLE SPEED");
-static const u8 sText_OptionEvenFasterJoy[]       = _("EVEN FASTER JOY");
-static const u8 sText_OptionSkipIntro[]           = _("SKIP INTRO");
-static const u8 sText_OptionLR_Run[]              = _("RUN PROMPT");
-static const u8 sText_OptionBallPrompt[]          = _("BALL PROMPT");
-static const u8 sText_OptionUnitType[]            = _("UNIT SYSTEM");
-static const u8 sText_OptionNewBackgrounds[]      = _("BATTLE TERRAIN");
-static const u8 sText_OptionRunType[]             = _("QUICK RUN");
-static const u8 sText_AutorunEnable_Surf[]        = _("AUTORUN (SURF)");
-static const u8 sText_AutorunEnable_Dive[]        = _("AUTORUN (DIVE)");
-static const u8 sText_SurfSprites[]               = _("SURF SPRITES");
-static const u8 sText_BrighterNights[]            = _("BRIGHT NIGHTS");
-static const u8 sText_FontType[]                  = _("FONT TYPE");
-static const u8 sText_OverworldSpeed[]            = _("OW SPEED");
+static const u8 sText_OptionTypeEffective[]       = _("STAB/Efficacité");
+static const u8 sText_OptionFishing[]             = _("Pêche facile");
+static const u8 sText_OptionFastIntro[]           = _("Intro rapide");
+static const u8 sText_OptionLargeFollower[]       = _("Grands suiveurs");
+static const u8 sText_OptionFastBattles[]         = _("Sauter pauses");
+static const u8 sText_OptionBattleSpeed[]         = _("Vit. combat");
+static const u8 sText_OptionEvenFasterJoy[]       = _("Joëlle express");
+static const u8 sText_OptionSkipIntro[]           = _("Passer l'intro");
+static const u8 sText_OptionLR_Run[]              = _("Info fuite");
+static const u8 sText_OptionBallPrompt[]          = _("Raccourci Ball");
+static const u8 sText_OptionUnitType[]            = _("Unités");
+static const u8 sText_OptionNewBackgrounds[]      = _("Décors combat");
+static const u8 sText_OptionRunType[]             = _("Fuite rapide");
+static const u8 sText_AutorunEnable_Surf[]        = _("Course auto Surf");
+static const u8 sText_AutorunEnable_Dive[]        = _("C. auto Plongée");
+static const u8 sText_SurfSprites[]               = _("Sprite Surf");
+static const u8 sText_BrighterNights[]            = _("Nuits claires");
+static const u8 sText_FontType[]                  = _("Police");
+static const u8 sText_OverworldSpeed[]            = _("Vit. exploration");
 static const u8 *const sOptionMenuItemsNamesMain[MENUITEM_MAIN_COUNT] =
 {
     [MENUITEM_MAIN_TEXTSPEED]           = gText_TextSpeed,
@@ -367,8 +367,8 @@ static const u8 *const sOptionMenuItemsNamesMain[MENUITEM_MAIN_COUNT] =
     [MENUITEM_MAIN_OVERWORLD_SPEED]     = sText_OverworldSpeed,
 };
 
-static const u8 sText_CursorMemory[]              = _("CURSOR MEMORY");
-static const u8 sText_OptionDoubleBattles[]       = _("DOUBLE BATTLES");
+static const u8 sText_CursorMemory[]              = _("Mémo. curseur");
+static const u8 sText_OptionDoubleBattles[]       = _("Combats Duo");
 static const u8 *const sOptionMenuItemsNamesCustom[MENUITEM_BATTLE_COUNT] =
 {
     [MENUITEM_BATTLE_BATTLESTYLE]      = gText_BattleStyle,
@@ -386,13 +386,13 @@ static const u8 *const sOptionMenuItemsNamesCustom[MENUITEM_BATTLE_COUNT] =
     [MENUITEM_BATTLE_CURSOR_MEMORY]    = sText_CursorMemory,
 };
 
-static const u8 sText_OptionMusic[]                  = _("MUSIC");
-static const u8 sText_OptionSurfMusic[]              = _("SURF MUSIC");
-static const u8 sText_OptionBikeMusic[]              = _("BIKE MUSIC");
-static const u8 sText_OptionWildMonMusic[]           = _("WILD MUSIC");
-static const u8 sText_OptionTrainerBattleMusic[]     = _("TRAINER MUSIC");
-static const u8 sText_OptionFrontierTrainerBattleMusic[]     = _("FRONTIER MUSIC");
-static const u8 sText_OptionSoundEffects[]           = _("SOUND EFFECTS");
+static const u8 sText_OptionMusic[]                  = _("Musique");
+static const u8 sText_OptionSurfMusic[]              = _("Musique Surf");
+static const u8 sText_OptionBikeMusic[]              = _("Musique Vélo");
+static const u8 sText_OptionWildMonMusic[]           = _("Musique sauvage");
+static const u8 sText_OptionTrainerBattleMusic[]     = _("Musique Dresseur");
+static const u8 sText_OptionFrontierTrainerBattleMusic[]     = _("Musique Zone");
+static const u8 sText_OptionSoundEffects[]           = _("Effets sonores");
 static const u8 *const sOptionMenuItemsNamesSound[MENUITEM_SOUND_COUNT] =
 {
     [MENUITEM_SOUND_SOUND]                           = gText_Sound,
@@ -479,47 +479,47 @@ static bool8 CheckConditions(int selection)
 
 // Descriptions
 static const u8 sText_Empty[]                   = _("");
-static const u8 sText_Desc_Save[]               = _("Save your settings.");
-static const u8 sText_Desc_TextSpeed[]          = _("Choose one of the four text-display\nspeeds.");
-static const u8 sText_Desc_Font_Em[]            = _("{COLOR 9}{COLOR 10}Emerald{COLOR 2} font type. Exit the Options\nMenu to properly apply the option.");
-static const u8 sText_Desc_Font_FRLG[]          = _("{COLOR 7}{COLOR 8}FR{COLOR 9}{COLOR 10}LG{COLOR 2} font type. Exit the Options Menu\nto properly apply the option.");
-static const u8 sText_Desc_BattleScene_On[]     = _("Show the Pokémon animations\nand attack animations.");
-static const u8 sText_Desc_BattleScene_Off[]    = _("Skip the Pokémon animations\nand attack animations.");
-static const u8 sText_Desc_Difficulty_Easy[]    = _("Change the difficulty to Easy.\nEverything is easier.");
-static const u8 sText_Desc_Difficulty_Normal[]  = _("Change the difficulty to Normal.\nVanilla experience.");
-static const u8 sText_Desc_Difficulty_Hard[]    = _("Change the difficulty to Hard.\nIncludes extra challenges.");
-static const u8 sText_Desc_BattleStyle_Shift[]  = _("Get the option to switch your\nPokémon after the enemies faints.");
-static const u8 sText_Desc_BattleStyle_Set[]    = _("No free switch after fainting the\nenemies Pokémon.");
-static const u8 sText_Desc_ButtonMode[]         = _("All buttons work as normal.");
-static const u8 sText_Desc_ButtonMode_LR[]      = _("On some screens the L and R buttons\nact as left and right.");
-static const u8 sText_Desc_ButtonMode_LA[]      = _("The L button acts as another A\nbutton for one-handed play.");
-static const u8 sText_Desc_FrameType[]          = _("Choose the frame surrounding the\nwindows. Frames 21-29 are from {COLOR 7}{COLOR 8}FR{COLOR 9}{COLOR 10}LG{COLOR 2}.");
-static const u8 sText_Desc_FollowerOn[]            = _("Let the first Pokémon in your\nparty follow you.");
-static const u8 sText_Desc_FollowerOff[]           = _("Walk alone.");
-static const u8 sText_Desc_FollowerLargeOn[]       = _("Enable large {PKMN} followers.\n{COLOR 7}{COLOR 8}Can cause graphical issues.");
-static const u8 sText_Desc_FollowerLargeOff[]      = _("Disable large {PKMN} followers.\nRecommended.");
-static const u8 sText_Desc_AutorunOn[]             = _("Run without pressing B.");
-static const u8 sText_Desc_AutorunOff[]            = _("Press and hold B to run.");
-static const u8 sText_Desc_AutorunSurfOn[]         = _("Surf faster without pressing B.");
-static const u8 sText_Desc_AutorunSurfOff[]        = _("Press and hold B to surf faster.");
-static const u8 sText_Desc_AutorunDiveOn[]         = _("Surf underwater faster\nwithout pressing B.");
-static const u8 sText_Desc_AutorunDiveOff[]        = _("Press and hold B to surf\nunderwater faster.");
-static const u8 sText_Desc_FishingOn[]             = _("Automatically reel while fishing.");
-static const u8 sText_Desc_FishingOff[]            = _("Manually reel while fishing.\nFish like you always fished!");
-static const u8 sText_Desc_EvenFasterJoyOn[]       = _("Nurse Joy heals you extremely fast.\nFor those who cannot wait.");
-static const u8 sText_Desc_EvenFasterJoyOff[]      = _("Nurse Joy heals you fast, but\nwith the usual animation.");
-static const u8 sText_Desc_SkipIntroOn[]           = _("Skips the intro and the title screen.\nAlso applies to soft-resets.");
-static const u8 sText_Desc_SkipIntroOff[]          = _("Shows the game's introduction and\nthe title screen.");
-static const u8 sText_Desc_OverworldCallsOn[]      = _("Trainers will be able to call you,\noffering rematches and info.");
-static const u8 sText_Desc_OverworldCallsOff[]     = _("You will not receive calls.\nSpecial events will still occur.");
-static const u8 sText_Desc_Units_Imperial[]        = _("Display Berry and Pokémon weight\nand size in pounds and inches.");
-static const u8 sText_Desc_Units_Metric[]          = _("Display Berry and Pokémon weight\nand size in kilograms and meters.");
-static const u8 sText_Desc_SurfOverworldDynamic[]       = _("Use the Pokémon's sprite when\nsurfing.");
-static const u8 sText_Desc_SurfOverworldOriginal[]      = _("Use the original generic sprite when\nsurfing.");
-static const u8 sText_Desc_BrighterNightsOn[]           = _("Night shading is less dark.\nEasier to see at night.");
-static const u8 sText_Desc_BrighterNightsOff[]          = _("Night shading at full darkness.\nOriginal intensity.");
-static const u8 sText_Desc_OWSpeed_x1[]                 = _("Normal overworld speed.");
-static const u8 sText_Desc_OWSpeed_x2[]                 = _("Similar to an emulator speed-up.\nCan affect performance.");
+static const u8 sText_Desc_Save[]               = _("Sauvegarder vos réglages.");
+static const u8 sText_Desc_TextSpeed[]          = _("Choisissez l'une des quatre vitesses\nd'affichage du texte.");
+static const u8 sText_Desc_Font_Em[]            = _("Police {COLOR 9}{COLOR 10}Émeraude{COLOR 2}. Quittez le menu\nOptions pour appliquer le changement.");
+static const u8 sText_Desc_Font_FRLG[]          = _("Police {COLOR 7}{COLOR 8}RF{COLOR 9}{COLOR 10}VF{COLOR 2}. Quittez le menu\nOptions pour appliquer le changement.");
+static const u8 sText_Desc_BattleScene_On[]     = _("Affiche les animations des Pokémon\net des capacités.");
+static const u8 sText_Desc_BattleScene_Off[]    = _("Passe les animations des Pokémon\net des capacités.");
+static const u8 sText_Desc_Difficulty_Easy[]    = _("Passe la difficulté en Facile.\nTout est plus simple.");
+static const u8 sText_Desc_Difficulty_Normal[]  = _("Passe la difficulté en Normal.\nExpérience d'origine.");
+static const u8 sText_Desc_Difficulty_Hard[]    = _("Passe la difficulté en Difficile.\nInclut des défis en plus.");
+static const u8 sText_Desc_BattleStyle_Shift[]  = _("Permet de changer de Pokémon quand\nun ennemi est K.O.");
+static const u8 sText_Desc_BattleStyle_Set[]    = _("Pas de changement gratuit quand\nun Pokémon ennemi est K.O.");
+static const u8 sText_Desc_ButtonMode[]         = _("Tous les boutons fonctionnent\nnormalement.");
+static const u8 sText_Desc_ButtonMode_LR[]      = _("Sur certains écrans, L et R servent\nde gauche et droite.");
+static const u8 sText_Desc_ButtonMode_LA[]      = _("Le bouton L sert de bouton A pour\njouer d'une seule main.");
+static const u8 sText_Desc_FrameType[]          = _("Choisissez le cadre des fenêtres.\nLes cadres 21 à 29 viennent de {COLOR 7}{COLOR 8}RF{COLOR 9}{COLOR 10}VF{COLOR 2}.");
+static const u8 sText_Desc_FollowerOn[]            = _("Le premier Pokémon de votre équipe\nvous suit.");
+static const u8 sText_Desc_FollowerOff[]           = _("Marcher seul.");
+static const u8 sText_Desc_FollowerLargeOn[]       = _("Active les grands {PKMN} suiveurs.\n{COLOR 7}{COLOR 8}Peut causer des bugs graphiques.");
+static const u8 sText_Desc_FollowerLargeOff[]      = _("Désactive les grands {PKMN} suiveurs.\nRecommandé.");
+static const u8 sText_Desc_AutorunOn[]             = _("Courir sans appuyer sur B.");
+static const u8 sText_Desc_AutorunOff[]            = _("Maintenez B pour courir.");
+static const u8 sText_Desc_AutorunSurfOn[]         = _("Surfer plus vite sans appuyer sur B.");
+static const u8 sText_Desc_AutorunSurfOff[]        = _("Maintenez B pour surfer plus vite.");
+static const u8 sText_Desc_AutorunDiveOn[]         = _("Nager plus vite sous l'eau\nsans appuyer sur B.");
+static const u8 sText_Desc_AutorunDiveOff[]        = _("Maintenez B pour nager plus vite\nsous l'eau.");
+static const u8 sText_Desc_FishingOn[]             = _("Moulinet auto pendant la pêche.");
+static const u8 sText_Desc_FishingOff[]            = _("Moulinet manuel pendant la pêche.\nPêchez comme avant!");
+static const u8 sText_Desc_EvenFasterJoyOn[]       = _("Joëlle vous soigne ultra vite.\nPour les plus impatients.");
+static const u8 sText_Desc_EvenFasterJoyOff[]      = _("Joëlle vous soigne vite, mais avec\nl'animation habituelle.");
+static const u8 sText_Desc_SkipIntroOn[]           = _("Passe l'intro et l'écran titre.\nS'applique aussi aux soft resets.");
+static const u8 sText_Desc_SkipIntroOff[]          = _("Affiche l'introduction du jeu et\nl'écran titre.");
+static const u8 sText_Desc_OverworldCallsOn[]      = _("Les Dresseurs pourront vous appeler\npour des revanches et des infos.");
+static const u8 sText_Desc_OverworldCallsOff[]     = _("Vous ne recevrez pas d'appels.\nLes événements spéciaux ont lieu.");
+static const u8 sText_Desc_Units_Imperial[]        = _("Affiche le poids et la taille des Baies\net des Pokémon en livres et pouces.");
+static const u8 sText_Desc_Units_Metric[]          = _("Affiche le poids et la taille des Baies\net des Pokémon en kilos et mètres.");
+static const u8 sText_Desc_SurfOverworldDynamic[]       = _("Affiche le sprite du Pokémon\nqui surfe.");
+static const u8 sText_Desc_SurfOverworldOriginal[]      = _("Affiche le sprite générique d'origine\nen surfant.");
+static const u8 sText_Desc_BrighterNightsOn[]           = _("Les nuits sont moins sombres.\nOn y voit mieux la nuit.");
+static const u8 sText_Desc_BrighterNightsOff[]          = _("Les nuits sont totalement sombres.\nIntensité d'origine.");
+static const u8 sText_Desc_OWSpeed_x1[]                 = _("Vitesse d'exploration normale.");
+static const u8 sText_Desc_OWSpeed_x2[]                 = _("Comme l'accélération d'un émulateur.\nPeut affecter les performances.");
 static const u8 *const sOptionMenuItemDescriptionsMain[MENUITEM_MAIN_COUNT][3] =
 {
     [MENUITEM_MAIN_TEXTSPEED]         = {sText_Desc_TextSpeed,            sText_Empty,                     sText_Empty},
@@ -543,30 +543,30 @@ static const u8 *const sOptionMenuItemDescriptionsMain[MENUITEM_MAIN_COUNT][3] =
 };
 
 // Custom {PKMN}
-static const u8 sText_Desc_StyleOn[]               = _("Physical and Special Moves\nare Move specific.");
-static const u8 sText_Desc_StyleOff[]              = _("Physical and Special Moves\ndepend on the Pokémon Type.");
-static const u8 sText_Desc_TypeEffectiveOn[]       = _("Show effectiveness and STAB ({COLOR 3}{COLOR 4}Same\n{COLOR 3}{COLOR 4}Type Attack Bonus{COLOR 2}) in battles.");
-static const u8 sText_Desc_TypeEffectiveOff[]      = _("Type effectiveness and STAB\nwon't be shown in battles.");
-static const u8 sText_Desc_FastIntroOn[]           = _("Skip the sliding animation\nand enter battles faster.");
-static const u8 sText_Desc_FastIntroOff[]          = _("Battles load at the usual speed.");
-static const u8 sText_Desc_SkipDelay_On[]          = _("Skips all delays in battles, which\nmakes them faster.");
-static const u8 sText_Desc_SkipDelay_Off[]         = _("Manual delay skipping. You can\npress A or B to skip delays.");
-static const u8 sText_Desc_BattleSpeedOn[]         = _("Battle animations play at\nnormal speed.");
-static const u8 sText_Desc_BattleSpeedOff[]        = _("Doubles the speed of HP bars, EXP,\nanims, faints, and switches.");
-static const u8 sText_Desc_Run_Type_Off[]          = _("No quick running from battles.");
-static const u8 sText_Desc_Run_Type_LR[]           = _("Hold {L_BUTTON}+{R_BUTTON}, then {A_BUTTON} to run from\nbattles before they start.");
-static const u8 sText_Desc_Run_Type_B[]            = _("Press {B_BUTTON} to move the cursor to the Run\noption after the battle started.");
-static const u8 sText_Desc_Run_Type_B_2[]          = _("Hold {B_BUTTON} to run from battles before\nthey start.");
-static const u8 sText_Desc_LR_Run_On[]             = _("Enables a prompt to show that you\ncan run away from battles.");
-static const u8 sText_Desc_LR_Run_Off[]            = _("Disables said prompt to flee.\nButton combo still works.");
-static const u8 sText_Desc_Ball_Prompt_On[]        = _("Press {R_BUTTON} in battle to use Pokeballs.\nHold {L_BUTTON}/{R_BUTTON} to swap Pokéballs.");
-static const u8 sText_Desc_Ball_Prompt_Off[]       = _("Disables the prompt to use\nPokéballs quickly.");
-static const u8 sText_Desc_NewBackgrounds_Old[]    = _("Original battle terrain backgrounds.");
-static const u8 sText_Desc_NewBackgrounds_New[]    = _("Modernized battle terrain\nbackgrounds, similar to Gen IV.");
-static const u8 sText_Desc_CursorMemoryOn[]        = _("The cursor in battle remembers\nthe {PKMN}'s last target.");
-static const u8 sText_Desc_CursorMemoryOff[]       = _("The cursor in battle does not\nremember the last target.");
-static const u8 sText_Desc_DoubleBattles_Old[]     = _("Immediate switch-ins. Spread moves\ndeal 50% damage. Gen III default.");
-static const u8 sText_Desc_DoubleBattles_Modern[]  = _("{COLOR 7}{COLOR 8}BETA!{COLOR 2} Slots stay empty until the turn\nends. Spread damage is 75%. Gen IV+.");
+static const u8 sText_Desc_StyleOn[]               = _("Physique ou Spécial dépend de\nla capacité.");
+static const u8 sText_Desc_StyleOff[]              = _("Physique ou Spécial dépend du\ntype de la capacité.");
+static const u8 sText_Desc_TypeEffectiveOn[]       = _("Affiche l'efficacité et le STAB ({COLOR 3}{COLOR 4}bonus\n{COLOR 3}{COLOR 4}de même type{COLOR 2}) en combat.");
+static const u8 sText_Desc_TypeEffectiveOff[]      = _("L'efficacité et le STAB ne sont\npas affichés en combat.");
+static const u8 sText_Desc_FastIntroOn[]           = _("Passe l'animation de glissement\net lance les combats plus vite.");
+static const u8 sText_Desc_FastIntroOff[]          = _("Les combats se lancent à vitesse\nnormale.");
+static const u8 sText_Desc_SkipDelay_On[]          = _("Supprime toutes les pauses en combat\npour l'accélérer.");
+static const u8 sText_Desc_SkipDelay_Off[]         = _("Pauses manuelles. Appuyez sur A ou B\npour passer les pauses.");
+static const u8 sText_Desc_BattleSpeedOn[]         = _("Les animations de combat sont\nà vitesse normale.");
+static const u8 sText_Desc_BattleSpeedOff[]        = _("Double la vitesse des PV, de l'Exp.,\nanims, K.O. et changements.");
+static const u8 sText_Desc_Run_Type_Off[]          = _("Pas de fuite rapide en combat.");
+static const u8 sText_Desc_Run_Type_LR[]           = _("Maintenez {L_BUTTON}+{R_BUTTON}, puis {A_BUTTON} pour fuir\nles combats avant qu'ils commencent.");
+static const u8 sText_Desc_Run_Type_B[]            = _("Appuyez sur {B_BUTTON} pour placer le curseur\nsur Fuite une fois le combat lancé.");
+static const u8 sText_Desc_Run_Type_B_2[]          = _("Maintenez {B_BUTTON} pour fuir les combats\navant qu'ils commencent.");
+static const u8 sText_Desc_LR_Run_On[]             = _("Affiche un message indiquant que\nvous pouvez fuir le combat.");
+static const u8 sText_Desc_LR_Run_Off[]            = _("Masque ce message de fuite.\nLa combinaison reste active.");
+static const u8 sText_Desc_Ball_Prompt_On[]        = _("{R_BUTTON} en combat pour lancer une Ball.\nMaintenez {L_BUTTON}/{R_BUTTON} pour changer de Ball.");
+static const u8 sText_Desc_Ball_Prompt_Off[]       = _("Désactive le raccourci pour lancer\nune Poké Ball.");
+static const u8 sText_Desc_NewBackgrounds_Old[]    = _("Décors de combat d'origine.");
+static const u8 sText_Desc_NewBackgrounds_New[]    = _("Décors de combat modernisés,\nproches de la 4e génération.");
+static const u8 sText_Desc_CursorMemoryOn[]        = _("Le curseur de combat retient la\ndernière cible du {PKMN}.");
+static const u8 sText_Desc_CursorMemoryOff[]       = _("Le curseur de combat ne retient pas\nla dernière cible.");
+static const u8 sText_Desc_DoubleBattles_Old[]     = _("Remplacement immédiat. Les attaques\nde zone font 50% de dégâts. Gen III.");
+static const u8 sText_Desc_DoubleBattles_Modern[]  = _("{COLOR 7}{COLOR 8}Bêta!{COLOR 2} Place vide jusqu'à la fin du\ntour. Dégâts de zone: 75%. Gen IV+.");
 static const u8 *const sOptionMenuItemDescriptionsCustom[MENUITEM_BATTLE_COUNT][4] =
 {
     [MENUITEM_BATTLE_BATTLESCENE]         = {sText_Desc_BattleScene_On,           sText_Desc_BattleScene_Off,        sText_Empty},
@@ -584,24 +584,24 @@ static const u8 *const sOptionMenuItemDescriptionsCustom[MENUITEM_BATTLE_COUNT][
     [MENUITEM_BATTLE_CURSOR_MEMORY]       = {sText_Desc_CursorMemoryOn,           sText_Desc_CursorMemoryOff},
 };
 
-static const u8 sText_Desc_SoundMono[]                       = _("Sound is the same in all speakers.\nRecommended for original hardware.");
-static const u8 sText_Desc_SoundStereo[]                     = _("Play the left and right audio channel\nseperatly. Great with headphones.");
-static const u8 sText_Desc_Music_On[]                        = _("Enables music playback.\nChange maps to take effect.");
-static const u8 sText_Desc_Music_Off[]                       = _("Disables music playback.\nChange maps to take effect.");
-static const u8 sText_Desc_BikeMusicOn[]                     = _("Enables Bike music.");
-static const u8 sText_Desc_BikeMusicOff[]                    = _("Disables Bike music.");
-static const u8 sText_Desc_SurfMusicOn[]                     = _("Enables Surf music.");
-static const u8 sText_Desc_SurfMusicOff[]                    = _("Disables Surf music.");
-static const u8 sText_Desc_WildMonMusic_Hoenn[]              = _("Default music from Hoenn.");
-static const u8 sText_Desc_WildMonMusic_Kanto_Old[]          = _("Music from {COLOR 7}{COLOR 8}Fire Red{COLOR 2} and {COLOR 9}{COLOR 10}Leaf Green{COLOR 2}.");
-static const u8 sText_Desc_WildMonMusic_Sinnoh[]             = _("Music from Diamond, Pearl and\nPlatinum.");
-static const u8 sText_Desc_WildMonMusic_Johto[]              = _("Music from {COLOR 5}{COLOR 6}Heart Gold{COLOR 2} and {COLOR 3}{COLOR 4}Soul Silver{COLOR 2},\nbut from Johto.");
-static const u8 sText_Desc_WildMonMusic_Kanto_New[]          = _("Music from {COLOR 5}{COLOR 6}Heart Gold{COLOR 2} and {COLOR 3}{COLOR 4}Soul Silver{COLOR 2},\nbut from Kanto.");
-static const u8 sText_Desc_WildMonMusic_Random[]             = _("Randomizes music from all available\ngames.");
-static const u8 sText_Desc_SoundEffects_Gen3[]               = _("Default sound effects from Gen III.");
-static const u8 sText_Desc_SoundEffects_DP[]                 = _("Sound effects from Diamond, Pearl\nand Platinum.");
-static const u8 sText_Desc_SoundEffects_HGSS[]               = _("Sound effects from {COLOR 5}{COLOR 6}Heart Gold{COLOR 2} and\n{COLOR 3}{COLOR 4}Soul Silver{COLOR 2}.");
-static const u8 sText_Desc_WildMonMusic_BW[]                 = _("Music from Black and White.");
+static const u8 sText_Desc_SoundMono[]                       = _("Même son sur tous les haut-parleurs.\nRecommandé sur console d'origine.");
+static const u8 sText_Desc_SoundStereo[]                     = _("Canaux gauche et droit séparés.\nIdéal avec un casque.");
+static const u8 sText_Desc_Music_On[]                        = _("Active la musique. Changez de\ncarte pour appliquer.");
+static const u8 sText_Desc_Music_Off[]                       = _("Désactive la musique. Changez de\ncarte pour appliquer.");
+static const u8 sText_Desc_BikeMusicOn[]                     = _("Active la musique du Vélo.");
+static const u8 sText_Desc_BikeMusicOff[]                    = _("Désactive la musique du Vélo.");
+static const u8 sText_Desc_SurfMusicOn[]                     = _("Active la musique du Surf.");
+static const u8 sText_Desc_SurfMusicOff[]                    = _("Désactive la musique du Surf.");
+static const u8 sText_Desc_WildMonMusic_Hoenn[]              = _("Musique par défaut de Hoenn.");
+static const u8 sText_Desc_WildMonMusic_Kanto_Old[]          = _("Musique de {COLOR 7}{COLOR 8}Rouge Feu{COLOR 2} et {COLOR 9}{COLOR 10}Vert Feuille{COLOR 2}.");
+static const u8 sText_Desc_WildMonMusic_Sinnoh[]             = _("Musique de Diamant, Perle et\nPlatine.");
+static const u8 sText_Desc_WildMonMusic_Johto[]              = _("Musique de {COLOR 5}{COLOR 6}HeartGold{COLOR 2} et {COLOR 3}{COLOR 4}SoulSilver{COLOR 2},\nversion Johto.");
+static const u8 sText_Desc_WildMonMusic_Kanto_New[]          = _("Musique de {COLOR 5}{COLOR 6}HeartGold{COLOR 2} et {COLOR 3}{COLOR 4}SoulSilver{COLOR 2},\nversion Kanto.");
+static const u8 sText_Desc_WildMonMusic_Random[]             = _("Musique aléatoire parmi tous les\njeux disponibles.");
+static const u8 sText_Desc_SoundEffects_Gen3[]               = _("Effets sonores par défaut (Gen III).");
+static const u8 sText_Desc_SoundEffects_DP[]                 = _("Effets sonores de Diamant, Perle\net Platine.");
+static const u8 sText_Desc_SoundEffects_HGSS[]               = _("Effets sonores de {COLOR 5}{COLOR 6}HeartGold{COLOR 2} et\n{COLOR 3}{COLOR 4}SoulSilver{COLOR 2}.");
+static const u8 sText_Desc_WildMonMusic_BW[]                 = _("Musique de Noir et Blanc.");
 
 static const u8 *const sOptionMenuItemDescriptionsSound[MENUITEM_SOUND_COUNT][7] =
 {
@@ -616,8 +616,8 @@ static const u8 *const sOptionMenuItemDescriptionsSound[MENUITEM_SOUND_COUNT][7]
 };
 
 // Disabled Descriptions
-static const u8 sText_Desc_Disabled_Textspeed[]     = _("Only active if xyz.");
-static const u8 sText_Desc_Disabled_BattleHPBar[]   = _("Only active if xyz.");
+static const u8 sText_Desc_Disabled_Textspeed[]     = _("Actif seulement si xyz.");
+static const u8 sText_Desc_Disabled_BattleHPBar[]   = _("Actif seulement si xyz.");
 static const u8 *const sOptionMenuItemDescriptionsDisabledMain[MENUITEM_MAIN_COUNT] =
 {
     [MENUITEM_MAIN_TEXTSPEED]         = sText_Desc_Disabled_Textspeed,
@@ -639,7 +639,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledMain[MENUITEM_MAIN_COU
 };
 
 // Disabled Custom
-static const u8 sText_Desc_Disabled_LR_Run[]   = _("Only active if ‘L+R+A’ or ‘B’ is\nselected above.");
+static const u8 sText_Desc_Disabled_LR_Run[]   = _("Actif seulement si ‘L+R+A’ ou ‘B’\nest choisi au-dessus.");
 static const u8 *const sOptionMenuItemDescriptionsDisabledCustom[MENUITEM_BATTLE_COUNT] =
 {
     [MENUITEM_BATTLE_BATTLESCENE]         = sText_Empty,
@@ -721,11 +721,11 @@ static void VBlankCB(void)
     TransferPlttBuffer();
 }
 
-static const u8 sText_TopBar_Main[]         = _("Main Options");
+static const u8 sText_TopBar_Main[]         = _("Options générales");
 static const u8 sText_TopBar_Main_Right[]   = _("{R_BUTTON}");
-static const u8 sText_TopBar_Custom[]       = _("Battle Options");
+static const u8 sText_TopBar_Custom[]       = _("Options combat");
 static const u8 sText_TopBar_Custom_Left[]  = _("{L_BUTTON}");
-static const u8 sText_TopBar_Sound[]        = _("Sound Options");
+static const u8 sText_TopBar_Sound[]        = _("Options son");
 static void DrawTopBarText(void)
 {
     const u8 color[3] = { TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_COLOR_OPTIONS_GRAY_FG };
@@ -1474,8 +1474,8 @@ static void ReDrawAll(void)
 }
 
 // Process Input functions ****SPECIFIC****
-static const u8 sText_Faster[] = _("Faster");
-static const u8 sText_Instant[] = _("Instant");
+static const u8 sText_Faster[] = _("Turbo");
+static const u8 sText_Instant[] = _("Instant.");
 static const u8 *const sTextSpeedStrings[] = {gText_TextSpeedSlow, gText_TextSpeedMid, gText_TextSpeedFast, sText_Faster};
 static void DrawChoices_TextSpeed(int selection, int y)
 {
@@ -1493,11 +1493,13 @@ static void DrawChoices_BattleScene(int selection, int y)
     DrawOptionMenuChoice(gText_BattleSceneOff, GetStringRightAlignXOffset(FONT_NORMAL, gText_BattleSceneOff, 198), y, styles[1], active);
 }
 
+// FR: "Difficile" is too wide for the right-hand column, use a short form here.
+static const u8 sText_HardShort[] = _("Diff.");
 static void DrawChoices_Difficulty(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_MAIN_DIFFICULTY);
     u8 styles[3] = {0};
-    int xMid = GetMiddleX(gText_Easy, gText_ButtonTypeNormal, gText_Hard);
+    int xMid = GetMiddleX(gText_Easy, gText_ButtonTypeNormal, sText_HardShort);
     styles[selection] = 1;
 
     if (selection == 0)
@@ -1518,15 +1520,15 @@ static void DrawChoices_Difficulty(int selection, int y)
 
     DrawOptionMenuChoice(gText_Easy, 104, y, styles[0], active);
     DrawOptionMenuChoice(gText_ButtonTypeNormal, xMid, y, styles[1], active);
-    DrawOptionMenuChoice(gText_Hard, GetStringRightAlignXOffset(1, gText_ButtonTypeLEqualsA, 198), y, styles[2], active);
+    DrawOptionMenuChoice(sText_HardShort, GetStringRightAlignXOffset(1, sText_HardShort, 198), y, styles[2], active);
 }
 static const u8 sText_Sound_WildMon_Hoenn[]       = _("Hoenn");
 static const u8 sText_Sound_WildMon_Kanto_Old[]   = _("Kanto 1");
 static const u8 sText_Sound_WildMon_Sinnoh[]      = _("Sinnoh");
 static const u8 sText_Sound_WildMon_Johto[]       = _("Johto");
 static const u8 sText_Sound_WildMon_Kanto_New[]   = _("Kanto 2");
-static const u8 sText_Sound_WildMon_BW[]          = _("Unova");
-static const u8 sText_Sound_WildMon_Random[]      = _("Random");
+static const u8 sText_Sound_WildMon_BW[]          = _("Unys");
+static const u8 sText_Sound_WildMon_Random[]      = _("Aléatoire");
 
 static const u8 *const sText_Sound_WildMonBattleMusic_Strings[] = {sText_Sound_WildMon_Hoenn,  sText_Sound_WildMon_Kanto_Old,  sText_Sound_WildMon_Sinnoh,  sText_Sound_WildMon_Johto,  sText_Sound_WildMon_Kanto_New,   sText_Sound_WildMon_BW,  sText_Sound_WildMon_Random};
 static void DrawChoices_Wild_Battle_Music(int selection, int y)
@@ -2016,8 +2018,8 @@ static void DrawChoices_Ball_Prompt(int selection, int y)
     DrawOptionMenuChoice(gText_BattleSceneOff, GetStringRightAlignXOffset(1, gText_BattleSceneOff, 198), y, styles[1], active);
 }
 
-static const u8 sText_Metric[]        = _("Metric");
-static const u8 sText_Imperial[]      = _("Imperial");
+static const u8 sText_Metric[]        = _("Métrique");
+static const u8 sText_Imperial[]      = _("Impérial");
 static void DrawChoices_Unit_Type(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_MAIN_UNIT_TYPE);
@@ -2053,8 +2055,8 @@ static void DrawChoices_Music(int selection, int y)
     DrawOptionMenuChoice(gText_BattleSceneOn, 104, y, styles[0], active);
     DrawOptionMenuChoice(gText_BattleSceneOff, GetStringRightAlignXOffset(1, gText_BattleSceneOff, 198), y, styles[1], active);
 }
-static const u8 sText_Old[]        = _("Old");
-static const u8 sText_New[]        = _("Modern");
+static const u8 sText_Old[]        = _("Ancien");
+static const u8 sText_New[]        = _("Moderne");
 static void DrawChoices_New_Backgrounds(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_BATTLE_NEW_BACKGROUNDS);
@@ -2073,7 +2075,7 @@ static void DrawChoices_New_Backgrounds(int selection, int y)
     DrawOptionMenuChoice(sText_New, GetStringRightAlignXOffset(1, sText_New, 198), y, styles[1], active);
 }
 
-static const u8 sText_No[]        = _("No");
+static const u8 sText_No[]        = _("Non");
 static const u8 sText_LR[]        = _("L+R+A");
 static const u8 sText_B[]         = _("B->A");
 static const u8 sText_B_2[]       = _("B");
@@ -2141,7 +2143,7 @@ static void DrawChoices_Autorun_Dive(int selection, int y)
     DrawOptionMenuChoice(gText_BattleSceneOff, GetStringRightAlignXOffset(1, gText_BattleSceneOff, 198), y, styles[1], active);
 }
 
-static const u8 sText_Dynamic[]        = _("Dynamic");
+static const u8 sText_Dynamic[]        = _("Dynamique");
 static void DrawChoices_SurfOverworld(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_MAIN_SURFOVERWORLD);
@@ -2180,8 +2182,8 @@ static void DrawChoices_BrighterNights(int selection, int y)
     DrawOptionMenuChoice(gText_BattleSceneOn, GetStringRightAlignXOffset(1, gText_BattleSceneOn, 198), y, styles[1], active);
 }
 
-static const u8 sText_Em[]          = _("Emerald");
-static const u8 sText_FRLG[]        = _("FRLG");
+static const u8 sText_Em[]          = _("Émeraude");
+static const u8 sText_FRLG[]        = _("RFVF");
 static void DrawChoices_Font(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_MAIN_FONT);

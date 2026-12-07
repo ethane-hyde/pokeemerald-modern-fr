@@ -484,22 +484,22 @@ struct // MENU_CHALLENGES
 };
 
 
-static const u8 sText_Gamemode[]            = _("GAMEMODE");
-static const u8 sText_AlternateSpawns[]     = _("ENCOUNTERS");
-static const u8 sText_InfiniteTMs[]         = _("REUSABLE TMS");
-static const u8 sText_Poison[]              = _("SURVIVE POISON");
-static const u8 sText_Synchronize[]         = _("SYNCHRONIZE");
-static const u8 sText_Mints[]               = _("NATURE MINTS");
-static const u8 sText_NewCitrus[]           = _("SITRUS BERRY");
-static const u8 sText_ModernTypes[]         = _("POKéMON TYPES");
-static const u8 sText_FairyTypes[]          = _("FAIRY TYPE");
-static const u8 sText_NewStats[]            = _("POKéMON STATS");
-static const u8 sText_Sturdy[]              = _("STURDY");
-static const u8 sText_Modern_Moves[]        = _("{PKMN} MOVEPOOL");
-static const u8 sText_Legendary_Abilities[] = _("LEGEN. ABILITIES");
-static const u8 sText_New_Legendaries[]     = _("EXTRA LEGEND.");
-static const u8 sText_New_Effectiveness[]   = _("TYPE CHART");
-static const u8 sText_Next[]                = _("NEXT");
+static const u8 sText_Gamemode[]            = _("Mode de jeu");
+static const u8 sText_AlternateSpawns[]     = _("Rencontres");
+static const u8 sText_InfiniteTMs[]         = _("CT infinies");
+static const u8 sText_Poison[]              = _("Survie Poison");
+static const u8 sText_Synchronize[]         = _("Synchro");
+static const u8 sText_Mints[]               = _("Aromates");
+static const u8 sText_NewCitrus[]           = _("Baie Sitrus");
+static const u8 sText_ModernTypes[]         = _("Types Pokémon");
+static const u8 sText_FairyTypes[]          = _("Type Fée");
+static const u8 sText_NewStats[]            = _("Stats Pokémon");
+static const u8 sText_Sturdy[]              = _("Fermeté");
+static const u8 sText_Modern_Moves[]        = _("Capacités {PKMN}");
+static const u8 sText_Legendary_Abilities[] = _("Talents légend.");
+static const u8 sText_New_Legendaries[]     = _("Légend. bonus");
+static const u8 sText_New_Effectiveness[]   = _("Table des types");
+static const u8 sText_Next[]                = _("Suivant");
 // Menu left side option names text
 static const u8 *const sOptionMenuItemsNamesMode[MENUITEM_MODE_COUNT] =
 {
@@ -521,14 +521,14 @@ static const u8 *const sOptionMenuItemsNamesMode[MENUITEM_MODE_COUNT] =
     [MENUITEM_MODE_NEXT]                      = sText_Next,
 };
 
-static const u8 sText_RTC_Type[]            = _("CLOCK TYPE");
-static const u8 sText_ShinyChance[]         = _("SHINY CHANCE");
-static const u8 sText_ItemDrop[]            = _("ITEM DROP");
-static const u8 sText_EasyFeebas[]          = _("EASIER FEEBAS");
-static const u8 sText_WT[]                  = _("WONDERTRADE");
-static const u8 sText_Unlimited_WT[]        = _("UNLIMITED WT");
-static const u8 sText_FrontierBans[]        = _("FRONTIER BANS");
-static const u8 sText_Shiny_Colors[]        = _("SHINY COLORS");
+static const u8 sText_RTC_Type[]            = _("Horloge");
+static const u8 sText_ShinyChance[]         = _("Taux Chromat.");
+static const u8 sText_ItemDrop[]            = _("Objets lâchés");
+static const u8 sText_EasyFeebas[]          = _("Barpau facile");
+static const u8 sText_WT[]                  = _("Échange Miracle");
+static const u8 sText_Unlimited_WT[]        = _("ÉM illimités");
+static const u8 sText_FrontierBans[]        = _("Interdits Zone");
+static const u8 sText_Shiny_Colors[]        = _("Couleurs Chrom.");
 // Menu left side option names text
 static const u8 *const sOptionMenuItemsNamesFeatures[MENUITEM_FEATURES_COUNT] =
 {
@@ -543,22 +543,22 @@ static const u8 *const sOptionMenuItemsNamesFeatures[MENUITEM_FEATURES_COUNT] =
     [MENUITEM_FEATURES_NEXT]                      = sText_Next,
 };
 
-static const u8 sText_Dummy[] =                     _("DUMMY");
-static const u8 sText_Randomizer[] =                _("RANDOMIZER");
-static const u8 sText_Starter[] =                   _("STARTER POKéMON");
-static const u8 sText_WildPkmn[] =                  _("WILD POKéMON");
-static const u8 sText_Trainer[] =                   _("TRAINER");
-static const u8 sText_Static[] =                    _("STATIC POKéMON");
-static const u8 sText_SimiliarEvolutionLevel[] =    _("BALANCING");
-static const u8 sText_InlcudeLegendaries[]=         _("LEGENDARIES");
-static const u8 sText_Type[] =                      _("TYPE");
-static const u8 sText_Moves[] =                     _("MOVES");
-static const u8 sText_Abilities[] =                 _("ABILITIES");
-static const u8 sText_Evolutions[] =                _("EVOLUTIONS");
-static const u8 sText_EvolutionMethods[] =          _("EVO LINES");
-static const u8 sText_TypeEff[] =                   _("EFFECTIVENESS");
-static const u8 sText_Items[] =                     _("ITEMS");
-static const u8 sText_Chaos[] =                     _("CHAOS MODE");
+static const u8 sText_Dummy[] =                     _("Vide");
+static const u8 sText_Randomizer[] =                _("Randomizer");
+static const u8 sText_Starter[] =                   _("Starter");
+static const u8 sText_WildPkmn[] =                  _("{PKMN} sauvages");
+static const u8 sText_Trainer[] =                   _("Dresseurs");
+static const u8 sText_Static[] =                    _("Pokémon fixes");
+static const u8 sText_SimiliarEvolutionLevel[] =    _("Équilibrage");
+static const u8 sText_InlcudeLegendaries[]=         _("Légendaires");
+static const u8 sText_Type[] =                      _("Types");
+static const u8 sText_Moves[] =                     _("Capacités");
+static const u8 sText_Abilities[] =                 _("Talents");
+static const u8 sText_Evolutions[] =                _("Évolutions");
+static const u8 sText_EvolutionMethods[] =          _("Lignées évol.");
+static const u8 sText_TypeEff[] =                   _("Efficacité");
+static const u8 sText_Items[] =                     _("Objets");
+static const u8 sText_Chaos[] =                     _("Mode Chaos");
 static const u8 *const sOptionMenuItemsNamesRandom[MENUITEM_RANDOM_COUNT] =
 {
     [MENUITEM_RANDOM_OFF_ON]                    = sText_Randomizer,
@@ -580,11 +580,11 @@ static const u8 *const sOptionMenuItemsNamesRandom[MENUITEM_RANDOM_COUNT] =
 };
 
 // MENU_NUZLOCKE
-static const u8 sText_Nuzlocke[]        = _("NUZLOCKE");
-static const u8 sText_SpeciesClause[]   = _("DUPES CLAUSE");
-static const u8 sText_ShinyClause[]     = _("SHINY CLAUSE");
-static const u8 sText_Nicknaming[]      = _("NICKNAMES");
-static const u8 sText_Deletion[]        = _("FAINTING");
+static const u8 sText_Nuzlocke[]        = _("Nuzlocke");
+static const u8 sText_SpeciesClause[]   = _("Clause doublons");
+static const u8 sText_ShinyClause[]     = _("Clause Chromat.");
+static const u8 sText_Nicknaming[]      = _("Surnoms");
+static const u8 sText_Deletion[]        = _("K.O.");
 static const u8 *const sOptionMenuItemsNamesNuzlocke[MENUITEM_NUZLOCKE_COUNT] =
 {
     [MENUITEM_NUZLOCKE_NUZLOCKE]        = sText_Nuzlocke,
@@ -596,20 +596,20 @@ static const u8 *const sOptionMenuItemsNamesNuzlocke[MENUITEM_NUZLOCKE_COUNT] =
 };
 
 //MENU_DIFFICULTY
-static const u8 sText_PartyLimit[]          = _("PARTY LIMIT");
-static const u8 sText_LessEscapes[]         = _("LESS ESCAPES");
-static const u8 sText_LevelCap[]            = _("LEVEL CAP");
-static const u8 sText_ExpMultiplier[]       = _("EXP. MULTIPLIER");
-static const u8 sText_Items_Player[]        = _("PLAYER ITEMS");
-static const u8 sText_Items_Trainer[]       = _("TRAINER ITEMS");
-static const u8 sText_NoEVs[]               = _("PLAYER EVs");
-static const u8 sText_ScalingIVs[]          = _("TRAINER IVs");
-static const u8 sText_ScalingEVs[]          = _("TRAINER EVs");
-static const u8 sText_LimitDifficulty[]     = _("LOCK DIFFICULTY");
-static const u8 sText_HardExp[]             = _("HARD MODE EXP.");
-static const u8 sText_CatchRate[]           = _("CATCH RATE");
-static const u8 sText_MaxPartyIvs[]         = _("PLAYER IVs");
-static const u8 sText_DigRope[]             = _("ESC. ROPE / DIG");
+static const u8 sText_PartyLimit[]          = _("Limite équipe");
+static const u8 sText_LessEscapes[]         = _("Fuite limitée");
+static const u8 sText_LevelCap[]            = _("Plafond de Niv.");
+static const u8 sText_ExpMultiplier[]       = _("Multi. Exp.");
+static const u8 sText_Items_Player[]        = _("Objets joueur");
+static const u8 sText_Items_Trainer[]       = _("Objets Dresseurs");
+static const u8 sText_NoEVs[]               = _("EV joueur");
+static const u8 sText_ScalingIVs[]          = _("IV Dresseurs");
+static const u8 sText_ScalingEVs[]          = _("EV Dresseurs");
+static const u8 sText_LimitDifficulty[]     = _("Difficulté fixe");
+static const u8 sText_HardExp[]             = _("Exp. Difficile");
+static const u8 sText_CatchRate[]           = _("Taux de capture");
+static const u8 sText_MaxPartyIvs[]         = _("IV joueur");
+static const u8 sText_DigRope[]             = _("Corde S./Tunnel");
 static const u8 *const sOptionMenuItemsNamesDifficulty[MENUITEM_DIFFICULTY_COUNT] =
 {
     [MENUITEM_DIFFICULTY_PARTY_LIMIT]           = sText_PartyLimit,
@@ -630,15 +630,15 @@ static const u8 *const sOptionMenuItemsNamesDifficulty[MENUITEM_DIFFICULTY_COUNT
 };
 
 // MENU_CHALLENGES
-static const u8 sText_Pokecenter[]          = _("POKéCENTER");
-static const u8 sText_PCHeal[]              = _("PC HEALS {PKMN}");
-static const u8 sText_Expensive[]           = _("ULTRA EXPENSIVE!");
-static const u8 sText_EvoLimit[]            = _("EVO LIMIT");
-static const u8 sText_OneTypeChallenge[]    = _("ONE TYPE ONLY");
-static const u8 sText_BaseStatEqualizer[]   = _("BST EQUALIZER");
-static const u8 sText_Mirror[]              = _("MIRROR MODE");
-static const u8 sText_MirrorThief[]         = _("MIRROR THIEF");
-static const u8 sText_Save[]                = _("SAVE");
+static const u8 sText_Pokecenter[]          = _("Centres {PKMN}");
+static const u8 sText_PCHeal[]              = _("Soin PC {PKMN}");
+static const u8 sText_Expensive[]           = _("Ultra cher!");
+static const u8 sText_EvoLimit[]            = _("Limite évol.");
+static const u8 sText_OneTypeChallenge[]    = _("Monotype");
+static const u8 sText_BaseStatEqualizer[]   = _("Égaliseur stats");
+static const u8 sText_Mirror[]              = _("Mode Miroir");
+static const u8 sText_MirrorThief[]         = _("Voleur Miroir");
+static const u8 sText_Save[]                = _("Sauvegarder");
 static const u8 *const sOptionMenuItemsNamesChallenges[MENUITEM_CHALLENGES_COUNT] =
 {
     [MENUITEM_DIFFICULTY_POKECENTER]            = sText_Pokecenter,
@@ -775,41 +775,41 @@ static bool8 CheckConditions(int selection)
 
 // Descriptions
 static const u8 sText_Empty[]               = _("");
-static const u8 sText_Description_Save[]    = _("Save choices and continue...");
+static const u8 sText_Description_Save[]    = _("Sauvegarder les choix et continuer…");
 
-static const u8 sText_Description_Mode_Gamemode_Classic[]         = _("Vanilla-like preset.\n{COLOR 7}{COLOR 8}Note: All selections are permanent.");
-static const u8 sText_Description_Mode_Gamemode_Modern[]          = _("Modernized preset.\n{COLOR 7}{COLOR 8}Note: All selections are permanent.");
-static const u8 sText_Description_Mode_Gamemode_Custom[]          = _("Choose your own rules.\n{COLOR 7}{COLOR 8}Note: All selections are permanent.");
-static const u8 sText_Description_Mode_AlternateSpawns_Vanilla[]        = _("Use Vanilla wild encounters.\nUnchanged from original Emerald.");
-static const u8 sText_Description_Mode_AlternateSpawns_Postgame[]       = _("Vanilla, but after becoming champion,\nall 423 {PKMN} end up being available.");
-static const u8 sText_Description_Mode_AlternateSpawns_Modern[]         = _("Use Modern wild encounters.\nAll 423 {PKMN} will be available.");
-static const u8 sText_Description_Mode_InfiniteTMs_On[]           = _("TMs are reusable.\nModern Emerald recommended.");
-static const u8 sText_Description_Mode_InfiniteTMs_Off[]          = _("TMs are not reusable.\nLike in the original.");
-static const u8 sText_Description_Mode_SurvivePoison_On[]         = _("Your Pokémon will survive the Poison\nstatus with 1HP.");
-static const u8 sText_Description_Mode_SurvivePoison_Off[]        = _("Your Pokémon will faint if they are\nPoisoned.");
-static const u8 sText_Description_Mode_Synchronize_Old[]          = _("Synchronize works as in Gen III.\n50% chance to copy nature.");
-static const u8 sText_Description_Mode_Synchronize_New[]          = _("Synchronize works as in Gen VIII+.\n100% chance to copy nature.");
-static const u8 sText_Description_Mode_Mints_Off[]                = _("Mints are not availabe ingame until\nfinishing the game.");
-static const u8 sText_Description_Mode_Mints_On[]                 = _("Mints can be bought at Pretty Petal\nFlower Shop after the 4th medal.");
-static const u8 sText_Description_Mode_New_Citrus_Off[]           = _("Sitrus Berry restores 30HP.\nSame as Gen III.");
-static const u8 sText_Description_Mode_New_Citrus_On[]            = _("Sitrus Berry restores 25% of\ntotal HP. Same as Gen IV and up.");
-static const u8 sText_Description_Mode_Modern_Types_Off[]         = _("Original {PKMN} typings. Doesn't include\n{PKMN} that got added to Fairy in Gen VI.");
-static const u8 sText_Description_Mode_Modern_Types_On[]          = _("Pokémon have modified typings\nto make them more viable.");
-static const u8 sText_Description_Mode_Fairy_Types_Off[]          = _("Fairy Type isn't added to Pokémon \nthat got it in Gen VI.");
-static const u8 sText_Description_Mode_Fairy_Types_On[]           = _("Fairy Type is added / changed to\ncertain Pokémon, as in Gen VI.");
-static const u8 sText_Description_Mode_New_Stats_Off[]            = _("Original Gen III Pokémon stats and\nabilities.");
-static const u8 sText_Description_Mode_New_Stats_On[]             = _("Modified stats and abilities to make\ncertain Pokémon more viable.");
-static const u8 sText_Description_Mode_Sturdy_Off[]               = _("Sturdy works as in Gen III. Only\nnegates OHKO moves (Guillotine, etc.).");
-static const u8 sText_Description_Mode_Sturdy_On[]                = _("Sturdy works as in Gen V+.\nPokémon survive lethal hits with 1HP.");
-static const u8 sText_Description_Mode_Modern_Moves_Off[]         = _("No new Moves, original Movepool for\nall Pokémon.");
-static const u8 sText_Description_Mode_Modern_Moves_On[]          = _("14 new Moves, and new Movepool for\nall {PKMN} + new Egg and TM moves.");
-static const u8 sText_Description_Mode_Leg_Abilities_Off[]        = _("Pressure stays as the main ability\nof some legendaries.");
-static const u8 sText_Description_Mode_Leg_Abilities_On[]         = _("Legendaries with the Pressure ability\nget a better one instead.");
-static const u8 sText_Description_Mode_New_Legendaries_Off[]      = _("No extra legendary Pokémon are\nadded. Vanilla.");
-static const u8 sText_Description_Mode_New_Legendaries_On[]       = _("Nine extra legendary Pokémon are\nadded via ingame events.");
-static const u8 sText_Description_Mode_New_Effectiveness_Original[]  = _("Type effectiveness from Gen VI!\nGhost / Dark do x1 to Steel.");
-static const u8 sText_Description_Mode_New_Effectiveness_Modern[]    = _("Rebalanced type effectiveness\nfor certain types. Check docs.");
-static const u8 sText_Description_Mode_Next[]                     = _("Continue to Features options.");
+static const u8 sText_Description_Mode_Gamemode_Classic[]         = _("Préréglage proche de l'original.\n{COLOR 7}{COLOR 8}Attention: choix définitifs.");
+static const u8 sText_Description_Mode_Gamemode_Modern[]          = _("Préréglage modernisé.\n{COLOR 7}{COLOR 8}Attention: choix définitifs.");
+static const u8 sText_Description_Mode_Gamemode_Custom[]          = _("Choisissez vos propres règles.\n{COLOR 7}{COLOR 8}Attention: choix définitifs.");
+static const u8 sText_Description_Mode_AlternateSpawns_Vanilla[]        = _("Rencontres sauvages d'origine.\nIdentiques à Émeraude.");
+static const u8 sText_Description_Mode_AlternateSpawns_Postgame[]       = _("D'origine, mais une fois Maître, les\n423 {PKMN} deviennent disponibles.");
+static const u8 sText_Description_Mode_AlternateSpawns_Modern[]         = _("Rencontres sauvages modernes.\nLes 423 {PKMN} sont disponibles.");
+static const u8 sText_Description_Mode_InfiniteTMs_On[]           = _("Les CT sont réutilisables.\nRecommandé pour Modern Emerald.");
+static const u8 sText_Description_Mode_InfiniteTMs_Off[]          = _("Les CT ne sont pas réutilisables.\nComme dans l'original.");
+static const u8 sText_Description_Mode_SurvivePoison_On[]         = _("Vos Pokémon survivent au poison\navec 1 PV.");
+static const u8 sText_Description_Mode_SurvivePoison_Off[]        = _("Vos Pokémon peuvent être K.O.\nà cause du poison.");
+static const u8 sText_Description_Mode_Synchronize_Old[]          = _("Synchro comme en Gen III.\n50% de chances de copier la nature.");
+static const u8 sText_Description_Mode_Synchronize_New[]          = _("Synchro comme en Gen VIII+.\n100% de chances de copier la nature.");
+static const u8 sText_Description_Mode_Mints_Off[]                = _("Les Aromates ne sont disponibles\nqu'une fois le jeu terminé.");
+static const u8 sText_Description_Mode_Mints_On[]                 = _("Aromates en vente chez la Fleuriste\nde Rosyères après le 4e badge.");
+static const u8 sText_Description_Mode_New_Citrus_Off[]           = _("La Baie Sitrus rend 30 PV.\nComme en Gen III.");
+static const u8 sText_Description_Mode_New_Citrus_On[]            = _("La Baie Sitrus rend 25% des PV max.\nComme en Gen IV et après.");
+static const u8 sText_Description_Mode_Modern_Types_Off[]         = _("Types {PKMN} d'origine, sans les {PKMN}\ndevenus Fée en Gen VI.");
+static const u8 sText_Description_Mode_Modern_Types_On[]          = _("Types de certains Pokémon modifiés\npour les rendre plus viables.");
+static const u8 sText_Description_Mode_Fairy_Types_Off[]          = _("Le type Fée n'est pas ajouté aux\nPokémon qui l'ont reçu en Gen VI.");
+static const u8 sText_Description_Mode_Fairy_Types_On[]           = _("Le type Fée est ajouté ou remplace\ncelui de certains Pokémon (Gen VI).");
+static const u8 sText_Description_Mode_New_Stats_Off[]            = _("Stats et talents d'origine des\nPokémon de la Gen III.");
+static const u8 sText_Description_Mode_New_Stats_On[]             = _("Stats et talents modifiés pour rendre\ncertains Pokémon plus viables.");
+static const u8 sText_Description_Mode_Sturdy_Off[]               = _("Fermeté comme en Gen III: ne bloque\nque les capacités K.O. en un coup.");
+static const u8 sText_Description_Mode_Sturdy_On[]                = _("Fermeté comme en Gen V+: le Pokémon\nsurvit aux coups fatals avec 1 PV.");
+static const u8 sText_Description_Mode_Modern_Moves_Off[]         = _("Aucune nouvelle capacité. Capacités\nd'origine pour tous les Pokémon.");
+static const u8 sText_Description_Mode_Modern_Moves_On[]          = _("14 nouvelles capacités, nouvelles\ncapacités apprises, CT et Œuf.");
+static const u8 sText_Description_Mode_Leg_Abilities_Off[]        = _("Pression reste le talent principal\nde certains légendaires.");
+static const u8 sText_Description_Mode_Leg_Abilities_On[]         = _("Les légendaires au talent Pression\nen reçoivent un meilleur.");
+static const u8 sText_Description_Mode_New_Legendaries_Off[]      = _("Aucun Pokémon légendaire en plus.\nComme l'original.");
+static const u8 sText_Description_Mode_New_Legendaries_On[]       = _("Neuf Pokémon légendaires en plus,\nvia des événements en jeu.");
+static const u8 sText_Description_Mode_New_Effectiveness_Original[]  = _("Table des types de la Gen VI!\nSpectre et Ténèbres: x1 sur Acier.");
+static const u8 sText_Description_Mode_New_Effectiveness_Modern[]    = _("Efficacité rééquilibrée pour\ncertains types. Voir la doc.");
+static const u8 sText_Description_Mode_Next[]                     = _("Passer à la page Fonctions.");
 
 static const u8 *const sOptionMenuItemDescriptionsMode[MENUITEM_MODE_COUNT][5] =
 {
@@ -831,27 +831,27 @@ static const u8 *const sOptionMenuItemDescriptionsMode[MENUITEM_MODE_COUNT][5] =
     [MENUITEM_MODE_NEXT]                  = {sText_Description_Mode_Next,                   sText_Empty,                                  sText_Empty,                                        sText_Empty,                                        sText_Empty},
 };
 
-static const u8 sText_Description_Features_RTC_Type_RTC[]             = _("Use vanilla Real Time Clock.");
-static const u8 sText_Description_Features_RTC_Type_FakeRTC[]         = _("Use a fake Real Time Clock.\n1h in real life = 1 day in-game.");
-static const u8 sText_Description_Features_ItemDrop_On[]              = _("Wild Pokémon will drop their hold\nitem after defeating them.");
-static const u8 sText_Description_Features_ItemDrop_Off[]             = _("Wild Pokémon items will be only\nobtainable via capture or Thief.");
-static const u8 sText_Description_Features_ShinyChance_8192[]         = _("Very low chance of Shiny encounter.\nDefault chance from Generation III.");
-static const u8 sText_Description_Features_ShinyChance_4096[]         = _("Low chance of Shiny encounter.\nDefault chance from Generation VI+.");
-static const u8 sText_Description_Features_ShinyChance_2048[]         = _("Decent chance of Shiny encounter.");
-static const u8 sText_Description_Features_ShinyChance_1024[]         = _("High chance of Shiny encounter.");
-static const u8 sText_Description_Features_ShinyChance_512[]          = _("Very high chance of Shiny encounter.");
-static const u8 sText_Description_Features_EasyFeebas_On[]            = _("Feebas is easier to catch and spawns\neverywhere in Route 119.");
-static const u8 sText_Description_Features_EasyFeebas_Off[]           = _("Feebas is encountered in random\nspots in Route 119.");
-static const u8 sText_Description_Features_WT_On[]                    = _("WonderTrade Stations are enabled\nfrom the start of the game.");
-static const u8 sText_Description_Features_WT_Off[]                   = _("WonderTrade Stations are enabled\nafter becoming Champion.");
-static const u8 sText_Description_Features_Unlimited_WT_On[]          = _("Enables a daily limit of 3\nWonderTrades. Recommended.");
-static const u8 sText_Description_Features_Unlimited_WT_Off[]         = _("WonderTrades have no daily limit.");
-static const u8 sText_Description_Features_FrontierBans_Unban[]       = _("All legendaries are allowed to\nparticipate in the Battle Frontier.");
-static const u8 sText_Description_Features_FrontierBans_Ban[]         = _("According to the chosen difficulty,\nsome legendaries are banned in BF.");
-static const u8 sText_Description_Features_Shiny_Colors_Original[]    = _("Original shiny color palette for all\nPokémon. Default.");
-static const u8 sText_Description_Features_Shiny_Colors_Modern[]      = _("Some shiny Pokémon have brand new\ncolor palettes. Check docs.");
+static const u8 sText_Description_Features_RTC_Type_RTC[]             = _("Horloge en temps réel d'origine.");
+static const u8 sText_Description_Features_RTC_Type_FakeRTC[]         = _("Horloge virtuelle.\n1 h réelle = 1 jour en jeu.");
+static const u8 sText_Description_Features_ItemDrop_On[]              = _("Les Pokémon sauvages vaincus\nlâchent l'objet qu'ils tiennent.");
+static const u8 sText_Description_Features_ItemDrop_Off[]             = _("Objets des Pokémon sauvages obtenus\nseulement par capture ou Larcin.");
+static const u8 sText_Description_Features_ShinyChance_8192[]         = _("Très faible chance de Chromatique.\nTaux par défaut de la Gen III.");
+static const u8 sText_Description_Features_ShinyChance_4096[]         = _("Faible chance de Chromatique.\nTaux par défaut de la Gen VI+.");
+static const u8 sText_Description_Features_ShinyChance_2048[]         = _("Chance correcte de Chromatique.");
+static const u8 sText_Description_Features_ShinyChance_1024[]         = _("Forte chance de Chromatique.");
+static const u8 sText_Description_Features_ShinyChance_512[]          = _("Très forte chance de Chromatique.");
+static const u8 sText_Description_Features_EasyFeebas_On[]            = _("Barpau est plus facile à attraper et\napparaît partout sur la Route 119.");
+static const u8 sText_Description_Features_EasyFeebas_Off[]           = _("Barpau apparaît à des endroits\naléatoires de la Route 119.");
+static const u8 sText_Description_Features_WT_On[]                    = _("Les Échanges Miracle sont actifs\ndès le début du jeu.");
+static const u8 sText_Description_Features_WT_Off[]                   = _("Les Échanges Miracle sont actifs\naprès être devenu Maître.");
+static const u8 sText_Description_Features_Unlimited_WT_On[]          = _("Limite de 3 Échanges Miracle par\njour. Recommandé.");
+static const u8 sText_Description_Features_Unlimited_WT_Off[]         = _("Échanges Miracle sans limite par jour.");
+static const u8 sText_Description_Features_FrontierBans_Unban[]       = _("Tous les légendaires sont autorisés\nà la Zone de Combat.");
+static const u8 sText_Description_Features_FrontierBans_Ban[]         = _("Selon la difficulté, certains légen-\ndaires sont interdits à la Zone.");
+static const u8 sText_Description_Features_Shiny_Colors_Original[]    = _("Couleurs Chromatiques d'origine pour\ntous les Pokémon. Par défaut.");
+static const u8 sText_Description_Features_Shiny_Colors_Modern[]      = _("Certains Pokémon Chromatiques ont de\nnouvelles couleurs. Voir la doc.");
 
-static const u8 sText_Description_Features_Next[]                     = _("Continue to Randomizer options.");
+static const u8 sText_Description_Features_Next[]                     = _("Passer à la page Randomizer.");
 
 static const u8 *const sOptionMenuItemDescriptionsFeatures[MENUITEM_FEATURES_COUNT][5] =
 {
@@ -866,37 +866,37 @@ static const u8 *const sOptionMenuItemDescriptionsFeatures[MENUITEM_FEATURES_COU
     [MENUITEM_FEATURES_NEXT]                  = {sText_Description_Features_Next,                   sText_Empty,                                      sText_Empty,                                        sText_Empty,                                        sText_Empty},
 };
 
-static const u8 sText_Description_Randomizer_Off[]                  = _("Game will not be randomized.");
-static const u8 sText_Description_Randomizer_On[]                   = _("Play the game randomized.\nSettings below!");
-static const u8 sText_Description_Random_Starter_Off[]              = _("Standard starter Pokémon.");
-static const u8 sText_Description_Random_Starter_On[]               = _("Randomize starter Pokémon.");
-static const u8 sText_Description_Random_WildPokemon_Off[]          = _("Same wild encounter as in the\nbase game.");
-static const u8 sText_Description_Random_WildPokemon_On[]           = _("Randomize wild Pokémon.");
-static const u8 sText_Description_Random_Trainer_Off[]              = _("Trainer will have their expected\nparty.");
-static const u8 sText_Description_Random_Trainer_On[]               = _("Randomize enemy trainer parties.");
-static const u8 sText_Description_Random_Static_Off[]               = _("Static encounters will be the same\nas in the base game.");
-static const u8 sText_Description_Random_Static_On[]                = _("Randomize static encounter Pokémon.\nRoamers are not affected!");
-static const u8 sText_Description_Random_BalanceTiers_Off[]         = _("Distribution of Pokémon {COLOR 7}{COLOR 8}not balanced{COLOR 1}{COLOR 2}\naround their strength!");
-static const u8 sText_Description_Random_BalanceTiers_On[]          = _("{PKMN} replaced with similar tiered ones.\nCurrently based on evo stages.");
-static const u8 sText_Description_Random_IncludeLegendaries_Off[]   = _("Legendary Pokémon will not be\nincluded and randomized.");
-static const u8 sText_Description_Random_IncludeLegendaries_On[]    = _("Include legendary Pokémon in\nrandomization!");
-static const u8 sText_Description_Random_Types_Off[]                = _("Pokémon types stay the same as in\nthe base game.");
-static const u8 sText_Description_Random_Types_On[]                 = _("Randomize all Pokémon types.");
-static const u8 sText_Description_Random_Moves_Off[]                = _("Pokémon moves stay the same as in\nthe base game.");
-static const u8 sText_Description_Random_Moves_On[]                 = _("Randomize all Pokémon moves.");
-static const u8 sText_Description_Random_Abilities_Off[]            = _("Pokémon abilities stay the same as in\nthe base game.");
-static const u8 sText_Description_Random_Abilities_On[]             = _("Randomize all Pokémon abilities.");
-static const u8 sText_Description_Random_Evos_Off[]                 = _("Pokémon evolutions stay the same as\nin the base game.");
-static const u8 sText_Description_Random_Evos_On[]                  = _("Randomize all Pokémon evolutions.");
-static const u8 sText_Description_Random_Evo_Methods_Off[]          = _("The Pokémon that can potentially\nevolve are unchanged.");
-static const u8 sText_Description_Random_Evo_Methods_On[]           = _("Randomize evolution lines. Allows\nnew evolution lines to occure!");
-static const u8 sText_Description_Random_Effectiveness_Off[]        = _("Type effectiveness chart will remain\nthe same as in the base game.");
-static const u8 sText_Description_Random_Effectiveness_On[]         = _("Randomize type effectiveness.\n{COLOR 7}{COLOR 8}WARNING: CAN BE BUGGY!");
-static const u8 sText_Description_Random_Items_Off[]                = _("All found or recieved items are the\nsame as in the base game.");
-static const u8 sText_Description_Random_Items_On[]                 = _("Randomize found, hidden and revieved\nitems. Key items are excluded!");
-static const u8 sText_Description_Random_ChaosMode_Off[]            = _("Chaos mode disabled.");
-static const u8 sText_Description_Random_ChaosMode_On[]             = _("Every above choosen option will be\nvery chaotic. {COLOR 7}{COLOR 8}NOT recommended!");
-static const u8 sText_Description_Random_Next[]                     = _("Continue to Nuzlocke options.");
+static const u8 sText_Description_Randomizer_Off[]                  = _("Le jeu ne sera pas aléatoire.");
+static const u8 sText_Description_Randomizer_On[]                   = _("Jouer en mode aléatoire.\nRéglages ci-dessous!");
+static const u8 sText_Description_Random_Starter_Off[]              = _("Pokémon de départ habituels.");
+static const u8 sText_Description_Random_Starter_On[]               = _("Pokémon de départ aléatoires.");
+static const u8 sText_Description_Random_WildPokemon_Off[]          = _("Rencontres sauvages identiques\nau jeu de base.");
+static const u8 sText_Description_Random_WildPokemon_On[]           = _("Pokémon sauvages aléatoires.");
+static const u8 sText_Description_Random_Trainer_Off[]              = _("Les Dresseurs ont leur équipe\nhabituelle.");
+static const u8 sText_Description_Random_Trainer_On[]               = _("Équipes des Dresseurs aléatoires.");
+static const u8 sText_Description_Random_Static_Off[]               = _("Rencontres fixes identiques au\njeu de base.");
+static const u8 sText_Description_Random_Static_On[]                = _("Rencontres fixes aléatoires.\nPas les Pokémon errants!");
+static const u8 sText_Description_Random_BalanceTiers_Off[]         = _("Pokémon répartis {COLOR 7}{COLOR 8}sans équilibrage{COLOR 1}{COLOR 2}\nselon leur puissance!");
+static const u8 sText_Description_Random_BalanceTiers_On[]          = _("{PKMN} remplacés par d'autres de même\nniveau. Basé sur le stade d'évol.");
+static const u8 sText_Description_Random_IncludeLegendaries_Off[]   = _("Les Pokémon légendaires ne sont pas\ninclus dans l'aléatoire.");
+static const u8 sText_Description_Random_IncludeLegendaries_On[]    = _("Inclut les Pokémon légendaires\ndans l'aléatoire!");
+static const u8 sText_Description_Random_Types_Off[]                = _("Les types des Pokémon restent ceux\ndu jeu de base.");
+static const u8 sText_Description_Random_Types_On[]                 = _("Types de tous les Pokémon aléatoires.");
+static const u8 sText_Description_Random_Moves_Off[]                = _("Les capacités des Pokémon restent\ncelles du jeu de base.");
+static const u8 sText_Description_Random_Moves_On[]                 = _("Capacités de tous les Pokémon\naléatoires.");
+static const u8 sText_Description_Random_Abilities_Off[]            = _("Les talents des Pokémon restent ceux\ndu jeu de base.");
+static const u8 sText_Description_Random_Abilities_On[]             = _("Talents de tous les Pokémon\naléatoires.");
+static const u8 sText_Description_Random_Evos_Off[]                 = _("Les évolutions des Pokémon restent\ncelles du jeu de base.");
+static const u8 sText_Description_Random_Evos_On[]                  = _("Évolutions de tous les Pokémon\naléatoires.");
+static const u8 sText_Description_Random_Evo_Methods_Off[]          = _("Les Pokémon pouvant évoluer ne\nchangent pas.");
+static const u8 sText_Description_Random_Evo_Methods_On[]           = _("Lignées d'évolution aléatoires.\nDe nouvelles lignées peuvent naître!");
+static const u8 sText_Description_Random_Effectiveness_Off[]        = _("La table des types reste celle\ndu jeu de base.");
+static const u8 sText_Description_Random_Effectiveness_On[]         = _("Efficacité des types aléatoire.\n{COLOR 7}{COLOR 8}Attention: peut être buggé!");
+static const u8 sText_Description_Random_Items_Off[]                = _("Objets trouvés ou reçus identiques\nau jeu de base.");
+static const u8 sText_Description_Random_Items_On[]                 = _("Objets trouvés, cachés et reçus\naléatoires. Sauf les objets rares!");
+static const u8 sText_Description_Random_ChaosMode_Off[]            = _("Mode Chaos désactivé.");
+static const u8 sText_Description_Random_ChaosMode_On[]             = _("Toutes les options choisies seront\ntrès chaotiques. {COLOR 7}{COLOR 8}Déconseillé!");
+static const u8 sText_Description_Random_Next[]                     = _("Passer à la page Nuzlocke.");
 static const u8 *const sOptionMenuItemDescriptionsRandomizer[MENUITEM_RANDOM_COUNT][2] =
 {
     [MENUITEM_RANDOM_OFF_ON]                    = {sText_Description_Randomizer_Off,               sText_Description_Randomizer_On},
@@ -917,19 +917,19 @@ static const u8 *const sOptionMenuItemDescriptionsRandomizer[MENUITEM_RANDOM_COU
     [MENUITEM_RANDOM_NEXT]                      = {sText_Description_Random_Next,                  sText_Empty},
 };
 
-static const u8 sText_Description_Nuzlocke_Base[]               = _("Nuzlocke mode is disabled.");
-static const u8 sText_Description_Nuzlocke_Easy[]               = _("Fainted {PKMN} can't be used anymore!\nNo more rules are enforced.");
-static const u8 sText_Description_Nuzlocke_Normal[]             = _("One catch per route! Fainted Pokémon\ncan't be used anymore.");
-static const u8 sText_Description_Nuzlocke_Hard[]               = _("Same rules as Normal but also\n{COLOR 7}{COLOR 8}deletes Save on battle loss!");
-static const u8 sText_Description_Nuzlocke_SpeciesClause_Off[]  = _("The player always has to catch the\nfirst Pokémon per route.");
-static const u8 sText_Description_Nuzlocke_SpeciesClause_On[]   = _("Only not prior caught Pokémon count\nas first encounter. {COLOR 7}{COLOR 8}Recommended!");
-static const u8 sText_Description_Nuzlocke_ShinyClause_Off[]    = _("The player can only catch a shiny\nPokémon if it's the first encounter.");
-static const u8 sText_Description_Nuzlocke_ShinyClause_On[]     = _("The player can always catch shiny\nPokémon. {COLOR 7}{COLOR 8}Recommended!");
-static const u8 sText_Description_Nuzlocke_Nicknaming_Off[]     = _("Nicknames are optional.");
-static const u8 sText_Description_Nuzlocke_Nicknaming_On[]      = _("Forces the player to nickname every\nPokémon. {COLOR 7}{COLOR 8}Recommended!");
-static const u8 sText_Description_Nuzlocke_Deletion_Cemetery[]  = _("Fainted Pokémon are sent to the PC\nafter battle and can't be retrieved.");
-static const u8 sText_Description_Nuzlocke_Deletion_Deletion[]  = _("Fainted Pokémon are {COLOR 7}{COLOR 8}released{COLOR 1}{COLOR 2} after\nbattle!");
-static const u8 sText_Description_Nuzlocke_Next[]               = _("Continue to difficulty options.");
+static const u8 sText_Description_Nuzlocke_Base[]               = _("Le mode Nuzlocke est désactivé.");
+static const u8 sText_Description_Nuzlocke_Easy[]               = _("Les {PKMN} K.O. ne sont plus utilisables!\nAucune autre règle imposée.");
+static const u8 sText_Description_Nuzlocke_Normal[]             = _("Une capture par route! Les Pokémon\nK.O. ne sont plus utilisables.");
+static const u8 sText_Description_Nuzlocke_Hard[]               = _("Mêmes règles qu'en Normal, mais\n{COLOR 7}{COLOR 8}la sauvegarde est effacée si défaite!");
+static const u8 sText_Description_Nuzlocke_SpeciesClause_Off[]  = _("Le joueur doit toujours capturer le\npremier Pokémon de chaque route.");
+static const u8 sText_Description_Nuzlocke_SpeciesClause_On[]   = _("Seuls les Pokémon jamais capturés\ncomptent. {COLOR 7}{COLOR 8}Recommandé!");
+static const u8 sText_Description_Nuzlocke_ShinyClause_Off[]    = _("Un Chromatique n'est capturable que\ns'il est la 1re rencontre de la route.");
+static const u8 sText_Description_Nuzlocke_ShinyClause_On[]     = _("Les Chromatiques sont toujours\ncapturables. {COLOR 7}{COLOR 8}Recommandé!");
+static const u8 sText_Description_Nuzlocke_Nicknaming_Off[]     = _("Les surnoms sont facultatifs.");
+static const u8 sText_Description_Nuzlocke_Nicknaming_On[]      = _("Oblige à donner un surnom à chaque\nPokémon. {COLOR 7}{COLOR 8}Recommandé!");
+static const u8 sText_Description_Nuzlocke_Deletion_Cemetery[]  = _("Les Pokémon K.O. vont au PC après le\ncombat et ne peuvent plus en sortir.");
+static const u8 sText_Description_Nuzlocke_Deletion_Deletion[]  = _("Les Pokémon K.O. sont {COLOR 7}{COLOR 8}relâchés{COLOR 1}{COLOR 2} après\nle combat!");
+static const u8 sText_Description_Nuzlocke_Next[]               = _("Passer à la page Difficulté.");
 static const u8 *const sOptionMenuItemDescriptionsNuzlocke[MENUITEM_NUZLOCKE_COUNT][4] =
 {
     [MENUITEM_NUZLOCKE_NUZLOCKE]            = {sText_Description_Nuzlocke_Base,                 sText_Description_Nuzlocke_Easy,                    sText_Description_Nuzlocke_Normal,  sText_Description_Nuzlocke_Hard},
@@ -940,43 +940,43 @@ static const u8 *const sOptionMenuItemDescriptionsNuzlocke[MENUITEM_NUZLOCKE_COU
     [MENUITEM_NUZLOCKE_NEXT]                = {sText_Description_Nuzlocke_Next,                 sText_Empty,                                        sText_Empty,                        sText_Empty},
 };
 
-static const u8 sText_Description_Difficulty_Party_Limit[]              = _("Limits the amount of {PKMN} in the party.\n{COLOR 7}{COLOR 8}“1” has visual bugs in Double Battles.");
-static const u8 sText_Description_Difficulty_LevelCap_Base[]            = _("No level cap. Overleveling possible.\n");
-static const u8 sText_Description_Difficulty_LevelCap_Normal[]          = _("Maximum level is based on the\nnext gym's highest Pokémon level.");
-static const u8 sText_Description_Difficulty_LevelCap_Hard[]            = _("Maximum level is based on the\nnext gym's {COLOR 7}{COLOR 8}lowest Pokémon level.");
-static const u8 sText_Description_Difficulty_ExpMultiplier_1_0[]        = _("Pokémon gain normal Exp. Points.\nStacks with Hard Mode Exp.");
-static const u8 sText_Description_Difficulty_ExpMultiplier_1_5[]        = _("Pokémon gain 50 percent more Exp.\nPoints! Stacks with Hard Mode Exp.");
-static const u8 sText_Description_Difficulty_ExpMultiplier_2_0[]        = _("Pokémon gain double Exp. Points!\nStacks with Hard Mode Exp.");
-static const u8 sText_Description_Difficulty_ExpMultiplier_0_0[]        = _("Pokémon gain {COLOR 7}{COLOR 8}ZERO Exp. Points!!!\nApplies to Hard Mode Exp. as well.");
-static const u8 sText_Description_Difficulty_Items_Player_Yes[]         = _("The player can use battle items.\nHard Mode has a 4 item limit.");
-static const u8 sText_Description_Difficulty_Items_Player_No[]          = _("The player can {COLOR 7}{COLOR 8}NOT use battle items.\nHold items are allowed!");
-static const u8 sText_Description_Difficulty_Items_Trainer_Yes[]        = _("Enemy trainers can use battle items.");
-static const u8 sText_Description_Difficulty_Items_Trainer_No[]         = _("Enemy trainers can {COLOR 7}{COLOR 8}NOT use battle\nitems.");
-static const u8 sText_Description_Difficulty_NoEVs_Off[]                = _("The player's Pokémon gain effort\nvalues as expected.");
-static const u8 sText_Description_Difficulty_NoEVs_On[]                 = _("The player's Pokémon do {COLOR 7}{COLOR 8}NOT{COLOR 1}{COLOR 2} gain\nany effort values!");
-static const u8 sText_Description_Difficulty_ScalingIVs_Off[]           = _("The Pokémon of enemy Trainer have\nthe expected IVs.");
-static const u8 sText_Description_Difficulty_ScalingIVs_Scaling[]       = _("The IVs of Trainer Pokémon increase\nwith gym badges!");
-static const u8 sText_Description_Difficulty_ScalingIVs_Hard[]          = _("All Trainer Pokémon have perfect\nIVs!");
-static const u8 sText_Description_Difficulty_ScalingEVs_Off[]           = _("The Pokémon of enemy Trainer have\nno EVs.");
-static const u8 sText_Description_Difficulty_ScalingEVs_Scaling[]       = _("The EVs of Trainer Pokémon increase\nwith gym badges!");
-static const u8 sText_Description_Difficulty_ScalingEVs_Hard[]          = _("All Trainer Pokémon have high EVs!");
-static const u8 sText_Description_Difficulty_ScalingEVs_Extreme[]       = _("All Trainer Pokémon have {COLOR 7}{COLOR 8}252 EVs!\nVery Hard!");
-static const u8 sText_Description_Difficulty_Next[]                     = _("Continue to challenge options.");
-static const u8 sText_Description_Challenges_LimitDifficulty_Off[]      = _("Change the difficulty whenever and\nwherever you want.");
-static const u8 sText_Description_Challenges_LimitDifficulty_On[]       = _("Difficulty cannot be changed.\nHard Mode locks Battle Style to Set.");
-static const u8 sText_Description_Difficulty_MaxPartyIvs_Off[]          = _("Your Pokémon have the expected IVs\n(between 0 and 31).");
-static const u8 sText_Description_Difficulty_MaxPartyIvs_On[]           = _("The IVs of your Pokémon are set\nalways to the maximum (31).");
-static const u8 sText_Description_Difficulty_MaxPartyIvs_On_HP[]        = _("IVs are set between 30 and 31\nto allow different Hidden Powers.");
-static const u8 sText_Description_Difficulty_LessEscapes_Off[]          = _("The player can easily run\naway from battles, as usual.");
-static const u8 sText_Description_Difficulty_LessEscapes_On[]           = _("The player can't easily run\naway from battles. Use repels!");
-static const u8 sText_Description_Difficulty_EscapeRopeDig_Off[]        = _("Escape Rope and Dig can't\nbe used to exit dungeons.");
-static const u8 sText_Description_Difficulty_EscapeRopeDig_On[]         = _("Escape Rope and Dig can\nbe used to exit dungeons.");
-static const u8 sText_Description_Difficulty_HardExp_Enabled[]          = _("{PKMN} gain 60% of total Exp. in Hard.\n{COLOR 7}{COLOR 8}Recommended, provides good challenge.");
-static const u8 sText_Description_Difficulty_HardExp_Disabled[]         = _("{PKMN} gain the default Exp. in Hard. {COLOR 7}{COLOR 8}NOT\nrecommended, makes Hard Mode easy.");
-static const u8 sText_Description_Difficulty_CatchRate_05x[]            = _("Pokémon are harder to catch than\nusual.");
-static const u8 sText_Description_Difficulty_CatchRate_1x[]             = _("No change to Pokémon catch rate.");
-static const u8 sText_Description_Difficulty_CatchRate_2x[]             = _("Pokémon are easier to catch.");
-static const u8 sText_Description_Difficulty_CatchRate_3x[]             = _("Pokémon are much easier to catch.");
+static const u8 sText_Description_Difficulty_Party_Limit[]              = _("Limite le nombre de {PKMN} de l'équipe.\n{COLOR 7}{COLOR 8}“1” a des bugs visuels en Combat Duo.");
+static const u8 sText_Description_Difficulty_LevelCap_Base[]            = _("Pas de plafond. Surniveau possible.\n");
+static const u8 sText_Description_Difficulty_LevelCap_Normal[]          = _("Niveau max basé sur le plus haut\nniveau de la prochaine Arène.");
+static const u8 sText_Description_Difficulty_LevelCap_Hard[]            = _("Niveau max basé sur le {COLOR 7}{COLOR 8}plus bas\nniveau de la prochaine Arène.");
+static const u8 sText_Description_Difficulty_ExpMultiplier_1_0[]        = _("Les Pokémon gagnent l'Exp. normale.\nCumulable avec Exp. Difficile.");
+static const u8 sText_Description_Difficulty_ExpMultiplier_1_5[]        = _("Les Pokémon gagnent +50% d'Exp.!\nCumulable avec Exp. Difficile.");
+static const u8 sText_Description_Difficulty_ExpMultiplier_2_0[]        = _("Les Pokémon gagnent le double d'Exp.!\nCumulable avec Exp. Difficile.");
+static const u8 sText_Description_Difficulty_ExpMultiplier_0_0[]        = _("Les Pokémon gagnent {COLOR 7}{COLOR 8}zéro Exp.!!!\nS'applique aussi à Exp. Difficile.");
+static const u8 sText_Description_Difficulty_Items_Player_Yes[]         = _("Objets de combat autorisés.\nLimite de 4 en Difficile.");
+static const u8 sText_Description_Difficulty_Items_Player_No[]          = _("Objets de combat {COLOR 7}{COLOR 8}interdits.\nLes objets tenus sont autorisés!");
+static const u8 sText_Description_Difficulty_Items_Trainer_Yes[]        = _("Les Dresseurs peuvent utiliser des\nobjets de combat.");
+static const u8 sText_Description_Difficulty_Items_Trainer_No[]         = _("Les Dresseurs ne peuvent {COLOR 7}{COLOR 8}pas utiliser\nd'objets de combat.");
+static const u8 sText_Description_Difficulty_NoEVs_Off[]                = _("Vos Pokémon gagnent des EV\nnormalement.");
+static const u8 sText_Description_Difficulty_NoEVs_On[]                 = _("Vos Pokémon ne gagnent {COLOR 7}{COLOR 8}aucun{COLOR 1}{COLOR 2}\nEV!");
+static const u8 sText_Description_Difficulty_ScalingIVs_Off[]           = _("Les Pokémon des Dresseurs ont leurs\nIV habituels.");
+static const u8 sText_Description_Difficulty_ScalingIVs_Scaling[]       = _("Les IV des Pokémon des Dresseurs\naugmentent avec les badges!");
+static const u8 sText_Description_Difficulty_ScalingIVs_Hard[]          = _("Tous les Pokémon des Dresseurs ont\ndes IV parfaits!");
+static const u8 sText_Description_Difficulty_ScalingEVs_Off[]           = _("Les Pokémon des Dresseurs n'ont\naucun EV.");
+static const u8 sText_Description_Difficulty_ScalingEVs_Scaling[]       = _("Les EV des Pokémon des Dresseurs\naugmentent avec les badges!");
+static const u8 sText_Description_Difficulty_ScalingEVs_Hard[]          = _("Pokémon des Dresseurs: EV élevés!");
+static const u8 sText_Description_Difficulty_ScalingEVs_Extreme[]       = _("Pokémon des Dresseurs: {COLOR 7}{COLOR 8}252 EV!\nTrès difficile!");
+static const u8 sText_Description_Difficulty_Next[]                     = _("Passer à la page Défis.");
+static const u8 sText_Description_Challenges_LimitDifficulty_Off[]      = _("Changez la difficulté quand et où\nvous voulez.");
+static const u8 sText_Description_Challenges_LimitDifficulty_On[]       = _("Difficulté non modifiable. Difficile\nimpose le Style Combat Défini.");
+static const u8 sText_Description_Difficulty_MaxPartyIvs_Off[]          = _("Vos Pokémon ont des IV normaux\n(entre 0 et 31).");
+static const u8 sText_Description_Difficulty_MaxPartyIvs_On[]           = _("Les IV de vos Pokémon sont toujours\nau maximum (31).");
+static const u8 sText_Description_Difficulty_MaxPartyIvs_On_HP[]        = _("IV entre 30 et 31 pour permettre\ndifférentes Puissances Cachées.");
+static const u8 sText_Description_Difficulty_LessEscapes_Off[]          = _("Vous pouvez fuir les combats\nfacilement, comme d'habitude.");
+static const u8 sText_Description_Difficulty_LessEscapes_On[]           = _("Fuir les combats est plus difficile.\nUtilisez des Repousses!");
+static const u8 sText_Description_Difficulty_EscapeRopeDig_Off[]        = _("Corde Sortie et Tunnel ne servent\npas à sortir des donjons.");
+static const u8 sText_Description_Difficulty_EscapeRopeDig_On[]         = _("Corde Sortie et Tunnel servent\nà sortir des donjons.");
+static const u8 sText_Description_Difficulty_HardExp_Enabled[]          = _("{PKMN}: 60% de l'Exp. en Difficile.\n{COLOR 7}{COLOR 8}Recommandé, offre un bon défi.");
+static const u8 sText_Description_Difficulty_HardExp_Disabled[]         = _("{PKMN}: Exp. normale en Difficile. {COLOR 7}{COLOR 8}Dé-\nconseillé, rend le mode trop facile.");
+static const u8 sText_Description_Difficulty_CatchRate_05x[]            = _("Les Pokémon sont plus durs à\ncapturer que d'habitude.");
+static const u8 sText_Description_Difficulty_CatchRate_1x[]             = _("Taux de capture inchangé.");
+static const u8 sText_Description_Difficulty_CatchRate_2x[]             = _("Les Pokémon sont plus faciles\nà capturer.");
+static const u8 sText_Description_Difficulty_CatchRate_3x[]             = _("Les Pokémon sont bien plus faciles\nà capturer.");
 static const u8 *const sOptionMenuItemDescriptionsDifficulty[MENUITEM_DIFFICULTY_COUNT][4] =
 {
     [MENUITEM_DIFFICULTY_PARTY_LIMIT]           = {sText_Description_Difficulty_Party_Limit,        sText_Empty,                                        sText_Empty,                                    sText_Empty},
@@ -996,27 +996,27 @@ static const u8 *const sOptionMenuItemDescriptionsDifficulty[MENUITEM_DIFFICULTY
     [MENUITEM_DIFFICULTY_CATCH_RATE]            = {sText_Description_Difficulty_CatchRate_1x,       sText_Description_Difficulty_CatchRate_05x,          sText_Description_Difficulty_CatchRate_2x,            sText_Description_Difficulty_CatchRate_3x},
 };
 
-static const u8 sText_Description_Difficulty_Pokecenter_Yes[]           = _("The player can visit Pokécenters and\nother locations to heal their party.");
-static const u8 sText_Description_Difficulty_Pokecenter_No[]            = _("The player {COLOR 7}{COLOR 8}can't visit Pokécenters or\nother locations to heal their party.");
-static const u8 sText_Description_Challenges_PCHeal_Yes[]               = _("Pokémon deposited to the PC\nwill be healed as usual.");
-static const u8 sText_Description_Challenges_PCHeal_No[]                = _("Pokémon deposited to the PC\nwill not be healed.");
-static const u8 sText_Description_Challenges_EvoLimit_Base[]            = _("Pokémon evolve as expected.");
-static const u8 sText_Description_Challenges_EvoLimit_First[]           = _("Pokémon can only evolve into\ntheir first evolution.");
-static const u8 sText_Description_Challenges_EvoLimit_All[]             = _("Pokémon can {COLOR 7}{COLOR 8}NOT evolve at all!");
-static const u8 sText_Description_Challenges_OneTypeChallenge[]         = _("Allow only one Pokémon type the\nplayer can capture and use.");
-static const u8 sText_Description_Challenges_BaseStatEqualizer_Base[]   = _("All Pokémon have their original base\nstats.");
-static const u8 sText_Description_Challenges_BaseStatEqualizer_100[]    = _("Pokémon stats are calculated with\n100 of each base stat.");
-static const u8 sText_Description_Challenges_BaseStatEqualizer_255[]    = _("Pokémon stats are calculated with\n255 of each base stat.");
-static const u8 sText_Description_Challenges_BaseStatEqualizer_500[]    = _("Pokémon stats are calculated with\n500 of each base stat.");
-static const u8 sText_Description_Challenges_Mirror_Off[]               = _("The player uses their own party.");
-static const u8 sText_Description_Challenges_Mirror_Trainer[]           = _("In Trainer battles, the player gets\na copy of the enemy's party!");
-static const u8 sText_Description_Challenges_Mirror_All[]               = _("The player gets a copy of the\nenemy's party in {COLOR 7}{COLOR 8}all battles!");
-static const u8 sText_Description_Challenges_MirrorThief_Off[]          = _("The player gets their own party back\nafter battles.");
-static const u8 sText_Description_Challenges_MirrorThief_On[]           = _("The player keeps the enemies party\nafter battle!");
-static const u8 sText_Description_Challenges_Expensive_0ff[]            = _("Everything has the usual cost.");
-static const u8 sText_Description_Challenges_Expensive_5[]              = _("Everything is 5 times more\nexpensive!");
-static const u8 sText_Description_Challenges_Expensive_10[]             = _("Everything is 10 times more\nexpensive! Good ol' capitalism.");
-static const u8 sText_Description_Challenges_Expensive_50[]             = _("Everything is 50 times more\nexpensive! Ultra capitalism!");
+static const u8 sText_Description_Difficulty_Pokecenter_Yes[]           = _("Centres Pokémon et autres lieux\nde soin accessibles.");
+static const u8 sText_Description_Difficulty_Pokecenter_No[]            = _("{COLOR 7}{COLOR 8}Centres Pokémon et autres lieux\nde soin inaccessibles.");
+static const u8 sText_Description_Challenges_PCHeal_Yes[]               = _("Les Pokémon déposés au PC sont\nsoignés comme d'habitude.");
+static const u8 sText_Description_Challenges_PCHeal_No[]                = _("Les Pokémon déposés au PC ne sont\npas soignés.");
+static const u8 sText_Description_Challenges_EvoLimit_Base[]            = _("Les Pokémon évoluent normalement.");
+static const u8 sText_Description_Challenges_EvoLimit_First[]           = _("Les Pokémon n'évoluent qu'une\nseule fois.");
+static const u8 sText_Description_Challenges_EvoLimit_All[]             = _("Les Pokémon {COLOR 7}{COLOR 8}n'évoluent pas du tout!");
+static const u8 sText_Description_Challenges_OneTypeChallenge[]         = _("Un seul type de Pokémon peut être\ncapturé et utilisé.");
+static const u8 sText_Description_Challenges_BaseStatEqualizer_Base[]   = _("Tous les Pokémon gardent leurs stats\nde base d'origine.");
+static const u8 sText_Description_Challenges_BaseStatEqualizer_100[]    = _("Stats calculées avec 100 dans\nchaque stat de base.");
+static const u8 sText_Description_Challenges_BaseStatEqualizer_255[]    = _("Stats calculées avec 255 dans\nchaque stat de base.");
+static const u8 sText_Description_Challenges_BaseStatEqualizer_500[]    = _("Stats calculées avec 500 dans\nchaque stat de base.");
+static const u8 sText_Description_Challenges_Mirror_Off[]               = _("Vous utilisez votre propre équipe.");
+static const u8 sText_Description_Challenges_Mirror_Trainer[]           = _("Contre les Dresseurs, vous recevez\nune copie de l'équipe adverse!");
+static const u8 sText_Description_Challenges_Mirror_All[]               = _("Vous recevez une copie de l'équipe\nadverse dans {COLOR 7}{COLOR 8}tous les combats!");
+static const u8 sText_Description_Challenges_MirrorThief_Off[]          = _("Vous récupérez votre équipe après\nles combats.");
+static const u8 sText_Description_Challenges_MirrorThief_On[]           = _("Vous gardez l'équipe adverse après\nle combat!");
+static const u8 sText_Description_Challenges_Expensive_0ff[]            = _("Tout est au prix habituel.");
+static const u8 sText_Description_Challenges_Expensive_5[]              = _("Tout est 5 fois plus cher!");
+static const u8 sText_Description_Challenges_Expensive_10[]             = _("Tout est 10 fois plus cher!\nVive le capitalisme.");
+static const u8 sText_Description_Challenges_Expensive_50[]             = _("Tout est 50 fois plus cher!\nUltra capitalisme!");
 static const u8 *const sOptionMenuItemDescriptionsChallenges[MENUITEM_CHALLENGES_COUNT][5] =
 {
     [MENUITEM_DIFFICULTY_POKECENTER]            = {sText_Description_Difficulty_Pokecenter_Yes,         sText_Description_Difficulty_Pokecenter_No,         sText_Empty,                                        sText_Empty,                                        sText_Empty},
@@ -1052,7 +1052,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledMode[MENUITEM_MODE_COU
 };
 
 // Disabled descriptions
-static const u8 sText_Description_Disabled_Nuzlocke_MiniMode[]  = _("Already enabled via\nthe Nuzlocke Challenge.");
+static const u8 sText_Description_Disabled_Nuzlocke_MiniMode[]  = _("Déjà activé via\nle défi Nuzlocke.");
 static const u8 *const sOptionMenuItemDescriptionsDisabledFeatures[MENUITEM_FEATURES_COUNT] =
 {
     [MENUITEM_FEATURES_RTC_TYPE]              = sText_Empty,
@@ -1065,10 +1065,10 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledFeatures[MENUITEM_FEAT
     [MENUITEM_FEATURES_NEXT]                  = sText_Empty,
 };
 
-static const u8 sText_Description_Disabled_Random_SimiliarEvolutionLevel[]  = _("Only usable with random starter,\nTrainer, wild or static Pokémon.");
-static const u8 sText_Description_Disabled_Random_IncludeLegendaries[]      = _("Only usable with random starter,\nTrainer, wild or static Pokémon.");
-static const u8 sText_Description_Disabled_Random_Chaos_Mode[]              = _("Only usable if other random options\nare activated.");
-static const u8 sText_Description_Disabled_Random_Type_Effectiveness[]      = _("Currently not available.");
+static const u8 sText_Description_Disabled_Random_SimiliarEvolutionLevel[]  = _("Uniquement avec starter, Dresseurs,\nsauvages ou fixes aléatoires.");
+static const u8 sText_Description_Disabled_Random_IncludeLegendaries[]      = _("Uniquement avec starter, Dresseurs,\nsauvages ou fixes aléatoires.");
+static const u8 sText_Description_Disabled_Random_Chaos_Mode[]              = _("Uniquement si d'autres options\naléatoires sont activées.");
+static const u8 sText_Description_Disabled_Random_Type_Effectiveness[]      = _("Indisponible pour le moment.");
 static const u8 *const sOptionMenuItemDescriptionsDisabledRandomizer[MENUITEM_RANDOM_COUNT] =
 {
     [MENUITEM_RANDOM_OFF_ON]                    = sText_Empty,
@@ -1089,7 +1089,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledRandomizer[MENUITEM_RA
     [MENUITEM_RANDOM_NEXT]                      = sText_Empty,
 };
 
-static const u8 sText_Description_Disabled_Nuzlocke_Nuzlocke[]   = _("Only usable with Nuzlocke!");
+static const u8 sText_Description_Disabled_Nuzlocke_Nuzlocke[]   = _("Uniquement avec le Nuzlocke!");
 static const u8 *const sOptionMenuItemDescriptionsDisabledNuzlocke[MENUITEM_NUZLOCKE_COUNT] =
 {
     [MENUITEM_NUZLOCKE_NUZLOCKE]            = sText_Empty,
@@ -1115,8 +1115,8 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledDifficulty[MENUITEM_DI
     [MENUITEM_DIFFICULTY_NEXT]                  = sText_Empty,
 };
 
-static const u8 sText_Description_Disabled_Challenges_MirrorThief[]    = _("Only usable with Mirror Mode!");
-static const u8 sText_Description_Disabled_Features_PCHeal[]  = _("Always disabled with Pokécenter\nChallenge.");
+static const u8 sText_Description_Disabled_Challenges_MirrorThief[]    = _("Uniquement avec le Mode Miroir!");
+static const u8 sText_Description_Disabled_Features_PCHeal[]  = _("Toujours désactivé avec le défi\nCentres {PKMN}.");
 static const u8 *const sOptionMenuItemDescriptionsDisabledChallenges[MENUITEM_CHALLENGES_COUNT] =
 {
     [MENUITEM_DIFFICULTY_POKECENTER]            = sText_Empty,
@@ -1232,14 +1232,14 @@ static void VBlankCB(void)
     TransferPlttBuffer();
 }
 
-static const u8 sText_TopBar_Left[]             = _("{L_BUTTON}Previous");
-static const u8 sText_TopBar_Right[]            = _("{R_BUTTON}Next");
-static const u8 sText_TopBar_Mode[]             = _("Gamemode");
-static const u8 sText_TopBar_Features[]         = _("Features");
+static const u8 sText_TopBar_Left[]             = _("{L_BUTTON}Précédent");
+static const u8 sText_TopBar_Right[]            = _("{R_BUTTON}Suivant");
+static const u8 sText_TopBar_Mode[]             = _("Mode de jeu");
+static const u8 sText_TopBar_Features[]         = _("Fonctions");
 static const u8 sText_TopBar_Randomizer[]       = _("Randomizer");
 static const u8 sText_TopBar_Nuzlocke[]         = _("Nuzlocke");
-static const u8 sText_TopBar_Difficulty[]       = _("Difficulty");
-static const u8 sText_TopBar_Challenges[]       = _("Challenges");
+static const u8 sText_TopBar_Difficulty[]       = _("Difficulté");
+static const u8 sText_TopBar_Challenges[]       = _("Défis");
 static void DrawTopBarText(void)
 {
     const u8 color[3] = { TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_COLOR_OPTIONS_GRAY_FG };
@@ -2276,9 +2276,9 @@ static void ReDrawAll(void)
 
 // Draw Choices functions ****SPECIFIC****
 // MENU_RANDOMIZER
-static const u8 sText_Off[]  = _("Off");
-static const u8 sText_On[]   = _("On");
-static const u8 sText_None[] = _("None");
+static const u8 sText_Off[]  = _("Non");
+static const u8 sText_On[]   = _("Oui");
+static const u8 sText_None[] = _("Aucun");
 static void DrawChoices_Random_OffOn(int selection, int y, bool8 active)
 {
     u8 styles[2] = {0};
@@ -2289,9 +2289,9 @@ static void DrawChoices_Random_OffOn(int selection, int y, bool8 active)
 }
 
 
-static const u8 sClassic[]  = _("Classic");
-static const u8 sModern[]   = _("Modern");
-static const u8 sCustom[]   = _("Custom");
+static const u8 sClassic[]  = _("Classique");
+static const u8 sModern[]   = _("Moderne");
+static const u8 sCustom[]   = _("Perso");
 static const u8 *const sText_Mode_Strings[] = {sClassic,  sModern,  sCustom};
 
 static void DrawChoices_Mode_Classic_Modern_Selector(int selection, int y)
@@ -2369,7 +2369,7 @@ static void DrawChoices_Mode_Classic_Modern_Selector(int selection, int y)
     }
 }
 
-static const u8 sText_Random[]  = _("Random");
+static const u8 sText_Random[]  = _("Aléatoire");
 static void DrawChoices_Random_OffRandom(int selection, int y, bool8 active)
 {
     u8 styles[2] = {0};
@@ -2477,9 +2477,9 @@ static void DrawChoices_Nuzlocke_OnOff(int selection, int y, bool8 active)
     DrawOptionMenuChoice(sText_On, 104, y, styles[0], active);
     DrawOptionMenuChoice(sText_Off, GetStringRightAlignXOffset(1, sText_Off, 198), y, styles[1], active);
 }
-static const u8 sText_Challenges_Nuzlocke_Easy[]        = _("Easy");
+static const u8 sText_Challenges_Nuzlocke_Easy[]        = _("Facile");
 static const u8 sText_Challenges_Nuzlocke_Normal[]      = _("Normal");
-static const u8 sText_Challenges_Nuzlocke_Hardcore[]    = _("Hard");
+static const u8 sText_Challenges_Nuzlocke_Hardcore[]    = _("Diff.");
 static const u8 *const sText_Nuzlocke_Strings[] = {sText_Off, sText_Challenges_Nuzlocke_Easy, sText_Challenges_Nuzlocke_Normal, sText_Challenges_Nuzlocke_Hardcore};
 
 static void DrawChoices_Challenges_Nuzlocke(int selection, int y)
@@ -2523,8 +2523,8 @@ static void DrawChoices_Nuzlocke_Nicknaming(int selection, int y)
     bool8 active = CheckConditions(MENUITEM_NUZLOCKE_NICKNAMING);
     DrawChoices_Nuzlocke_OnOff(selection, y, active);
 }
-static const u8 sText_Nuzlocke_Cemetery[]  = _("Cemetery");
-static const u8 sText_Nuzlocke_Deletion[]  = _("Release");
+static const u8 sText_Nuzlocke_Cemetery[]  = _("Cimetière");
+static const u8 sText_Nuzlocke_Deletion[]  = _("Libérer");
 static void DrawChoices_Nuzlocke_Deletion(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_NUZLOCKE_DELETION);
@@ -2535,8 +2535,8 @@ static void DrawChoices_Nuzlocke_Deletion(int selection, int y)
 }
 
 // MENU_DIFFICULTY
-static const u8 sText_Yes[] = _("Yes");
-static const u8 sText_No[]  = _("No");
+static const u8 sText_Yes[] = _("Oui");
+static const u8 sText_No[]  = _("Non");
 static void DrawChoices_Challenges_YesNo(int selection, int y, bool8 active)
 {
     u8 styles[2] = {0};
@@ -2560,8 +2560,8 @@ static void DrawChoices_Challenges_NoEVs(int selection, int y)
     bool8 active = CheckConditions(MENUITEM_DIFFICULTY_NO_EVS);
     DrawChoices_Challenges_YesNo(selection, y, active);
 }
-static const u8 sText_ScalingIVsEVs_Scaling[]   = _("Scale");
-static const u8 sText_ScalingIVsEVs_Hard[]      = _("Hard");
+static const u8 sText_ScalingIVsEVs_Scaling[]   = _("Progr.");
+static const u8 sText_ScalingIVsEVs_Hard[]      = _("Diff.");
 static void DrawChoices_Challenges_ScalingIVs(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_DIFFICULTY_SCALING_IVS);
@@ -2573,7 +2573,7 @@ static void DrawChoices_Challenges_ScalingIVs(int selection, int y)
     DrawOptionMenuChoice(sText_ScalingIVsEVs_Scaling, xMid, y, styles[1], active);
     DrawOptionMenuChoice(sText_ScalingIVsEVs_Hard, GetStringRightAlignXOffset(1, sText_ScalingIVsEVs_Hard, 198), y, styles[2], active);
 }
-static const u8 sText_ScalingIVsEVs_Extrem[]    = _("Extrem");
+static const u8 sText_ScalingIVsEVs_Extrem[]    = _("Extr.");
 static const u8 *const sText_ScalingEVs_Strings[] = {sText_Off, sText_ScalingIVsEVs_Scaling, sText_ScalingIVsEVs_Hard, sText_ScalingIVsEVs_Extrem};
 static void DrawChoices_Challenges_ScalingEVs(int selection, int y)
 {
@@ -2601,7 +2601,7 @@ static void DrawChoices_Challenges_PartyLimit(int selection, int y)
 }
 
 static const u8 sText_Challenges_LevelCap_Normal[]  = _("Normal");
-static const u8 sText_Challenges_LevelCap_Hard[]    = _("Hard");
+static const u8 sText_Challenges_LevelCap_Hard[]    = _("Diff.");
 static void DrawChoices_Challenges_LevelCap(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_DIFFICULTY_LEVEL_CAP);
@@ -2614,10 +2614,10 @@ static void DrawChoices_Challenges_LevelCap(int selection, int y)
     DrawOptionMenuChoice(sText_Challenges_LevelCap_Hard, GetStringRightAlignXOffset(1, sText_Challenges_LevelCap_Hard, 198), y, styles[2], active);
 }
 
-static const u8 sText_Challenges_ExpMultiplier_1_0[]   = _("x1.0");
-static const u8 sText_Challenges_ExpMultiplier_1_5[]   = _("x1.5");
-static const u8 sText_Challenges_ExpMultiplier_2_0[]   = _("x2.0");
-static const u8 sText_Challenges_ExpMultiplier_0_0[]   = _("x0.0");
+static const u8 sText_Challenges_ExpMultiplier_1_0[]   = _("x1,0");
+static const u8 sText_Challenges_ExpMultiplier_1_5[]   = _("x1,5");
+static const u8 sText_Challenges_ExpMultiplier_2_0[]   = _("x2,0");
+static const u8 sText_Challenges_ExpMultiplier_0_0[]   = _("x0,0");
 static const u8 *const sText_Challenges_ExpMultiplier_Strings[] = {sText_Challenges_ExpMultiplier_1_0, sText_Challenges_ExpMultiplier_1_5, sText_Challenges_ExpMultiplier_2_0, sText_Challenges_ExpMultiplier_0_0};
 static void DrawChoices_Challenges_ExpMultiplier(int selection, int y)
 {
@@ -2637,8 +2637,8 @@ static void DrawChoices_Challenges_Pokecenters(int selection, int y)
 
 
 // MENU_CHALLENGES
-static const u8 sText_Challenges_EvoLimit_First[]   = _("First");
-static const u8 sText_Challenges_EvoLimit_All[]     = _("All");
+static const u8 sText_Challenges_EvoLimit_First[]   = _("1re");
+static const u8 sText_Challenges_EvoLimit_All[]     = _("Toutes");
 static void DrawChoices_Challenges_EvoLimit(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_CHALLENGES_EVO_LIMIT);
@@ -2678,7 +2678,7 @@ static void DrawChoices_Challenges_BaseStatEqualizer(int selection, int y)
     DrawChoices_Options_Four(sText_Challenges_BaseStatEqualizer_Strings, selection, y, active);
 }
 
-static const u8 sText_Challenges_Mirror_All[]   = _("All");
+static const u8 sText_Challenges_Mirror_All[]   = _("Tous");
 static void DrawChoices_Challenges_Mirror(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_CHALLENGES_MIRROR);
@@ -2701,8 +2701,8 @@ static void DrawChoices_Challenges_Mirror_Thief(int selection, int y)
     DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
 }
 
-static const u8 sText_Features_RTC_RTC[]   = _("RTC");
-static const u8 sText_Features_RTC_Fake_RTC[]   = _("Fake RTC");
+static const u8 sText_Features_RTC_RTC[]   = _("Réelle");
+static const u8 sText_Features_RTC_Fake_RTC[]   = _("Virtuelle");
 static void DrawChoices_Features_Rtc_Type(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_FEATURES_RTC_TYPE);
@@ -2722,11 +2722,11 @@ static void DrawChoices_Features_Rtc_Type(int selection, int y)
     DrawOptionMenuChoice(sText_Features_RTC_Fake_RTC, GetStringRightAlignXOffset(1, sText_Features_RTC_Fake_RTC, 198), y, styles[1], active);
 }
 
-static const u8 sText_Encounters_Vanilla[]   = _("Orig");
-static const u8 sText_Encounters_Postgame[]  = _("Post");
-static const u8 sText_Encounters_Modern[]    = _("New");
+static const u8 sText_Encounters_Vanilla[]   = _("Orig.");
+static const u8 sText_Encounters_Postgame[]  = _("Post.");
+static const u8 sText_Encounters_Modern[]    = _("Nouv.");
 static const u8 sText_Encounters_Vanilla_Long[]   = _("Original");
-static const u8 sText_Encounters_Modern_Long[]    = _("Modern");
+static const u8 sText_Encounters_Modern_Long[]    = _("Moderne");
 
 static void DrawChoices_Mode_AlternateSpawns(int selection, int y)
 {
@@ -2772,7 +2772,7 @@ static void DrawChoices_Challenges_LimitDifficulty(int selection, int y)
     DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
 }
 
-static const u8 sText_Max_Party_IVs_30_31[]   = _("No (HP)");
+static const u8 sText_Max_Party_IVs_30_31[]   = _("30-31");
 static void DrawChoices_Challenges_MaxPartyIVs(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_DIFFICULTY_MAX_PARTY_IVS);
@@ -3128,7 +3128,7 @@ static void DrawChoices_Mode_Modern_Moves(int selection, int y)
 }
 
 static const u8 sText_Encounters_Encounters_Gen6[]   = _("Gen VI+");
-static const u8 sText_Encounters_Encounters_New[]    = _("Improved");
+static const u8 sText_Encounters_Encounters_New[]    = _("Améliorée");
 static void DrawChoices_Mode_New_Effectiveness(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_MODE_NEW_EFFECTIVENESS);
@@ -3207,7 +3207,7 @@ static void DrawChoices_Challenges_LessEscapes(int selection, int y)
     DrawOptionMenuChoice(sText_On, GetStringRightAlignXOffset(1, sText_On, 198), y, styles[1], active);
 }
 
-static const u8 sText_Challenges_Expensive_Off[]   = _("Off");
+static const u8 sText_Challenges_Expensive_Off[]   = _("Non");
 static const u8 sText_Challenges_Expensive_5[]     = _("x5");
 static const u8 sText_Challenges_Expensive_10[]    = _("x10");
 static const u8 sText_Challenges_Expensive_50[]    = _("x50!");
@@ -3237,8 +3237,8 @@ static void DrawChoices_Difficulty_Escape_Rope_Dig(int selection, int y)
     DrawOptionMenuChoice(sText_No, GetStringRightAlignXOffset(1, sText_No, 198), y, styles[1], active);
 }
 
-static const u8 sText_Features_Frontier_Ban[]   = _("Ban");
-static const u8 sText_Features_Frontier_UnBan[]     = _("Unban");
+static const u8 sText_Features_Frontier_Ban[]   = _("Oui");
+static const u8 sText_Features_Frontier_UnBan[]     = _("Non");
 static void DrawChoices_Features_FrontierBans(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_FEATURES_FRONTIER_BANS);
@@ -3258,7 +3258,7 @@ static void DrawChoices_Features_FrontierBans(int selection, int y)
     DrawOptionMenuChoice(sText_Features_Frontier_UnBan, GetStringRightAlignXOffset(1, sText_Features_Frontier_UnBan, 198), y, styles[1], active);
 }
 
-static const u8 sText_Difficulty_HardExp_Enabled[]   = _("Default");
+static const u8 sText_Difficulty_HardExp_Enabled[]   = _("Défaut");
 static const u8 sText_Difficulty_HardExp_Disabled[]  = _("Normal");
 static void DrawChoices_Difficulty_HardExp(int selection, int y)
 {
@@ -3279,8 +3279,8 @@ static void DrawChoices_Difficulty_HardExp(int selection, int y)
     DrawOptionMenuChoice(sText_Difficulty_HardExp_Disabled, GetStringRightAlignXOffset(1, sText_Difficulty_HardExp_Disabled, 198), y, styles[1], active);
 }
 
-static const u8 sText_Difficulty_CatchRate_05x[]  = _("0.5x");
-static const u8 sText_Difficulty_CatchRate_1x[]   = _("Default");
+static const u8 sText_Difficulty_CatchRate_05x[]  = _("0,5x");
+static const u8 sText_Difficulty_CatchRate_1x[]   = _("Défaut");
 static const u8 sText_Difficulty_CatchRate_2x[]   = _("2x");
 static const u8 sText_Difficulty_CatchRate_3x[]   = _("3x");
 static const u8 *const sText_Difficulty_CatchRate_Strings[] = {sText_Difficulty_CatchRate_1x, sText_Difficulty_CatchRate_05x,  sText_Difficulty_CatchRate_2x,  sText_Difficulty_CatchRate_3x};

@@ -446,8 +446,8 @@ ALIGNED(4) static const u8 sText_TradingBoardInfo[] = _("This TRADING BOARD is u
                                                         "and trade them with many, many\l"
                                                         "other TRAINERS.\p"
                                                         "Would you like to register one of\nyour Pokémon?");
-ALIGNED(4) static const u8 sText_ThankYouForRegistering[] = _("We have registered your Pokémon for\ntrade on the TRADING BOARD.\pThank you for using this service!\p"); // unused
-ALIGNED(4) static const u8 sText_NobodyHasRegistered[] = _("Nobody has registered any Pokémon\nfor trade on the TRADING BOARD.\p\n"); // unused
+ALIGNED(4) static const u8 sText_ThankYouForRegistering[] = _("We have registered your Pokémon for\ntrade on the Trading Board.\pThank you for using this service!\p"); // unused
+ALIGNED(4) static const u8 sText_NobodyHasRegistered[] = _("Nobody has registered any Pokémon\nfor trade on the Trading Board.\p\n"); // unused
 ALIGNED(4) static const u8 sText_ChooseRequestedMonType[] = _("Choisissez le type de POKéMON\nque vous voulez pour l'échange.\n");
 ALIGNED(4) static const u8 sText_WhichMonWillYouOffer[] = _("Quel POKéMON de votre équipe\nvoulez-vous échanger?\p");
 ALIGNED(4) static const u8 sText_RegistrationCanceled[] = _("L'enregistrement a été annulé.\p");
@@ -456,10 +456,10 @@ ALIGNED(4) static const u8 sText_TradeCanceled[] = _("L'échange a été annulé
 ALIGNED(4) static const u8 sText_CancelRegistrationOfMon[] = _("Annuler l'enregistrement de votre\n{STR_VAR_1} de N. {STR_VAR_2}?");
 ALIGNED(4) static const u8 sText_CancelRegistrationOfEgg[] = _("Annuler l'enregistrement de votre\nOEUF?");
 ALIGNED(4) static const u8 sText_RegistrationCanceled2[] = _("L'enregistrement a été annulé.\p");
-ALIGNED(4) static const u8 sText_TradeTrainersWillBeListed[] = _("TRAINERS wishing to make a trade\nwill be listed."); // unused
-ALIGNED(4) static const u8 sText_ChooseTrainerToTradeWith2[] = _("Please choose the TRAINER with whom\nyou would like to trade Pokémon."); // unused
+ALIGNED(4) static const u8 sText_TradeTrainersWillBeListed[] = _("Trainers wishing to make a trade\nwill be listed."); // unused
+ALIGNED(4) static const u8 sText_ChooseTrainerToTradeWith2[] = _("Please choose the Trainer with whom\nyou would like to trade Pokémon."); // unused
 ALIGNED(4) static const u8 sText_AskTrainerToMakeTrade[] = _("Voulez-vous demander à {STR_VAR_1}\nde faire un échange?");
-ALIGNED(4) static const u8 sText_AwaitingResponseFromTrainer2[] = _("Awaiting a response from\nthe other TRAINER…"); // unused
+ALIGNED(4) static const u8 sText_AwaitingResponseFromTrainer2[] = _("Awaiting a response from\nthe other Trainer…"); // unused
 ALIGNED(4) static const u8 sText_NotRegisteredAMonForTrade[] = _("You have not registered a Pokémon\nfor trading.\p"); // unused
 ALIGNED(4) static const u8 sText_DontHaveTypeTrainerWants[] = _("Vous n'avez pas de POKéMON\ndu type {STR_VAR_2}\pque veut {STR_VAR_1}.\p");
 ALIGNED(4) static const u8 sText_DontHaveEggTrainerWants[] = _("Vous n'avez pas l'OEUF que veut\n{STR_VAR_1}.\p");
@@ -522,11 +522,11 @@ static const u8 *const sChooseTrainerTexts[NUM_LINK_GROUP_TYPES] =
 };
 
 ALIGNED(4) static const u8 sText_SearchingForWirelessSystemWait[] = _("Recherche d'un système de\nCOMMUNICATION SANS FIL. Patienter.");
-ALIGNED(4) static const u8 sText_MustHaveTwoMonsForDoubleBattle[] = _("For a DOUBLE BATTLE, you must have\nat least two Pokémon.\p"); // Unused
+ALIGNED(4) static const u8 sText_MustHaveTwoMonsForDoubleBattle[] = _("For a Double Battle, you must have\nat least two Pokémon.\p"); // Unused
 ALIGNED(4) static const u8 sText_AwaitingPlayersResponse[] = _("Attente d'une réponse de {STR_VAR_1}…");
 ALIGNED(4) static const u8 sText_PlayerHasBeenAskedToRegisterYouPleaseWait[] = _("{STR_VAR_1} doit vous enregistrer\ncomme membre. Veuillez patienter.");
 ALIGNED(4) static const u8 sText_AwaitingResponseFromWirelessSystem[] = _("Attente d'une réponse d'un système\nde COMMUNICATION SANS FIL.");
-ALIGNED(4) static const u8 sText_PleaseWaitForOtherTrainersToGather[] = _("Please wait for other TRAINERS to\ngather and get ready."); // Unused
+ALIGNED(4) static const u8 sText_PleaseWaitForOtherTrainersToGather[] = _("Please wait for other Trainers to\ngather and get ready."); // Unused
 ALIGNED(4) static const u8 sText_NoCardsSharedRightNow[] = _("Aucune CARTE n'est échangée pour\nl'instant.");
 ALIGNED(4) static const u8 sText_NoNewsSharedRightNow[] = _("Aucune INFO n'est échangée pour\nl'instant.");
 

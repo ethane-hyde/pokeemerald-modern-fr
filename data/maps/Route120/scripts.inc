@@ -438,8 +438,8 @@ Route120_Text_RouteSignFortree:
 	.string "{LEFT_ARROW} CIMETRONELLE$"
 
 Route120_Text_RouteSign121:
-	.string "{RIGHT_ARROW} ROUTE 121\n"
-	.string "{LEFT_ARROW} ROUTE 120$"
+	.string "{RIGHT_ARROW} Route 121\n"
+	.string "{LEFT_ARROW} Route 120$"
 
 Route120_Text_RegiDoorsOpened:
 	.string "That giant rock… Has an entrance!\n"

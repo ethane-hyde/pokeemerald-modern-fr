@@ -937,8 +937,8 @@ Route110_Text_AquaWasHere:
 	.string "«LA TEAM MAGMA est la meilleure!»$"
 
 Route110_Text_Route103Sign:
-	.string "ROUTE 110\n"
-	.string "{LEFT_ARROW} ROUTE 103$"
+	.string "Route 110\n"
+	.string "{LEFT_ARROW} Route 103$"
 
 Route110_Text_SeasideParkingSign:
 	.string "PARKING DU BORD DE MER$"

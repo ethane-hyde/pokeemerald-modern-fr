@@ -307,7 +307,7 @@ Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon:
 @ Unused
 Route119_WeatherInstitute_2F_Text_NoRoomForPokemon:
 	.string "Hm? You don't seem to have any room\n"
-	.string "for this POKéMON.$"
+	.string "for this Pokémon.$"
 
 Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform:
 	.string "{PLAYER} reçoit MORPHEO!$"

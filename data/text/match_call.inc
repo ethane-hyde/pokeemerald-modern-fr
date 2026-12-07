@@ -1061,9 +1061,9 @@ MatchCall_Text_RegisteredBirch:
 	.string "Vous avez enregistré PROF. SEKO\ndans le POKéNAV.$"
 
 MatchCall_Text_UnusedProfBirch:
-	.string "PROF. BIRCH: When one has both\n"
-	.string "the POKéDEX and POKéNAV, studying\l"
-	.string "POKéMON becomes more fun, eh?$"
+	.string "Prof. Birch: When one has both\n"
+	.string "the Pokédex and Pokénav, studying\l"
+	.string "Pokémon becomes more fun, eh?$"
 
 MatchCall_Text_MrStone1::
 	.string "M. ROCHARD: Oh? {PLAYER}{KUN}!\pJe suis content de voir que\nle POKéNAV fonctionne!\pD'autres personnes y seront\nenregistrées, alors tu auras\lplein de gens à appeler!\pÇa a l'air de te faire plaisir!\pHum…\nComment je sais ça?\pMais je te vois de la fenêtre\nde mon bureau, pardi!\pHa, ha, ha!\nA bientôt!$"

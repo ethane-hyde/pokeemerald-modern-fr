@@ -3,7 +3,7 @@ gContestHallPaintingCaption::
 
 @ Unused
 gContestPaintingContest::
-	.string "CONTEST$"
+	.string "Contest$"
 
 gContestRankNormal::
 	.string "CATEGORIE NORMAL$"
@@ -18,7 +18,7 @@ gContestRankMaster::
 	.string "CATEGORIE MASTER$"
 
 gContestLink::
-	.string "LINK$"
+	.string "Link$"
 
 gContestCoolness::
 	.string "SANG-FROID$"

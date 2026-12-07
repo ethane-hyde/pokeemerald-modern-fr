@@ -299,6 +299,6 @@ Route118_Text_RouteSignMauville:
 	.string "{LEFT_ARROW} LAVANDIA$"
 
 Route118_Text_RouteSign119:
-	.string "ROUTE 118\n"
-	.string "{UP_ARROW} ROUTE 119$"
+	.string "Route 118\n"
+	.string "{UP_ARROW} Route 119$"
 

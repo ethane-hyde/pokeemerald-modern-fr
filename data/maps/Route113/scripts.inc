@@ -148,8 +148,8 @@ Route113_Text_FunWalkingThroughAsh:
 	.string "trop fort!$"
 
 Route113_Text_RouteSign111:
-	.string "ROUTE 113\n"
-	.string "{RIGHT_ARROW} ROUTE 111$"
+	.string "Route 113\n"
+	.string "{RIGHT_ARROW} Route 111$"
 
 Route113_Text_RouteSignFallarbor:
 	.string "ROUTE 113\n"

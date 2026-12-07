@@ -37,7 +37,7 @@ const u8 gEasyChatWord_Smell[] = _("BONJOUR");
 const u8 gEasyChatWord_Listening[] = _("A PLUS!");
 const u8 gEasyChatWord_HooHah[] = _("WOO-AH");
 const u8 gEasyChatWord_Yahoo[] = _("HOUHOU");
-const u8 gEasyChatWord_Yo[] = _("YO");
+const u8 gEasyChatWord_Yo[] = _("Yo");
 const u8 gEasyChatWord_ComeOver[] = _("VIENS LA");
 const u8 gEasyChatWord_CountOn[] = _("C'EST CA");
 

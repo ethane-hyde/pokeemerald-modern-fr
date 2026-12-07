@@ -270,7 +270,7 @@ static const u8 sText_Laddie[] = _("GAMIN");
 static const u8 sText_Lassie[] = _("GAMINE");
 static const u8 sText_Master[] = _("MAITRE");
 static const u8 sText_Dude[] = _("TYPE");
-static const u8 sText_Miss[] = _("MISS");
+static const u8 sText_Miss[] = _("Miss");
 
 static const u8 *const sBlenderOpponentsNames[] =
 {

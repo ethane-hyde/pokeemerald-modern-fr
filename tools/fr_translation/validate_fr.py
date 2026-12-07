@@ -7,6 +7,8 @@ Checks:
   2. Strict C buffer length limits (species, moves, abilities, items, trainer classes, dex categories).
   3. Region map JSON charmap compliance.
   4. Optional GBA proportional font pixel-width audit using gFontNormalLatinGlyphWidths from src/fonts.c.
+  5. Optional report of strings that still look English (--english), with an
+     optional ceiling (--english-max N) so CI fails if untranslated text grows.
 """
 
 import argparse
@@ -367,6 +369,85 @@ def validate_region_map_json(char_to_bytes, valid_macros, valid_escapes):
     return errors
 
 
+# --- Untranslated (English) text detection -----------------------------------
+
+# Files intentionally left in English (see translation/README.md).
+ENGLISH_IGNORED = {
+    "src/debug.c",
+    "src/debug_pokemon_creator.c",
+    "src/data/text/wonder_trade_OT_names.h",
+    "data/scripts/test.inc",
+    "data/scripts/debug.inc",
+}
+
+EN_WORDS = set("""
+the you your you're i'm i've i'll it's is are was were and this that these those with what
+have has had don't can't won't didn't isn't wasn't doesn't will would there their they here
+from of to for on in at my me we our be been being if when where which who how why not but
+please thanks thank let's just only some any all every very more most into out up about
+""".split())
+FR_WORDS = set("""
+le la les un une des du de tu te toi ton ta tes vous votre vos est sont et ce cet cette ces
+avec pour pas ne je j'ai mon ma mes nous notre il elle ils on qui que quoi où dans sur au aux
+mais ou donc très bien c'est n'est d'un d'une l' qu'il s'il j'
+""".split())
+WORD_RE = re.compile(r"[A-Za-zÀ-ÿŒœ']+")
+
+
+def looks_english(text: str) -> bool:
+    """Heuristic: True if a string reads as English rather than French."""
+    plain = re.sub(r"\\[nlp]|\{[^}]*\}|\$", " ", text)
+    words = [w.lower() for w in WORD_RE.findall(plain)]
+    if len(words) < 2:
+        return False
+    en = sum(w in EN_WORDS for w in words)
+    fr = sum(w in FR_WORDS or w.startswith(("l'", "d'", "j'", "qu'", "n'", "s'", "c'")) for w in words)
+    return en >= 2 and en > fr or (en >= 1 and fr == 0 and len(words) >= 3 and en * 3 >= len(words))
+
+
+
+
+def english_units(rel: str, content: str):
+    """Yield (line_no, text) per translatable unit: a .inc label's text, or a _() string."""
+    if rel.endswith(".inc"):
+        label_line, buf = None, []
+        for no, line in enumerate(content.split("\n"), 1):
+            m = ASM_STRING_RE.match(line)
+            if m:
+                if label_line is None:
+                    label_line = no
+                buf.append(m.group(1))
+                continue
+            if buf:
+                yield label_line, "".join(buf)
+            label_line, buf = None, []
+        if buf:
+            yield label_line, "".join(buf)
+    else:
+        yield from extract_c_strings(content)
+
+
+def report_english(single_file=None):
+    """Return {rel_path: [(line_no, text), ...]} of strings that still look English."""
+    found = {}
+    if single_file:
+        paths = [REPO_ROOT / single_file]
+    else:
+        paths = []
+        for root_dir in ("src", "data"):
+            for dirpath, _, filenames in os.walk(REPO_ROOT / root_dir):
+                paths += [Path(dirpath) / f for f in filenames if f.endswith((".c", ".h", ".inc"))]
+    for path in sorted(paths):
+        rel = path.relative_to(REPO_ROOT).as_posix()
+        if rel in ENGLISH_IGNORED:
+            continue
+        content = path.read_text(encoding="utf-8", errors="replace")
+        hits = [(no, t) for no, t in english_units(rel, content) if looks_english(t)]
+        if hits:
+            found[rel] = hits
+    return found
+
+
 def main():
     parser = argparse.ArgumentParser(description="Validate Modern Emerald FR translation.")
     parser.add_argument("--strict", action="store_true", help="Exit 1 if any error is found.")
@@ -377,7 +458,26 @@ def main():
         default=0,
         help="Warn on lines wider than N pixels using gFontNormalLatinGlyphWidths (e.g. 208 for dialogue boxes).",
     )
+    parser.add_argument("--english", action="store_true",
+                        help="Report strings that still look English, counted per file.")
+    parser.add_argument("--english-max", type=int, default=None,
+                        help="With --english: exit 1 if more than N English strings remain.")
+    parser.add_argument("--verbose", action="store_true", help="With --english: list every string.")
     args = parser.parse_args()
+
+    if args.english:
+        found = report_english(args.file)
+        total = sum(len(v) for v in found.values())
+        for rel, hits in sorted(found.items(), key=lambda kv: -len(kv[1])):
+            print(f"{len(hits):5d}  {rel}")
+            if args.verbose:
+                for no, text in hits:
+                    print(f"         {rel}:{no}: {text[:70]!r}")
+        print(f"English-looking strings: {total} in {len(found)} file(s)")
+        if args.english_max is not None and total > args.english_max:
+            print(f"ERROR: {total} > --english-max {args.english_max}")
+            sys.exit(1)
+        return
 
     char_to_bytes, valid_macros, valid_escapes = load_charmap(REPO_ROOT / "charmap.txt")
     font_widths = load_font_widths(REPO_ROOT / "src/fonts.c") if args.max_px else None

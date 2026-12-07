@@ -431,7 +431,7 @@ static const u8 sText_ExclamationMark4[] = _("!");
 static const u8 sText_ExclamationMark5[] = _("!");
 static const u8 sText_HP2[] = _("PV");
 static const u8 sText_Attack2[] = _("ATTAQUE");
-static const u8 sText_Defense2[] = _("DEFENSE");
+static const u8 sText_Defense2[] = _("Defense");
 static const u8 sText_Speed[] = _("VITESSE");
 static const u8 sText_SpAtk2[] = _("ATQ SP");
 static const u8 sText_SpDef2[] = _("DEF SP");
@@ -1316,7 +1316,7 @@ const u8 gText_BattleSwitchWhich5[] = _("-");
 
 static const u8 sText_HP[] = _("PV");
 static const u8 sText_Attack[] = _("ATTAQUE");
-static const u8 sText_Defense[] = _("DEFENSE");
+static const u8 sText_Defense[] = _("Defense");
 static const u8 sText_SpAtk[] = _("ATQ SP");
 static const u8 sText_SpDef[] = _("DEF SP");
 
@@ -1327,7 +1327,7 @@ static const u8 * const sStatNamesTable2[] =
     sText_SpDef, sText_Defense, sText_Speed
 };
 
-const u8 gText_SafariBalls[] = _("{HIGHLIGHT DARK_GRAY}SAFARI BALLS");
+const u8 gText_SafariBalls[] = _("{HIGHLIGHT DARK_GRAY}Safari Balls");
 const u8 gText_SafariBallLeft[] = _("{HIGHLIGHT DARK_GRAY}Nb: $" "{HIGHLIGHT DARK_GRAY}");
 const u8 gText_Sleep[] = _("sommeil");
 const u8 gText_Poison[] = _("poison");
@@ -1391,11 +1391,11 @@ const u8 *const gRoundsStringTable[DOME_ROUNDS_COUNT] =
 
 const u8 gText_TheGreatNewHope[] = _("The great new hope!\p");
 const u8 gText_WillChampionshipDreamComeTrue[] = _("Will the championship dream come true?!\p");
-const u8 gText_AFormerChampion[] = _("A former CHAMPION!\p");
-const u8 gText_ThePreviousChampion[] = _("The previous CHAMPION!\p");
-const u8 gText_TheUnbeatenChampion[] = _("The unbeaten CHAMPION!\p");
+const u8 gText_AFormerChampion[] = _("A former Champion!\p");
+const u8 gText_ThePreviousChampion[] = _("The previous Champion!\p");
+const u8 gText_TheUnbeatenChampion[] = _("The unbeaten Champion!\p");
 const u8 gText_PlayerMon1Name[] = _("{B_PLAYER_MON1_NAME}");
-const u8 gText_Vs[] = _("VS");
+const u8 gText_Vs[] = _("Vs");
 const u8 gText_OpponentMon1Name[] = _("{B_OPPONENT_MON1_NAME}");
 const u8 gText_Mind[] = _("Mental");
 const u8 gText_Skill[] = _("Technique");

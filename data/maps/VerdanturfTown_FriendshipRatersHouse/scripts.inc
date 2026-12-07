@@ -101,5 +101,5 @@ VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou:
 	.string "Ça ne te met pas un peu mal à l'aise?$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_Pikachu:
-	.string "PIKACHU: Pika pika!$"
+	.string "Pikachu: Pika pika!$"
 

@@ -8,7 +8,7 @@ gTrickHouse_Mechadoll_Taillow::
 	.string "NIRONDELLE$"
 
 gTrickHouse_Mechadoll_Azurill::
-	.string "AZURILL$"
+	.string "Azurill$"
 
 gTrickHouse_Mechadoll_Lotad::
 	.string "NENUPIOT$"
@@ -50,7 +50,7 @@ gTrickHouse_Mechadoll_Zubat2::
 	.string "NOSFERAPTI$"
 
 gTrickHouse_Mechadoll_Carvanha::
-	.string "CARVANHA$"
+	.string "Carvanha$"
 
 gTrickHouse_Mechadoll_BurnHeal::
 	.string "ANTI-BRULE$"

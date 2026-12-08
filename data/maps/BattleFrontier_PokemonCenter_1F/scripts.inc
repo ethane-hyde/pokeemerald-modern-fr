@@ -241,7 +241,7 @@ BattleFrontier_PokemonCenter_1F_EventScript_DisableChallenges_PokecenterChal:
 	end
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_PokecenterChal:
-	.string "Centres {PKMN}$"
+	.string "Centres Pokémon$"
 
 EventScript_MultichoiceDisableChallenge_Text_Challenge_PokecenterChal_Disable:
 	.string "Désactiver Centres Pokémon?$"

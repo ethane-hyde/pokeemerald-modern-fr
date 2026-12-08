@@ -495,7 +495,7 @@ static const u8 sText_ModernTypes[]         = _("Types Pokémon");
 static const u8 sText_FairyTypes[]          = _("Type Fée");
 static const u8 sText_NewStats[]            = _("Stats Pokémon");
 static const u8 sText_Sturdy[]              = _("Fermeté");
-static const u8 sText_Modern_Moves[]        = _("Capacités {PKMN}");
+static const u8 sText_Modern_Moves[]        = _("Cap. Pokémon");
 static const u8 sText_Legendary_Abilities[] = _("Talents légend.");
 static const u8 sText_New_Legendaries[]     = _("Légend. bonus");
 static const u8 sText_New_Effectiveness[]   = _("Table des types");
@@ -546,7 +546,7 @@ static const u8 *const sOptionMenuItemsNamesFeatures[MENUITEM_FEATURES_COUNT] =
 static const u8 sText_Dummy[] =                     _("Vide");
 static const u8 sText_Randomizer[] =                _("Randomizer");
 static const u8 sText_Starter[] =                   _("Starter");
-static const u8 sText_WildPkmn[] =                  _("{PKMN} sauvages");
+static const u8 sText_WildPkmn[] =                  _("Pokémon sauvages");
 static const u8 sText_Trainer[] =                   _("Dresseurs");
 static const u8 sText_Static[] =                    _("Pokémon fixes");
 static const u8 sText_SimiliarEvolutionLevel[] =    _("Équilibrage");
@@ -630,8 +630,8 @@ static const u8 *const sOptionMenuItemsNamesDifficulty[MENUITEM_DIFFICULTY_COUNT
 };
 
 // MENU_CHALLENGES
-static const u8 sText_Pokecenter[]          = _("Centres {PKMN}");
-static const u8 sText_PCHeal[]              = _("Soin PC {PKMN}");
+static const u8 sText_Pokecenter[]          = _("Centres Pokémon");
+static const u8 sText_PCHeal[]              = _("Soin PC Pokémon");
 static const u8 sText_Expensive[]           = _("Ultra cher!");
 static const u8 sText_EvoLimit[]            = _("Limite évol.");
 static const u8 sText_OneTypeChallenge[]    = _("Monotype");
@@ -793,7 +793,7 @@ static const u8 sText_Description_Mode_Mints_Off[]                = _("Les Aroma
 static const u8 sText_Description_Mode_Mints_On[]                 = _("Aromates en vente chez Jolie Fleur\n(Route 104) après le 4e badge.");
 static const u8 sText_Description_Mode_New_Citrus_Off[]           = _("La Baie Sitrus rend 30 PV.\nComme en Gen III.");
 static const u8 sText_Description_Mode_New_Citrus_On[]            = _("La Baie Sitrus rend 25% des PV max.\nComme en Gen IV et après.");
-static const u8 sText_Description_Mode_Modern_Types_Off[]         = _("Types {PKMN} d'origine, sans les {PKMN}\ndevenus Fée en Gen VI.");
+static const u8 sText_Description_Mode_Modern_Types_Off[]         = _("Types d'origine, sans les Pokémon\ndevenus Fée en Gen VI.");
 static const u8 sText_Description_Mode_Modern_Types_On[]          = _("Types de certains Pokémon modifiés\npour les rendre plus viables.");
 static const u8 sText_Description_Mode_Fairy_Types_Off[]          = _("Le type Fée n'est pas ajouté aux\nPokémon qui l'ont reçu en Gen VI.");
 static const u8 sText_Description_Mode_Fairy_Types_On[]           = _("Le type Fée est ajouté ou remplace\ncelui de certains Pokémon (Gen VI).");
@@ -877,7 +877,7 @@ static const u8 sText_Description_Random_Trainer_On[]               = _("Équipe
 static const u8 sText_Description_Random_Static_Off[]               = _("Rencontres fixes identiques au\njeu de base.");
 static const u8 sText_Description_Random_Static_On[]                = _("Rencontres fixes aléatoires.\nPas les Pokémon errants!");
 static const u8 sText_Description_Random_BalanceTiers_Off[]         = _("Pokémon répartis {COLOR 7}{COLOR 8}sans équilibrage{COLOR 1}{COLOR 2}\nselon leur puissance!");
-static const u8 sText_Description_Random_BalanceTiers_On[]          = _("{PKMN} remplacés par d'autres de même\nniveau. Basé sur le stade d'évol.");
+static const u8 sText_Description_Random_BalanceTiers_On[]          = _("Pokémon remplacés par d'autres de même\nniveau. Basé sur le stade d'évol.");
 static const u8 sText_Description_Random_IncludeLegendaries_Off[]   = _("Les Pokémon légendaires ne sont pas\ninclus dans l'aléatoire.");
 static const u8 sText_Description_Random_IncludeLegendaries_On[]    = _("Inclut les Pokémon légendaires\ndans l'aléatoire!");
 static const u8 sText_Description_Random_Types_Off[]                = _("Les types des Pokémon restent ceux\ndu jeu de base.");
@@ -940,7 +940,7 @@ static const u8 *const sOptionMenuItemDescriptionsNuzlocke[MENUITEM_NUZLOCKE_COU
     [MENUITEM_NUZLOCKE_NEXT]                = {sText_Description_Nuzlocke_Next,                 sText_Empty,                                        sText_Empty,                        sText_Empty},
 };
 
-static const u8 sText_Description_Difficulty_Party_Limit[]              = _("Limite le nombre de {PKMN} de l'équipe.\n{COLOR 7}{COLOR 8}“1” a des bugs visuels en Combat Duo.");
+static const u8 sText_Description_Difficulty_Party_Limit[]              = _("Limite le nombre de Pokémon de l'équipe.\n{COLOR 7}{COLOR 8}“1” a des bugs visuels en Combat Duo.");
 static const u8 sText_Description_Difficulty_LevelCap_Base[]            = _("Pas de plafond. Surniveau possible.\n");
 static const u8 sText_Description_Difficulty_LevelCap_Normal[]          = _("Niveau max basé sur le plus haut\nniveau de la prochaine Arène.");
 static const u8 sText_Description_Difficulty_LevelCap_Hard[]            = _("Niveau max basé sur le {COLOR 7}{COLOR 8}plus bas\nniveau de la prochaine Arène.");

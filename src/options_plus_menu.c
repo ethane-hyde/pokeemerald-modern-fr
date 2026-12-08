@@ -496,8 +496,8 @@ static const u8 sText_Desc_ButtonMode_LA[]      = _("Le bouton L sert de bouton 
 static const u8 sText_Desc_FrameType[]          = _("Choisissez le cadre des fenêtres.\nLes cadres 21 à 29 viennent de {COLOR 7}{COLOR 8}RF{COLOR 9}{COLOR 10}VF{COLOR 2}.");
 static const u8 sText_Desc_FollowerOn[]            = _("Le premier Pokémon de votre équipe\nvous suit.");
 static const u8 sText_Desc_FollowerOff[]           = _("Marcher seul.");
-static const u8 sText_Desc_FollowerLargeOn[]       = _("Active les grands {PKMN} suiveurs.\n{COLOR 7}{COLOR 8}Peut causer des bugs graphiques.");
-static const u8 sText_Desc_FollowerLargeOff[]      = _("Désactive les grands {PKMN} suiveurs.\nRecommandé.");
+static const u8 sText_Desc_FollowerLargeOn[]       = _("Active les grands Pokémon suiveurs.\n{COLOR 7}{COLOR 8}Peut causer des bugs graphiques.");
+static const u8 sText_Desc_FollowerLargeOff[]      = _("Désactive les grands Pokémon suiveurs.\nRecommandé.");
 static const u8 sText_Desc_AutorunOn[]             = _("Courir sans appuyer sur B.");
 static const u8 sText_Desc_AutorunOff[]            = _("Maintenez B pour courir.");
 static const u8 sText_Desc_AutorunSurfOn[]         = _("Surfer plus vite sans appuyer sur B.");
@@ -542,7 +542,7 @@ static const u8 *const sOptionMenuItemDescriptionsMain[MENUITEM_MAIN_COUNT][3] =
     [MENUITEM_MAIN_OVERWORLD_SPEED]   = {sText_Desc_OWSpeed_x1,            sText_Desc_OWSpeed_x2},
 };
 
-// Custom {PKMN}
+// Custom Pokémon
 static const u8 sText_Desc_StyleOn[]               = _("Physique ou Spécial dépend de\nla capacité.");
 static const u8 sText_Desc_StyleOff[]              = _("Physique ou Spécial dépend du\ntype de la capacité.");
 static const u8 sText_Desc_TypeEffectiveOn[]       = _("Affiche l'efficacité et le STAB ({COLOR 3}{COLOR 4}bonus\n{COLOR 3}{COLOR 4}de même type{COLOR 2}) en combat.");
@@ -563,7 +563,7 @@ static const u8 sText_Desc_Ball_Prompt_On[]        = _("{R_BUTTON} en combat pou
 static const u8 sText_Desc_Ball_Prompt_Off[]       = _("Désactive le raccourci pour lancer\nune Poké Ball.");
 static const u8 sText_Desc_NewBackgrounds_Old[]    = _("Décors de combat d'origine.");
 static const u8 sText_Desc_NewBackgrounds_New[]    = _("Décors de combat modernisés,\nproches de la 4e génération.");
-static const u8 sText_Desc_CursorMemoryOn[]        = _("Le curseur de combat retient la\ndernière cible du {PKMN}.");
+static const u8 sText_Desc_CursorMemoryOn[]        = _("Le curseur de combat retient la\ndernière cible du Pokémon.");
 static const u8 sText_Desc_CursorMemoryOff[]       = _("Le curseur de combat ne retient pas\nla dernière cible.");
 static const u8 sText_Desc_DoubleBattles_Old[]     = _("Remplacement immédiat. Les attaques\nde zone font 50% de dégâts. Gen III.");
 static const u8 sText_Desc_DoubleBattles_Modern[]  = _("{COLOR 7}{COLOR 8}Bêta!{COLOR 2} Place vide jusqu'à la fin du\ntour. Dégâts de zone: 75%. Gen IV+.");

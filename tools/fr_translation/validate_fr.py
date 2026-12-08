@@ -11,6 +11,8 @@ Checks:
      plus English stopword heuristics (excludes intentionally ignored Debug/OT files).
   6. Optional 3G ALL-CAPS casing inconsistency audit (--check-caps), including function words
      left in capitals inside mixed-case text ("Sauvegarde EN Cours") and missing É ("Eteignez").
+  8. Strict: no {PLAY_BGM}/{PLAY_SE}/{PLAY_FANFARE} without argument, no colour code followed by
+     raw bytes, no {PKMN} glyph in visible text.
   7. Strict: item names <= 13 bytes (ITEM_NAME_LENGTH = 14 includes the terminator), no
      mid-sentence "D'" ("le Champion D'Arène" -> "d'Arène"), no function word left in capitals
      and no missing É in mixed-case text ("Sauvegarde EN Cours", "N'Eteignez").
@@ -692,6 +694,44 @@ def validate_string_append_placeholders():
     return errors
 
 
+# Codes de contrôle dont l'argument a été remplacé par des octets bruts lors de l'import de la VF
+# (ex. "{PLAY_BGM}íÀ" = 0x16F, qui ne vaut plus MUS_LEVEL_UP dans Modern Emerald).
+BARE_SOUND_RE = re.compile(r'\{(PLAY_BGM|PLAY_SE|PLAY_FANFARE)\}')
+BARE_COLOR_RE = re.compile(r'\{(COLOR|SHADOW|HIGHLIGHT|COLOR_HIGHLIGHT_SHADOW)\}(?!\{)')
+# Occurrences déjà vérifiées : l'octet littéral correspond bien à l'argument d'origine.
+BARE_COLOR_ALLOWED = {
+    'src/strings.c:gText_Color161Shadow161',
+    'src/strings.c:gText_ColorDynamic6WhiteDynamic5',
+}
+PKMN_GLYPH_RE = re.compile(r'\{PKMN\}')
+
+
+def validate_control_codes_and_glyphs():
+    """Erreurs : {PLAY_BGM}/{PLAY_SE}/{PLAY_FANFARE} sans argument, {COLOR}... suivis d'octets bruts,
+    glyphe {PKMN} (ᴾᴷᴹᴺ) dans un texte visible."""
+    errors = []
+    for fpath in iter_target_files():
+        rel = fpath.relative_to(REPO_ROOT).as_posix()
+        if rel in IGNORED_ENGLISH_FILES:
+            continue
+        text = fpath.read_text(encoding="utf-8", errors="ignore")
+        for line_no, line in enumerate(text.splitlines(), 1):
+            code = line.split("//", 1)[0] if fpath.suffix in (".c", ".h") else line
+            if '"' not in code:
+                continue
+            m = BARE_SOUND_RE.search(code)
+            if m:
+                errors.append(f"{rel}:{line_no}: {{{m.group(1)}}} sans argument (octets bruts ?) | {code.strip()[:80]!r}")
+            if BARE_COLOR_RE.search(code):
+                sym = re.search(r'([A-Za-z_][A-Za-z0-9_]*)\s*\[', code)
+                key = f"{rel}:{sym.group(1) if sym else ''}"
+                if key not in BARE_COLOR_ALLOWED:
+                    errors.append(f"{rel}:{line_no}: code couleur suivi d'octets bruts | {code.strip()[:80]!r}")
+            if PKMN_GLYPH_RE.search(code):
+                errors.append(f"{rel}:{line_no}: glyphe {{PKMN}} : écrire « Pokémon » | {code.strip()[:80]!r}")
+    return errors
+
+
 def iter_target_files(single_file=None):
     if single_file:
         yield REPO_ROOT / single_file
@@ -752,6 +792,7 @@ def main():
         all_errors.extend(validate_region_map_json(char_to_bytes, valid_macros, valid_escapes))
         all_errors.extend(validate_pokedex_widths(char_to_bytes, valid_macros, valid_escapes, font_widths))
         all_errors.extend(validate_string_append_placeholders())
+        all_errors.extend(validate_control_codes_and_glyphs())
 
     if all_warnings:
         print(f"Found {len(all_warnings)} pixel-width warning(s) (> {args.max_px}px):")

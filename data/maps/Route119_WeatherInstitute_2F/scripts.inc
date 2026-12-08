@@ -336,7 +336,7 @@ Route119_WeatherInstitute_2F_Text_KyogreWeather:
 	.string "J'étudie les conditions météo dans\n"
 	.string "la région de Hoenn.\p"
 	.string "Nous enregistrons actuellement de\n"
-	.string "fortes pluies sur le {STR_VAR_1}.\p"
+	.string "fortes pluies sur la {STR_VAR_1}.\p"
 	.string "Enfin, quelque part dans cette\n"
 	.string "zone…$"
 

@@ -196,3 +196,97 @@ def fill(img, box, color):
     for y in range(y0, y1):
         for x in range(x0, x1):
             img.putpixel((x, y), color)
+
+
+# --- Réallocation de tuiles -------------------------------------------------------------------
+
+def grow(sheet, ntiles):
+    """Agrandit la planche (en hauteur) pour contenir au moins ntiles tuiles."""
+    rows = -(-ntiles // sheet.tw)
+    if rows <= sheet.th:
+        return
+    img = Image.new('P', (sheet.img.width, rows * 8), 0)
+    img.putpalette(sheet.img.getpalette())
+    img.paste(sheet.img, (0, 0))
+    sheet.img, sheet.th = img, rows
+
+
+def retile(sheet, maps, edits, max_tiles, protect=(0,)):
+    """Réécrit des zones de tilemaps en allouant des tuiles propres.
+
+    maps  : {nom: (liste d'entrées u16, largeur)}, tous les tilemaps qui utilisent la planche ;
+    edits : [(nom, x0, y0, image)] où image (multiple de 8) est le rendu voulu de la zone.
+    Seules les cases dont le contenu change sont réaffectées. Une tuile encore utilisée par une
+    case non modifiée n'est jamais réécrite ; les cases modifiées reprennent une tuile existante
+    de même contenu (retournements compris) ou une tuile libre (jusqu'à max_tiles, la planche
+    est agrandie au besoin). Les entrées gardent leur palette. Renvoie le nombre de tuiles neuves.
+    """
+    ntiles = sheet.tw * sheet.th
+    changed = {}
+    for name, x0, y0, img in edits:
+        tm, w = maps[name]
+        for j in range(img.height // 8):
+            for i in range(img.width // 8):
+                t = tuple(tuple(img.getpixel((i * 8 + x, j * 8 + y)) for x in range(8)) for y in range(8))
+                n, hf, vf, _ = decode(tm[(y0 + j) * w + x0 + i])
+                old = tuple(map(tuple, flip(sheet.tile(n), hf, vf))) if n < ntiles else None
+                if t != old:
+                    changed[(name, x0 + i, y0 + j)] = t
+    kept = set()
+    for name, (tm, w) in maps.items():
+        for k, e in enumerate(tm):
+            if (name, k % w, k // w) not in changed:
+                kept.add(e & 0x3FF)
+    lookup = {}
+    for n in sorted(kept):
+        if n < ntiles:
+            for hf in (False, True):
+                for vf in (False, True):
+                    lookup.setdefault(tuple(map(tuple, flip(sheet.tile(n), hf, vf))), (n, hf, vf))
+    free = [n for n in range(max_tiles) if n not in kept and n not in protect]
+    new = 0
+    for (name, x, y), t in sorted(changed.items()):
+        if t not in lookup:
+            n = free.pop(0)
+            grow(sheet, n + 1)
+            sheet.set_tile(n, [list(r) for r in t])
+            lookup[t] = (n, False, False)
+            new += 1
+        n, hf, vf = lookup[t]
+        tm, w = maps[name]
+        pal = tm[y * w + x] >> 12
+        tm[y * w + x] = n | hf << 10 | vf << 11 | pal << 12
+    return new
+
+
+def write_tilemap(path, tmap):
+    Path(path).write_bytes(struct.pack('<%dH' % len(tmap), *tmap))
+
+
+def draw_glyphs(img, x, y, text, glyphs, fg, shadow=None, space=3):
+    """Écrit text avec un jeu de glyphes {car: [lignes '#.']} ; ombre portée à droite, en dessous
+    et en diagonale (style des polices de l'interface). Avance = largeur + 1 ; espace = +space."""
+    pts, sh = [], set()
+    cx = x
+    for ch in text:
+        if ch == ' ':
+            cx += space
+            continue
+        g = glyphs[ch]
+        for j, row in enumerate(g):
+            for i, c in enumerate(row):
+                if c == '#':
+                    pts.append((cx + i, y + j))
+        cx += len(g[0]) + 1
+    if shadow is not None:
+        for px, py in pts:
+            sh.update({(px + 1, py), (px, py + 1), (px + 1, py + 1)})
+        for q in sh - set(pts):
+            img.putpixel(q, shadow)
+    for q in pts:
+        img.putpixel(q, fg)
+    return cx - 1
+
+
+def glyphs_width(text, glyphs, space=3):
+    return sum(space if c == ' ' else len(glyphs[c][0]) + 1 for c in text) - 1

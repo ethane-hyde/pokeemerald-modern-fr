@@ -7,7 +7,7 @@ You can get more information about Modern Emerald at [Pokecommunity](https://www
 # 🇫🇷 VERSION FRANÇAISE (branche `fr`)
 
 La branche `fr` contient la traduction française complète de Modern Emerald. Elle suit `master` : chaque nouveauté de la version anglaise y est reportée puis traduite.
-Cette traduction a été entièrement réalisée par IA, au plus proche du vocabulaire et du style employé dans les traductions officielles du jeu de base.
+Cette traduction a été entièrement assistée par IA, au plus proche du vocabulaire et du style employé dans les traductions officielles du jeu de base.
 
 ## Jouer
 

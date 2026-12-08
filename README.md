@@ -4,6 +4,52 @@ This is a decompilation of Pokémon Emerald, edited to be "Pokémon Modern Emera
 You can get more information about Modern Emerald at [Pokecommunity](https://www.pokecommunity.com/showthread.php?t=494005)
 
 
+# 🇫🇷 VERSION FRANÇAISE (branche `fr`)
+
+La branche `fr` contient la traduction française complète de Modern Emerald. Elle suit `master` : chaque nouveauté de la version anglaise y est reportée puis traduite.
+
+## Compiler
+
+Même procédure que pour la version anglaise (voir plus bas, *FOR DEVELOPERS*) :
+
+```bash
+git checkout fr
+make modern
+```
+
+Pour produire un patch distribuable plutôt qu'une ROM :
+
+```bash
+tools/fr_translation/make_patch.sh chemin/vers/emeraude_fr.gba
+```
+
+La ROM de base est **Pokémon Version Émeraude (France)**, une ROM propre issue de votre cartouche (SHA-1 `ca666651374d89ca439007bed54d839eb7bd14d0`). Le script refuse toute autre ROM. Il écrit `dist/modern-emerald-fr.bps` : seul ce patch se partage, jamais la ROM.
+
+## Ce qui est traduit
+
+* **Textes :** tous les textes du jeu (dialogues, scripts de cartes, TV, Apprentis, Zone de Combat, menus, options, défis, Nuzlocke). Les noms de Pokémon, capacités, talents, objets, lieux et classes de Dresseurs suivent les noms officiels français de la 3ᵉ génération, en minuscules accentuées (le jeu est « décapitalisé »).
+* **Graphismes avec du texte :** Pokédex HGSS (onglets, menu START, recherche), Concours (badges, CHARME/BLOC., AMBIANCE, bandeau des résultats), Boîte Pokébloc, PokéNav, pastilles de statut en combat (SOM, PSN, BRU, GEL, PAR), etc. Ces images sont générées par les scripts de `tools/fr_translation/gfx/`.
+
+## Choix de vocabulaire
+
+* **Termes officiels du jeu français :** Match Phone, Sang-Froid (catégorie de Concours), Boîte Pokébloc, CONDITION.
+* **Abréviations imposées par la place disponible :**
+    * badges de Concours SG-FD, BEAUTÉ, GRÂCE, INTEL., ROBUS. ;
+    * CHARME / BLOC. ;
+    * dans le Pokédex, FILTRE, TRIER, COUL. et ORDRE.
+* **Nouveautés propres à Modern Emerald** (options, défis, nouveaux objets et capacités) : traduites dans le style des jeux officiels de l'époque.
+
+## Ce qui reste en anglais exprès
+
+* Le logo « POKéMON NAVIGATOR » du PokéNav.
+* Les noms des boutons : START, SELECT, A, B, L, R.
+* Les variantes graphiques `HGSS_DECAPPED` du Pokédex (`src/pokedex_plus_hgss.c`). Elles sont désactivées par défaut et ne s'affichent donc jamais.
+
+## Contrôles
+
+* **Script `tools/fr_translation/validate_fr.py` :** vérifie les caractères autorisés, la longueur des noms, la largeur en pixels et les restes d'anglais. La CI le lance sur chaque PR, avec `--strict` puis `--audit-en --fail-on-en`.
+* **Tests en jeu :** des scènes de régression mGBA vérifient l'affichage réel. Elles se trouvent sur une branche de test séparée (`tests-mgba-critique/`).
+
 # 🦀 MODERN EMERALD EXPANDS!
 
 Official releases:

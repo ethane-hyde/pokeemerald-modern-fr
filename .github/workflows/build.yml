@@ -18,11 +18,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      # Le miroir apt d'Azure est parfois très lent (13 min pour gcc-arm-none-eabi sur la PR #15) :
+      # on garde les .deb en cache et on relance les téléchargements bloqués.
+      - name: Cache apt packages
+        uses: actions/cache@v4
+        with:
+          path: ~/apt-cache
+          key: apt-arm-none-eabi-${{ runner.os }}-noble-v1
       - name: Install dependencies
         timeout-minutes: 20
         run: |
-          sudo apt-get update
-          sudo apt-get install -y binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev
+          mkdir -p ~/apt-cache/partial
+          APT_OPTS="-o Acquire::Retries=3 -o Acquire::http::Timeout=30"
+          sudo apt-get $APT_OPTS update
+          sudo apt-get $APT_OPTS -o Dir::Cache::Archives="$HOME/apt-cache" install -y \
+            binutils-arm-none-eabi gcc-arm-none-eabi libpng-dev
+          sudo chown -R "$USER" ~/apt-cache
           arm-none-eabi-gcc --version
       - name: Validate French translation
         if: hashFiles('tools/fr_translation/validate_fr.py') != ''

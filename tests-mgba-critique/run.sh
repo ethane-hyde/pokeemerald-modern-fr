@@ -5,7 +5,7 @@
 #
 #   ref    référence git à tester (défaut : origin/fr). La ROM est compilée dans un worktree
 #          séparé avec le harnais, puis mise en cache dans .cache/rom-<sha>/.
-#   scène  une scène de outils/regression_fr.py (t01_… à t14_…), « all » (défaut) ou « list ».
+#   scène  une scène de outils/regression_fr.py (t01_… à t20_…), « all » (défaut) ou « list ».
 #          Les scènes historiques de outils/scenes.py se lancent avec le préfixe « s: »
 #          (ex. s:c_blender base_post).
 #
@@ -23,7 +23,7 @@ SHA="$(basename "$ROM_DIR")"; SHA="${SHA#rom-}"
 export ROM_DIR
 export MGBA_WORK="${MGBA_WORK:-$TESTS/resultats/$SHA}"
 mkdir -p "$MGBA_WORK"
-ln -sfn "$ROM_DIR" "$TESTS/.cache/rom-courante"
+ln -sfn "$ROM_DIR" "${MGBA_CACHE:-$TESTS/.cache}/rom-courante"
 
 python3 "$TESTS/outils/make_bases.py"
 

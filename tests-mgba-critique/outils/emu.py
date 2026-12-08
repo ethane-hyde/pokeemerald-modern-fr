@@ -4,7 +4,8 @@ from pathlib import Path
 # Chemins : tout est configurable par variables d'environnement, avec des valeurs par défaut
 # relatives au dépôt (voir ../run.sh).
 TESTS = Path(__file__).resolve().parents[1]
-ROOT = os.environ.get('MGBA_SRC_ROOT') or str(TESTS.parent)           # sources (constantes, cartes)
+# Sources (constantes, cartes) : celles de la référence testée, dans le worktree de build_rom.sh.
+ROOT = os.environ.get('MGBA_SRC_ROOT') or str(Path(os.environ.get('MGBA_CACHE') or TESTS / '.cache') / 'worktree')
 ROM_DIR = os.environ.get('ROM_DIR') or str(TESTS / '.cache' / 'rom-courante')
 ROM = os.path.join(ROM_DIR, 'pokeemerald_modern.gba')
 ELF = os.path.join(ROM_DIR, 'pokeemerald_modern.elf')

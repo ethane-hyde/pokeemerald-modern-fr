@@ -1,7 +1,10 @@
 # Lancer les tests mGBA
 
-Cette branche (`claude/project-thread-46kbjv`) contient `fr` et les outils de test, qui sont dans `tests-mgba-critique/`.
-Elle n'est jamais fusionnée dans `fr`. Pour suivre `fr`, il suffit de fusionner `origin/fr` dedans.
+La branche `tests-mgba` ne contient que les outils de test, dans `tests-mgba-critique/`. Elle ne contient pas le jeu.
+Elle n'est jamais fusionnée dans `fr`, et elle n'a pas besoin de suivre `fr` : `run.sh` compile la référence demandée dans un worktree séparé (`.cache/worktree`).
+Les scripts lisent aussi les constantes et les cartes du jeu dans ce worktree, donc toujours celles de la référence testée.
+
+Dans une session neuve : `git fetch origin tests-mgba && git checkout tests-mgba`, puis la commande ci-dessous.
 
 ## Une seule commande
 
@@ -35,7 +38,8 @@ Sans cet environnement, `run.sh` installe les outils lui-même au premier lancem
 | `MGBA_PREFIX` | `/opt/mgba` | installation de mGBA |
 | `MGBA_CACHE` | `tests-mgba-critique/.cache` | ROM et états en cache |
 | `MGBA_WORK` | `resultats/<sha>` | captures |
-| `ROM_DIR`, `MGBA_ETATS`, `MGBA_SRC_ROOT`, `MGBA_PY` | déduits | pour lancer `outils/*.py` à la main |
+| `MGBA_SRC_ROOT` | `.cache/worktree` | sources du jeu lues par les scripts (constantes, cartes) |
+| `ROM_DIR`, `MGBA_ETATS`, `MGBA_PY` | déduits | pour lancer `outils/*.py` à la main |
 
 ## Harnais en jeu
 

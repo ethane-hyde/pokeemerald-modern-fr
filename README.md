@@ -8,22 +8,33 @@ You can get more information about Modern Emerald at [Pokecommunity](https://www
 
 La branche `fr` contient la traduction française complète de Modern Emerald. Elle suit `master` : chaque nouveauté de la version anglaise y est reportée puis traduite.
 
-## Compiler
+## Jouer
 
-Même procédure que pour la version anglaise (voir plus bas, *FOR DEVELOPERS*) :
+1. Téléchargez le patch `modern-emerald-fr.bps` dans la
+   [dernière version](https://github.com/ethane-hyde/pokeemerald-modern-fr/releases/latest).
+2. Procurez-vous la ROM de **Pokémon Version Émeraude (France)** à partir de votre propre cartouche.
+   Elle doit être propre : CRC32 `A3FDCCB1`, SHA-1 `ca666651374d89ca439007bed54d839eb7bd14d0`.
+   Une ROM US, européenne ou déjà patchée ne fonctionnera pas.
+3. Appliquez le patch avec un outil compatible BPS, par exemple
+   [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (directement dans le navigateur) :
+   choisissez la ROM, puis le patch, puis cliquez sur « Apply patch ».
+4. Jouez avec [mGBA](https://mgba.io/) ou sur une vraie GBA. Les autres émulateurs peuvent provoquer des bugs.
 
-```bash
-git checkout fr
-make modern
-```
+Aucune ROM n'est fournie ici, et aucune ne le sera.
 
-Pour produire un patch distribuable plutôt qu'une ROM :
+## Pour les développeurs
 
-```bash
-tools/fr_translation/make_patch.sh chemin/vers/emeraude_fr.gba
-```
+Compiler la ROM (même procédure que la version anglaise, voir FOR DEVELOPERS) :
 
-La ROM de base est **Pokémon Version Émeraude (France)**, une ROM propre issue de votre cartouche (SHA-1 `ca666651374d89ca439007bed54d839eb7bd14d0`). Le script refuse toute autre ROM. Il écrit `dist/modern-emerald-fr.bps` : seul ce patch se partage, jamais la ROM.
+    git checkout fr
+    make modern
+
+Générer le patch d'une nouvelle version :
+
+    tools/fr_translation/make_patch.sh chemin/vers/emeraude_fr.gba
+
+Le script vérifie la ROM de base, compile et écrit `dist/modern-emerald-fr.bps`,
+à publier dans une nouvelle Release.
 
 ## Ce qui est traduit
 

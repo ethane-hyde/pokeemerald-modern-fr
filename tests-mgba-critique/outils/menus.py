@@ -1,7 +1,8 @@
-import sys
-sys.path.insert(0, '/home/user/harness')
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from emu import *
-W = '/home/user/work'
+W = ETATS  # savestates de base
+OUT = WORK  # captures
 def seq(e, steps, out, prefix):
     os.makedirs(out, exist_ok=True); files = []
     for i, st in enumerate(steps):

@@ -1,5 +1,5 @@
-import sys
-sys.path.insert(0, '/home/user/harness')
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from menus import *
 def cb2(e): return e.r32(sym('gMain') + 4) & ~1
 def walk_until_battle(e, maxsteps=400):

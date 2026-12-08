@@ -1,12 +1,22 @@
-import sys, os, subprocess, re
-sys.path.insert(0, '/opt/src/mgba/b3/python/lib.linux-x86_64-cpython-313')
+import sys, os, subprocess, re, glob as _glob
+from pathlib import Path
+
+# Chemins : tout est configurable par variables d'environnement, avec des valeurs par défaut
+# relatives au dépôt (voir ../run.sh).
+TESTS = Path(__file__).resolve().parents[1]
+ROOT = os.environ.get('MGBA_SRC_ROOT') or str(TESTS.parent)           # sources (constantes, cartes)
+ROM_DIR = os.environ.get('ROM_DIR') or str(TESTS / '.cache' / 'rom-courante')
+ROM = os.path.join(ROM_DIR, 'pokeemerald_modern.gba')
+ELF = os.path.join(ROM_DIR, 'pokeemerald_modern.elf')
+ETATS = os.environ.get('MGBA_ETATS') or os.path.join(ROM_DIR, 'etats')  # savestates liés à la ROM
+WORK = os.environ.get('MGBA_WORK') or str(TESTS / 'resultats')
+_mgba_py = os.environ.get('MGBA_PY') or next(iter(sorted(_glob.glob('/opt/mgba/python/lib.linux*'))), '')
+if _mgba_py:
+    sys.path.insert(0, _mgba_py)
 import mgba.core, mgba.image, mgba.log, mgba.vfs
 from mgba.gba import GBA
 from PIL import Image
 mgba.log.silence()
-ROOT = '/home/user/modern-emerald-fr'
-ROM = ROOT + '/pokeemerald_modern.gba'
-ELF = ROOT + '/pokeemerald_modern.elf'
 _syms = None
 def sym(name):
     global _syms

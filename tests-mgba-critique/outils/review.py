@@ -1,5 +1,5 @@
-import sys, glob, hashlib
-sys.path.insert(0, '/home/user/harness')
+import sys, os, glob, hashlib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from emu import *
 def review(d, out, per=96):
     s = sorted(glob.glob(f'{d}/*.png'))

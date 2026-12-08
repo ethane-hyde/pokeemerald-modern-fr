@@ -1,47 +1,50 @@
-# Reprendre le test des passages critiques
+# Lancer les tests mGBA
 
-Tout ce qu'il faut est dans `tests-mgba/critique/` (dossier du projet) et sur la branche `claude/project-thread-46kbjv`
-du dépôt (dossier `tests-mgba-critique/`, sans ROM ni .gba).
+Cette branche (`claude/project-thread-46kbjv`) contient `fr` et les outils de test, qui sont dans `tests-mgba-critique/`.
+Elle n'est jamais fusionnée dans `fr`. Pour suivre `fr`, il suffit de fusionner `origin/fr` dedans.
 
-## 1. ROM de test
+## Une seule commande
 
-    git checkout d1198c91            # origin/fr testé
-    git apply tests-mgba-critique/outils/harnais-rom.patch
-    make modern -j4                  # ne pas pousser ce build dans fr
+    tests-mgba-critique/run.sh                      # origin/fr, toutes les scènes de régression
+    tests-mgba-critique/run.sh origin/fr t06_pokenav_full
+    tests-mgba-critique/run.sh claude/ma-branche all   # n'importe quelle référence git
+    tests-mgba-critique/run.sh origin/fr list
+    tests-mgba-critique/run.sh origin/fr s:c_blender base_post   # scènes historiques (scenes.py)
 
-Le patch ajoute `src/test_harness.c` et un appel dans `CB1_Overworld` : le script Python écrit des commandes
-(flag, var, givemon, item, warp, script, argent, soin) dans `gTestCmds` et le jeu les exécute en jeu libre.
+Chaque étape est sautée quand elle est déjà faite :
 
-## 2. mGBA automatisé (Linux)
+| Étape | Script | Cache |
+|---|---|---|
+| Outils : chaîne ARM, mGBA 0.10.3 + bindings Python, Pillow/numpy | `outils/setup.sh` | `/opt/mgba`, paquets système |
+| ROM de test : worktree séparé + `harnais-rom.patch` + `make modern` | `outils/build_rom.sh [ref]` | `.cache/rom-<sha>/` |
+| Savestates `base_story`, `base_post`, `base_frontier`, `base_mc` | `outils/make_bases.py` | `.cache/rom-<sha>/etats/` |
+| Scènes, planches contact | `outils/regression_fr.py`, `outils/scenes.py` | `resultats/<sha>/` |
 
-    git clone --depth 1 -b 0.10.3 https://github.com/mgba-emu/mgba && cd mgba
-    git apply .../outils/mgba-0.10.3.patch      # évite un crash Python à la sauvegarde en jeu
-    sudo apt-get install libavcodec-dev libavformat-dev libavutil-dev libswscale-dev libswresample-dev libavfilter-dev libpng-dev python3-cffi
-    mkdir b3 && cd b3 && cmake .. -DBUILD_PYTHON=ON -DBUILD_QT=OFF -DBUILD_SDL=OFF -DUSE_FFMPEG=ON -DUSE_LIBZIP=OFF -DUSE_MINIZIP=OFF -DUSE_LUA=OFF -DUSE_EDITLINE=OFF -DUSE_EPOXY=OFF -DBUILD_GL=OFF -DBUILD_GLES2=OFF -DBUILD_GLES3=OFF && make -j4
-    pip install cached_property pillow numpy
+`.cache/` et `resultats/` sont ignorés par git. La copie de travail n'est jamais modifiée : le harnais n'est appliqué que dans `.cache/worktree`.
 
-Adapter les chemins en tête de `outils/emu.py` (`ROOT`, chemin de `python/lib...`) et `W` dans `scenes.py`.
+## Sessions cloud
 
-## 3. États de départ
+L'environnement cloud personnel « modern-emerald-fr » installe les outils au démarrage de chaque conteneur (même contenu que `outils/setup.sh`).
+Dans une session neuve, il ne reste que la compilation de la ROM (quelques minutes) et la génération des états (moins d'une minute).
+Sans cet environnement, `run.sh` installe les outils lui-même au premier lancement (environ 10 min).
 
-`etats/*.st` sont des savestates mGBA **liés à la ROM exacte** ci-dessus (adresses du harnais) :
-- `base_story.st` : après le camion, Cheat Start, Mewtwo N.100 (Lance-Flamme) + Gardevoir/Laggron N.70 + 3 starters, PokéNav, argent max, texte rapide, animations coupées, flag « pas de dégâts ».
-- `base_post.st` : + 8 badges, jeu fini, Passe Frontière, villes visitées.
-- `base_frontier.st` : base_post avec Mewtwo en dernier (interdit en Zone), Lance-Flamme en 1re attaque.
-- `base_mc.st` : base_post + Match Call activé (Maman, Seko, Norman, Timmy, rival, Roxanne, Scott).
+## Variables utiles
 
-Si la ROM diffère, recréer les états : nouvelle partie en appuyant sur A, puis `Cmd().script('Debug_CheatStart')` etc. (voir l'historique dans `scenes.py`).
+| Variable | Défaut | Rôle |
+|---|---|---|
+| `MGBA_PREFIX` | `/opt/mgba` | installation de mGBA |
+| `MGBA_CACHE` | `tests-mgba-critique/.cache` | ROM et états en cache |
+| `MGBA_WORK` | `resultats/<sha>` | captures |
+| `ROM_DIR`, `MGBA_ETATS`, `MGBA_SRC_ROOT`, `MGBA_PY` | déduits | pour lancer `outils/*.py` à la main |
 
-## 4. Lancer une scène
+## Harnais en jeu
 
-    python3 outils/scenes.py s02_norman base_story     # captures dans <W>/s02_norman/, planches s02_norman_m*.png
-    python3 outils/review.py s02_norman                # planche des seuls textes complets
-    python3 outils/scenes.py f_tower base_frontier
-
+`harnais-rom.patch` ajoute `src/test_harness.c` et un appel dans `CB1_Overworld`. Le script Python écrit des commandes dans `gTestCmds` (flag, var, givemon, item, warp, script, argent, soin, appel de fonction), et le jeu les exécute dès que le joueur a la main.
 Pendant les combats, `mash()` met les PV adverses à 1 et recharge les PP : chaque combat se règle en un coup.
+Le curseur du menu START est mémorisé en EWRAM : utiliser `start_menu(e, 'SAC')` plutôt que des `DOWN`.
 
-## 5. Ce qui reste (voir RAPPORT.md)
+## État des tests
 
-Bloc 5 : Match Call, Carte de Dresseur, recherche Pokédex, PC, Pension/Œuf, évolution + nouvelle attaque, Safari, Base Secrète.
-Bloc 6 : Nuzlocke (première rencontre, mort, doublon), Randomizer, défis en combat (plafond de niveau…), suiveurs.
-Bloc 7 : combats doubles, argent max. Rattrapage : arbre du Dôme, Usine après location, Pyramide, As de la Zone, combat duo avec Pierre Rochard.
+- `RAPPORT.md` : test complet sur `fr@d1198c91` (avant les PR #12 et #13).
+- `AUDIT_2026-12-08.md` : audit statique de `fr@03348714`, avec les correctifs et ce qui reste.
+- `PLAN_REGRESSION_FR.md` : scènes de régression et points vérifiés.

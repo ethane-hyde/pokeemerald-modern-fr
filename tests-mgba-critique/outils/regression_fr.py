@@ -8,19 +8,20 @@ Usage:
     python3 outils/regression_fr.py list             # liste les scènes disponibles
 """
 import os
-import sys
+import sys, os
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-sys.path.insert(0, '/home/user/harness')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from emu import *  # noqa: F401,F403
 
-W = os.environ.get('MGBA_WORK', '/home/user/work')
+W = WORK  # captures ; les savestates sont dans ETATS (voir emu.py)
 SC = {}
 GROUPS = {
     'planche_ui': ['t01_naming_screen', 't03_summary_and_bag_sort', 't08_slot_machine'],
     'planche_pokenav': ['t06_pokenav_full'],
     'planche_combat': ['t02_battle_status_and_moveinfo', 't09_tm_shop_and_ability_multitype', 't12_contest_turn'],
+    'planche_sac_pc': ['t13_bag_tm_pocket', 't14_pc_menu'],
     'planche_pokedex_overworld': [
         't04_pokeblock_case_and_berry_pick',
         't05_pokedex_gen89_and_hgss',
@@ -40,9 +41,52 @@ def scene(default_base='base_post'):
 
 def load_base(base):
     e = Emu()
-    e.load_state(f'{W}/{base}.st')
+    e.load_state(f'{ETATS}/{base}.st')
     fast_text(e)
     return e
+
+
+START_ITEMS = ['POKEDEX', 'POKEMON', 'SAC', 'POKENAV', 'JOUEUR', 'SAUVER', 'OPTIONS', 'QUITTER']
+
+
+def start_menu(e, item, after=45):
+    """Ouvre une entrée du menu START. Le curseur du menu est mémorisé en EWRAM
+    (sStartMenuCursorPos) : on le remet à l'entrée voulue au lieu de compter des DOWN."""
+    e.c.memory.u8[sym('sStartMenuCursorPos')] = START_ITEMS.index(item)
+    e.press('START', after=25)
+    e.press('A', after=after)
+
+
+def back_to_field(e, max_presses=25):
+    """Appuie sur B jusqu'au retour en jeu libre (menus fermés, fondus terminés)."""
+    over = sym('CB2_Overworld') & ~1
+    lock = sym('sLockFieldControls')
+    for _ in range(max_presses):
+        if (e.r32(sym('gMain') + 4) & ~1) == over and e.r8(lock) == 0:
+            e.run(20)
+            return
+        e.press('B', after=20)
+    raise RuntimeError('retour en jeu libre impossible')
+
+
+def _local_syms(name):
+    import subprocess
+    out = subprocess.run(['arm-none-eabi-nm', ELF], capture_output=True, text=True).stdout
+    return {int(l.split()[0], 16) & ~1 for l in out.splitlines() if l.split()[-1:] == [name]}
+
+
+def wait_action_menu(e, max_frames=1800):
+    """Attend le menu « Que doit faire … ? » du joueur (HandleInputChooseAction), en passant les messages."""
+    targets = _local_syms('HandleInputChooseAction')
+    funcs = sym('gBattlerControllerFuncs')
+    for i in range(max_frames // 20):
+        if (e.r32(funcs) & ~1) in targets:
+            e.run(30)
+            return
+        e.run(10)
+        if i % 6 == 5:
+            e.press('B', hold=2, after=8)  # fait défiler les messages sans rien choisir
+    raise RuntimeError("menu d'action du combat jamais atteint")
 
 
 def snap(e, outdir, name, shots):
@@ -95,9 +139,7 @@ def t03_summary_and_bag_sort(e, outdir):
         wait=30,
     )
     # 1) Résumé Pokémon (Start -> Équipe -> 1er mon -> Résumé)
-    e.press('START', after=20)
-    e.press('DOWN', after=12)  # Équipe
-    e.press('A', after=40)
+    start_menu(e, 'POKEMON')
     e.press('A', after=20)
     e.press('A', after=45)  # Infos Pokémon
     snap(e, outdir, '01_summary_info', shots)
@@ -105,12 +147,10 @@ def t03_summary_and_bag_sort(e, outdir):
     snap(e, outdir, '02_summary_skills', shots)
     e.press('RIGHT', after=30)  # Capacités Comb.
     snap(e, outdir, '03_summary_moves', shots)
-    e.press('B', times=3, after=25)
+    back_to_field(e)
 
     # 2) Sac -> menu de tri (Type) + poche Objets Rares (BoîtePokébloc, Multi Exp)
-    e.press('START', after=20)
-    e.press('DOWN', times=2, after=12)  # Sac
-    e.press('A', after=40)
+    start_menu(e, 'SAC')
     snap(e, outdir, '04_bag_items', shots)
     e.press('START', after=25)  # Menu de tri (Nom / Type / Valeur / Quantité)
     snap(e, outdir, '05_bag_sort', shots)
@@ -124,9 +164,7 @@ def t03_summary_and_bag_sort(e, outdir):
 def t06_pokenav_full(e, outdir):
     """PR #13 Lot 4 + CB8/CB11: parcours complet du PokéNav (23 planches)."""
     shots = []
-    e.press('START', after=20)
-    e.press('DOWN', times=3, after=12)  # PokéNav
-    e.press('A', after=60)
+    start_menu(e, 'POKENAV', after=60)
     snap(e, outdir, '01_main_menu', shots)
 
     # 1) Carte Hoenn (globale + zoom)
@@ -134,7 +172,7 @@ def t06_pokenav_full(e, outdir):
     snap(e, outdir, '02_hoenn_map_full', shots)
     e.press('A', after=35)
     snap(e, outdir, '03_hoenn_map_zoom', shots)
-    e.press('B', times=2, after=40)
+    back_to_field(e)
 
     # 2) Condition -> Équipe & Recherche (Sang-Froid..Robustesse)
     e.press('DOWN', after=15)
@@ -146,7 +184,7 @@ def t06_pokenav_full(e, outdir):
     e.press('DOWN', after=15)
     e.press('A', after=45)  # Recherche
     snap(e, outdir, '06_condition_search', shots)
-    e.press('B', times=2, after=40)
+    back_to_field(e)
 
     # 3) Match Call
     e.press('DOWN', after=15)
@@ -182,30 +220,25 @@ def t08_slot_machine(e, outdir):
 
 @scene('base_story')
 def t02_battle_status_and_moveinfo(e, outdir):
-    """CA1, CA2, R3, P1-3, PR #13: statuts combat SOM/GEL/BRU, PUI/PRÉ/PRI, N., stats +2/-2."""
+    """CA1, CA2, R3, P1-3, PR #13: pastille SOM en combat, fenêtre d'infos (START), N., stat +2."""
     shots = []
     setmove(e, 0, 0, 'MOVE_SWORDS_DANCE')
     setmove(e, 0, 1, 'MOVE_SCREECH')
+    # Sommeil (3 tours) sur le 1er Pokémon : la healthbox affiche la pastille SOM dès l'entrée en combat
+    # (écrire gBattleMons pendant le combat ne redessine pas la pastille).
+    e.w32(sym('gPlayerParty') + 0x50, 0x03)
     e.cmds(Cmd().warp('MAP_ROUTE101', -1, 10, 12), wait=100)
-    # Marche dans les herbes jusqu'au combat
-    cb_battle = sym('CB2_InitBattle') | 1
-    for step in range(80):
-        e.press('UP' if step % 2 == 0 else 'DOWN', hold=8, after=4)
-        if e.r32(sym('gMain') + 4) == cb_battle:
-            break
-    e.run(220)
-    # Injecter statuts SOM (0x01) sur le joueur et BRU (0x10) sur l'ennemi dans gBattleMons
+    # Combat sauvage forcé (setwildbattle + dowildbattle), comme outils/wild.py
+    sp = C('SPECIES_ZIGZAGOON')
+    ramscript(e, bytes([0xb6, sp & 0xff, sp >> 8, 5, 0, 0, 0xb7, 0x02]))
+    wait_action_menu(e)
     bm = sym('gBattleMons')
-    e.w32(bm + 0x4C, 0x03)       # Battler 0: Sommeil (SOM)
-    e.w32(bm + 88 + 0x4C, 0x10)  # Battler 1: Brûlure (BRU)
-    e.run(15)
-    snap(e, outdir, '01_battle_status_som_bru', shots)
+    snap(e, outdir, '01_battle_status_som', shots)
+    e.w32(bm + 0x4C, 0)     # réveil pour pouvoir attaquer
     e.press('A', after=25)  # Menu Attaque
-    e.press('L', after=25)  # Fenêtre infos capacité (PUI / PRÉ / PRI)
+    e.press('START', after=25)  # Fenêtre d'infos de la capacité (battle_controller_player.c)
     snap(e, outdir, '02_battle_move_info', shots)
     e.press('B', after=15)
-    # Remettre sain pour exécuter Danse-Lames (augmente beaucoup!)
-    e.w32(bm + 0x4C, 0)
     e.press('A', after=15)
     mash(e, 6, outdir, '03_stat_sharply', repeat_stop=2, cheat=False)
     return shots
@@ -213,25 +246,32 @@ def t02_battle_status_and_moveinfo(e, outdir):
 
 @scene('base_post')
 def t09_tm_shop_and_ability_multitype(e, outdir):
-    """P1-1: achat CT (CT13, Laser Glace?) + talent Multi-Type d'Arceus."""
+    """P1-1: achat CT (« CT38, Déflagration? » avec FLAG_FINITE_TMS) + talent Multi-Type d'Arceus."""
     shots = []
-    e.cmds(Cmd().mon('SPECIES_ARCEUS', 50).warp('MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F', -1, 5, 5), wait=120)
-    # Résumé d'Arceus (dernier mon de l'équipe)
-    e.press('START', after=20)
-    e.press('DOWN', after=12)
-    e.press('A', after=40)
-    e.press('UP', times=2, after=12)
+    party = sym('gPlayerParty')
+    for k in range(100):  # vide la 6e place (Laggron) : Arceus n'ira pas au PC
+        e.c.memory.u8[party + 5 * 100 + k] = 0
+    e.c.memory.u8[sym('gPlayerPartyCount')] = 5
+    e.cmds(Cmd().mon('SPECIES_ARCEUS', 50).flag('FLAG_FINITE_TMS')
+           .warp('MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F', -1, 5, 5), wait=120)
+    # Résumé d'Arceus (6e Pokémon : HAUT depuis le 1er -> Sortir -> 6e)
+    start_menu(e, 'POKEMON', after=80)
+    e.press('UP', times=2, after=25)
     e.press('A', after=20)
     e.press('A', after=40)
     e.press('RIGHT', after=30)
     snap(e, outdir, '01_arceus_multitype', shots)
-    e.press('B', times=3, after=25)
+    back_to_field(e)
     # Parler à la vendeuse de CT
     goto_npc(e, 'LilycoveCity_DepartmentStore_4F_EventScript_ClerkLeft', side='S')
-    e.press('A', after=30)
-    e.press('A', after=35)  # Acheter
-    e.press('A', after=35)  # Sélectionner 1re CT
-    snap(e, outdir, '02_tm_shop_prompt', shots)
+    e.press('A', after=60)
+    e.run(90)               # « En quoi puis-je vous aider? » + menu Acheter/Vendre
+    e.press('A', after=150)  # Acheter, puis fondu vers la liste
+    snap(e, outdir, '02_tm_shop_list', shots)
+    e.press('A', after=90)   # le 1er A tombe encore dans le fondu
+    for name in ('03_tm_shop_prompt', '04_tm_shop_confirm', '05_tm_shop_merci'):
+        e.press('A', after=90)  # CT38 -> quantité -> Oui
+        snap(e, outdir, name, shots)
     return shots
 
 
@@ -239,8 +279,9 @@ def t09_tm_shop_and_ability_multitype(e, outdir):
 def t12_contest_turn(e, outdir):
     """PR #13 Lot 3 + CB1: Concours jusqu'au bandeau TOUR SUIV. + La démo de {STR_VAR_1}."""
     shots = []
-    goto_npc(e, 'LilycoveCity_ContestLobby_EventScript_Receptionist', side='S')
-    e.press('A', after=30)
+    e.cmds(Cmd().item('ITEM_CONTEST_PASS').warp('MAP_LILYCOVE_CITY_CONTEST_LOBBY', -1, 14, 4), wait=150)
+    e.press('UP', hold=2, after=10)
+    e.cmds(Cmd().script('LilycoveCity_ContestLobby_EventScript_ContestReceptionist'), wait=10)
     shots.extend(mash(e, 35, outdir, 'contest', interval=30, repeat_stop=4))
     return shots
 
@@ -251,18 +292,13 @@ def t12_contest_turn(e, outdir):
 
 @scene('base_post')
 def t04_pokeblock_case_and_berry_pick(e, outdir):
-    """R2, P0-3, PR #13: Pokébloc Cyan + N.50 dans WIN_LIST, et cueillette Baie Oran / Baies Oran."""
+    """R2, P0-3, PR #13: Boîte Pokébloc dans les Objets Rares, et cueillette Baie Oran / Baies Oran."""
     shots = []
     e.cmds(Cmd().item('ITEM_POKEBLOCK_CASE', 1), wait=30)
-    # Injecter un Pokébloc Cyan (color=9 PBLK_COLOR_LITEBLUE, spicy=50, feel=20) dans gSaveBlock1Ptr->pokeblocks[0]
-    sb1 = e.r32(sym('gSaveBlock1Ptr'))
-    # Offset standard pokeblocks dans SaveBlock1: ouvrir Boîte Pokéblocs via le Sac
-    e.press('START', after=20)
-    e.press('DOWN', times=2, after=12)
-    e.press('A', after=40)
+    start_menu(e, 'SAC')
     e.press('LEFT', after=25)  # Objets Rares
     snap(e, outdir, '01_pokeblock_case_item', shots)
-    e.press('B', times=2, after=25)
+    back_to_field(e)
     # Cueillette sur Route 102 (arbre à Baies Oran)
     e.cmds(Cmd().warp('MAP_ROUTE102', -1, 14, 2), wait=120)
     e.press('UP', hold=2, after=10)
@@ -273,7 +309,9 @@ def t04_pokeblock_case_and_berry_pick(e, outdir):
 
 @scene('base_post')
 def t05_pokedex_gen89_and_hgss(e, outdir):
-    """P0-4 + PR #13 Lot 2: 6 descriptions Gen 8-9, largeur <= 224 px (Budew/Mismagius), ZONE INCONNUE."""
+    """P0-4 + PR #13 Lot 2: Pokédex HGSS (FILTRE/VUS/PRIS), menu de fiche, ZONE INCONNUE.
+    Les 9 espèces sont données (drapeaux vu/capturé) ; la largeur <= 224 px des descriptions
+    Gen 8-9 est contrôlée statiquement par validate_fr.py."""
     shots = []
     species_list = [
         'SPECIES_BUDEW', 'SPECIES_MISMAGIUS', 'SPECIES_ANNIHILAPE', 'SPECIES_FARIGIRAF',
@@ -281,17 +319,17 @@ def t05_pokedex_gen89_and_hgss(e, outdir):
         'SPECIES_ARCEUS',
     ]
     c = Cmd()
-    for sp in species_list[:6]:
+    for sp in species_list:
         c.mon(sp, 50)
     e.cmds(c, wait=40)
     # Ouvrir Pokédex (HGSS : FILTRE, VUS, PRIS)
-    e.press('START', after=20)
-    e.press('A', after=50)
+    start_menu(e, 'POKEDEX', after=60)
     snap(e, outdir, '01_pokedex_list_hgss', shots)
-    # Aller vers la fin de la liste (Gen 8-9)
-    e.press('UP', times=5, after=15)
     e.press('A', after=40)
-    snap(e, outdir, '02_pokedex_entry_gen89', shots)
+    snap(e, outdir, '01b_pokedex_menu_hgss', shots)  # INFO/ZONE/CRI/TAILLE… (encore en anglais)
+    e.press('B', after=40)
+    e.press('A', after=40)
+    snap(e, outdir, '02_pokedex_entry', shots)
     e.press('RIGHT', after=35)  # Onglet Zone (ZONE INCONNUE si sans habitat)
     snap(e, outdir, '03_pokedex_area', shots)
     return shots
@@ -299,21 +337,22 @@ def t05_pokedex_gen89_and_hgss(e, outdir):
 
 @scene('base_post')
 def t07_frontier_pass_and_lounge(e, outdir):
-    """PR #13 Lot 3, P1-3, P2-1..3: Passe Zone (CARTE DR./NOM/ARGENT/TEMPS), Personnaliser, C'est fait!, Salon 2."""
+    """PR #13 Lot 3, P1-3, P2-1..3: Carte de Dresseur recto/verso, Personnaliser (Salon 9), Salon 2."""
     shots = []
     # Passe Zone via Carte Dresseur -> A
-    e.press('START', after=20)
-    e.press('DOWN', times=4, after=12)
-    e.press('A', after=50)
+    start_menu(e, 'JOUEUR', after=60)
     snap(e, outdir, '01_trainer_card', shots)
-    e.press('B', times=2, after=25)
+    e.press('A', after=50)  # verso
+    snap(e, outdir, '01b_trainer_card_back', shots)
+    back_to_field(e)
 
     # Salon 9 : IV-Man (Personnaliser)
-    goto_npc(e, 'BattleFrontier_Lounge9_EventScript_IVSetter', side='S')
+    goto_npc(e, 'BattleFrontier_Lounge9_IV_Man', side='S')
     e.press('A', after=30)
     shots.extend(mash(e, 6, outdir, '02_lounge9_iv', repeat_stop=2))
 
     # Salon 2 : PNJ (affronté, Légendaire, Éon, Pic Rocheux)
+    back_to_field(e, max_presses=60)
     e.cmds(Cmd().warp('MAP_BATTLE_FRONTIER_LOUNGE2', -1, 5, 5), wait=120)
     snap(e, outdir, '03_lounge2', shots)
     return shots
@@ -333,7 +372,8 @@ def t10_followers_conditional(e, outdir):
 
 @scene('base_post')
 def t11_oldale_and_dialogues_p2(e, outdir):
-    """P1-3, P2-1, P2-3: Rosyères (D'accord!), École Mérouville (Arènes.), Musée, Marina."""
+    """P1-3, P2-1: tableau noir de l'École de Mérouville (≤ 208 px), panneau du Musée de Nénucrique.
+    (Rosyères et la Marina, annoncées dans l'ancien plan, ne sont pas visitées.)"""
     shots = []
     # École de Mérouville (tableau noir <= 208 px)
     e.cmds(Cmd().warp('MAP_RUSTBORO_CITY_POKEMON_SCHOOL', -1, 4, 2), wait=120)
@@ -346,6 +386,40 @@ def t11_oldale_and_dialogues_p2(e, outdir):
     e.press('UP', hold=2, after=10)
     e.press('A', after=30)
     snap(e, outdir, '02_museum_sign', shots)
+    return shots
+
+
+# ---------------------------------------------------------------------------
+# D. Écrans ajoutés après l'audit statique
+# ---------------------------------------------------------------------------
+
+@scene('base_post')
+def t13_bag_tm_pocket(e, outdir):
+    """Poche CT/CS du Sac (noms et descriptions). Modern Emerald n'y affiche pas la fenêtre
+    TYPE/PUISS. de menu_info.png : ces badges servent surtout au Club Union."""
+    shots = []
+    e.cmds(Cmd().item('ITEM_TM35', 1).item('ITEM_TM29', 1)
+           .item('ITEM_TM13', 1), wait=30)  # Lance-Flammes, Psyko, Laser Glace
+    start_menu(e, 'SAC')
+    for i in range(4):  # parcourt les poches jusqu'à CT/CS
+        e.press('RIGHT', after=30)
+        snap(e, outdir, f'01_pocket_{i}', shots)
+    for i in range(2):
+        e.press('DOWN', after=20)
+        snap(e, outdir, f'02_tm_{i}', shots)
+    return shots
+
+
+@scene('base_post')
+def t14_pc_menu(e, outdir):
+    """pokemon_storage/menu.png : PKMN DATA, PARTY POKéMON, CANCEL, CLOSE BOX (encore en anglais)."""
+    shots = []
+    e.cmds(Cmd().script('EventScript_PC'), wait=60)
+    shots.extend(mash(e, 6, outdir, '01_pc_menu', repeat_stop=2))
+    e.press('A', after=30)  # PC de Lanette / Bill
+    e.press('A', after=60)
+    e.press('A', after=120)  # Retirer Pokémon
+    snap(e, outdir, '02_pc_boxes', shots)
     return shots
 
 
@@ -372,11 +446,13 @@ if __name__ == '__main__':
     target = sys.argv[1]
     if target == 'all':
         by_scene = {}
+        errors = []
         for name in SC:
             try:
                 by_scene[name] = run_one(name)
             except Exception as exc:
                 print(f'[ERR] {name}: {exc}')
+                errors.append(name)
                 by_scene[name] = []
         for sheet_name, scene_names in GROUPS.items():
             imgs = []
@@ -386,5 +462,8 @@ if __name__ == '__main__':
                 out = f'{W}/{sheet_name}.png'
                 montage(imgs, out, cols=4, scale=1)
                 print(f'[SHEET] {out} ({len(imgs)} images)')
+        if errors:
+            print(f'[ECHEC] {len(errors)} scène(s) : ' + ', '.join(errors))
+            sys.exit(1)
     else:
         run_one(target, sys.argv[2] if len(sys.argv) > 2 else None)

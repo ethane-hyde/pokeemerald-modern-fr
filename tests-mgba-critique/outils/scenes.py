@@ -1,7 +1,8 @@
-import sys
-sys.path.insert(0, '/home/user/harness')
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from emu import *
-W = '/home/user/work'
+W = ETATS  # savestates de base
+OUT = WORK  # captures
 B4 = ['FLAG_BADGE0%d_GET' % i for i in range(1, 5)]
 B8 = ['FLAG_BADGE0%d_GET' % i for i in range(1, 9)]
 
@@ -102,9 +103,10 @@ if __name__ == '__main__':
     name = sys.argv[1]; base = sys.argv[2] if len(sys.argv) > 2 else 'base_story'
     e = start(base)
     n = SC[name](e)
-    out = f'{W}/{name}'
+    out = f'{OUT}/{name}'
+    os.makedirs(out, exist_ok=True)
     s = mash(e, n, out, 'f', repeat_stop=(0 if name.startswith(('l5', 'f_', 'c_')) else 3), party_pick=(3 if name.startswith('f_') else 0))
-    e.save_state(f'{W}/{name}_end.st')
+    e.save_state(f'{out}/{name}_end.st')
     for i in range(0, len(s), 32):
-        montage(s[i:i+32], f'{W}/{name}_m{i//32}.png')
+        montage(s[i:i+32], f'{OUT}/{name}_m{i//32}.png')
     print(name, len(s), 'shots,', (len(s)+31)//32, 'montages')

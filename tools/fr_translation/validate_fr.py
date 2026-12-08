@@ -732,6 +732,28 @@ def validate_control_codes_and_glyphs():
     return errors
 
 
+# Fenêtre de description du talent dans le Résumé (pokemon_summary_screen.c) : environ 146 px
+# utiles en FONT_NORMAL ; au-delà, la fin du texte est coupée à l'écran (ex. Multi-Type).
+ABILITY_DESC_MAX_PX = 146
+ABILITY_DESC_RE = re.compile(r'static const u8 (s\w+Description)\[\]\s*=\s*_\("((?:[^"\\]|\\.)*)"\)')
+
+
+def validate_ability_description_widths(char_to_bytes, valid_macros, valid_escapes, font_widths):
+    errors = []
+    path = REPO_ROOT / "src/data/text/abilities.h"
+    if not path.exists() or not font_widths:
+        return errors
+    for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        m = ABILITY_DESC_RE.search(line)
+        if not m:
+            continue
+        _, px, _, _ = measure_gba_string(m.group(2), char_to_bytes, valid_macros, valid_escapes, font_widths)
+        if px > ABILITY_DESC_MAX_PX:
+            errors.append(f"src/data/text/abilities.h:{line_no}: description de talent {m.group(1)} "
+                          f"trop large ({px} px > {ABILITY_DESC_MAX_PX}) | {m.group(2)!r}")
+    return errors
+
+
 def iter_target_files(single_file=None):
     if single_file:
         yield REPO_ROOT / single_file
@@ -793,6 +815,7 @@ def main():
         all_errors.extend(validate_pokedex_widths(char_to_bytes, valid_macros, valid_escapes, font_widths))
         all_errors.extend(validate_string_append_placeholders())
         all_errors.extend(validate_control_codes_and_glyphs())
+        all_errors.extend(validate_ability_description_widths(char_to_bytes, valid_macros, valid_escapes, font_widths))
 
     if all_warnings:
         print(f"Found {len(all_warnings)} pixel-width warning(s) (> {args.max_px}px):")

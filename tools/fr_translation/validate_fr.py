@@ -754,6 +754,28 @@ def validate_ability_description_widths(char_to_bytes, valid_macros, valid_escap
     return errors
 
 
+# Liste Match Phone du PokéNav : la description (colonne de gauche) doit laisser la place au nom
+# affiché à sa droite. « La Résistante » (73 px) tient ; « Ami des Pokémon » (82 px) débordait.
+MATCH_CALL_DESC_MAX_PX = 74
+MATCH_CALL_DESC_RE = re.compile(r'const u8 (gText_\w+MatchCallDesc)\[\]\s*=\s*_\("((?:[^"\\]|\\.)*)"\)')
+
+
+def validate_match_call_desc_widths(char_to_bytes, valid_macros, valid_escapes, font_widths):
+    errors = []
+    path = REPO_ROOT / "src/strings.c"
+    if not font_widths:
+        return errors
+    for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        m = MATCH_CALL_DESC_RE.search(line)
+        if not m:
+            continue
+        _, px, _, _ = measure_gba_string(m.group(2), char_to_bytes, valid_macros, valid_escapes, font_widths)
+        if px > MATCH_CALL_DESC_MAX_PX:
+            errors.append(f"src/strings.c:{line_no}: description Match Phone {m.group(1)} trop large "
+                          f"({px} px > {MATCH_CALL_DESC_MAX_PX}) | {m.group(2)!r}")
+    return errors
+
+
 def iter_target_files(single_file=None):
     if single_file:
         yield REPO_ROOT / single_file
@@ -816,6 +838,7 @@ def main():
         all_errors.extend(validate_string_append_placeholders())
         all_errors.extend(validate_control_codes_and_glyphs())
         all_errors.extend(validate_ability_description_widths(char_to_bytes, valid_macros, valid_escapes, font_widths))
+        all_errors.extend(validate_match_call_desc_widths(char_to_bytes, valid_macros, valid_escapes, font_widths))
 
     if all_warnings:
         print(f"Found {len(all_warnings)} pixel-width warning(s) (> {args.max_px}px):")

@@ -48,3 +48,7 @@ agbcc/
 
 # Patchs BPS générés (tools/fr_translation/make_patch.sh)
 /dist/
+
+# Python
+__pycache__/
+*.pyc

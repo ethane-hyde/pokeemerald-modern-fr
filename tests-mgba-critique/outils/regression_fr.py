@@ -161,42 +161,57 @@ def t03_summary_and_bag_sort(e, outdir):
     return shots
 
 
-@scene('base_post')
+@scene('base_mc')
 def t06_pokenav_full(e, outdir):
-    """PR #13 Lot 4 + CB8/CB11: parcours complet du PokéNav (23 planches)."""
+    """PR #13 Lot 4 + CB8/CB11: parcours complet du PokéNav (23 planches).
+
+    base_mc débloque MATCH PHONE ; le ruban Effort du Pokémon de tête (FLAG_SYS_RIBBON_GET)
+    débloque RUBANS. Sans eux, le menu n'a que 3 entrées et la scène éteint le PokéNav."""
     shots = []
-    start_menu(e, 'POKENAV', after=60)
+    e.cmds(Cmd().call('GiveLeadMonEffortRibbon'), wait=30)
+
+    def open_nav(entry):
+        """Rouvre le PokéNav (curseur sur CARTE HOENN) et entre dans la rubrique n° entry.
+        back_to_field ferme tout le PokéNav : chaque rubrique repart donc du terrain."""
+        start_menu(e, 'POKENAV', after=60)
+        for _ in range(entry):
+            e.press('DOWN', after=15)
+
+    open_nav(0)
     snap(e, outdir, '01_main_menu', shots)
 
     # 1) Carte Hoenn (globale + zoom)
-    e.press('A', after=55)
+    e.press('A', after=150)
     snap(e, outdir, '02_hoenn_map_full', shots)
-    e.press('A', after=35)
+    e.press('A', after=90)
     snap(e, outdir, '03_hoenn_map_zoom', shots)
     back_to_field(e)
 
     # 2) Condition -> Équipe & Recherche (Sang-Froid..Robustesse)
-    e.press('DOWN', after=15)
+    open_nav(1)
     e.press('A', after=45)
     snap(e, outdir, '04_condition_menu', shots)
-    e.press('A', after=50)  # Équipe + bouton RETOUR
+    e.press('A', after=150)  # Équipe + bouton RETOUR
     snap(e, outdir, '05_condition_party', shots)
-    e.press('B', after=40)
+    back_to_field(e)
+    open_nav(1)
+    e.press('A', after=45)
     e.press('DOWN', after=15)
     e.press('A', after=45)  # Recherche
     snap(e, outdir, '06_condition_search', shots)
     back_to_field(e)
 
-    # 3) Match Call
-    e.press('DOWN', after=15)
-    e.press('A', after=50)
+    # 3) Match Phone
+    open_nav(2)
+    e.press('A', after=150)
     snap(e, outdir, '07_match_call', shots)
-    e.press('B', after=40)
+    back_to_field(e)
 
     # 4) Rubans
-    e.press('DOWN', after=15)
-    e.press('A', after=50)
+    open_nav(3)
+    e.press('A', after=150)
     snap(e, outdir, '08_ribbons', shots)
+    back_to_field(e)
     return shots
 
 

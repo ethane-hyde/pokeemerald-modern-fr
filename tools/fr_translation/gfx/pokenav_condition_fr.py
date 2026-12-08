@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Francise les restes anglais de l'écran Condition du PokéNav.
 
-1. Graphe de Condition (graphics/pokenav/condition/graph.png) : les étiquettes COOL / BEAUTY /
+1. Graphe de Condition (graphics/pokenav/condition/graph.png, et la même planche pour l'écran
+   « Donner un Pokébloc », graphics/pokeblock/use_screen/graph.png) : les étiquettes COOL / BEAUTY /
    CUTE / SMART / TOUGH deviennent SANG-FROID / BEAUTÉ / GRÂCE / INTEL. / ROBUS. (abréviations
    des badges de Concours). Le graphe occupe les colonnes 1 à 15 de la planche, posées telles
    quelles par graph.bin (tuile 16*ligne + colonne) : on dessine directement dans la planche,
@@ -30,6 +31,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tilekit import REPO, _F, glyph  # noqa: E402
 
 GRAPH = REPO / 'graphics/pokenav/condition/graph.png'
+# Même planche pour l'écran « Donner un Pokébloc » (seules les lignes 96-103 diffèrent ; graph.bin
+# y pose la tuile 640 + n au lieu de n) : mêmes étiquettes, mêmes positions.
+POKEBLOCK_GRAPH = REPO / 'graphics/pokeblock/use_screen/graph.png'
 OPTIONS = REPO / 'graphics/pokenav/options'
 
 # Planche d'origine (étiquettes anglaises) : le graphe est toujours refait à partir d'elle.
@@ -116,8 +120,8 @@ def draw(img, text, cx, y):
         img.putpixel(q, FILL)
 
 
-def fix_graph():
-    raw = subprocess.run(['git', '-C', str(REPO), 'show', f'{GRAPH_BASE}:{GRAPH.relative_to(REPO)}'],
+def fix_graph(path=GRAPH):
+    raw = subprocess.run(['git', '-C', str(REPO), 'show', f'{GRAPH_BASE}:{path.relative_to(REPO)}'],
                          check=True, capture_output=True).stdout
     img = Image.open(io.BytesIO(raw))
     pal = img.getpalette()
@@ -125,7 +129,7 @@ def fix_graph():
         erase(img, box)
         draw(img, text, cx, y)
     img.putpalette(pal)
-    img.save(GRAPH, optimize=False)
+    img.save(path, optimize=False)
     return img
 
 
@@ -189,6 +193,7 @@ def preview(folder):
 
 if __name__ == '__main__':
     fix_graph()
+    fix_graph(POKEBLOCK_GRAPH)
     fix_options()
     if '--preview' in sys.argv:
         preview(sys.argv[sys.argv.index('--preview') + 1])

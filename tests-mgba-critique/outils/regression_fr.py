@@ -20,6 +20,7 @@ SC = {}
 GROUPS = {
     'planche_ui': ['t01_naming_screen', 't03_summary_and_bag_sort', 't08_slot_machine'],
     'planche_pokenav': ['t06_pokenav_full'],
+    'planche_pokebloc': ['t21_pokeblock_use_graph'],
     'planche_combat': ['t02_battle_status_and_moveinfo', 't20_battle_status_icons', 't09_tm_shop_and_ability_multitype', 't12_contest_turn'],
     'planche_sac_pc': ['t13_bag_tm_pocket', 't14_pc_menu'],
     'planche_gfx_lot5': ['t15_pokenav_match_phone', 't16_frontier_pass', 't17_dome_tree', 't18_sliding_puzzle', 't19_contest_badges'],
@@ -407,6 +408,34 @@ def t04_pokeblock_case_and_berry_pick(e, outdir):
     e.press('UP', hold=2, after=10)
     e.press('A', after=30)
     shots.extend(mash(e, 8, outdir, '02_berry_pick', repeat_stop=2))
+    return shots
+
+
+@scene('base_post')
+def t21_pokeblock_use_graph(e, outdir):
+    """Graphe de l'écran « Donner un Pokébloc » (SANG-FROID / BEAUTÉ / GRÂCE / INTEL. / ROBUS.) :
+    Sac > Objets Rares > BoîtePokébloc > Utiliser, puis Pokébloc > Utiliser."""
+    shots = []
+    e.cmds(Cmd().item('ITEM_POKEBLOCK_CASE', 1), wait=30)
+    pb = e.r32(sym('gSaveBlock1Ptr')) + 0x938      # offsetof(struct SaveBlock1, pokeblocks)
+    for k, v in enumerate((9, 10, 10, 10, 10, 10, 20)):
+        e.c.memory.u8[pb + k] = v
+    bp = sym('gBagPosition')
+    e.c.memory.u8[bp + 5] = 4                      # pocket = Objets Rares
+    e.c.memory.u16[bp + 8 + 2 * 4] = 1    # cursorPosition[4] : BoîtePokébloc (après le Vélo)
+    e.c.memory.u16[bp + 18 + 2 * 4] = 0   # scrollPosition[4]
+    # Délais relevés image par image : un appui pendant une transition est ignoré
+    # (l'émulation est déterministe à partir de base_post).
+    start_menu(e, 'SAC')
+    e.press('A', after=30)                         # ignoré (ouverture du Sac)
+    snap(e, outdir, '01_sac', shots)
+    e.press('A', after=400)                        # BoîtePokébloc : menu de l'objet
+    snap(e, outdir, '02_menu_objet', shots)
+    e.press('A', after=60)                         # Utilis. : ouverture de la Boîte
+    e.press('A', after=60)                         # Pokébloc : menu Utilis. / Jeter / Retour
+    snap(e, outdir, '03_boite_menu', shots)
+    e.press('A', after=150)                        # Utilis. : écran du graphe
+    snap(e, outdir, '04_graphe', shots)
     return shots
 
 

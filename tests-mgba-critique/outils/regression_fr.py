@@ -20,9 +20,9 @@ SC = {}
 GROUPS = {
     'planche_ui': ['t01_naming_screen', 't03_summary_and_bag_sort', 't08_slot_machine'],
     'planche_pokenav': ['t06_pokenav_full'],
-    'planche_combat': ['t02_battle_status_and_moveinfo', 't09_tm_shop_and_ability_multitype', 't12_contest_turn'],
+    'planche_combat': ['t02_battle_status_and_moveinfo', 't20_battle_status_icons', 't09_tm_shop_and_ability_multitype', 't12_contest_turn'],
     'planche_sac_pc': ['t13_bag_tm_pocket', 't14_pc_menu'],
-    'planche_gfx_lot5': ['t15_pokenav_match_phone', 't16_frontier_pass', 't17_dome_tree'],
+    'planche_gfx_lot5': ['t15_pokenav_match_phone', 't16_frontier_pass', 't17_dome_tree', 't18_sliding_puzzle', 't19_contest_badges'],
     'planche_pokedex_overworld': [
         't04_pokeblock_case_and_berry_pick',
         't05_pokedex_gen89_and_hgss',
@@ -292,6 +292,74 @@ def t12_contest_turn(e, outdir):
     return shots
 
 
+
+@scene('base_post')
+def t18_sliding_puzzle(e, outdir):
+    """Puzzle coulissant (Roc Nombril) : barres d'aide en FONT_SMALL dans 240 px.
+    « Dépl. Échanger Tourner Quitter » est mesurée à 228 px en police normale par le validateur."""
+    shots = []
+    e.cmds(Cmd().script('NavelRock_Fork_Puzzle_Kabuto'), wait=120)
+    snap(e, outdir, '01_puzzle', shots)
+    for name, keys in (('02_sur_piece', []), ('03_piece_prise', ['A']), ('04_echange', ['RIGHT']),
+                       ('05_echange_b', ['DOWN']), ('06_pose', ['LEFT', 'LEFT'])):
+        for k in keys:
+            e.press(k, after=20)
+        snap(e, outdir, name, shots)
+    # Chercher une case de pièce : parcourir la grille jusqu'à la barre « Prendre »
+    for i in range(12):
+        e.press('RIGHT' if i % 4 != 3 else 'DOWN', after=15)
+        snap(e, outdir, f'07_parcours_{i:02d}', shots)
+    return shots
+
+
+@scene('base_post')
+def t19_contest_badges(e, outdir):
+    """Badges de catégorie du Concours : SG-FD, GRÂCE, INTEL., ROBUS. (BEAUTÉ est vu dans t12).
+    Le premier Pokémon reçoit Coupe, Amnésie, Soin et Armure ; on avance jusqu'au premier menu
+    des capacités puis on descend dans la liste."""
+    shots = []
+    for slot, move in enumerate(('MOVE_CUT', 'MOVE_AMNESIA', 'MOVE_RECOVER', 'MOVE_HARDEN')):
+        setmove(e, 0, slot, move)
+    e.cmds(Cmd().item('ITEM_CONTEST_PASS').warp('MAP_LILYCOVE_CITY_CONTEST_LOBBY', -1, 14, 4), wait=150)
+    e.press('UP', hold=2, after=10)
+    e.cmds(Cmd().script('LilycoveCity_ContestLobby_EventScript_ContestReceptionist'), wait=10)
+    for _ in range(400):  # jusqu'au menu des capacités (fond bleu en bas à gauche)
+        e.run(30)
+        r, g, b = e.img.to_pil().convert('RGB').getpixel((10, 150))[:3]
+        if b > 150 and r < 120:
+            break
+        e.press('A', hold=3, after=2)
+    else:
+        raise RuntimeError('menu des capacités du Concours jamais atteint')
+    e.run(30)
+    snap(e, outdir, '01_coupe_sg-fd', shots)
+    for name in ('02_amnesie_grace', '03_soin_intel', '04_armure_robus'):
+        e.press('DOWN', after=20)
+        snap(e, outdir, name, shots)
+    return shots
+
+
+@scene('base_post')
+def t20_battle_status_icons(e, outdir):
+    """Pastilles de statut en combat : PSN, BRU, GEL, PAR, TOX (SOM est dans t02).
+    Le statut est posé sur le 1er Pokémon avant chaque combat sauvage forcé ; l'état de départ
+    est rechargé entre deux combats."""
+    shots = []
+    os.makedirs(outdir, exist_ok=True)
+    start = os.path.join(outdir, '_depart.st')
+    e.save_state(start)
+    sp = C('SPECIES_ZIGZAGOON')
+    for name, status in (('01_poison', 0x08), ('02_brulure', 0x10), ('03_gel', 0x20),
+                         ('04_paralysie', 0x40), ('05_toxik', 0x80)):
+        e.load_state(start)
+        e.w32(sym('gPlayerParty') + 0x50, status)
+        e.cmds(Cmd().warp('MAP_ROUTE101', -1, 10, 12), wait=100)
+        ramscript(e, bytes([0xb6, sp & 0xff, sp >> 8, 5, 0, 0, 0xb7, 0x02]))
+        wait_action_menu(e)
+        snap(e, outdir, name, shots)
+    os.remove(start)
+    return shots
+
 # ---------------------------------------------------------------------------
 # C. Pokédex, Overworld & Polissage
 # ---------------------------------------------------------------------------
@@ -301,9 +369,23 @@ def t04_pokeblock_case_and_berry_pick(e, outdir):
     """R2, P0-3, PR #13: Boîte Pokébloc dans les Objets Rares, et cueillette Baie Oran / Baies Oran."""
     shots = []
     e.cmds(Cmd().item('ITEM_POKEBLOCK_CASE', 1), wait=30)
+    e.c.memory.u8[sym('gBagPosition') + 5] = 4   # gBagPosition.pocket = KEYITEMS_POCKET (Objets Rares)
     start_menu(e, 'SAC')
-    e.press('LEFT', after=25)  # Objets Rares
     snap(e, outdir, '01_pokeblock_case_item', shots)
+    back_to_field(e)
+    # Un Pokébloc Cyan dans gSaveBlock1Ptr->pokeblocks (offset 0x938, calculé avec
+    # offsetof(struct SaveBlock1, pokeblocks)), puis ouverture de la Boîte depuis le terrain.
+    # NB : l'écran s'affiche rayé, à l'identique sur master (hors traduction) ; seul le libellé compte.
+    pb = e.r32(sym('gSaveBlock1Ptr')) + 0x938
+    for k, v in enumerate((9, 10, 10, 10, 10, 10, 20)):
+        e.c.memory.u8[pb + k] = v
+    # Comme au Parc Safari : fadescreen FADE_TO_BLACK ; special OpenPokeblockCaseOnFeeder ; waitstate
+    table, target = sym('gSpecials'), sym('OpenPokeblockCaseOnFeeder') | 1
+    idx = next(i for i in range(2000) if e.r32(table + 4 * i) == target)
+    ramscript(e, bytes([0x97, 0x01, 0x25, idx & 0xff, idx >> 8, 0x27, 0x02]))
+    e.run(90)
+    snap(e, outdir, '01b_pokeblock_case_open', shots)
+    e.press('B', after=60)
     back_to_field(e)
     # Cueillette sur Route 102 (arbre à Baies Oran)
     e.cmds(Cmd().warp('MAP_ROUTE102', -1, 14, 2), wait=120)

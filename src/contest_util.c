@@ -1403,66 +1403,45 @@ static void HideLinkResultsTextBox(void)
 
 static void LoadContestResultsTitleBarTilemaps(void)
 {
-    u8 palette;
-    int x, y;
+    // FR : « CONCOURS <catégorie> <rang> ». Chaque tilemap a sa propre largeur en tuiles
+    // (cf. tools/fr_translation/gfx/contest_fr.py, TITLE_PIECES).
+    static const u8 sCategoryWidths[CONTEST_CATEGORIES_COUNT] = {8, 5, 5, 10, 8};
+    static const u16 *const sCategoryTilemaps[CONTEST_CATEGORIES_COUNT] =
+    {
+        [CONTEST_CATEGORY_COOL]   = gContestResultsTitle_Cool_Tilemap,
+        [CONTEST_CATEGORY_BEAUTY] = gContestResultsTitle_Beauty_Tilemap,
+        [CONTEST_CATEGORY_CUTE]   = gContestResultsTitle_Cute_Tilemap,
+        [CONTEST_CATEGORY_SMART]  = gContestResultsTitle_Smart_Tilemap,
+        [CONTEST_CATEGORY_TOUGH]  = gContestResultsTitle_Tough_Tilemap,
+    };
+    const u16 *rankTilemap;
+    u8 rankWidth = 5;
+    u8 category = gSpecialVar_ContestCategory;
+    int x = 5, y = 1;
 
-    x = 5;
-    y = 1;
+    if (category >= CONTEST_CATEGORIES_COUNT)
+        category = CONTEST_CATEGORY_TOUGH;
+
     if (gLinkContestFlags & LINK_CONTEST_FLAG_IS_LINK)
     {
-        CopyToBgTilemapBufferRect(2, gContestResultsTitle_Link_Tilemap, 5, 1, 5, 2);
-        x = 10;
+        rankTilemap = gContestResultsTitle_Link_Tilemap;
+        rankWidth = 4;
     }
     else if (gSpecialVar_ContestRank == CONTEST_RANK_NORMAL)
-    {
-        CopyToBgTilemapBufferRect(2, gContestResultsTitle_Normal_Tilemap, 5, 1, 10, 2);
-        x = 15;
-    }
+        rankTilemap = gContestResultsTitle_Normal_Tilemap;
     else if (gSpecialVar_ContestRank == CONTEST_RANK_SUPER)
-    {
-        CopyToBgTilemapBufferRect(2, gContestResultsTitle_Super_Tilemap, 5, 1, 10, 2);
-        x = 15;
-    }
+        rankTilemap = gContestResultsTitle_Super_Tilemap;
     else if (gSpecialVar_ContestRank == CONTEST_RANK_HYPER)
-    {
-        CopyToBgTilemapBufferRect(2, gContestResultsTitle_Hyper_Tilemap, 5, 1, 10, 2);
-        x = 15;
-    }
+        rankTilemap = gContestResultsTitle_Hyper_Tilemap;
     else // CONTEST_RANK_MASTER
-    {
-        CopyToBgTilemapBufferRect(2, gContestResultsTitle_Master_Tilemap, 5, 1, 10, 2);
-        x = 15;
-    }
+        rankTilemap = gContestResultsTitle_Master_Tilemap;
 
-    if (gSpecialVar_ContestCategory == CONTEST_CATEGORY_COOL)
-    {
-        palette = 0;
-        CopyToBgTilemapBufferRect(2, gContestResultsTitle_Cool_Tilemap, x, y, 5, 2);
-    }
-    else if (gSpecialVar_ContestCategory == CONTEST_CATEGORY_BEAUTY)
-    {
-        palette = 1;
-        CopyToBgTilemapBufferRect(2, gContestResultsTitle_Beauty_Tilemap, x, y, 5, 2);
-    }
-    else if (gSpecialVar_ContestCategory == CONTEST_CATEGORY_CUTE)
-    {
-        palette = 2;
-        CopyToBgTilemapBufferRect(2, gContestResultsTitle_Cute_Tilemap, x, y, 5, 2);
-    }
-    else if (gSpecialVar_ContestCategory == CONTEST_CATEGORY_SMART)
-    {
-        palette = 3;
-        CopyToBgTilemapBufferRect(2, gContestResultsTitle_Smart_Tilemap, x, y, 5, 2);
-    }
-    else // CONTEST_CATEGORY_TOUGH
-    {
-        palette = 4;
-        CopyToBgTilemapBufferRect(2, gContestResultsTitle_Tough_Tilemap, x, y, 5, 2);
-    }
-
-    x += 5;
-    CopyToBgTilemapBufferRect(2, gContestResultsTitle_Tilemap, x, y, 6, 2);
-    CopyToBgTilemapBufferRect_ChangePalette(2, sContestResults->tilemapBuffers[2], 0, 0, 32, 4, palette);
+    CopyToBgTilemapBufferRect(2, gContestResultsTitle_Tilemap, x, y, 7, 2);
+    x += 7;
+    CopyToBgTilemapBufferRect(2, sCategoryTilemaps[category], x, y, sCategoryWidths[category], 2);
+    x += sCategoryWidths[category];
+    CopyToBgTilemapBufferRect(2, rankTilemap, x, y, rankWidth, 2);
+    CopyToBgTilemapBufferRect_ChangePalette(2, sContestResults->tilemapBuffers[2], 0, 0, 32, 4, category);
 }
 
 // Represented on results board as stars

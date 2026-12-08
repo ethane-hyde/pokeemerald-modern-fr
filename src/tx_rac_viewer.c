@@ -121,7 +121,7 @@ static const u8 sText_Mints_Label[]         = _("Aromates");
 static const u8 sText_NewCitrus_Label[]     = _("Baie Sitrus");
 static const u8 sText_FairyTypes_Label[]    = _("Type Fée");
 static const u8 sText_Sturdy_Label[]        = _("Fermeté");
-static const u8 sText_ModernMoves_Label[]   = _("Capacités {PKMN}");
+static const u8 sText_ModernMoves_Label[]   = _("Cap. Pokémon");
 static const u8 sText_LegendaryAbils_Label[]= _("Talents légend.");
 static const u8 sText_Encounters_Label[]    = _("Rencontres");
 static const u8 sText_TypeChart_Label[]     = _("Table des types");
@@ -142,7 +142,7 @@ static const u8 sText_Feebas_Label[]       = _("Barpau facile");
 // page 3 (Randomizer)
 static const u8 sText_Randomizer[]            = _("Randomizer");
 static const u8 sText_Rand_Starter[]          = _("Starter");
-static const u8 sText_Rand_Wild[]             = _("{PKMN} sauvages");
+static const u8 sText_Rand_Wild[]             = _("Pokémon sauvages");
 static const u8 sText_Rand_Trainer[]          = _("Dresseurs");
 static const u8 sText_Rand_Static[]           = _("Pokémon fixes");
 static const u8 sText_Rand_SimilarEvoLvl[]    = _("Équilibrage");
@@ -183,8 +183,8 @@ static const u8 sText_Diff_LessEscapes[]     = _("Fuite limitée");
 static const u8 sText_Diff_EscapeRopeDig[]   = _("Corde S./Tunnel");
 
 // page 6 (Other Challenges) — labels
-static const u8 sText_Chk_PkmnCenter[]        = _("Centres {PKMN}");
-static const u8 sText_Chk_PCHeal[]            = _("Soin PC {PKMN}");
+static const u8 sText_Chk_PkmnCenter[]        = _("Centres Pokémon");
+static const u8 sText_Chk_PCHeal[]            = _("Soin PC Pokémon");
 static const u8 sText_Chk_Expensive[]         = _("Ultra cher!");
 static const u8 sText_Chk_EvoLimit[]          = _("Limite évol.");
 static const u8 sText_Chk_OneType[]           = _("Monotype");

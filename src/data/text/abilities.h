@@ -79,7 +79,7 @@ static const u8 sCacophonyDescription[] = _("Évite les attaques sonores.");
 static const u8 sAirLockDescription[] = _("Ignore les effets du climat.");
 static const u8 sTransistorDescription[] = _("Booste les cap. Électrik.");
 static const u8 sDragonsMawDescription[] = _("Booste les cap. Dragon.");
-static const u8 sMultitypeDescription[] = _("Booste cap. selon objet tenu.");
+static const u8 sMultitypeDescription[] = _("Booste cap. selon l'objet.");
 static const u8 sPixilateDescription[] = _("Cap. Normal deviennent Fée.");
 
 const u8 gAbilityNames[ABILITIES_COUNT][ABILITY_NAME_LENGTH + 1] =

@@ -2450,13 +2450,13 @@ static const struct SpriteTemplate sSpriteTemplate_64x64 =
 
 const u8 gRandomizationTypes[7][25] =
 {
-    [TX_RANDOM_T_WILD_POKEMON]    = _("Aléa. {PKMN} sauvages"),
+    [TX_RANDOM_T_WILD_POKEMON]    = _("Aléa. Pokémon sauvages"),
     [TX_RANDOM_T_TRAINER]         = _("Aléa. Dresseurs"),
     [TX_RANDOM_T_MOVES]           = _("Aléa. capacités"),
     [TX_RANDOM_T_ABILITY]         = _("Aléa. talents"),
     [TX_RANDOM_T_EVO]             = _("Aléa. évolutions"),
     [TX_RANDOM_T_EVO_METH]        = _("Aléa. méth. évol."),
-    [TX_RANDOM_T_STATIC]          = _("Aléa. {PKMN} fixes"),
+    [TX_RANDOM_T_STATIC]          = _("Aléa. Pokémon fixes"),
 };
 const u8 gEvoStages[5][20] = 
 {

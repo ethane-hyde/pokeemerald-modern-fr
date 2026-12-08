@@ -25,9 +25,9 @@ static const u8 sNetBallDesc[] = _("Une Ball qui marche\n"
     "bien sur un Pokémon\n"
     "Eau ou Insecte.");
 
-static const u8 sDiveBallDesc[] = _("Une Ball qui marche\n"
-    "mieux avec les\n"
-    "{PKMN} sous-marins.");
+static const u8 sDiveBallDesc[] = _("Une Ball efficace\n"
+    "contre les Pokémon\n"
+    "sous-marins.");
 
 static const u8 sNestBallDesc[] = _("Une Ball qui marche\n"
     "mieux avec les\n"
@@ -269,21 +269,21 @@ static const u8 sFluffyTailDesc[] = _("Pour s'enfuir d'un\n"
     "Pokémon sauvage.");
 
 // Field items
-static const u8 sSuperRepelDesc[] = _("Repousse les {PKMN}\n"
-    "sauvages faibles\n"
-    "durant 200 pas.");
+static const u8 sSuperRepelDesc[] = _("Repousse les\n"
+    "Pokémon sauvages\n"
+    "faibles (200 pas).");
 
-static const u8 sMaxRepelDesc[] = _("Repousse les {PKMN}\n"
-    "sauvages faibles\n"
-    "durant 250 pas.");
+static const u8 sMaxRepelDesc[] = _("Repousse les\n"
+    "Pokémon sauvages\n"
+    "faibles (250 pas).");
 
 static const u8 sEscapeRopeDesc[] = _("Pour sortir rapide-\n"
     "ment d'une grotte\n"
     "ou d'un souterrain.");
 
-static const u8 sRepelDesc[] = _("Repousse les {PKMN}\n"
-    "sauvages faibles\n"
-    "durant 100 pas.");
+static const u8 sRepelDesc[] = _("Repousse les\n"
+    "Pokémon sauvages\n"
+    "faibles (100 pas).");
 
 // Evolution stones
 static const u8 sSunStoneDesc[] = _("Fait évoluer\n"
@@ -400,7 +400,7 @@ static const u8 sCheriBerryDesc[] = _("Objet tenu qui\n"
     "pendant un combat.");
 
 static const u8 sChestoBerryDesc[] = _("Objet tenu qui\n"
-    "réveille les {PKMN}\n"
+    "réveille les Pokémon\n"
     "dormant au combat.");
 
 static const u8 sPechaBerryDesc[] = _("Objet tenu qui soi-\n"
@@ -412,7 +412,7 @@ static const u8 sRawstBerryDesc[] = _("Objet tenu qui\n"
     "pendant un combat.");
 
 static const u8 sAspearBerryDesc[] = _("Objet tenu qui dé-\n"
-    "congèle les {PKMN}\n"
+    "congèle les Pokémon\n"
     "pendant un combat.");
 
 static const u8 sLeppaBerryDesc[] = _("Objet tenu qui\n"
@@ -1136,7 +1136,7 @@ static const u8 sHM08Desc[] = _("Plonge en apnée\n"
 // FireRed/LeafGreen key items
 static const u8 sOaksParcelDesc[] = _("Un paquet pour le\n"
     "Prof. Chen d'une\n"
-    "Boutique {PKMN}.");
+    "Boutique Pokémon.");
 
 static const u8 sPokeFluteDesc[] = _("Une flûte pouvant\n"
     "réveiller n'importe\n"
@@ -1156,7 +1156,7 @@ static const u8 sGoldTeethDesc[] = _("Une dent en or\n"
 
 static const u8 sOldAmberDesc[] = _("Une pierre\n"
     "contenant l'ADN\n"
-    "d'un ancien {PKMN}.");
+    "d'un ancien Pokémon.");
 
 static const u8 sCardKeyDesc[] = _("Carte magnétique\n"
     "pouvant ouvrir\n"
@@ -1175,8 +1175,8 @@ static const u8 sDomeFossilDesc[] = _("Un fossile d'un\n"
     "aquatique.");
 
 static const u8 sSilphScopeDesc[] = _("Un appareil de la\n"
-    "Sylphe pour voir\n"
-    "les {PKMN} invisibles.");
+    "Sylphe qui révèle\n"
+    "les Pokémon cachés.");
 
 static const u8 sBicycleDesc[] = _("Un vélo pour aller\n"
     "plus vite qu'avec\n"

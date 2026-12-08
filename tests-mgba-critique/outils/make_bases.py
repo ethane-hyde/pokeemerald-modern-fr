@@ -81,6 +81,16 @@ def party_count(e):
     return e.r8(sym('gPlayerPartyCount'))
 
 
+def name_rival(e):
+    """Debug_CheatStart saute la scène où l'on nomme le rival : sans cela, son nom reste vide
+    (octets quelconques) et s'affiche mal, par exemple dans la liste Match Phone.
+    On lance le special NameRival (nom proposé au hasard) et on valide."""
+    table, target = sym('gSpecials'), sym('NameRival') | 1
+    idx = next(i for i in range(2000) if e.r32(table + 4 * i) == target)
+    ramscript(e, bytes([0x25, idx & 0xff, idx >> 8, 0x27, 0x02]))  # special NameRival ; waitstate ; end
+    skip_intro(e)  # écran de nom : START puis A, jusqu'au retour en jeu libre
+
+
 def make_story(e):
     skip_intro(e)
     e.cmds(Cmd().script('Debug_CheatStart'), wait=240)
@@ -93,6 +103,7 @@ def make_story(e):
     n = party_count(e)
     if n != 6:
         raise RuntimeError(f'équipe de {n} Pokémon au lieu de 6')
+    name_rival(e)
     swap_party(e, 0, 3)  # Mewtwo en tête : Mewtwo, Poussifeu, Gobou, Arcko, Gardevoir, Laggron
     setmove(e, 0, 0, 'MOVE_FLAMETHROWER')
     e.cmds(Cmd().heal(), wait=30)

@@ -22,6 +22,7 @@ GROUPS = {
     'planche_pokenav': ['t06_pokenav_full'],
     'planche_combat': ['t02_battle_status_and_moveinfo', 't09_tm_shop_and_ability_multitype', 't12_contest_turn'],
     'planche_sac_pc': ['t13_bag_tm_pocket', 't14_pc_menu'],
+    'planche_gfx_lot5': ['t15_pokenav_match_phone', 't16_frontier_pass', 't17_dome_tree'],
     'planche_pokedex_overworld': [
         't04_pokeblock_case_and_berry_pick',
         't05_pokedex_gen89_and_hgss',
@@ -283,6 +284,11 @@ def t12_contest_turn(e, outdir):
     e.press('UP', hold=2, after=10)
     e.cmds(Cmd().script('LilycoveCity_ContestLobby_EventScript_ContestReceptionist'), wait=10)
     shots.extend(mash(e, 35, outdir, 'contest', interval=30, repeat_stop=4))
+    # Scène du Concours (badges de catégorie, CHARME/BLOC., APPLAUDIMÈTRE) puis résultats.
+    # A choisit la première capacité à chaque tour.
+    stage = mash(e, 600, outdir, 'stage', interval=40, repeat_stop=0)
+    # Toutes les captures restent dans le dossier ; la planche n'en garde qu'une sur 12.
+    shots.extend(stage[::12])
     return shots
 
 
@@ -316,7 +322,7 @@ def t05_pokedex_gen89_and_hgss(e, outdir):
     species_list = [
         'SPECIES_BUDEW', 'SPECIES_MISMAGIUS', 'SPECIES_ANNIHILAPE', 'SPECIES_FARIGIRAF',
         'SPECIES_DUDUNSPARCE', 'SPECIES_WYRDEER', 'SPECIES_URSALUNA', 'SPECIES_KLEAVOR',
-        'SPECIES_ARCEUS',
+        'SPECIES_ARCEUS', 'SPECIES_MEWTWO',  # Mewtwo, en tête de liste, doit être pris (CRI/TAILLE)
     ]
     c = Cmd()
     for sp in species_list:
@@ -326,12 +332,25 @@ def t05_pokedex_gen89_and_hgss(e, outdir):
     start_menu(e, 'POKEDEX', after=60)
     snap(e, outdir, '01_pokedex_list_hgss', shots)
     e.press('A', after=40)
-    snap(e, outdir, '01b_pokedex_menu_hgss', shots)  # INFO/ZONE/CRI/TAILLE… (encore en anglais)
+    snap(e, outdir, '01b_pokedex_menu_hgss', shots)
     e.press('B', after=40)
     e.press('A', after=40)
     snap(e, outdir, '02_pokedex_entry', shots)
-    e.press('RIGHT', after=35)  # Onglet Zone (ZONE INCONNUE si sans habitat)
+    e.press('RIGHT', after=120)  # Onglet Zone (ZONE INCONNUE si sans habitat)
     snap(e, outdir, '03_pokedex_area', shots)
+    # Onglets STATS, ÉVO, CRI, TAILLE (planches menu1/2/3 superposées)
+    for name in ('04_stats', '05_evo', '06_cri', '07_taille'):
+        e.press('RIGHT', after=150)
+        snap(e, outdir, name, shots)
+    # Retour à la liste : menu START (RETOUR LISTE…) puis écran de recherche (SELECT)
+    e.press('B', after=90)
+    e.press('START', after=40)
+    snap(e, outdir, '08_list_start_menu', shots)
+    e.press('B', after=40)
+    e.press('SELECT', after=80)
+    snap(e, outdir, '09_search', shots)
+    e.press('DOWN', after=20)
+    snap(e, outdir, '10_search_nom', shots)
     return shots
 
 
@@ -420,6 +439,52 @@ def t14_pc_menu(e, outdir):
     e.press('A', after=60)
     e.press('A', after=120)  # Retirer Pokémon
     snap(e, outdir, '02_pc_boxes', shots)
+    e.press('UP', after=20)   # titre de la Boîte
+    e.press('UP', after=20)   # boutons ÉQUIPE / FERMER
+    snap(e, outdir, '03_pc_buttons', shots)
+    e.press('A', after=60)    # ouvre l'équipe (bouton RETOUR)
+    snap(e, outdir, '04_pc_party', shots)
+    return shots
+
+
+@scene('base_mc')
+def t15_pokenav_match_phone(e, outdir):
+    """MATCH CALL -> MATCH PHONE : bouton du menu principal et en-tête du PokéNav."""
+    shots = []
+    start_menu(e, 'POKENAV', after=60)
+    snap(e, outdir, '01_main_menu', shots)
+    e.press('DOWN', after=15)
+    e.press('DOWN', after=15)
+    snap(e, outdir, '02_cursor_match_phone', shots)
+    e.press('A', after=80)
+    snap(e, outdir, '03_match_phone', shots)  # en-tête MATCH PHONE + liste des Dresseurs
+    return shots
+
+
+@scene('base_post')
+def t16_frontier_pass(e, outdir):
+    """Passe Zone (START > Joueur) : PASSE ZONE, RETOUR, petite carte, puis carte ZONE DE COMBAT."""
+    shots = []
+    start_menu(e, 'JOUEUR', after=80)
+    snap(e, outdir, '01_pass', shots)
+    e.hold('UP', 22)          # curseur sur la carte : « Voir la Carte de la Zone de Combat. »
+    e.run(5)
+    snap(e, outdir, '02_cursor_map', shots)
+    e.press('A', after=100)
+    snap(e, outdir, '03_map', shots)
+    return shots
+
+
+@scene('base_frontier')
+def t17_dome_tree(e, outdir):
+    """Arbre du Dôme de Combat (tournoi précédent) : boutons RETOUR / SORTIR."""
+    shots = []
+    e.cmds(Cmd().warp('MAP_BATTLE_FRONTIER_BATTLE_DOME_LOBBY', -1, 5, 6), wait=120)
+    e.cmds(Cmd().script('BattleFrontier_BattleDomeLobby_EventScript_ShowPrevTourneyTree'), wait=10)
+    shots.extend(mash(e, 6, outdir, '01_tree', interval=40, repeat_stop=3))
+    for k in ('RIGHT', 'DOWN', 'LEFT'):
+        e.press(k, after=30)
+        snap(e, outdir, f'02_tree_{k.lower()}', shots)
     return shots
 
 

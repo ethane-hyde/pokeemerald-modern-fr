@@ -8,6 +8,7 @@ Usage:
     python3 outils/regression_fr.py list             # liste les scènes disponibles
 """
 import os
+import re
 import sys, os
 from pathlib import Path
 
@@ -24,6 +25,9 @@ GROUPS = {
     'planche_combat': ['t02_battle_status_and_moveinfo', 't20_battle_status_icons', 't09_tm_shop_and_ability_multitype', 't12_contest_turn'],
     'planche_sac_pc': ['t13_bag_tm_pocket', 't14_pc_menu'],
     'planche_gfx_lot5': ['t15_pokenav_match_phone', 't16_frontier_pass', 't17_dome_tree', 't18_sliding_puzzle', 't19_contest_badges'],
+    'planche_relecture': ['t22_bag_descriptions', 't23_move_info_battle', 't24_summary_moves_and_abilities',
+                          't25_hard_mode_items_battle', 't26_pokedex_deoxys_and_stats', 't27_dialogues',
+                          't28_nurse_trainer_class'],
     'planche_pokedex_overworld': [
         't04_pokeblock_case_and_berry_pick',
         't05_pokedex_gen89_and_hgss',
@@ -611,6 +615,258 @@ def t17_dome_tree(e, outdir):
     for k in ('RIGHT', 'DOWN', 'LEFT'):
         e.press(k, after=30)
         snap(e, outdir, f'02_tree_{k.lower()}', shots)
+    return shots
+
+
+# ---------------------------------------------------------------------------
+# G. Relecture comparée à master et à la vanilla (fr@d59ecb13)
+# ---------------------------------------------------------------------------
+
+def _le32(v):
+    return bytes([v & 0xff, (v >> 8) & 0xff, (v >> 16) & 0xff, (v >> 24) & 0xff])
+
+
+def show_text(e, outdir, label, prefix, n=12):
+    """Affiche un texte quelconque (étiquette .inc ou C) dans une boîte de dialogue standard :
+    msgbox <label>, MSGBOX_DEFAULT puis end, depuis l'IWRAM. Garde les images où le texte est complet."""
+    back_to_field(e)
+    ramscript(e, bytes([0x0f, 0]) + _le32(sym(label)) + bytes([0x09, 4, 0x02]))
+    files = mash(e, n, outdir, prefix, interval=30, repeat_stop=2, cheat=False)
+    return textframes(files) or files[-1:]
+
+
+def give_item_msg(e, outdir, item, prefix, n=8):
+    """giveitem <item> : message « … obtient … » puis « … range … dans la poche … »."""
+    back_to_field(e)
+    it = C(item)
+    code = bytes([0x1a, 0x00, 0x80, it & 0xff, it >> 8,      # setorcopyvar VAR_0x8000, item
+                  0x1a, 0x01, 0x80, 1, 0,                    # setorcopyvar VAR_0x8001, 1
+                  0x09, 0, 0x02])                            # callstd STD_OBTAIN_ITEM ; end
+    ramscript(e, code)
+    files = mash(e, n, outdir, prefix, interval=30, repeat_stop=2, cheat=False)
+    return textframes(files) or files[-1:]
+
+
+def bag_select(e, item):
+    """Place le curseur du Sac sur `item` (poche et position) avant d'ouvrir le Sac."""
+    it = C(item)
+    pockets = sym('gBagPockets')
+    for p in range(5):
+        slots = e.r32(pockets + 8 * p)
+        cap = e.r8(pockets + 8 * p + 4)
+        ids = [e.r16(slots + 4 * k) for k in range(cap)]
+        if it in ids:
+            idx = ids.index(it)
+            total = sum(1 for i in ids if i) + 1        # + « Fermer le Sac »
+            shown = min(total, 8)
+            scroll = max(0, min(idx, total - shown))
+            bp = sym('gBagPosition')
+            e.c.memory.u8[bp + 5] = p
+            e.c.memory.u16[bp + 8 + 2 * p] = idx - scroll   # cursorPosition (dans la fenêtre)
+            e.c.memory.u16[bp + 18 + 2 * p] = scroll        # scrollPosition (1re ligne visible)
+            return
+    raise RuntimeError(f'{item} absent du Sac')
+
+
+@scene('base_post')
+def t22_bag_descriptions(e, outdir):
+    """Noms et descriptions d'objets corrigés : objets du mode Difficile (ex-« ???????? »),
+    Boîte Tenues (ex-Colis Chen), Vélo, Baie Sitrus 25 %, Pièce Rune, accents, Aromates."""
+    shots = []
+    items = ['ITEM_072', 'ITEM_073', 'ITEM_074', 'ITEM_075', 'ITEM_076',
+             'ITEM_SITRUS_BERRY', 'ITEM_AMULET_COIN', 'ITEM_RASH_MINT', 'ITEM_CAREFUL_MINT',
+             'ITEM_STICK', 'ITEM_RETRO_MAIL', 'ITEM_X_SPECIAL', 'ITEM_OAKS_PARCEL', 'ITEM_MACH_BIKE',
+             # lignes de 104 à 109 px, plus larges que la fenêtre (103 px utiles)
+             'ITEM_RAZZ_BERRY', 'ITEM_OLD_AMBER', 'ITEM_CHESTO_BERRY', 'ITEM_ASPEAR_BERRY']
+    c = Cmd()
+    for it in items:
+        c.item(it, 1)
+    e.cmds(c, wait=30)
+    for it in items:
+        bag_select(e, it)
+        start_menu(e, 'SAC', after=60)
+        snap(e, outdir, f'{it.lower()[5:]}', shots)
+        back_to_field(e)
+    # Option « Baie Sitrus moderne » (tx_Mode_New_Citrus, octet 0x3DA5 de SaveBlock1 en -mabi=apcs-gnu, bit 4) :
+    # désactivée, le Sac montre sSitrusBerryDesc_Old (30 PV) ; activée, sSitrusBerryDesc (25 %).
+    sb1 = e.r32(sym('gSaveBlock1Ptr'))
+    e.c.memory.u8[sb1 + 0x3DA5] |= 0x10
+    bag_select(e, 'ITEM_SITRUS_BERRY')
+    start_menu(e, 'SAC', after=60)
+    snap(e, outdir, 'sitrus_berry_option_moderne', shots)
+    back_to_field(e)
+    return shots
+
+
+def _battle(e, moves, enemy_item='ITEM_NONE', species='SPECIES_ZIGZAGOON'):
+    for k, mv in enumerate(moves):
+        setmove(e, 0, k, mv)
+    e.cmds(Cmd().heal().warp('MAP_ROUTE101', -1, 10, 12), wait=100)
+    sp, it = C(species), C(enemy_item)
+    ramscript(e, bytes([0xb6, sp & 0xff, sp >> 8, 5, it & 0xff, it >> 8, 0xb7, 0x02]))
+    wait_action_menu(e)
+
+
+MOVE_SETS = [
+    ['MOVE_NIGHT_SHADE', 'MOVE_ACID', 'MOVE_CRUNCH', 'MOVE_SWORDS_DANCE'],
+    ['MOVE_AGILITY', 'MOVE_SCREECH', 'MOVE_BARRIER', 'MOVE_AMNESIA'],
+    ['MOVE_ACID_ARMOR', 'MOVE_COTTON_SPORE', 'MOVE_SCARY_FACE', 'MOVE_SWAGGER'],
+    ['MOVE_TAIL_GLOW', 'MOVE_FEATHER_DANCE', 'MOVE_FAKE_TEARS', 'MOVE_OVERHEAT'],
+    ['MOVE_IRON_DEFENSE', 'MOVE_PSYCHO_BOOST', 'MOVE_REVERSAL', 'MOVE_FIRE_SPIN'],
+]
+
+
+@scene('base_post')
+def t23_move_info_battle(e, outdir):
+    """Fenêtre d'infos des capacités en combat (START), la plus étroite (~150 px) : Ténèbres, Acide,
+    Mâchouille et les 15 descriptions qui ont retrouvé « beaucoup ». Contre-Coup et Danse Flamme
+    (149 px, déjà dans le jeu) servent de témoins de largeur."""
+    shots = []
+    for n, moves in enumerate(MOVE_SETS):
+        e = load_base('base_post')
+        _battle(e, moves)
+        e.press('A', after=25)  # menu Attaque, curseur sur la 1re capacité
+        for k, key in enumerate([None, 'RIGHT', 'DOWN', 'LEFT']):
+            if key:
+                e.press(key, after=15)
+            e.press('START', after=25)
+            snap(e, outdir, f'{n}{k}_{moves[k].lower()[5:]}', shots)
+            e.press('START', after=20)  # referme la fenêtre d'infos
+    return shots
+
+
+@scene('base_post')
+def t24_summary_moves_and_abilities(e, outdir):
+    """Résumé : descriptions de capacités (fenêtre de 154 px) et des talents corrigés :
+    Cacophonie (Noctali, 2e talent), Brasier, Engrais, Torrent, Essaim, Torche, Cran."""
+    shots = []
+    for k, mv in enumerate(['MOVE_ACID', 'MOVE_FEATHER_DANCE', 'MOVE_COTTON_SPORE', 'MOVE_FAKE_TEARS']):
+        setmove(e, 0, k, mv)
+    start_menu(e, 'POKEMON', after=80)
+    e.press('A', after=30)
+    e.press('A', after=120)
+    e.press('RIGHT', after=60)
+    e.press('RIGHT', after=60)
+    snap(e, outdir, '01_summary_moves_page', shots)
+    e.press('A', after=60)  # sélection des capacités : description affichée
+    for k in range(4):
+        snap(e, outdir, f'01_summary_move_{k}', shots)
+        e.press('DOWN', after=30)
+    back_to_field(e)
+    # Cacophonie n'est le 2e talent de Noarfang qu'avec l'option « types modernes »
+    # (tx_Mode_Modern_Types : octet 0x3DA5 de SaveBlock1, bit 5, lue par GetAbilityBySpecies) ;
+    # sans elle, c'est Regard Vif (abilities_old).
+    sb1 = e.r32(sym('gSaveBlock1Ptr'))
+    e.c.memory.u8[sb1 + 0x3DA5] |= 0x20
+
+    species = ['SPECIES_NOCTOWL', 'SPECIES_NOCTOWL', 'SPECIES_NOCTOWL',
+               'SPECIES_TORCHIC', 'SPECIES_TREECKO', 'SPECIES_MUDKIP',
+               'SPECIES_BEEDRILL', 'SPECIES_VULPIX', 'SPECIES_MACHOP']
+    party = sym('gPlayerParty')
+    for group in (species[:5], species[5:]):
+        for k in range(100 * 5):  # ne garde que le 1er Pokémon de l'équipe
+            e.c.memory.u8[party + 100 + k] = 0
+        e.c.memory.u8[sym('gPlayerPartyCount')] = 1
+        c = Cmd()
+        for sp in group:
+            c.mon(sp, 30)
+        e.cmds(c, wait=40)
+        start_menu(e, 'POKEMON', after=80)
+        e.press('DOWN', after=20)
+        e.press('A', after=30)
+        e.press('A', after=120)  # Résumé du 2e Pokémon (page Infos : talent et description)
+        for sp in group:
+            snap(e, outdir, f'02_ability_{sp.lower()[8:]}_{len(shots)}', shots)
+            e.press('DOWN', after=40)  # Pokémon suivant
+        back_to_field(e)
+    return shots
+
+
+def _enemy_hp(e, hp):
+    e.c.memory.u16[sym('gBattleMons') + 88 + 0x28] = hp
+
+
+@scene('base_post')
+def t25_hard_mode_items_battle(e, outdir):
+    """Objets tenus du mode Difficile (ITEM_073 à 076) : leur nom s'affiche dans les messages
+    de combat (ex-« ???????? »). Pokémon sauvage porteur, PV baissés, puis Danse Lames."""
+    shots = []
+    cases = [('ITEM_073', 'sitrus', 1), ('ITEM_075', 'restes', 5), ('ITEM_076', 'lichii', 1),
+             ('ITEM_074', 'maron', None)]
+    for item, tag, hp in cases:
+        e = load_base('base_post')
+        _battle(e, ['MOVE_SWORDS_DANCE', 'MOVE_SPORE', 'MOVE_NONE', 'MOVE_NONE'], enemy_item=item)
+        if hp is None:   # Baie Maron : endormir l'adversaire avec Spore
+            e.press('A', after=25)
+            e.press('RIGHT', after=15)
+        else:
+            _enemy_hp(e, hp)
+            e.press('A', after=25)
+        e.press('A', after=20)
+        files = mash(e, 70, outdir, f'{tag}', interval=20, repeat_stop=8, cheat=False)
+        shots.extend(textframes(files) or files[-3:])
+    return shots
+
+
+@scene('base_post')
+def t26_pokedex_deoxys_and_stats(e, outdir):
+    """Pokédex HGSS : entrée de Deoxys (réécrite dans Modern Emerald) et onglet STATS,
+    où les descriptions de capacités passent en petite police (~139 px)."""
+    shots = []
+    e.cmds(Cmd().mon('SPECIES_DEOXYS', 50), wait=40)
+    # Index de Deoxys dans la liste affichée : on ouvre le Pokédex, on lit sPokedexView->pokedexList
+    # (struct PokedexListItem { u16 dexNum; u16 seen:1, owned:1; }), puis on referme.
+    start_menu(e, 'POKEDEX', after=80)
+    views = [a for a in _local_syms('sPokedexView') if e.r32(a)]
+    view = e.r32(views[0])
+    natnum = 386  # NATIONAL_DEX_DEOXYS
+    idx = next(i for i in range(460) if e.r16(view + 4 * i) == natnum)
+    back_to_field(e)
+    for addr in _local_syms('sLastSelectedPokemon'):  # statique dans pokedex.c et pokedex_plus_hgss.c
+        e.c.memory.u16[addr] = idx
+    start_menu(e, 'POKEDEX', after=80)
+    snap(e, outdir, '01_list', shots)
+    e.press('A', after=40)
+    e.press('B', after=40)
+    e.press('A', after=60)
+    snap(e, outdir, '02_entry', shots)
+    e.press('RIGHT', after=120)
+    e.press('RIGHT', after=150)  # STATS
+    snap(e, outdir, '03_stats', shots)
+    # (A bascule vers les effets de Concours : on reste sur les descriptions de combat)
+    for k in range(6):
+        e.press('DOWN', after=25)
+        snap(e, outdir, f'04_stats_move_{k}', shots)
+    return shots
+
+
+@scene('base_post')
+def t27_dialogues(e, outdir):
+    """Dialogues corrigés (accents, coquilles, Boîte Pokébloc, Vélo) dans une boîte standard,
+    plus les messages d'objet de la Boîte Tenues (script de Maman) et du Vélo."""
+    shots = []
+    e.cmds(Cmd().clr('FLAG_OUTFIT_BOX_OBTAINED').script('PlayersHouse_1F_EventScript_Mom_GiveOutfitBox'), wait=10)
+    files = mash(e, 30, outdir, 'maman', interval=30, repeat_stop=3, cheat=False)
+    shots.extend(textframes(files) or files[-3:])
+    shots.extend(give_item_msg(e, outdir, 'ITEM_MACH_BIKE', 'velo'))
+    for lab in ['LilycoveCity_Text_MayShoppingLetsBattle', 'LilycoveCity_Text_MotelSign',
+                'MossdeepCity_SpaceCenter_1F_Text_Grunt2Defeat', 'Route110_Text_RideBikeAtFullSpeed',
+                'Route111_Text_OldLadysRestStopSign', 'SlateportCity_Text_WhatsNewSchemeIWonder',
+                'MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne',
+                'BattleFrontier_Lounge9_NurseChampionText', 'Route119_Text_MayIntro',
+                'BerryBlender_Text_PokeblockCaseIsFull']:
+        shots.extend(show_text(e, outdir, lab, lab.split('_Text_')[-1].lower()[:20]))
+    return shots
+
+
+@scene('base_post')
+def t28_nurse_trainer_class(e, outdir):
+    """Classe de Dresseur « Infirmière » (ex-« Nurse ») : combat de l'Infirmière Exp. du Salon 9."""
+    shots = []
+    goto_npc(e, 'BattleFrontier_Lounge9_Nurse', side='S')
+    e.press('A', after=40)
+    files = mash(e, 60, outdir, 'nurse', interval=25, repeat_stop=4, cheat=False)
+    shots.extend(textframes(files) or files[-3:])
     return shots
 
 

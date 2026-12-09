@@ -160,6 +160,9 @@ Ce glossaire fige les choix terminologiques récurrents du projet afin d'assurer
 | Rarecandy Box | Boîte Bonbons | Objet clé |
 | Mint (Nature Mint) | Aromate | Ex. `Aromate Rigide`, abrégé `Arom.` si > 13 car. |
 | Outfit / Outfit Box | Tenue / Boîte Tenues | |
+| Bike (objet clé, ex-Mach Bike) | Vélo | Vélo unique de *Modern Emerald* (vitesse et sauts). Les dialogues de Rodolphe gardent `Vélo Course` / `Vélo Cross`, comme l'anglais |
+| Hard Mode held items (`ITEM_072`–`ITEM_076`) | Pendentif / Baie Sitrus / Baie Maron / Restes / Baie Lichii | Objets tenus par les Dresseurs en mode Difficile, visibles dans les messages de combat |
+| Event | Évènement | Graphie rectifiée, retenue partout |
 | Sound Check | Test sonore | `src/sound_check_menu.c` |
 
 ---
@@ -180,7 +183,7 @@ Ne pas modifier les constantes de taille dans `include/constants/global.h`. Les 
 | Talent (`12`) | Dent de Dragon | `Dent Dragon` |
 | Talent (`12`) | Peau Féérique | `Peau Féériq.` |
 | Objet (`13` + terminateur) | Aromate Prudent / Modeste / Mauvais / Discret / Malpoli / Sérieux / Rigide / Assuré / Gentil / Pressé / Jovial / Foufou / Timide | `Arom. Prudent`, `Arom. Modeste`, `Arom. Mauvais`, `Arom. Discret`, `Arom. Malpoli`, `Arom. Sérieux`, `Arom. Rigide`, `Arom. Assuré`, `Arom. Gentil`, `Arom. Pressé`, `Arom. Jovial`, `Arom. Foufou`, `Arom. Timide` |
-| Objet (`13` + terminateur) | Super Repousse / Bracelet Macho / Graine Miracle / Ceinture Noire / Vélo de Course / Passe Concours / Lunettes Sable / Fossile Racine / Fossile Griffe | `Superepousse`, `Brac. Macho`, `Grain Miracle`, `Ceint. Noire`, `Vélo Course`, `Pass Concours`, `Lunet. Sable`, `Foss. Racine`, `Foss. Griffe` |
+| Objet (`13` + terminateur) | Super Repousse / Bracelet Macho / Graine Miracle / Ceinture Noire / Passe Concours / Lunettes Sable / Fossile Racine / Fossile Griffe | `Superepousse`, `Brac. Macho`, `Grain Miracle`, `Ceint. Noire`, `Pass Concours`, `Lunet. Sable`, `Foss. Racine`, `Foss. Griffe` |
 | Type (`6`) | Insecte / Spectre / Électrik / Ténèbres | `Insect`, `Spectr`, `Électr`, `Ténèbr` |
 
 ---
@@ -264,7 +267,7 @@ Colonnes très étroites : libellé à gauche ≤ ~90 px, choix à droite entre 
 | Outfit Box | Boîte Tenues | |
 | Hyper Training Gym | Arène d'Hyper Training | `BattleFrontier_Lounge9` |
 | EV-Man / IV-Man | EV-Man / IV-Man | Evan et Ivan, noms conservés |
-| Experience Nurse / Ability Expert | Infirmière Exp. / Expert Talents | |
+| Experience Nurse / Ability Expert | Infirmière Exp. / Expert Talents | Classe de Dresseur : `Infirmière` |
 | Elemental Tutor | Maître Élémentaire | |
 | Self-Trader app | application Auto-Échange | Devon Sarl |
 | Wondertrade Station | Station d'Échange Miracle | |

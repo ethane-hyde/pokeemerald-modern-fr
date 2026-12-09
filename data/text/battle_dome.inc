@@ -272,7 +272,7 @@ BattleDome_Text_NeglectsSpDef::
 	.string "Néglige la Déf. Spé.$"
 
 BattleDome_Text_RaisesMonsWellBalanced::
-	.string "Elève ses Pokémon de façon équilibrée.$"
+	.string "Élève ses Pokémon de façon équilibrée.$"
 
 BattleDome_Text_LetTheBattleBegin::
 	.string "Que le combat commence!$"

@@ -48,13 +48,13 @@ BerryBlender_Text_BlendMasterLetsBerryBlender:
 BerryBlender_Text_BlendMasterNoPokeblockCase:
 	.string "Hum!\p"
 	.string "On dirait que tu n'as pas encore\n"
-	.string "de Boîte Pokéblocs!\p"
+	.string "de Boîte Pokébloc!\p"
 	.string "Je ne bouge pas d'ici aujourd'hui!\n"
-	.string "Trouve vite une Boîte Pokéblocs!$"
+	.string "Trouve vite une Boîte Pokébloc!$"
 
 BerryBlender_Text_BlendMasterPokeblockCaseFull:
 	.string "Hum!\p"
-	.string "Ta Boîte Pokéblocs est pleine!\p"
+	.string "Ta Boîte Pokébloc est pleine!\p"
 	.string "Je ne bouge pas d'ici aujourd'hui!\n"
 	.string "Utilise quelques Pokéblocs et reviens!$"
 

@@ -819,7 +819,7 @@ Route110_Text_BrendanExplainItemfinder:
 
 Route110_Text_RideBikeAtFullSpeed:
 	.string "Ce serait pas génial de rouler à fond\n"
-	.string "en Velo sur la Piste Cyclable?$"
+	.string "en Vélo sur la Piste Cyclable?$"
 
 Route110_Text_HairStreamsBehindMe:
 	.string "Tu aimes mes cheveux noir corbeau qui\n"

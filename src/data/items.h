@@ -1009,7 +1009,7 @@ const struct Item gItems[] =
 
     [ITEM_X_SPECIAL] =
     {
-        .name = _("Special +"),
+        .name = _("Spécial +"),
         .itemId = ITEM_X_SPECIAL,
         .price = 350,
         .description = sXSpecialDesc,
@@ -1425,7 +1425,7 @@ const struct Item gItems[] =
 
     [ITEM_072] =
     {
-        .name = _("????????"),
+        .name = _("Pendentif"),
         .itemId = ITEM_072,
         .price = 0,
         .holdEffect = HOLD_EFFECT_HARD_MODE_MODIFIER,
@@ -1437,7 +1437,7 @@ const struct Item gItems[] =
 
     [ITEM_073] =
     {
-        .name = _("????????"),
+        .name = _("Baie Sitrus"),
         .itemId = ITEM_073,
         .price = 0,
         .holdEffect = HOLD_EFFECT_HARD_MODE_MODIFIER_SITRUS,
@@ -1450,7 +1450,7 @@ const struct Item gItems[] =
 
     [ITEM_074] =
     {
-        .name = _("????????"),
+        .name = _("Baie Maron"),
         .itemId = ITEM_074,
         .price = 0,
         .holdEffect = HOLD_EFFECT_HARD_MODE_MODIFIER_CHESTO,
@@ -1462,7 +1462,7 @@ const struct Item gItems[] =
 
     [ITEM_075] =
     {
-        .name = _("????????"),
+        .name = _("Restes"),
         .itemId = ITEM_075,
         .price = 0,
         .holdEffect = HOLD_EFFECT_HARD_MODE_MODIFIER_LEFTOVERS,
@@ -1475,7 +1475,7 @@ const struct Item gItems[] =
 
     [ITEM_076] =
     {
-        .name = _("????????"),
+        .name = _("Baie Lichii"),
         .itemId = ITEM_076,
         .price = 0,
         .holdEffect = HOLD_EFFECT_HARD_MODE_MODIFIER_LIECHI,
@@ -1643,7 +1643,7 @@ const struct Item gItems[] =
 
     [ITEM_RETRO_MAIL] =
     {
-        .name = _("Lettre Retro"),
+        .name = _("Lettre Rétro"),
         .itemId = ITEM_RETRO_MAIL,
         .price = 5000,
         .description = sRetroMailDesc,
@@ -2810,7 +2810,7 @@ const struct Item gItems[] =
 
     [ITEM_STICK] =
     {
-        .name = _("Baton"),
+        .name = _("Bâton"),
         .itemId = ITEM_STICK,
         .price = 200,
         .holdEffect = HOLD_EFFECT_STICK,
@@ -3178,7 +3178,7 @@ const struct Item gItems[] =
 
     [ITEM_MACH_BIKE] =
     {
-        .name = _("Vélo Course"),
+        .name = _("Vélo"),
         .itemId = ITEM_MACH_BIKE,
         .price = 0,
         .description = sMachBikeDesc,
@@ -4272,7 +4272,7 @@ const struct Item gItems[] =
 
     [ITEM_OAKS_PARCEL] =
     {
-        .name = _("Colis Chen"),
+        .name = _("Boîte Tenues"),
         .itemId = ITEM_OAKS_PARCEL,
         .price = 0,
         .description = sOaksParcelDesc,
@@ -5869,7 +5869,7 @@ const struct Item gItems2[] =
 
     [ITEM_X_SPECIAL] =
     {
-        .name = _("Special +"),
+        .name = _("Spécial +"),
         .itemId = ITEM_X_SPECIAL,
         .price = 350,
         .description = sXSpecialDesc,
@@ -6285,7 +6285,7 @@ const struct Item gItems2[] =
 
     [ITEM_072] =
     {
-        .name = _("????????"),
+        .name = _("Pendentif"),
         .itemId = ITEM_072,
         .price = 0,
         .holdEffect = HOLD_EFFECT_HARD_MODE_MODIFIER,
@@ -6297,7 +6297,7 @@ const struct Item gItems2[] =
 
     [ITEM_073] =
     {
-        .name = _("????????"),
+        .name = _("Baie Sitrus"),
         .itemId = ITEM_073,
         .price = 0,
         .holdEffect = HOLD_EFFECT_HARD_MODE_MODIFIER_SITRUS,
@@ -6310,7 +6310,7 @@ const struct Item gItems2[] =
 
     [ITEM_074] =
     {
-        .name = _("????????"),
+        .name = _("Baie Maron"),
         .itemId = ITEM_074,
         .price = 0,
         .holdEffect = HOLD_EFFECT_HARD_MODE_MODIFIER_CHESTO,
@@ -6322,7 +6322,7 @@ const struct Item gItems2[] =
 
     [ITEM_075] =
     {
-        .name = _("????????"),
+        .name = _("Restes"),
         .itemId = ITEM_075,
         .price = 0,
         .holdEffect = HOLD_EFFECT_HARD_MODE_MODIFIER_LEFTOVERS,
@@ -6335,7 +6335,7 @@ const struct Item gItems2[] =
 
     [ITEM_076] =
     {
-        .name = _("????????"),
+        .name = _("Baie Lichii"),
         .itemId = ITEM_076,
         .price = 0,
         .holdEffect = HOLD_EFFECT_HARD_MODE_MODIFIER_LIECHI,
@@ -6503,7 +6503,7 @@ const struct Item gItems2[] =
 
     [ITEM_RETRO_MAIL] =
     {
-        .name = _("Lettre Retro"),
+        .name = _("Lettre Rétro"),
         .itemId = ITEM_RETRO_MAIL,
         .price = 5000,
         .description = sRetroMailDesc,
@@ -7669,7 +7669,7 @@ const struct Item gItems2[] =
 
     [ITEM_STICK] =
     {
-        .name = _("Baton"),
+        .name = _("Bâton"),
         .itemId = ITEM_STICK,
         .price = 200,
         .holdEffect = HOLD_EFFECT_STICK,
@@ -8037,7 +8037,7 @@ const struct Item gItems2[] =
 
     [ITEM_MACH_BIKE] =
     {
-        .name = _("Vélo Course"),
+        .name = _("Vélo"),
         .itemId = ITEM_MACH_BIKE,
         .price = 0,
         .description = sMachBikeDesc,
@@ -9081,7 +9081,7 @@ const struct Item gItems2[] =
 
     [ITEM_OAKS_PARCEL] =
     {
-        .name = _("Colis Chen"),
+        .name = _("Boîte Tenues"),
         .itemId = ITEM_OAKS_PARCEL,
         .price = 0,
         .description = sOaksParcelDesc,

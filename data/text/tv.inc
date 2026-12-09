@@ -86,7 +86,7 @@ gTVBravoTrainerText04::
 gTVBravoTrainerText05::
 	.string "Vous aimeriez peut-être savoir comment\n"
 	.string "{STR_VAR_1} conçoit la qualité {STR_VAR_2}?\p"
-	.string "Evidemment!\n"
+	.string "Évidemment!\n"
 	.string "Donc, nous lui avons demandé!\p"
 	.string "La réponse est claire et concise:\n"
 	.string "“{STR_VAR_3}”.\p"
@@ -196,7 +196,7 @@ BravoTrainerBattleTower_Text_Won::
 	.string "brio {STR_VAR_2} de {STR_VAR_1}.\l"
 	.string "Bravo, Dresseur!\p"
 	.string "Ils ont même battu {STR_VAR_1}…\n"
-	.string "Etonnant! Époustouflant!\p"
+	.string "Étonnant! Époustouflant!\p"
 	.string "Nous avons demandé au Dresseur ses\n"
 	.string "impressions au moment de la victoire.$"
 
@@ -377,7 +377,7 @@ gTVFanClubOpinionsText00::
 	.string "aujourd'hui?\p"
 	.string "… … … … … … … …\p"
 	.string "{STR_VAR_1}!\p"
-	.string "Ecoutons ce que {STR_VAR_1} souhaite nous\n"
+	.string "Écoutons ce que {STR_VAR_1} souhaite nous\n"
 	.string "raconter sur {STR_VAR_3} le {STR_VAR_2}.\p"
 	.string "Puis, je répandrai ces belles paroles\n"
 	.string "sur les ondes!\p"
@@ -1100,7 +1100,7 @@ SmartShopper_Text_RandomComment4::
 	.string "Depuis, je n'achète que ce qui est\n"
 	.string "strictement nécessaire…\p"
 	.string "Heu…\p"
-	.string "Evidemment, ça n'intéresse personne!$"
+	.string "Évidemment, ça n'intéresse personne!$"
 
 SmartShopper_Text_SecondItem::
 	.string "Vendeuse: {STR_VAR_1} a aussi acheté\n"
@@ -2480,7 +2480,7 @@ ContestLiveUpdates_Text_Intro::
 	.string "Tu es le meilleur!\p"
 	.string "Spectateur: {STR_VAR_3}!\n"
 	.string "Bien joué!\p"
-	.string "Animatrice: Ecoutons voir ce que\n"
+	.string "Animatrice: Écoutons voir ce que\n"
 	.string "les fans ont à dire à propos\l"
 	.string "de ce Concours.$"
 

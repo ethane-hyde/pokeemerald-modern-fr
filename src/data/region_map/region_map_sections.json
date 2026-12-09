@@ -1130,7 +1130,7 @@
     },
     {
       "map_section": "MAPSEC_CERULEAN_CAVE",
-      "name": "Caverne Azuree",
+      "name": "Caverne Azurée",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -1210,7 +1210,7 @@
     },
     {
       "map_section": "MAPSEC_TREASURE_BEACH",
-      "name": "Plage Tresor",
+      "name": "Plage Trésor",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -1330,7 +1330,7 @@
     },
     {
       "map_section": "MAPSEC_RUIN_VALLEY",
-      "name": "Vallee Ruine",
+      "name": "Vallée Ruine",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -1346,7 +1346,7 @@
     },
     {
       "map_section": "MAPSEC_CANYON_ENTRANCE",
-      "name": "Entree Canyon",
+      "name": "Entrée Canyon",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -1426,7 +1426,7 @@
     },
     {
       "map_section": "MAPSEC_ROCKET_WAREHOUSE",
-      "name": "Entrepot",
+      "name": "Entrepôt",
       "x": 0,
       "y": 0,
       "width": 1,
@@ -1490,7 +1490,7 @@
     },
     {
       "map_section": "MAPSEC_TANOBY_KEY",
-      "name": "Cle Tanoby",
+      "name": "Clé Tanoby",
       "x": 0,
       "y": 0,
       "width": 1,

@@ -419,7 +419,7 @@ MossdeepCity_SpaceCenter_1F_Text_Grunt2Intro:
 	.string "devait passer… Personne!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2Defeat:
-	.string "Aille aïe aïe!$"
+	.string "Aïe aïe aïe!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2PostBattle:
 	.string "S'il te plaît, dis à mon chef que je n'ai\n"

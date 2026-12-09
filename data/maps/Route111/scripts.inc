@@ -647,7 +647,7 @@ Route111_Text_ToughToKeepWinningUpTheRanks:
 
 Route111_Text_WinstrateFamilyDestroyedMe:
 	.string "Je me suis battu contre la famille\n"
-	.string "Stratege, mais quatre combats à la\l"
+	.string "Stratège, mais quatre combats à la\l"
 	.string "suite, c'est trop dur. Ils m'ont anéanti.$"
 
 Route111_Text_RouteSignMauville:
@@ -667,7 +667,7 @@ Route111_Text_RouteSign113:
 	.string "{LEFT_ARROW} Route 113$"
 
 Route111_Text_OldLadysRestStopSign:
-	.string "Gite Vieille Dame\n"
+	.string "Gîte Vieille Dame\n"
 	.string "“Entrez et reposez vos vieux os.”$"
 
 Route111_Text_TrainerTipsSpAtkSpDef:

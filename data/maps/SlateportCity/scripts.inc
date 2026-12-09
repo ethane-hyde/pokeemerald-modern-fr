@@ -1085,7 +1085,7 @@ SlateportCity_Text_BossIsBrilliant:
 SlateportCity_Text_WhatsNewSchemeIWonder:
 	.string "Je me demande en quoi va consister le\n"
 	.string "prochain projet.\p"
-	.string "Enervé, notre Chef est effrayant, alors\n"
+	.string "Énervé, notre Chef est effrayant, alors\n"
 	.string "j'ferais bien d'pas tout faire rater.$"
 
 SlateportCity_Text_ShouldTakeItAll:

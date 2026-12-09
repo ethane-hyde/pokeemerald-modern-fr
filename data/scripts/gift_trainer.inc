@@ -41,7 +41,7 @@ sText_MysteryGiftVisitingTrainerArrived:
 	.string "Cadeau Myst.\p"
 	.string "Un Dresseur arrivé à Atalanopolis\n"
 	.string "vous cherche.\p"
-	.string "On espère que vous apprecierez\n"
+	.string "On espère que vous apprécierez\n"
 	.string "le combat contre ce Dresseur.\p"
 	.string "Vous pouvez inviter des Dresseurs\n"
 	.string "en entrant le mot de passe.\p"

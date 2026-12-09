@@ -219,7 +219,7 @@ const u8 gText_MatchCallDragonTamer_Nicolas_Intro1[] = _("Un jour, je serai le p
 const u8 gText_MatchCallDragonTamer_Nicolas_Intro2[] = _("fort!");
 
 const u8 gText_MatchCallBirdKeeper_Robert_Strategy[] = _("J'ai une super technique!");
-const u8 gText_MatchCallBirdKeeper_Robert_Pokemon[] = _("Elégants, du type Oiseau.");
+const u8 gText_MatchCallBirdKeeper_Robert_Pokemon[] = _("Élégants, du type Oiseau.");
 const u8 gText_MatchCallBirdKeeper_Robert_Intro1[] = _("Va, mon PKMN Oiseau! Dis à");
 const u8 gText_MatchCallBirdKeeper_Robert_Intro2[] = _("cette fille que je l'aime!");
 

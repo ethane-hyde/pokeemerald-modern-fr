@@ -61,5 +61,5 @@ Route110_SeasideCyclingRoadSouthEntrance_Text_GoAllOutOnCyclingRoad:
 Route110_SeasideCyclingRoadSouthEntrance_Text_TooDangerousToWalk:
 	.string "Désolé, mais vous ne pouvez pas marcher\n"
 	.string "sur la Piste Cyclable. C'est dangereux.\p"
-	.string "Revenez avec un Velo.$"
+	.string "Revenez avec un Vélo.$"
 

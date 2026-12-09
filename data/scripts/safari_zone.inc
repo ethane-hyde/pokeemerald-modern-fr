@@ -158,11 +158,11 @@ Route121_SafariZoneEntrance_Text_PCIsFull:
 
 Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase:
 	.string "Je regrette!\n"
-	.string "Vous n'avez pas de Boîte Pokéblocs.\p"
+	.string "Vous n'avez pas de Boîte Pokébloc.\p"
 	.string "Vous attraperez bien plus de Pokémon\n"
 	.string "si vous utilisez des Pokéblocs.\p"
 	.string "Revenez nous voir avec une\n"
-	.string "Boîte Pokéblocs.\p"
+	.string "Boîte Pokébloc.\p"
 	.string "On vous en fournira peut-être une dans\n"
 	.string "la Salle de Concours de Nénucrique.$"
 

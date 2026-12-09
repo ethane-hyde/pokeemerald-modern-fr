@@ -731,7 +731,7 @@ LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase:
 	.string "Pourrais-je avoir un Pokébloc?\n"
 	.string "Je ne t'en demande qu'un!\p"
 	.string "… Oh, mais…\n"
-	.string "Tu n'as pas de Boîte Pokéblocs?\l"
+	.string "Tu n'as pas de Boîte Pokébloc?\l"
 	.string "Tu devrais. À la prochaine, alors!$"
 
 LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock:

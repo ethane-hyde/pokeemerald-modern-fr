@@ -432,7 +432,7 @@ static const u8 sLumBerryDesc[] = _("Objet tenu qui\n"
     "pendant un combat.");
 
 static const u8 sSitrusBerryDesc[] = _("Objet tenu qui\n"
-    "restaure 30 PV\n"
+    "restaure 25 % des PV\n"
     "pendant un combat.");
 
 static const u8 sSitrusBerryDesc_Old[] = _("Objet tenu qui\nrestaure 30 PV en\ncombat.");
@@ -614,7 +614,7 @@ static const u8 sSilverPowderDesc[] = _("Objet tenu montant\n"
 
 static const u8 sAmuletCoinDesc[] = _("Double l'argent ga-\n"
     "gné si le porteur\n"
-    "se bat aussi.");
+    "est dans l'équipe.");
 
 static const u8 sCleanseTagDesc[] = _("Objet tenu pour\n"
     "repousser les\n"
@@ -783,9 +783,9 @@ static const u8 sYellowScarfDesc[] = _("Objet tenu montant\n"
     "dans les Concours.");
 
 // Key items
-static const u8 sMachBikeDesc[] = _("Un vélo pliable\n"
-    "pour aller 2 fois\n"
-    "plus vite qu'à pied.");
+static const u8 sMachBikeDesc[] = _("Un vélo pliable et\n"
+    "rapide, qui permet\n"
+    "de faire des sauts.");
 
 static const u8 sCoinCaseDesc[] = _("Une boîte qui peut\n"
     "contenir jusqu'à\n"
@@ -1134,9 +1134,9 @@ static const u8 sHM08Desc[] = _("Plonge en apnée\n"
     "frappe au second.");
 
 // FireRed/LeafGreen key items
-static const u8 sOaksParcelDesc[] = _("Un paquet pour le\n"
-    "Prof. Chen d'une\n"
-    "Boutique Pokémon.");
+static const u8 sOaksParcelDesc[] = _("Une boîte qui\n"
+    "contient une tenue\n"
+    "de rechange stylée.");
 
 static const u8 sPokeFluteDesc[] = _("Une flûte pouvant\n"
     "réveiller n'importe\n"
@@ -1208,11 +1208,11 @@ static const u8 sTeachyTVDesc[] = _("Un programme qui\n"
 
 static const u8 sTriPassDesc[] = _("Un passe pour\n"
     "accéder aux\n"
-    "Iles 1, 2 et 3.");
+    "Îles 1, 2 et 3.");
 
 static const u8 sRainbowPassDesc[] = _("Passe pour le ferry\n"
     "de Carmin Sur Mer\n"
-    "aux Iles Sevii.");
+    "aux Îles Sevii.");
 
 static const u8 sTeaDesc[] = _("Un thé préparé par\n"
     "une vieille femme.\n"
@@ -1247,47 +1247,47 @@ static const u8 sOldSeaMapDesc[] = _("Une vieille carte\n"
     "montrant la route\n"
     "vers une île.");
 //mints
-static const u8 sAdamantMintDesc[] = _("Change la nature\nen Rigide.\n+Atq, -Atq.Spé");
+static const u8 sAdamantMintDesc[] = _("Change la nature\nen Rigide.\n+Atq., -Atq. Spé.");
 
-static const u8 sBoldMintDesc[] = _("Change la nature\nen Assuré.\n+Déf, -Atq");
+static const u8 sBoldMintDesc[] = _("Change la nature\nen Assuré.\n+Déf., -Atq.");
 
-static const u8 sBraveMintDesc[] = _("Change la nature\nen Brave.\n+Atq, -Vit");
+static const u8 sBraveMintDesc[] = _("Change la nature\nen Brave.\n+Atq., -Vit.");
 
-static const u8 sCalmMintDesc[] = _("Change la nature\nen Calme.\n+Déf.Spé, -Atq");
+static const u8 sCalmMintDesc[] = _("Change la nature\nen Calme.\n+Déf. Spé., -Atq.");
 
-static const u8 sCarefulMintDesc[] = _("Change la nature\nen Prudent.\n+Déf.Spé, -Atq.Spé");
+static const u8 sCarefulMintDesc[] = _("Change la nature\nen Prudent.\n+Déf. Spé., -Atq. Spé.");
 
-static const u8 sGentleMintDesc[] = _("Change la nature\nen Gentil.\n+Déf.Spé, -Déf");
+static const u8 sGentleMintDesc[] = _("Change la nature\nen Gentil.\n+Déf. Spé., -Déf.");
 
-static const u8 sHastyMintDesc[] = _("Change la nature\nen Pressé.\n+Vit, -Déf");
+static const u8 sHastyMintDesc[] = _("Change la nature\nen Pressé.\n+Vit., -Déf.");
 
-static const u8 sImpishMintDesc[] = _("Change la nature\nen Malin.\n+Déf, -Atq.Spé");
+static const u8 sImpishMintDesc[] = _("Change la nature\nen Malin.\n+Déf., -Atq. Spé.");
 
-static const u8 sJollyMintDesc[] = _("Change la nature\nen Jovial.\n+Vit, -Atq.Spé");
+static const u8 sJollyMintDesc[] = _("Change la nature\nen Jovial.\n+Vit., -Atq. Spé.");
 
-static const u8 sLaxMintDesc[] = _("Change la nature\nen Lâche.\n+Déf, -Déf.Spé");
+static const u8 sLaxMintDesc[] = _("Change la nature\nen Lâche.\n+Déf., -Déf. Spé.");
 
-static const u8 sLonelyMintDesc[] = _("Change la nature\nen Solo.\n+Atq, -Déf");
+static const u8 sLonelyMintDesc[] = _("Change la nature\nen Solo.\n+Atq., -Déf.");
 
-static const u8 sMildMintDesc[] = _("Change la nature\nen Doux.\n+Atq.Spé, -Déf");
+static const u8 sMildMintDesc[] = _("Change la nature\nen Doux.\n+Atq. Spé., -Déf.");
 
-static const u8 sModestMintDesc[] = _("Change la nature\nen Modeste.\n+Atq.Spé, -Atq");
+static const u8 sModestMintDesc[] = _("Change la nature\nen Modeste.\n+Atq. Spé., -Atq.");
 
-static const u8 sNaiveMintDesc[] = _("Change la nature\nen Naïf.\n+Vit, -Déf.Spé");
+static const u8 sNaiveMintDesc[] = _("Change la nature\nen Naïf.\n+Vit., -Déf. Spé.");
 
-static const u8 sNaughtyMintDesc[] = _("Change la nature\nen Mauvais.\n+Atq, -Déf.Spé");
+static const u8 sNaughtyMintDesc[] = _("Change la nature\nen Mauvais.\n+Atq., -Déf. Spé.");
 
-static const u8 sQuietMintDesc[] = _("Change la nature\nen Discret.\n+Atq.Spé, -Vit");
+static const u8 sQuietMintDesc[] = _("Change la nature\nen Discret.\n+Atq. Spé., -Vit.");
 
-static const u8 sRashMintDesc[] = _("Change la nature\nen Foufou.\n+Atq.Spé, -Déf.Spé");
+static const u8 sRashMintDesc[] = _("Change la nature\nen Foufou.\n+Atq. Spé., -Déf. Spé.");
 
-static const u8 sRelaxedMintDesc[] = _("Change la nature\nen Relax.\n+Déf, -Vit");
+static const u8 sRelaxedMintDesc[] = _("Change la nature\nen Relax.\n+Déf., -Vit.");
 
-static const u8 sSassyMintDesc[] = _("Change la nature\nen Malpoli.\n+Déf.Spé, -Vit");
+static const u8 sSassyMintDesc[] = _("Change la nature\nen Malpoli.\n+Déf. Spé., -Vit.");
 
 static const u8 sSeriousMintDesc[] = _("Change la nature\nen Sérieux.\nStats neutres");
 
-static const u8 sTimidMintDesc[] = _("Change la nature\nen Timide.\n+Vit, -Atq");
+static const u8 sTimidMintDesc[] = _("Change la nature\nen Timide.\n+Vit., -Atq.");
 
 static const u8 sInfiniteRepel[] = _("Repousse les\nPokémon jusqu'à\ndésactivation.");
 

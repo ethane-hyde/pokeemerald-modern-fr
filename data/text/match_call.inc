@@ -198,7 +198,7 @@ MatchCall_NegativeBattleText8::
 MatchCall_NegativeBattleText9::
 	.string "Salut, {PLAYER}{KUN}!\n"
 	.string "C'est {STR_VAR_1}!\p"
-	.string "Ecoute, j'ai quelque chose à\n"
+	.string "Écoute, j'ai quelque chose à\n"
 	.string "te dire!\p"
 	.string "J'ai fait un combat de Pokémon hier\n"
 	.string "et j'ai perdu au dernier moment.\p"
@@ -488,7 +488,7 @@ MatchCall_SameRouteBattleRequestText13::
 	.string "C'est {STR_VAR_1} qui appelle!\p"
 	.string "Où te trouves-tu?\n"
 	.string "{STR_VAR_2}?\p"
-	.string "Ecoute, je suis tout près. Tu viens\n"
+	.string "Écoute, je suis tout près. Tu viens\n"
 	.string "me voir pour faire un combat?\p"
 	.string "Bien, je t'attends.\n"
 	.string "À tout de suite.$"
@@ -557,7 +557,7 @@ MatchCall_DifferentRouteBattleRequestText6::
 	.string "J'espère que ça roule pour toi.\p"
 	.string "Je me disais que j'aimerais bien\n"
 	.string "faire un autre combat contre toi.\p"
-	.string "Ecoute, si ça te dit, on peut se\n"
+	.string "Écoute, si ça te dit, on peut se\n"
 	.string "voir près de {STR_VAR_2}.\p"
 	.string "Peut-être à tout à l'heure!$"
 
@@ -1213,7 +1213,7 @@ MatchCall_PersonalizedText50::
 
 MatchCall_PersonalizedText51::
 	.string "C'est {STR_VAR_1}.\p"
-	.string "Elèves-tu tes Pokémon\n"
+	.string "Élèves-tu tes Pokémon\n"
 	.string "correctement?\p"
 	.string "Là où je me trouve, l'air est pur.\n"
 	.string "C'est ce qu'il y a de mieux pour les\l"

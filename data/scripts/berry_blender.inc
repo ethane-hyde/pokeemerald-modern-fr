@@ -56,13 +56,13 @@ BerryBlender_Text_DontHaveAnyBerriesToSpare:
 	.string "à partager. Ce sera pour une autre fois.$"
 
 BerryBlender_Text_PokeblockCaseIsFull:
-	.string "Mais ta Boîte Pokéblocs est pleine.\p"
+	.string "Mais ta Boîte Pokébloc est pleine.\p"
 	.string "Tu devrais utiliser des Pokéblocs et\n"
 	.string "revenir me voir.$"
 
 BerryBlender_Text_DontHavePokeblockCase:
-	.string "Mais tu n'as pas de Boîte Pokéblocs.\p"
-	.string "Trouve une Boîte Pokéblocs et\n"
+	.string "Mais tu n'as pas de Boîte Pokébloc.\p"
+	.string "Trouve une Boîte Pokébloc et\n"
 	.string "reviens me voir.$"
 
 BerryBlender_Text_LetsGetBlendingAlready:
@@ -108,13 +108,13 @@ BerryBlender_Text_DontHaveAnyBerries2:
 	.string "à mixer.$"
 
 BerryBlender_Text_PokeblockCaseIsFull2:
-	.string "Mais ta Boîte Pokéblocs est pleine.\p"
+	.string "Mais ta Boîte Pokébloc est pleine.\p"
 	.string "Tu devrais utiliser des Pokéblocs et\n"
 	.string "repasser.$"
 
 BerryBlender_Text_DontHavePokeblockCase2:
-	.string "Mais tu n'as pas de Boîte Pokéblocs.\p"
-	.string "Trouve une Boîte Pokéblocs et\n"
+	.string "Mais tu n'as pas de Boîte Pokébloc.\p"
+	.string "Trouve une Boîte Pokébloc et\n"
 	.string "repasse nous voir.$"
 
 @ Unused
@@ -156,13 +156,13 @@ BerryBlender_Text_DontHaveAnyBerries3:
 	.string "Baies!$"
 
 BerryBlender_Text_PokeblockCaseIsFull3:
-	.string "Mais ta Boîte Pokéblocs est pleine.\p"
+	.string "Mais ta Boîte Pokébloc est pleine.\p"
 	.string "Tu devrais utiliser des Pokéblocs et\n"
 	.string "repasser.$"
 
 BerryBlender_Text_DontHavePokeblockCase3:
-	.string "Mais tu n'as pas de Boîte Pokéblocs.\p"
-	.string "Trouve une Boîte Pokéblocs et\n"
+	.string "Mais tu n'as pas de Boîte Pokébloc.\p"
+	.string "Trouve une Boîte Pokébloc et\n"
 	.string "repasse.$"
 
 BerryBlender_Text_SetNewBlenderRecord:
@@ -204,11 +204,11 @@ BerryBlender_Text_NoBerriesLink:
 	.string "Impossible d'utiliser le Mixeur.$"
 
 BerryBlender_Text_PokeblockCaseIsFullLink:
-	.string "Votre Boîte Pokéblocs est pleine.\n"
+	.string "Votre Boîte Pokébloc est pleine.\n"
 	.string "Impossible d'utiliser le Mixeur.$"
 
 BerryBlender_Text_DontHavePokeblockCaseLink:
-	.string "Vous n'avez pas de Boîte Pokéblocs.\n"
+	.string "Vous n'avez pas de Boîte Pokébloc.\n"
 	.string "Impossible d'utiliser le Mixeur.$"
 
 BerryBlender_Text_LoveMakingPokeblocks:

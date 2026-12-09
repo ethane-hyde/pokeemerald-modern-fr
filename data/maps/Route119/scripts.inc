@@ -551,7 +551,7 @@ Route119_Text_MayIntro:
 	.string "Tu as beaucoup progressé?\n"
 	.string "Laisse-moi faire!\p"
 	.string "Vous êtes prêts, tes Pokémon et toi?\n"
-	.string "Evidemment! Allez, c'est parti!$"
+	.string "Évidemment! Allez, c'est parti!$"
 
 Route119_Text_MayDefeat:
 	.string "Waouh!\n"

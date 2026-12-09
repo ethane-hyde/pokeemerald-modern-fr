@@ -329,7 +329,7 @@ MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedStory::
 	.string "grand amateur de Baies!$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesTitle::
-	.string "Le Dresseur fan de Velos$"
+	.string "Le Dresseur fan de Vélos$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesAction::
 	.string "changé de Vélo$"

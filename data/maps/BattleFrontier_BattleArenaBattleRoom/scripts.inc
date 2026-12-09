@@ -620,7 +620,7 @@ BattleFrontier_BattleArenaBattleRoom_Text_LetsGetThisStarted:
 	.string "ce combat!?!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaBlownAway:
-	.string "Carole: Ahhh! Ecrasée!\n"
+	.string "Carole: Ahhh! Écrasée!\n"
 	.string "Donne-moi ton Passe Zone!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GutsSymbolTookGoldenShine:

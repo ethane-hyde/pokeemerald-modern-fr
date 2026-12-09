@@ -989,7 +989,7 @@ LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
 
 LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries:
 	.string "Fais des Pokéblocs et mets-les\n"
-	.string "dans la Boîte Pokéblocs.\p"
+	.string "dans la Boîte Pokébloc.\p"
 	.string "Pour faire un Pokébloc, chacun\n"
 	.string "doit mettre une Baie différente.$"
 

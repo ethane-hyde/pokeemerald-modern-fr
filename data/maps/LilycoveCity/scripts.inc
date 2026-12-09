@@ -426,7 +426,7 @@ LilycoveCity_EventScript_DontKnowAboutBerryBlender::
 LilycoveCity_Text_MayShoppingLetsBattle:
 	.string "{RIVAL}: Oh, hé?\n"
 	.string "{PLAYER}{KUN}, toi aussi tu fais tes achats?\p"
-	.string "J'ai acheté tout un tas de Poupees\n"
+	.string "J'ai acheté tout un tas de Poupées\n"
 	.string "et de Posters.\p"
 	.string "Bien sûr, j'ai aussi attrapé plein de\n"
 	.string "Pokémon et je les entraîne \l"
@@ -496,7 +496,7 @@ LilycoveCity_Text_MayYouGoingToBattleFrontier:
 LilycoveCity_Text_BrendanShoppingLetsBattle:
 	.string "{RIVAL}: Oh, hé, c'est {PLAYER}.\p"
 	.string "Je fais une course pour mon papa.\n"
-	.string "Non, je n'achète pas de Poupee.\p"
+	.string "Non, je n'achète pas de Poupée.\p"
 	.string "En tout cas, ça fait un bout d'temps.\p"
 	.string "On se fait un petit combat pour voir\n"
 	.string "qui a le mieux dressé ses Pokémon?$"
@@ -691,7 +691,7 @@ LilycoveCity_Text_ContestHallSign:
 	.string "vos amis!”$"
 
 LilycoveCity_Text_MotelSign:
-	.string "Hotel Crique Crack\p"
+	.string "Hôtel Crique Crack\p"
 	.string "“Souvenez-vous de nous comme les\n"
 	.string "cracks de la crique.”$"
 

@@ -255,7 +255,7 @@ Route118_Text_StevenQuestions:
 	.string "Pokémon depuis la dernière fois?\p"
 	.string "Dans ce vaste monde, il existe\n"
 	.string "tellement de Pokémon différents.\p"
-	.string "Elèves-tu différents types de\n"
+	.string "Élèves-tu différents types de\n"
 	.string "Pokémon?\p"
 	.string "Ou te concentres-tu sur un type\n"
 	.string "précis?\p"

@@ -3489,7 +3489,7 @@ Route123_Text_JackiIntro:
 	.string "veux vraiment pouvoir t'en servir.$"
 
 Route123_Text_JackiDefeat:
-	.string "Ecrasée!$"
+	.string "Écrasée!$"
 
 Route123_Text_JackiPostBattle:
 	.string "On a tous des pouvoirs psychiques.\n"

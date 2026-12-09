@@ -1,6 +1,6 @@
 # Plan de régression visuelle mGBA — branche `fr` (PR #12 et #13)
 
-`outils/regression_fr.py` contient 20 scènes ciblées (t01 à t20). Elles produisent des planches contact à relire à l'œil. Les constats du dernier passage sont dans `AUDIT_2026-12-08.md`.
+`outils/regression_fr.py` contient 28 scènes ciblées (t01 à t28). Elles produisent des planches contact à relire à l'œil. Les constats du dernier passage sont dans `AUDIT_2026-12-08.md`.
 
 ## 1. Lancement : une seule commande
 
@@ -32,6 +32,7 @@ Le code de retour est non nul si une scène lève une exception (`[ERR]`, puis `
 | `planche_pokedex_overworld.png` | t04 Boîte Pokébloc et cueillette, t05 Pokédex Gen 8–9 et HGSS, t07 Carte Dresseur et Salon 9, t10 suiveurs, t11 École de Mérouville et panneau du Musée | `Baie Oran` / `Baies Oran` ; descriptions Gen 8–9 ; onglets HGSS `ZONE`/`STATS`/`ÉVO`/`CRI`/`TAILLE`, menu START de la liste, écran de recherche ; recto et verso de la Carte Dresseur ; dialogues des suiveurs |
 
 | `planche_gfx_lot5.png` | t15 Match Phone, t16 Passe Zone, t17 arbre du Dôme, t18 puzzle coulissant, t19 badges de Concours | `MATCH PHONE` et la liste (« Ami Pokémon » sans débordement) ; `PASSE ZONE`, `RETOUR`, mini-carte, carte `ZONE DE COMBAT` ; `SORTIR` ; barres d'aide du puzzle ; badges `SG-FD`, `GRÂCE`, `INTEL.`, `ROBUS.` |
+| `planche_relecture.png` | t22 Sac, t23 infos des capacités en combat, t24 Résumé, t25 objets du mode Difficile, t26 Pokédex de Deoxys, t27 dialogues, t28 Infirmière | noms `Pendentif`/`Baie Sitrus`/`Baie Maron`/`Restes`/`Baie Lichii` (ex-`????????`), `Boîte Tenues`, `Vélo` ; aucune description du Sac sur le cadre ; « Baie Sitrus de … restaure son énergie! » et les messages des autres objets ; Cacophonie ; entrée de Deoxys ; « Un combat est lancé par Infirmière Joyce! » |
 
 ## 3. Limites connues
 
@@ -40,3 +41,8 @@ Le code de retour est non nul si une scène lève une exception (`[ERR]`, puis `
 - Le rival s'appelle « A » dans les états de test (`make_bases.py` le nomme pour que le Match Phone ait un nom valide).
 - Musique du Broyeur (`{PLAY_BGM MUS_LEVEL_UP}`) : contrôlée par `validate_fr.py`, pas par une capture.
 - Scènes historiques à rejouer à la main si besoin (`scenes.py`) : `c_blender`, `c_contest`, `l2_phoebe`, `l5_champion`. Les captures 61 à 84 du RAPPORT avaient été faites à la main.
+- Options de Modern Emerald (champs de bits de `SaveBlock1`) : `tx_Mode_New_Citrus` et `tx_Mode_Modern_Types` sont dans l'octet `0x3DA5`, bits 4 et 5. Ces positions ne valent qu'en `-mabi=apcs-gnu`, comme le jeu : sans cette option, gcc donne une autre position. Si `SaveBlock1` change, recalculer en compilant `const struct SaveBlock1 x = {.champ = 1};` avec les CFLAGS du Makefile.
+- t22 force l'option « Baie Sitrus moderne » pour sa dernière capture : sans elle, le Sac montre `sSitrusBerryDesc_Old` (30 PV), ce qui est correct. t24 force « types modernes » : sans elle, Noarfang a Regard Vif au lieu de Cacophonie.
+- Fenêtre de description du Sac : le fond blanc s'arrête à x=105 et le texte commence à x=3, soit 103 px utiles. `validate_fr.py --strict` le contrôle (`ITEM_DESC_MAX_PX`). La fenêtre d'infos des capacités en combat a plus de marge que la mesure en FONT_NORMAL ne l'indique.
+- t26 : `sPokedexView` et `sLastSelectedPokemon` existent dans `pokedex.c` et dans `pokedex_plus_hgss.c`, et `sym()` n'en retient qu'un. La liste n'est pas dans l'ordre des numéros : la scène lit `pokedexList` pour trouver l'index de Deoxys.
+- t27 : les répliques « Un logo Pokémon se trouve sur le carton » sont du bruit, l'appui sur A finit sur un carton du décor.

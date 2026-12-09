@@ -54,7 +54,6 @@ Le script vérifie la ROM de base, compile et écrit `dist/modern-emerald-fr.bps
 
 ## Ce qui reste en anglais exprès
 
-* Le logo « POKéMON NAVIGATOR » du PokéNav.
 * Les noms des boutons : START, SELECT, A, B, L, R.
 * Les variantes graphiques `HGSS_DECAPPED` du Pokédex (`src/pokedex_plus_hgss.c`). Elles sont désactivées par défaut et ne s'affichent donc jamais.
 

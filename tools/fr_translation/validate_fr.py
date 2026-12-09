@@ -732,6 +732,30 @@ def validate_control_codes_and_glyphs():
     return errors
 
 
+# Fenêtre de description du Sac (item_menu.c, WIN_DESCRIPTION, texte à x=3) : le cadre du Sac
+# recouvre la droite de la fenêtre, et le fond blanc s'arrête à x=105. Une ligne de plus de 103 px
+# touche le cadre (vu en jeu : « Ingrédient Pokébloc. », 109 px, « +Atq. Spé., -Déf. Spé. », 108 px).
+ITEM_DESC_MAX_PX = 103
+ITEM_DESC_RE = re.compile(r'static const u8 (s\w+)\[\]\s*=\s*_\(((?:\s*"(?:[^"\\]|\\.)*")+)\s*\);')
+
+
+def validate_item_description_widths(char_to_bytes, valid_macros, valid_escapes, font_widths):
+    errors = []
+    path = REPO_ROOT / "src/data/text/item_descriptions.h"
+    if not path.exists() or not font_widths:
+        return errors
+    text = path.read_text(encoding="utf-8")
+    for m in ITEM_DESC_RE.finditer(text):
+        line_no = text.count("\n", 0, m.start()) + 1
+        body = "".join(re.findall(r'"((?:[^"\\]|\\.)*)"', m.group(2)))
+        for part in body.split("\\n"):
+            _, px, _, _ = measure_gba_string(part, char_to_bytes, valid_macros, valid_escapes, font_widths)
+            if px > ITEM_DESC_MAX_PX:
+                errors.append(f"src/data/text/item_descriptions.h:{line_no}: description d'objet {m.group(1)} "
+                              f"trop large ({px} px > {ITEM_DESC_MAX_PX}) | {part!r}")
+    return errors
+
+
 # Fenêtre de description du talent dans le Résumé (pokemon_summary_screen.c) : environ 146 px
 # utiles en FONT_NORMAL ; au-delà, la fin du texte est coupée à l'écran (ex. Multi-Type).
 ABILITY_DESC_MAX_PX = 146
@@ -838,6 +862,7 @@ def main():
         all_errors.extend(validate_string_append_placeholders())
         all_errors.extend(validate_control_codes_and_glyphs())
         all_errors.extend(validate_ability_description_widths(char_to_bytes, valid_macros, valid_escapes, font_widths))
+        all_errors.extend(validate_item_description_widths(char_to_bytes, valid_macros, valid_escapes, font_widths))
         all_errors.extend(validate_match_call_desc_widths(char_to_bytes, valid_macros, valid_escapes, font_widths))
 
     if all_warnings:

@@ -1,6 +1,6 @@
 # Suivi de la traduction — Modern Emerald FR
 
-> Dernière mise à jour : **7 décembre 2026** (branche `fr`, base `resetes12/pokeemerald` commit `cbeb4f25`).
+> Dernière mise à jour : **9 décembre 2026** (branche `fr`, base `resetes12/pokeemerald` commit `cbeb4f25`).
 > Tous les compteurs ci-dessous sont vérifiés directement par `tools/fr_translation/validate_fr.py --strict --audit-en --check-caps`.
 
 ## Légende des statuts
@@ -30,6 +30,7 @@
 - **Charmap, macros & buffers C (`--strict`)** : **0 erreur**
 - **Incohérences MAJUSCULES 3G (`--check-caps`)** : **1 occurrence** restante : `ABCDEFG` du mini-jeu Dodrio (volontaire) ; **0** dans les fichiers des Lots 1 à 4
 - **Chaînes anglaises restantes détectées (`--audit-en`)** : **0** (« Has Been », terme de la VF officielle de l'Easy Chat, est reconnu comme français) — la CI échoue désormais dès la première chaîne anglaise (`--fail-on-en`)
+- **Largeurs en pixels (`--strict`)** : Pokédex <= 224 px, descriptions de talents <= 146 px, descriptions d'objets <= 103 px (fenêtre du Sac, mesurée en jeu), descriptions du Match Phone <= 74 px
 
 ---
 
@@ -141,4 +142,5 @@ Choix à signaler :
 | En-tête du PokéNav (`graphics/pokenav/header.png`, `header.bin`) | `POKéMON NAVIGATOR` → `NAVIGATEUR POKéMON` (grand titre et mention à droite de la barre d'aide), comme le dialogue de M. Rochard. Lettres d'origine, E et U dessinés dans le même style ; 56 tuiles au lieu de 53, barre d'aide décalée à la tuile 0x38. Script : `tools/fr_translation/gfx/pokenav_header_fr.py` | `validé en jeu` (scène `t06_pokenav_full` : 8 écrans, barre d'aide inchangée au pixel près) |
 | Patch `.bps` | `tools/fr_translation/make_patch.sh` + `bps.py`, base = Pokémon Version Émeraude (France) officielle, SHA-1 vérifié, patch produit en local ; patch vérifié à l'octet près (`bps.py` et moteur BPS de mGBA). Voir [PATCH.md](PATCH.md) | `terminé` |
 | Validation finale (`--strict --audit-en --fail-on-en --check-caps`) | 0 erreur, 0 anglais restant ; 1 faux positif CAPS (`ABCDEFG`, `dodrio_berry_picking.c`) | `terminé` (CI : `--fail-on-en`) |
+| Relecture comparée à `master` et à la vanilla (EN et FR) | Objets du mode Difficile (ex-« ???????? »), Boîte Tenues (ex-Colis Chen), Vélo, descriptions alignées sur les mécaniques de Modern Emerald (Ténèbres, Acide, Mâchouille, Baie Sitrus, Pièce Rune, Cacophonie, Engrais/Brasier/Torrent/Essaim, Torche, 15 capacités « beaucoup »), Deoxys, accents et coquilles, descriptions du Sac <= 103 px | `validé en jeu` (scènes `t22` à `t28` de `tests-mgba`) |
 | Playtest complet mGBA | Fait le 7 décembre 2026 sur `fr` (méthode : [PATCH.md §4](PATCH.md)) ; 7 bogues prioritaires corrigés et revérifiés à l'écran (PR #9), pastilles `HP` → `PV` (Équipe et combat). Restent les points secondaires B1-B11 et les graphismes C du rapport | `fait` |

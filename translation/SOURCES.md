@@ -18,7 +18,7 @@ Aucune source unique ne couvre simultanément les dialogues vanilles de *Pokémo
    - Menus et modes (`tx_rac_menu.c`, `tx_rac_viewer.c`, `options_plus_menu.c`, `ui_stat_editor.c`, `sound_check_menu.c`),
    - Pokémon suiveurs (`follower_messages.h`, `follower_helper.c`),
    - Chaînes UI ajoutées/modifiées (`strings.c`, `battle_message.c`, etc.),
-   - Dialogues et événements ajoutés/modifiés (`data/maps/**/scripts.inc`, `data/scripts/*.inc`, `data/text/*.inc`).
+   - Dialogues et évènements ajoutés/modifiés (`data/maps/**/scripts.inc`, `data/scripts/*.inc`, `data/text/*.inc`).
 4. **Référence technique (structure uniquement, jamais texte)** :
    - `smiei/modern-emerald-german` : référence d'architecture pour les pièges techniques spécifiques à `resetes12/pokeemerald` (template `jsonproc`, buffers C, menus étroits, graphismes modifiés).
    - `nhykola/HeartAndSoul-FR` : modèle d'organisation du dossier `translation/` et de discipline de suivi qualité.

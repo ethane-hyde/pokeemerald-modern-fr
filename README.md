@@ -50,7 +50,7 @@ Le script vérifie la ROM de base, compile et écrit `dist/modern-emerald-fr.bps
     * badges de Concours SG-FD, BEAUTÉ, GRÂCE, INTEL., ROBUS. ;
     * CHARME / BLOC. ;
     * dans le Pokédex, FILTRE, TRIER, COUL. et ORDRE.
-* **Nouveautés propres à Modern Emerald** (options, défis, nouveaux objets et capacités) : traduites dans le style des jeux officiels de l'époque.
+* **Nouveautés propres à Modern Emerald** (options, défis, nouveaux objets et capacités) : traduites dans le style des jeux officiels de l'époque. Par exemple, la Boîte Tenues, ou le Vélo : Modern Emerald n'en a qu'un, rapide et capable de sauts.
 
 ## Ce qui reste en anglais exprès
 
@@ -59,8 +59,8 @@ Le script vérifie la ROM de base, compile et écrit `dist/modern-emerald-fr.bps
 
 ## Contrôles
 
-* **Script `tools/fr_translation/validate_fr.py` :** vérifie les caractères autorisés, la longueur des noms, la largeur en pixels et les restes d'anglais. La CI le lance sur chaque PR, avec `--strict` puis `--audit-en --fail-on-en`.
-* **Tests en jeu :** des scènes de régression mGBA vérifient l'affichage réel. Elles se trouvent sur une branche de test séparée (`tests-mgba-critique/`).
+* **Script `tools/fr_translation/validate_fr.py` :** vérifie les caractères autorisés, la longueur des noms, la largeur en pixels (Pokédex, descriptions de talents et d'objets, Match Phone ; dialogues avec `--max-px 208`) et les restes d'anglais. La CI le lance à chaque push sur `fr` et sur chaque PR, avec `--strict` puis `--audit-en --fail-on-en`, puis compile la ROM. Elle ne publie pas la ROM : seul son SHA-1 apparaît dans le résumé du job.
+* **Tests en jeu :** des scènes de régression mGBA vérifient l'affichage réel. Elles se trouvent sur la branche `tests-mgba` (dossier `tests-mgba-critique/`, lancement : `tests-mgba-critique/run.sh origin/fr`).
 
 # 🦀 MODERN EMERALD EXPANDS!
 

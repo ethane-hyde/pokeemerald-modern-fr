@@ -79,7 +79,7 @@ static const struct WindowTemplate sHelpBarWindowTemplate[] =
         .width = 16,
         .height = 2,
         .paletteNum = 0,
-        .baseBlock = 0x36,
+        .baseBlock = 0x38, // FR : 0x36 en VO ; l'en-tête « Navigateur Pokémon » occupe 56 tuiles
     },
     DUMMY_WIN_TEMPLATE
 };

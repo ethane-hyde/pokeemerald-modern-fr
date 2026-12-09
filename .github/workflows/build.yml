@@ -45,9 +45,15 @@ jobs:
         timeout-minutes: 15
         run: |
           make modern -j$(nproc)
-      - name: Upload ROM artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: pokeemerald_modern_fr
-          path: pokeemerald_modern.gba
-          retention-days: 30
+      # Le dépôt est public : la ROM n'est jamais publiée comme artefact (voir translation/PATCH.md,
+      # seul le patch BPS se distribue, et il se produit en local avec la ROM de la cartouche).
+      # On n'affiche que ses empreintes, pour comparer une ROM compilée en local.
+      - name: ROM checksums
+        run: |
+          {
+            echo "### ROM compilée (non publiée)"
+            echo
+            echo "| Taille | SHA-1 |"
+            echo "|---|---|"
+            echo "| $(stat -c %s pokeemerald_modern.gba) octets | \`$(sha1sum pokeemerald_modern.gba | cut -d' ' -f1)\` |"
+          } >> "$GITHUB_STEP_SUMMARY"

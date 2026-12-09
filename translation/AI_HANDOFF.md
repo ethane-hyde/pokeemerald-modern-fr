@@ -6,7 +6,8 @@ Ce document permet à n'importe quelle nouvelle session IA (ou contributeur) de 
 
 ```text
 Tu poursuis la traduction française de Pokémon Modern Emerald, dépôt
-ethane-hyde/modern-emerald-fr, branche de travail `fr`.
+ethane-hyde/pokeemerald-modern-fr (fork de resetes12/pokeemerald),
+branche de travail `fr`.
 
 DÉMARRAGE
 1. Vérifie que tu es sur la branche `fr` avec un arbre de travail propre.

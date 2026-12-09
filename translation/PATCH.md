@@ -32,7 +32,8 @@ construit l'arbre courant, puis écrit :
 - `dist/modern-emerald-fr.txt` : commit, tailles, CRC32 et SHA-1 de la base et de la cible.
 
 `dist/` est ignoré par git. La ROM de base ne pouvant être ni commitée ni publiée, le patch se produit en local :
-il n'y a plus de workflow GitHub de patch (le workflow de compilation vérifie toujours que la ROM se construit).
+il n'y a plus de workflow GitHub de patch. Le workflow de compilation vérifie toujours que la ROM se construit,
+mais ne la publie pas (dépôt public) : il n'en affiche que la taille et le SHA-1 dans le résumé du job.
 
 L'outil `tools/fr_translation/bps.py` (Python 3 sans dépendance) sert aussi seul :
 

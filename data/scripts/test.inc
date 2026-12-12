@@ -93,17 +93,17 @@ Went_Away_U_A_Movement:
 	step_end
 
 U_A_Text:
-	.string "Pokémon magazines!\n"
-	.string "Pokémon pal…\p"
-	.string "Pokémon handbook…\n"
-	.string "Adorable Pokémon…\p"
-	.string "The 28 forms of Unown…\n"
-	.string "The first one is A.$"
+	.string "Des magazines Pokémon!\n"
+	.string "Nos amis les Pokémon…\p"
+	.string "Manuel Pokémon…\n"
+	.string "Adorables Pokémon…\p"
+	.string "Les 28 formes de Zarbi…\n"
+	.string "La première est le A.$"
 
 U_A_Text_Found:
-	.string "A strange creature appeared.\p"
-	.string "{COLOR BLUE}You found Unown A!\p"
-	.string "Unown A returned to its cave.$"
+	.string "Une étrange créature est apparue.\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi A!\p"
+	.string "Zarbi A est retourné dans sa grotte.$"
 
 @B
 
@@ -168,18 +168,17 @@ Went_Away_U_B_Movement:
 	step_end
 
 U_B_Text:
-	.string "This vase looks expensive…\n"
-	.string "Peered inside…\p"
-	.string "There's a note inside. It reads\n"
-	.string "as follows:\p"
-	.string "‘When alone, nothing happens.\n"
-	.string "However, if there are two or more,\l"
-	.string "an odd power is said to emerge.'$"
+	.string "Ce vase a l'air de valoir cher…\n"
+	.string "Vous jetez un œil à l'intérieur…\p"
+	.string "Il contient un mot. Voici ce qu'il dit:\p"
+	.string "“Seuls, il ne se passe rien.\n"
+	.string "Mais à deux ou plus, on dit\l"
+	.string "qu'un étrange pouvoir apparaît.”$"
 
 U_B_Text_Found:
-	.string "A strange creature appeared.\p"
-	.string "{COLOR BLUE}You found Unown B!\p"
-	.string "Unown B returned to its cave.$"
+	.string "Une étrange créature est apparue.\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi B!\p"
+	.string "Zarbi B est retourné dans sa grotte.$"
 
 @C
 
@@ -244,19 +243,19 @@ Went_Away_U_C_Movement:
 	step_end
 
 U_C_Text:
-	.string "There's a note on the fridge. It reads\n"
-	.string "as follows:\p"
-	.string "In the beginning, there was the Word,\n"
-	.string "and the Word was with God,\l"
-	.string "and the Word was God.\p"
-	.string "There's also a C-shaped chocolate\n"
-	.string "cake inside.$"
+	.string "Il y a un mot sur le frigo.\n"
+	.string "Voici ce qu'il dit:\p"
+	.string "Au commencement était le Verbe,\n"
+	.string "et le Verbe était auprès de Dieu,\l"
+	.string "et le Verbe était Dieu.\p"
+	.string "Il y a aussi un gâteau au chocolat\n"
+	.string "en forme de C à l'intérieur.$"
 
 U_C_Text_Found:
-	.string "The chocolate cake moved on its own.\n"
-	.string "It was actually a Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown C!\p"
-	.string "Unown C returned to its cave.$"
+	.string "Le gâteau au chocolat a bougé!\n"
+	.string "C'était en fait un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi C!\p"
+	.string "Zarbi C est retourné dans sa grotte.$"
 
 @D
 
@@ -321,18 +320,18 @@ Went_Away_U_D_Movement:
 	step_end
 
 U_D_Text:
-	.string "There's a journal dating from many\n"
-	.string "years ago. It's quite unreadable, but\l"
-	.string "you can make out some pages.\p"
-	.string "‘One refers to a strange, letter-like\n"
-	.string "creature, able to transcend and\l"
-	.string "move between different dimensions.'$"
+	.string "Un journal intime vieux de plusieurs\n"
+	.string "années. Il est presque illisible, mais\l"
+	.string "quelques pages se déchiffrent.\p"
+	.string "“L'une parle d'une étrange créature\n"
+	.string "en forme de lettre, capable de\l"
+	.string "voyager entre les dimensions.”$"
 
 U_D_Text_Found:
-	.string "There was actually something else\n"
-	.string "behind the diary. A Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown D!\p"
-	.string "Unown D returned to its cave.$"
+	.string "Il y avait autre chose derrière\n"
+	.string "le journal. Un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi D!\p"
+	.string "Zarbi D est retourné dans sa grotte.$"
 
 @E
 
@@ -397,15 +396,15 @@ Went_Away_U_E_Movement:
 	step_end
 
 U_E_Text:
-	.string "This rock…\p"
-	.string "There's something about it.\p"
-	.string "It's marked with the letter ‘E'.$"
+	.string "Ce rocher…\p"
+	.string "Il a quelque chose de particulier.\p"
+	.string "Il est marqué de la lettre “E”.$"
 
 U_E_Text_Found:
-	.string "A Pokémon suddenly jumped from\n"
-	.string "behind the rock!\p"
-	.string "{COLOR BLUE}You found Unown E!\p"
-	.string "Unown E returned to its cave.$"
+	.string "Un Pokémon a soudain surgi de\n"
+	.string "derrière le rocher!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi E!\p"
+	.string "Zarbi E est retourné dans sa grotte.$"
 
 @F
 
@@ -470,18 +469,18 @@ Went_Away_U_F_Movement:
 	step_end
 
 U_F_Text:
-	.string "The telephone has a signal, and there's\n"
-	.string "a voice that loops constantly.\p"
-	.string "‘They seem to communicate among\n"
-	.string "themselves telepathically.\l"
-	.string "They are always found stuck to walls.'\p"
-	.string "You put the phone away.$"
+	.string "Le téléphone capte un signal, et une\n"
+	.string "voix répète le même message en boucle.\p"
+	.string "“Ils semblent communiquer entre eux\n"
+	.string "par télépathie.\l"
+	.string "Ils sont toujours collés aux murs.”\p"
+	.string "Vous raccrochez le téléphone.$"
 
 U_F_Text_Found:
-	.string "There was actually something stuck\n"
-	.string "behind a poster. A Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown F!\p"
-	.string "Unown F returned to its cave.$"
+	.string "Il y avait quelque chose collé\n"
+	.string "derrière une affiche. Un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi F!\p"
+	.string "Zarbi F est retourné dans sa grotte.$"
 
 @G
 
@@ -547,17 +546,17 @@ Went_Away_U_G_Movement:
 	step_end
 
 U_G_Text:
-	.string "There are strange markings\n"
-	.string "on the wall.\p"
-	.string "Whatever is written on it doesn't\n"
-	.string "make much sense, but you can\l"
-	.string "distinguish the letter ‘G'.$"
+	.string "Il y a d'étranges inscriptions\n"
+	.string "sur le mur.\p"
+	.string "Ce qui est écrit n'a pas beaucoup\n"
+	.string "de sens, mais vous distinguez\l"
+	.string "la lettre “G”.$"
 
 U_G_Text_Found:
-	.string "A creature jumped from the\n"
-	.string "left counter!\p"
-	.string "{COLOR BLUE}You found Unown G!\p"
-	.string "Unown G returned to its cave.$"
+	.string "Une créature a surgi du\n"
+	.string "comptoir de gauche!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi G!\p"
+	.string "Zarbi G est retourné dans sa grotte.$"
 
 @H
 
@@ -622,15 +621,15 @@ Went_Away_U_H_Movement:
 	step_end
 
 U_H_Text:
-	.string "There's something odd about\n"
-	.string "the drawer.\p"
-	.string "There's a sticker that has the\n"
-	.string "letter ‘H' written on it.$"
+	.string "Ce tiroir a quelque chose\n"
+	.string "de bizarre.\p"
+	.string "Il porte un autocollant sur lequel\n"
+	.string "est écrite la lettre “H”.$"
 
 U_H_Text_Found:
-	.string "A Pokémon jump from the drawer!\p"
-	.string "{COLOR BLUE}You found Unown H!\p"
-	.string "Unown H returned to its cave.$"
+	.string "Un Pokémon a surgi du tiroir!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi H!\p"
+	.string "Zarbi H est retourné dans sa grotte.$"
 
 @I
 
@@ -695,15 +694,15 @@ Went_Away_U_I_Movement:
 	step_end
 
 U_I_Text:
-	.string "The shelves brim with all sorts of\n"
-	.string "Pokémon merchandise.\p"
-	.string "There's even a strangely I-shaped\n"
-	.string "plush Pokémon!$"
+	.string "Les étagères débordent de produits\n"
+	.string "dérivés Pokémon en tout genre.\p"
+	.string "Il y a même une peluche Pokémon\n"
+	.string "en forme de I!$"
 
 U_I_Text_Found:
-	.string "The plush was actually a Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown I!\p"
-	.string "Unown I returned to its cave.$"
+	.string "La peluche était en fait un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi I!\p"
+	.string "Zarbi I est retourné dans sa grotte.$"
 
 @J
 
@@ -768,17 +767,17 @@ Went_Away_U_J_Movement:
 	step_end
 
 U_J_Text:
-	.string "There's a post-it note. It reads\n"
-	.string "as follows:\p"
-	.string "‘Shaped like ancient writing,\n"
-	.string "it is a huge mystery whether\l"
-	.string "language or them came first.'$"
+	.string "Il y a un post-it. Voici ce\n"
+	.string "qu'il dit:\p"
+	.string "“Avec leur forme d'écriture antique,\n"
+	.string "on ignore qui, du langage ou d'eux,\l"
+	.string "est apparu en premier.”$"
 
 U_J_Text_Found:
-	.string "There was actually something else\n"
-	.string "behind the boxes. A Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown J!\p"
-	.string "Unown J returned to its cave.$"
+	.string "Il y avait autre chose derrière\n"
+	.string "les cartons. Un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi J!\p"
+	.string "Zarbi J est retourné dans sa grotte.$"
 
 @K
 
@@ -843,17 +842,16 @@ Went_Away_U_K_Movement:
 	step_end
 
 U_K_Text:
-	.string "The Vending Machine is pretty\n"
-	.string "much empty. Only one can of\l"
-	.string "coffee remains.\p"
-	.string "It looks like the can is moving\n"
-	.string "on its own. That can't be.$"
+	.string "Le distributeur est presque vide.\n"
+	.string "Il ne reste qu'une canette de café.\p"
+	.string "On dirait que la canette bouge\n"
+	.string "toute seule. Impossible…$"
 
 U_K_Text_Found:
-	.string "The can of coffee moved!\n"
-	.string "It was a Pokémon all along!\p"
-	.string "{COLOR BLUE}You found Unown K!\p"
-	.string "Unown K returned to its cave.$"
+	.string "La canette de café a bougé!\n"
+	.string "C'était un Pokémon depuis le début!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi K!\p"
+	.string "Zarbi K est retourné dans sa grotte.$"
 
 @L
 
@@ -918,15 +916,15 @@ Went_Away_U_L_Movement:
 	step_end
 
 U_L_Text:
-	.string "There's something odd about\n"
-	.string "the drawer.\p"
-	.string "There's a label that has an\n"
-	.string "L-shaped drawing.$"
+	.string "Ce tiroir a quelque chose\n"
+	.string "de bizarre.\p"
+	.string "Il porte une étiquette avec un\n"
+	.string "dessin en forme de L.$"
 
 U_L_Text_Found:
-	.string "A Pokémon jump from the drawer!\p"
-	.string "{COLOR BLUE}You found Unown L!\p"
-	.string "Unown L returned to its cave.$"
+	.string "Un Pokémon a surgi du tiroir!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi L!\p"
+	.string "Zarbi L est retourné dans sa grotte.$"
 
 @M
 
@@ -991,19 +989,19 @@ Went_Away_U_M_Movement:
 	step_end
 
 U_M_Text:
-	.string "It's filled with all sorts of books.\p"
-	.string "There's an insteresting book about\n"
-	.string "ancient writings.\p"
-	.string "‘They are shaped like ancient writing.\n"
-	.string "It is a mystery as to which came first.\l"
-	.string "Research into this topic is ongoing\l"
-	.string "but nothing is known.'$"
+	.string "C'est rempli de livres en tout genre.\p"
+	.string "Il y a un livre intéressant sur\n"
+	.string "les écritures antiques.\p"
+	.string "“Ils ont la forme d'une écriture\n"
+	.string "antique. On ignore lequel des deux\l"
+	.string "est apparu en premier. Les recherches\l"
+	.string "se poursuivent, sans résultat.”$"
 
 U_M_Text_Found:
-	.string "There was actually something else\n"
-	.string "behind the bookshelf. A Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown M!\p"
-	.string "Unown M returned to its cave.$"
+	.string "Il y avait autre chose derrière\n"
+	.string "la bibliothèque. Un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi M!\p"
+	.string "Zarbi M est retourné dans sa grotte.$"
 
 @N
 
@@ -1072,14 +1070,14 @@ Went_Away_U_N_Movement:
 	step_end
 
 U_N_Text:
-	.string "There's an oddly shaped fruit!\n"
-	.string "It looks like the ‘N' letter.$"
+	.string "Il y a un fruit à la forme étrange!\n"
+	.string "On dirait la lettre “N”.$"
 
 U_N_Text_Found:
-	.string "That was no fruit!\n"
-	.string "It was a Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown N!\p"
-	.string "Unown N returned to its cave.$"
+	.string "Ce n'était pas un fruit!\n"
+	.string "C'était un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi N!\p"
+	.string "Zarbi N est retourné dans sa grotte.$"
 
 @O
 
@@ -1144,19 +1142,20 @@ Went_Away_U_O_Movement:
 	step_end
 
 U_O_Text:
-	.string "This tombstone has some text\n"
-	.string "engraved on its surface:\p"
-	.string "‘They exist partially in a parallel\n"
-	.string "dimension scholars call the …….'\p"
-	.string "The last sentence is unreadable.\n"
-	.string "It continues:\p"
-	.string "‘Objects and creatures there are\n"
-	.string "shaped not by matter, but by ideas.'$"
+	.string "Un texte est gravé sur\n"
+	.string "cette pierre tombale:\p"
+	.string "“Ils vivent en partie dans une\n"
+	.string "dimension parallèle que les savants\l"
+	.string "nomment le …….”\p"
+	.string "La dernière phrase est illisible.\n"
+	.string "Le texte continue:\p"
+	.string "“Là-bas, objets et créatures ne sont\n"
+	.string "pas faits de matière, mais d'idées.”$"
 
 U_O_Text_Found:
-	.string "A Pokémon was behind the grave!\p"
-	.string "{COLOR BLUE}You found Unown O!\p"
-	.string "Unown O returned to its cave.$"
+	.string "Un Pokémon était derrière la tombe!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi O!\p"
+	.string "Zarbi O est retourné dans sa grotte.$"
 
 @P
 
@@ -1217,17 +1216,18 @@ Went_Away_U_P_Movement:
 	step_end
 
 U_P_Text:
-	.string "There's a small plaque with text:\p"
-	.string "‘Ancient stone carvings depict people\n"
-	.string "kneeling before swirling clouds of\l"
-	.string "them, suggesting early civilizations\l"
-	.string "revered - or feared - them\l"
-	.string "as messengers.’$"
+	.string "Il y a une petite plaque avec un texte:\p"
+	.string "“D'antiques gravures sur pierre\n"
+	.string "montrent des gens agenouillés devant\l"
+	.string "des nuées tourbillonnantes de ces\l"
+	.string "Pokémon. Les premières civilisations\l"
+	.string "les vénéraient, ou les craignaient,\l"
+	.string "comme des messagers.”$"
 
 U_P_Text_Found:
-	.string "A Pokémon suddenly appeared!\p"
-	.string "{COLOR BLUE}You found Unown P!\p"
-	.string "Unown P returned to its cave.$"
+	.string "Un Pokémon est soudain apparu!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi P!\p"
+	.string "Zarbi P est retourné dans sa grotte.$"
 
 @Q
 
@@ -1292,20 +1292,21 @@ Went_Away_U_Q_Movement:
 	step_end
 
 U_Q_Text:
-	.string "There's a biology book from a\n"
-	.string "famous scientist:\p"
-	.string "‘When their activity peaks,\n"
-	.string "compass needles spin endlessly,\l"
-	.string "clocks run backwards or skip\l"
-	.string "minutes, carvings change shape\l"
-	.string "when unobserved, and whispered\l"
-	.string "words echo in your own voice.'$"
+	.string "Il y a un livre de biologie écrit\n"
+	.string "par un célèbre scientifique:\p"
+	.string "“Au sommet de leur activité, les\n"
+	.string "boussoles tournent sans fin, les\l"
+	.string "horloges reculent ou sautent des\l"
+	.string "minutes, les gravures changent de\l"
+	.string "forme quand nul ne les regarde, et\l"
+	.string "les murmures résonnent avec votre\l"
+	.string "propre voix.”$"
 
 U_Q_Text_Found:
-	.string "There was actually something else\n"
-	.string "behind the furniture. A Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown Q!\p"
-	.string "Unown Q returned to its cave.$"
+	.string "Il y avait autre chose derrière\n"
+	.string "le meuble. Un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi Q!\p"
+	.string "Zarbi Q est retourné dans sa grotte.$"
 
 @R
 
@@ -1373,13 +1374,15 @@ Went_Away_U_R_Movement:
 	step_end
 
 U_R_Text:
-	.string "There's a piece of coal on the cabinet.\n"
-	.string "Its shape oddly resembles the ‘R' letter.$"
+	.string "Il y a un morceau de charbon sur\n"
+	.string "le meuble. Sa forme rappelle\l"
+	.string "étrangement la lettre “R”.$"
 
 U_R_Text_Found:
-	.string "That was no coal! It was a Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown R!\p"
-	.string "Unown R returned to its cave.$"
+	.string "Ce n'était pas du charbon!\n"
+	.string "C'était un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi R!\p"
+	.string "Zarbi R est retourné dans sa grotte.$"
 
 @S
 
@@ -1444,21 +1447,21 @@ Went_Away_U_S_Movement:
 	step_end
 
 U_S_Text:
-	.string "{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\n"
-	.string "{CLEAR_TO 0x0f}Red Shard{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x7b}Fire Stone{CLEAR_TO 0xc8}\p"
-	.string "{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\n"
-	.string "{CLEAR_TO 0x06}Yellow Shard{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x73}ThunderStone{CLEAR_TO 0xc8}\p"
-	.string "{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\n"
-	.string "{CLEAR_TO 0x0c}Blue Shard{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x79}Water Stone{CLEAR_TO 0xc8}\p"
-	.string "{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\n"
-	.string "{CLEAR_TO 0x08}Green Shard{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x7b}Leaf Stone\p"
-	.string "There's also a big, bold letter ‘S'.$"
+	.string "{CLEAR_TO 0x0a}Objet voulu{CLEAR_TO 0x82}Échange\n"
+	.string "{CLEAR_TO 0x06}Tesson Rouge{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x7d}Pierre Feu{CLEAR_TO 0xc8}\p"
+	.string "{CLEAR_TO 0x0a}Objet voulu{CLEAR_TO 0x82}Échange\n"
+	.string "{CLEAR_TO 0x06}Tesson Jaune{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x74}Pierre Foudre{CLEAR_TO 0xc8}\p"
+	.string "{CLEAR_TO 0x0a}Objet voulu{CLEAR_TO 0x82}Échange\n"
+	.string "{CLEAR_TO 0x0a}Tesson Bleu{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x7d}Pierre Eau{CLEAR_TO 0xc8}\p"
+	.string "{CLEAR_TO 0x0a}Objet voulu{CLEAR_TO 0x82}Échange\n"
+	.string "{CLEAR_TO 0x09}Tesson Vert{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x75}Pierre Plante\p"
+	.string "Il y a aussi une grosse lettre “S”.$"
 
 U_S_Text_Found:
-	.string "Huh? There's something behind the\n"
-	.string "poster. A Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown S!\p"
-	.string "Unown S returned to its cave.$"
+	.string "Hein? Il y a quelque chose derrière\n"
+	.string "l'affiche. Un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi S!\p"
+	.string "Zarbi S est retourné dans sa grotte.$"
 
 @T
 
@@ -1523,20 +1526,20 @@ Went_Away_U_T_Movement:
 	step_end
 
 U_T_Text:
-	.string "There's something on the screen:\p"
-	.string "‘A rare formation, called the Eye\n"
-	.string "Spiral, has only been seen twice.\l"
-	.string "Witnesses describe a sensation of\l"
-	.string "falling inward endlessly, followed\l"
-	.string "by waking in a place slightly\l"
-	.string "wrong where colors are duller,\l"
-	.string "and shadows linger too long.'$"
+	.string "Il y a quelque chose à l'écran:\p"
+	.string "“Une formation rare, appelée la\n"
+	.string "Spirale Œil, n'a été vue que deux fois.\l"
+	.string "Les témoins décrivent une sensation\l"
+	.string "de chute sans fin vers l'intérieur,\l"
+	.string "puis un réveil dans un lieu un peu\l"
+	.string "faux, aux couleurs plus ternes, où\l"
+	.string "les ombres s'attardent trop.”$"
 
 U_T_Text_Found:
-	.string "There was actually something else\n"
-	.string "behind the machine. A Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown T!\p"
-	.string "Unown T returned to its cave.$"
+	.string "Il y avait autre chose derrière\n"
+	.string "la machine. Un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi T!\p"
+	.string "Zarbi T est retourné dans sa grotte.$"
 
 @U
 
@@ -1601,14 +1604,15 @@ Went_Away_U_U_Movement:
 	step_end
 
 U_U_Text:
-	.string "The model ship is incredible!\p"
-	.string "It's shaped like the letter ‘U'.$"
+	.string "Cette maquette de bateau est\n"
+	.string "incroyable!\p"
+	.string "Elle a la forme de la lettre “U”.$"
 
 U_U_Text_Found:
-	.string "There was actually something else\n"
-	.string "behind the model. A Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown U!\p"
-	.string "Unown U returned to its cave.$"
+	.string "Il y avait autre chose derrière\n"
+	.string "la maquette. Un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi U!\p"
+	.string "Zarbi U est retourné dans sa grotte.$"
 
 @V
 
@@ -1673,14 +1677,14 @@ Went_Away_U_V_Movement:
 	step_end
 
 U_V_Text:
-	.string "There's something odd about\n"
-	.string "the drawer.\p"
-	.string "There's written ‘V'.$"
+	.string "Ce tiroir a quelque chose\n"
+	.string "de bizarre.\p"
+	.string "Il y a un “V” écrit dessus.$"
 
 U_V_Text_Found:
-	.string "A Pokémon jump from the drawer!\p"
-	.string "{COLOR BLUE}You found Unown V!\p"
-	.string "Unown V returned to its cave.$"
+	.string "Un Pokémon a surgi du tiroir!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi V!\p"
+	.string "Zarbi V est retourné dans sa grotte.$"
 
 @W
 
@@ -1745,16 +1749,16 @@ Went_Away_U_W_Movement:
 	step_end
 
 U_W_Text:
-	.string "Pokémon magazines!\n"
-	.string "Pokémon pal…\p"
-	.string "Pokémon handbook…\n"
-	.string "Adorable Pokémon…\p"
-	.string "The strange shapes of Unown…$"
+	.string "Des magazines Pokémon!\n"
+	.string "Nos amis les Pokémon…\p"
+	.string "Manuel Pokémon…\n"
+	.string "Adorables Pokémon…\p"
+	.string "Les formes étranges de Zarbi…$"
 
 U_W_Text_Found:
-	.string "A strange creature appeared.\p"
-	.string "{COLOR BLUE}You found Unown W!\p"
-	.string "Unown W returned to its cave.$"
+	.string "Une étrange créature est apparue.\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi W!\p"
+	.string "Zarbi W est retourné dans sa grotte.$"
 
 @X
 
@@ -1815,14 +1819,14 @@ Went_Away_U_X_Movement:
 	step_end
 
 U_X_Text:
-	.string "This rock…\p"
-	.string "It's marked with an ‘X'.$"
+	.string "Ce rocher…\p"
+	.string "Il est marqué d'un “X”.$"
 
 U_X_Text_Found:
-	.string "A Pokémon suddenly jumped from\n"
-	.string "behind the rock!\p"
-	.string "{COLOR BLUE}You found Unown X!\p"
-	.string "Unown X returned to its cave.$"
+	.string "Un Pokémon a soudain surgi de\n"
+	.string "derrière le rocher!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi X!\p"
+	.string "Zarbi X est retourné dans sa grotte.$"
 
 @Y
 
@@ -1887,15 +1891,15 @@ Went_Away_U_Y_Movement:
 	step_end
 
 U_Y_Text:
-	.string "The tree's leaves are slowly\n"
-	.string "moving, though no air current\l"
-	.string "surrounds them.$"
+	.string "Les feuilles de l'arbre bougent\n"
+	.string "doucement, alors qu'il n'y a\l"
+	.string "pas un souffle d'air.$"
 
 U_Y_Text_Found:
-	.string "There was actually something else\n"
-	.string "behind the tree. A Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown Y!\p"
-	.string "Unown Y returned to its cave.$"
+	.string "Il y avait autre chose derrière\n"
+	.string "l'arbre. Un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi Y!\p"
+	.string "Zarbi Y est retourné dans sa grotte.$"
 
 @Z
 
@@ -1960,15 +1964,15 @@ Went_Away_U_Z_Movement:
 	step_end
 
 U_Z_Text:
-	.string "The box reads, in bright red letters:\n"
-	.string "{COLOR RED}‘Do Not Open! Danger!'$"
+	.string "Sur la boîte, en grosses lettres rouges:\n"
+	.string "{COLOR RED}“Ne pas ouvrir! Danger!”$"
 
 U_Z_Text_Found:
-	.string "Curiosity got the better of you!\p"
-	.string "And after opening the box, something\n"
-	.string "leapt out with force. A Pokémon!\p"
-	.string "{COLOR BLUE}You found Unown Z!\p"
-	.string "Unown Z returned to its cave.$"
+	.string "La curiosité a été la plus forte!\p"
+	.string "Une fois la boîte ouverte, quelque\n"
+	.string "chose en a bondi. Un Pokémon!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi Z!\p"
+	.string "Zarbi Z est retourné dans sa grotte.$"
 
 @EM
 
@@ -2033,14 +2037,14 @@ Went_Away_U_EM_Movement:
 	step_end
 
 U_EM_Text:
-	.string "There are markings on the wall.\n"
-	.string "They read:\p"
-	.string "‘This room is a mirror!'$"
+	.string "Il y a des inscriptions sur le mur.\n"
+	.string "Elles disent:\p"
+	.string "“Cette salle est un miroir!”$"
 
 U_EM_Text_Found:
-	.string "A Pokémon suddently appeared!\p"
-	.string "{COLOR BLUE}You found Unown ‘!'!\p"
-	.string "Unown ‘!' returned to its cave.$"
+	.string "Un Pokémon est soudain apparu!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi “!”!\p"
+	.string "Zarbi “!” est retourné dans sa grotte.$"
 
 @QM
 
@@ -2105,14 +2109,14 @@ Went_Away_U_QM_Movement:
 	step_end
 
 U_QM_Text:
-	.string "There are markings on the wall.\n"
-	.string "They read:\p"
-	.string "‘This room is a mirror?'$"
+	.string "Il y a des inscriptions sur le mur.\n"
+	.string "Elles disent:\p"
+	.string "“Cette salle est un miroir?”$"
 
 U_QM_Text_Found:
-	.string "A Pokémon suddently appeared!\p"
-	.string "{COLOR BLUE}You found Unown ‘?'!\p"
-	.string "Unown ‘?' returned to its cave.$"
+	.string "Un Pokémon est soudain apparu!\p"
+	.string "{COLOR BLUE}Vous avez trouvé Zarbi “?”!\p"
+	.string "Zarbi “?” est retourné dans sa grotte.$"
 
 @COMMON SCRIPTS
 
@@ -2128,7 +2132,7 @@ Test_Event_Check_U_Remaining::
 	return
 
 Test_Event_Check_U_Remaining_Text:
-	.string "{COLOR RED}There are {STR_VAR_1} Unown remaining.$"
+	.string "{COLOR RED}Il reste {STR_VAR_1} Zarbi à trouver.$"
 
 Test_Event_All_U_Found::
 	playmoncry SPECIES_UNOWN, CRY_MODE_NORMAL
@@ -2140,5 +2144,7 @@ Test_Event_All_U_Found::
 	end
 
 Test_Event_All_U_Found_Text:
-	.string "{COLOR RED}You found all Unown forms!\p"
-	.string "Checking Unown Chamber would be wise.$"
+	.string "{COLOR RED}Vous avez trouvé toutes les formes\n"
+	.string "de Zarbi!\p"
+	.string "Ce serait une bonne idée d'aller voir\n"
+	.string "la salle des Zarbi.$"

@@ -41,7 +41,6 @@ IGNORED_ENGLISH_FILES = {
     "src/debug.c",
     "src/debug_pokemon_creator.c",
     "src/data/text/wonder_trade_OT_names.h",
-    "data/scripts/test.inc",
     "data/scripts/debug.inc",
     "src/data/credits.h",  # Credit roles / Japanese dev names
 }
